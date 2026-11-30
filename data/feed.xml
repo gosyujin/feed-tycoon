@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-01T05:30:13.880148+09:00</updated>
+  <updated>2026-12-01T06:00:16.610050+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする</title>
+    <id>https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check</id>
+    <link href="https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check" />
+    <updated>2026-11-28T21:38:14+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>AI に仕事を任せると、確認が増える。「この文を送っていいですか」「この変更を取り込んでいいですか」。1 つずつは正しい確認でも、数が増えると全部を読むのがつらくなる。私の手元では、ある 3 作業日 (私が仕事をした日で 3 日) に AI からの確認が 180 回あり、答えられたのは 97 回だった。 この記事で答える問いは 1 つ。AI が「聞くか、自分で進めるか」「何を勧めるか」を、もっと適…</summary>
+  </entry>
   <entry>
     <title>[藤岡雅宣の「モバイル技術百景」] 5Gスマホでも電話は4G？ VoLTEからVoNRへの進化</title>
     <id>https://k-tai.watch.impress.co.jp/docs/column/fujioka/2160468.html</id>
@@ -666,9 +674,9 @@
     <title>AI Slop登壇を、温かく見守ると状況が良くなるのだろうか</title>
     <id>https://zenn.dev/watany/articles/c71f53f8c99002</id>
     <link href="https://zenn.dev/watany/articles/c71f53f8c99002" />
-    <updated>2026-11-30T11:54:44+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>去年のこれに引き続き、アドベントカレンダー0日目です。 はじめに AIでアウトプットが簡単にできる時代、質への言及は未だにできていない。みんなAI臭さを気にしている癖に、AI臭い発表をした奴に「今の酷いモノ、何だったの？」とは面と向かって指摘できない。「今回AI slopあって嫌だったねー」と対象をぼかしてSNSで...</summary>
+    <updated>2026-11-30T11:52:33+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>去年のこれに引き続き、アドベントカレンダー0日目です。 AIでアウトプットが簡単にできる時代、質への言及は未だにできていない。みんなAI臭さを気にしている癖に、AI臭い発表をした奴に「今の酷いモノ、何だったの？」とは面と向かって指摘できない。「今回AI slopあって嫌だったねー」と対象をぼかしてSNSで愚痴るのが関の山で、それ以上に言及の具体性を高めた途端「初心者を暖かく見守ろう」「指摘すると萎…</summary>
   </entry>
   <entry>
     <title>日本ファクトチェックセンターの党首討論検証記事の誤りについてまとめてみた - piyolog</title>
@@ -797,13 +805,5 @@
     <updated>2026-11-30T08:00:05+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>第 1 回の記事 では繰り返し囚人のジレンマを定式化し，前回の記事 では 18 の戦略を総当たりで対戦させました． どちらの記事でも対戦は 200 ラウンドで終わると決めていましたが，どの戦略も «あと何ラウンド残っているか» を見ずに手を決めていたので，終わり方は結果に影響していません． 実は繰り返し囚人のジレンマには，前回まで扱ってこなかった重要な条件があります． それは，繰り返しがいつまで続…</summary>
-  </entry>
-  <entry>
-    <title>What formal verification is in reality</title>
-    <id>https://formalverification.fail/</id>
-    <link href="https://formalverification.fail/" />
-    <updated>2026-11-30T07:26:22+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Bugs that slipped past proofs, errors in the proofs themselves, and the conversations about what “verified” actually means. Nov 24, 2026Lean’s standalone checker accepted a bogus proof from compiled m…</summary>
   </entry>
 </feed>
