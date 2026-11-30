@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-01T03:00:17.705114+09:00</updated>
+  <updated>2026-12-01T03:30:18.974781+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>非エンジニアがAI推進プロジェクトに参加したら多重下請けを抱えるSIerになってしまった話</title>
+    <id>https://anond.hatelabo.jp/20261130214506</id>
+    <link href="https://anond.hatelabo.jp/20261130214506" />
+    <updated>2026-11-30T21:45:17+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>雑貨メーカーで商品企画をしている非エンジニアです。 社内でAI活用を推進するプロジェクトみたいなものがあって、それに参加することになった。AIを使って仕事を楽にしましょう、いろいろやってみましょう、みたいなセミナーをいくつも受けさせられて、最後に宿題が出た。バイブコーディングで何か作ってみましょう、と...</summary>
+  </entry>
+  <entry>
+    <title>武蔵野大学 不正アクセスで8200人余の個人情報漏えい | NHKニュース</title>
+    <id>https://news.web.nhk/newsweb/na/nd-20261130de83645</id>
+    <link href="https://news.web.nhk/newsweb/na/nd-20261130de83645" />
+    <updated>2026-11-30T15:12:25+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>東京の学校法人「武蔵野大学」は、ことし6月に確認された不正アクセスによって学生や生徒、教職員など8200人あまりの個人情報が漏えいしていたことを明らかにしました。 学校法人「武蔵野大学」によります…</summary>
+  </entry>
+  <entry>
+    <title>Aurora Serverless v2 の起動条件と停止条件をちゃんと確認しようと思った話</title>
+    <id>https://zenn.dev/ncdc/articles/4d8ab113af5ff8</id>
+    <link href="https://zenn.dev/ncdc/articles/4d8ab113af5ff8" />
+    <updated>2026-11-30T09:15:55+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>先日社内でこんな会話がありました。 「Aurora Serverless v2 ですが、ECS で動いているアプリの ORM がコネクションを貼り続けているので、0 ACU にできるか怪しそうです。」 アプリが DB に接続するときは、コネクションをいくつか作っておいて使い回す「コネクションプール」を使うのが一般的です。 コネクションの確立には時間がかかるので、使い終わったコネクションを閉じずに残…</summary>
+  </entry>
   <entry>
     <title>Vim と Neovim で遊べるローグライクゲーム goda-rogue.vim を作った</title>
     <id>https://zenn.dev/shougo/articles/goda-rogue-vim-beta</id>
@@ -781,29 +805,5 @@
     <updated>2026-11-29T19:28:36+09:00</updated>
     <category term="はてブ IT" />
     <summary>TT NTFS Native TT NTFS Nativeを開発＆公開したのはスイス連邦工科大学チューリッヒ校でPh.Dを取得し、現在はTechTag GmbHという会社を運営しているKarim Badawiさんで、AppleのFSKitを利用しオープンソース(GPLv2)で開発されています。 The first of its kind TT NTFS Native is the first NT…</summary>
-  </entry>
-  <entry>
-    <title>1枚も自分で書かずAIで提案書を作る方法｜田中 亨</title>
-    <id>https://note.com/leal_impala1812/n/nacc7c05362a2</id>
-    <link href="https://note.com/leal_impala1812/n/nacc7c05362a2" />
-    <updated>2026-11-29T18:13:22+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>今どきの資料の作り方AIの発展によって、提案書や報告書を書く際にアナリストやコンサルタントといったスタッフ層がついに全く不要になってしまった。必要なのは、自分と同格以上のパートナーか、壁打ちに付き合ってくれるマネージャーだけだ。 やっていることは単純で、資料の中身をAIに全部喋って、そのままスライドに...</summary>
-  </entry>
-  <entry>
-    <title>複数サービス構成でのフィーチャーフラグ導入設計</title>
-    <id>https://zenn.dev/yasuakiomokawa/articles/14b996f741648f</id>
-    <link href="https://zenn.dev/yasuakiomokawa/articles/14b996f741648f" />
-    <updated>2026-11-29T16:03:40+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>Cloudflare Workers でサービスを動かしていて、Cloudflare Flagship でフィーチャーフラグを管理したい人 複数のサービスを連携させてシステムを作っていて、フィーチャーフラグをどのサービスが持ち、開発の時にどう切り替えるかを決めたい人 自分は認証のサービスを個人で開発していて、Cloudflare Workers で動かしています。このサービスにフィーチャーフラグを…</summary>
-  </entry>
-  <entry>
-    <title>タイポグラフィのCSSまとめ – TAKLOG</title>
-    <id>https://www.tak-dcxi.com/article/typography-css/</id>
-    <link href="https://www.tak-dcxi.com/article/typography-css/" />
-    <updated>2026-11-29T13:14:19+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>横書きで和文が主のページに英文を混ぜて使う、タイポグラフィのCSSをまとめました。本文はベタ組みにし、見出しは字を詰めて組む前提です。 もとはGistで公開していたCSSで、2026年11月の状況に合わせて記事にまとめ直しました。Gistは書き足しを重ねるうちにプロパティ順の長いメモになっていたので、この記事では目的...</summary>
   </entry>
 </feed>
