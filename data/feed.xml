@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-01T02:30:19.020110+09:00</updated>
+  <updated>2026-12-01T03:00:17.705114+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Vim と Neovim で遊べるローグライクゲーム goda-rogue.vim を作った</title>
+    <id>https://zenn.dev/shougo/articles/goda-rogue-vim-beta</id>
+    <link href="https://zenn.dev/shougo/articles/goda-rogue-vim-beta" />
+    <updated>2026-11-30T19:33:14+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>goda-rogue.vim は、Vim と Neovim で遊べるローグライクゲームです。本日節目となる v0.1.0 をリリースしました。 goda-rogue.vim の画面を文字だけで表すと以下のようになります。 実際のゲーム画面は以下の通りです。 goda-rogue.vim のマップは全角文字で描きます。主人公は「主」、敵は漢字で、ランクを色で表します。テキストエディタ上で動作させるた…</summary>
+  </entry>
+  <entry>
+    <title>FAX・印刷前の誤字脱字チェックを 14 の LLM で比べたら、文脈の誤りまで拾えたのは Gemini 4 Neon だけだった</title>
+    <id>https://zenn.dev/toridelaw/articles/4f584b0d7577ba</id>
+    <link href="https://zenn.dev/toridelaw/articles/4f584b0d7577ba" />
+    <updated>2026-11-30T12:26:03+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>こんにちは、私は茨城県で弁護士をしています。 自前のブログ()に記事を書いていましたが、法律事務所のブログとしてはあまりにマニアックなので、技術記事はこちらに投稿した方がいいとおもって登録しました。 事務所内の QNAP NAS 上に Ubuntu 26.04 LTS のコンテナを作り、その中でスクリプトを supervisord で常駐・定期実行させています。AI は主に API で使って、スク…</summary>
+  </entry>
   <entry>
     <title>イビデン、AI半導体部品で2兆円投資構想 岐阜県内に工場用地取得 - 日本経済新聞</title>
     <id>https://www.nikkei.com/article/DGXZQOFD302D90Q6A131C2000000/</id>
@@ -538,9 +554,9 @@
     <title>AI Slop登壇を、温かく見守ると状況が良くなるのだろうか</title>
     <id>https://zenn.dev/watany/articles/c71f53f8c99002</id>
     <link href="https://zenn.dev/watany/articles/c71f53f8c99002" />
-    <updated>2026-11-30T11:54:44+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>去年のこれに引き続き、アドベントカレンダー0日目です。 はじめに AIでアウトプットが簡単にできる時代、質への言及は未だにできていない。みんなAI臭さを気にしている癖に、AI臭い発表をした奴に「今の酷いモノ、何だったの？」とは面と向かって指摘できない。「今回AI slopあって嫌だったねー」と対象をぼかしてSNSで...</summary>
+    <updated>2026-11-30T11:52:33+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>去年のこれに引き続き、アドベントカレンダー0日目です。 AIでアウトプットが簡単にできる時代、質への言及は未だにできていない。みんなAI臭さを気にしている癖に、AI臭い発表をした奴に「今の酷いモノ、何だったの？」とは面と向かって指摘できない。「今回AI slopあって嫌だったねー」と対象をぼかしてSNSで愚痴るのが関の山で、それ以上に言及の具体性を高めた途端「初心者を暖かく見守ろう」「指摘すると萎…</summary>
   </entry>
   <entry>
     <title>日本ファクトチェックセンターの党首討論検証記事の誤りについてまとめてみた - piyolog</title>
@@ -789,21 +805,5 @@
     <updated>2026-11-29T13:14:19+09:00</updated>
     <category term="はてブ IT" />
     <summary>横書きで和文が主のページに英文を混ぜて使う、タイポグラフィのCSSをまとめました。本文はベタ組みにし、見出しは字を詰めて組む前提です。 もとはGistで公開していたCSSで、2026年11月の状況に合わせて記事にまとめ直しました。Gistは書き足しを重ねるうちにプロパティ順の長いメモになっていたので、この記事では目的...</summary>
-  </entry>
-  <entry>
-    <title>「マイナアプリ」に脆弱性3件 iPhone・Androidとも最新版への更新を</title>
-    <id>https://japan.cnet.com/article/35255548/</id>
-    <link href="https://japan.cnet.com/article/35255548/" />
-    <updated>2026-11-29T07:39:53+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>JPCERT/CCと情報処理推進機構（IPA）は11月27日、デジタル庁のスマートフォン向け「マイナアプリ」（旧マイナポータルアプリ）に3件の脆弱性があると公表した。iPhone版、Android版ともに、アプリを最新版に更新するよう呼びかけている。</summary>
-  </entry>
-  <entry>
-    <title>「犬型ロボット」が照明の明るさを自動測定 パナソニックEW、現場の効率化に向け開発</title>
-    <id>https://japan.cnet.com/article/35255428/</id>
-    <link href="https://japan.cnet.com/article/35255428/" />
-    <updated>2026-11-29T07:39:43+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>照明を設置した後の検査では、グラウンドの各地点で明るさが基準を満たしているかを確かめる作業が必要だ。従来は作業員が夕方から夜間にかけて、メジャーで測定地点を割り出し、目印のコーンを置いて回っていた。測定時には、自分の影が照度計にかからないように身をかがめる必要もあった。 ロボットは照明の当たり方を...</summary>
   </entry>
 </feed>
