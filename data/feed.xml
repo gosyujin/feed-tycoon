@@ -2,10 +2,58 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-11-30T17:30:16.781467+09:00</updated>
+  <updated>2026-11-30T18:00:18.021915+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>AIエージェントでCIのテストを速くし続ける - Nature Engineering Blog</title>
+    <id>https://engineering.nature.global/entry/2026/11/30/162328</id>
+    <link href="https://engineering.nature.global/entry/2026/11/30/162328" />
+    <updated>2026-11-30T17:09:48+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>ソフトウェアエンジニアの北原です。 今回は、AIエージェントの登場によるPR数の増加、テストの肥大化によるCI上のテスト速度の低下という問題にAIエージェントと一緒に取り組んだ事例について共有します。 直近でも 「純粋リファクタリング」をAIに証明させて自動マージする のような取り組みや Stacked pull requests(...</summary>
+  </entry>
+  <entry>
+    <title>AIモデルの無検閲版を作るツール「Heretic」が開発停止しオリジナル開発者が別れを告げる</title>
+    <id>https://gigazine.net/news/20261130-heretic-end/</id>
+    <link href="https://gigazine.net/news/20261130-heretic-end/" />
+    <updated>2026-11-30T16:49:35+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>AIモデルの検閲解除ツール「Heretic」の開発停止が日本時間の2026年11月28日に発表されました。同日にGitHubリポジトリがアーカイブ状態に移行しています。 GitHub - p-e-w/heretic: Training-free language model modification: Remove censorship, suppress slop, reduce sycopha…</summary>
+  </entry>
+  <entry>
+    <title>Flutter Webの入力補助を、もう少し快適にした話</title>
+    <id>https://zenn.dev/simplex/articles/45024f35486ac4</id>
+    <link href="https://zenn.dev/simplex/articles/45024f35486ac4" />
+    <updated>2026-11-30T14:23:51+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>こんにちは。シンプレクスでエンジニアをしている佐藤です。 今回は、Flutter Webを採用したWebアプリ開発で遭遇した、日本語入力に関する2つの問題を取り上げます。 いずれも、Safari（WebKit系ブラウザ）でアプリを使用した際に確認した事象です。 入力中の下線や、選択範囲のハイライトが二重に表示される 変換を確定したのに、確定した文字列が選択状態になる Flutter Webの描画・…</summary>
+  </entry>
+  <entry>
+    <title>Claude Codeの回答が分からない問題、手応えがあったのは自分で直して「どこが違う？」と聞くことだった</title>
+    <id>https://zenn.dev/nexta_/articles/3ed734d642d1a7</id>
+    <link href="https://zenn.dev/nexta_/articles/3ed734d642d1a7" />
+    <updated>2026-11-30T11:30:05+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>Claude Code に設計の相談や調査を頼むと、長い回答が返ってくる。 読んでも、結局何が言いたいのか分からないことが多かった。 そのたびに「わからない」「どういうこと？」と返していて、9月は自分の発言1,000回のうち38回がそれだった。 この2か月、読みやすくしようといろいろ試した。 経緯を知らない別の AI に先に読ませる。AI の日本語を推敲するスキルを通す。文字数を減らす決まりを入れ…</summary>
+  </entry>
+  <entry>
+    <title>はじめて LLM の API を本番の機能に組み込んだときの覚え書き ― 個人情報と運用</title>
+    <id>https://zenn.dev/nextbeat/articles/6c41f470a0bfc5</id>
+    <link href="https://zenn.dev/nextbeat/articles/6c41f470a0bfc5" />
+    <updated>2026-11-30T10:41:52+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>LLM の API を機能に組み込むこと自体は、呼ぶだけなら難しくありません。ただ、本番に出すとなると、個人情報の扱いや運用など、実際にどこへ注意を払えばよいのかは、やってみるまで見えにくいのではないでしょうか。私たちもそうでした。 私たちのチームは今回、初めて LLM の API を本番の機能に組み込むことになりました。規模は小さい機能ですが、作る前に決めておくことはいくつかありました。この記事…</summary>
+  </entry>
+  <entry>
+    <title>AI VTuberはいつ話し始めるか？ コメント受信から第一声までの設計と実測</title>
+    <id>https://zenn.dev/north_to_now/articles/ray-comment-to-first-voice</id>
+    <link href="https://zenn.dev/north_to_now/articles/ray-comment-to-first-voice" />
+    <updated>2026-11-29T19:37:40+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>Twitchのコメントに日本語と英語で返事をするAI VTuber「Ray」を開発しています。この記事は、2026年11月に開発環境と実際のTwitch配信で測った、コメントを受け取ってからRayが話し始めるまでの記録です。 先に答えを書くと、11月28日朝から29日夕方までの実配信では、コメントを受信してから番組にRayの声が載るまでが中央値で 1.61秒 でした。53件中50件が2秒未満です。…</summary>
+  </entry>
   <entry>
     <title>社内ポータルで生じる「探しづらさ」は、見た目の改善や検索機能だけでは解決しない―IA（情報アーキテクチャ）で紐解く設計アプローチ</title>
     <id>https://qiita.com/RisaMoriya/items/d85a1345abe5a035cddf?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
@@ -242,9 +290,9 @@
     <title>AI Slop登壇を、温かく見守ると状況が良くなるのだろうか</title>
     <id>https://zenn.dev/watany/articles/c71f53f8c99002</id>
     <link href="https://zenn.dev/watany/articles/c71f53f8c99002" />
-    <updated>2026-11-30T11:54:44+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>去年のこれに引き続き、アドベントカレンダー0日目です。 はじめに AIでアウトプットが簡単にできる時代、質への言及は未だにできていない。みんなAI臭さを気にしている癖に、AI臭い発表をした奴に「今の酷いモノ、何だったの？」とは面と向かって指摘できない。「今回AI slopあって嫌だったねー」と対象をぼかしてSNSで...</summary>
+    <updated>2026-11-30T11:52:33+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>去年のこれに引き続き、アドベントカレンダー0日目です。 AIでアウトプットが簡単にできる時代、質への言及は未だにできていない。みんなAI臭さを気にしている癖に、AI臭い発表をした奴に「今の酷いモノ、何だったの？」とは面と向かって指摘できない。「今回AI slopあって嫌だったねー」と対象をぼかしてSNSで愚痴るのが関の山で、それ以上に言及の具体性を高めた途端「初心者を暖かく見守ろう」「指摘すると萎…</summary>
   </entry>
   <entry>
     <title>日本ファクトチェックセンターの党首討論検証記事の誤りについてまとめてみた - piyolog</title>
@@ -757,53 +805,5 @@
     <updated>2026-11-29T17:32:48+09:00</updated>
     <category term="はてブ IT" />
     <summary>YAPC 2026 で発表した持続可能なコミュニティについてです。 2026/11/29</summary>
-  </entry>
-  <entry>
-    <title>HTTPの更なる高速化を支える新しい輻輳制御技術</title>
-    <id>https://speakerdeck.com/kazuho/http-no-saranaru-kousokuka-o-sasaeru-atarashii-fukusou-seigyo-gijutsu</id>
-    <link href="https://speakerdeck.com/kazuho/http-no-saranaru-kousokuka-o-sasaeru-atarashii-fukusou-seigyo-gijutsu" />
-    <updated>2026-11-29T15:38:57+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>自己紹介 • オープンソース HTTPサーバ「 H2O」主開発者 ▪ Fastlyが使用 ▪ HTTP/1, 2, 3, TLS/1.3, QUIC等を実装 • IETFにおけるプロトコル標準化 : ◦ (共)著者として : ▪ RFC 8297 (HTTP 103 Early Hints) ▪ RFC 9218 (HTTP Extensible Priorities) ▪ RFC 10036 (…</summary>
-  </entry>
-  <entry>
-    <title>米国で広がる「バックドアエコノミー」 AI時代、生身の人間に価値再び - 日本経済新聞</title>
-    <id>https://www.nikkei.com/article/DGXZQOGN040C10U6A101C2000000/</id>
-    <link href="https://www.nikkei.com/article/DGXZQOGN040C10U6A101C2000000/" />
-    <updated>2026-11-29T14:43:11+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>筆者の息子の大学の同級生は、卒業を前に1000社に履歴書を送ったが、1社からも内定を得られなかった。今は職を探しながら、ニューヨークのレストランでウエーターをしている。もう一人の同級生は、母親の知人が勤める会社1社に履歴書を送り、面接を経て就職を決めた。2人の就職活動の明暗を分けるキーワードが、「フロン...</summary>
-  </entry>
-  <entry>
-    <title>rustyfiles: a file manager for Windows and macOS that never freezes</title>
-    <id>https://rustyfiles.com/</id>
-    <link href="https://rustyfiles.com/" />
-    <updated>2026-11-29T14:29:36+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>A file manager for Windows and macOS that never freezes. Written from scratch in Rust and drawn on the GPU. A folder with 100,000 files opens in under a fifth of a second. READMErustyfiles is a file m…</summary>
-  </entry>
-  <entry>
-    <title>【Docker入門】Nginxコンテナを起動してWindowsからWebページにアクセスする</title>
-    <id>https://qiita.com/NoguchiHikaru/items/2de25296eb5af3b88e3b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/NoguchiHikaru/items/2de25296eb5af3b88e3b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-11-29T13:49:17+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに 前回はWindows 11にDocker DesktopとWSL2で環境を作り、Ubuntuコンテナの起動や、コンテナを削除したときにデータがどうなるかを確認しました。 今回はNginxコンテナを起動し、WindowsのブラウザからWebページを開きます。 前回...</summary>
-  </entry>
-  <entry>
-    <title>【VIVANT×AWS・前編】1000万ドルのつもりが1億ドル！誤送金システムを作ってみた</title>
-    <id>https://qiita.com/KyoyaNishida/items/6a6bbfefabd8b40cd5a0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/KyoyaNishida/items/6a6bbfefabd8b40cd5a0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-11-29T13:40:01+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>※この記事には、ドラマ「VIVANT」の前作のネタバレが少し含まれます。 登場する組織や人物は作品の設定を借りたパロディで、実在の組織とは関係ありません。 検証用のAWS環境で行い、本物のお金は1円も動いていません。 はじめに どうも、丸菱商事財務部の太田です。 今回...</summary>
-  </entry>
-  <entry>
-    <title>光が遅すぎて困るという話、星間通信でのタイムラグがわかりやすいが、半導体周りでも課題になる。 今主流のPC用CPUの周波数が5GHz、計算の間隔が0.2ナノ秒。この間に光は6cmしか進めないため、計算結果を置いておくメモリはこの空間内にないといけない。物理的に。→「そりゃそうだわ、深く考えてなかったけど」</title>
-    <id>https://posfie.com/@kalofollow/p/A3KLKTQ</id>
-    <link href="https://posfie.com/@kalofollow/p/A3KLKTQ" />
-    <updated>2026-11-29T12:42:03+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>aini@vrc @aini_vrc 光が遅すぎて困るという話、星間通信でのタイムラグがわかりやすいが、半導体周りでも課題になる。 今主流のPC用CPUの周波数が5GHz、計算の間隔が0.2ナノ秒。この間に光は6cmしか進めないため、計算結果を置いておくメモリはこの空間内にないといけない。物理的に。 2026-11-28 21:14:25 aini@vrc @a...</summary>
   </entry>
 </feed>
