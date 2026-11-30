@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-01T08:00:13.744079+09:00</updated>
+  <updated>2026-12-01T08:30:14.702256+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Google、アカウントの誤凍結対策を強化 AI利用による停止騒動を受け、SMS認証を拡大</title>
+    <id>https://www.itmedia.co.jp/news/article/2612/01/2000003579/</id>
+    <link href="https://www.itmedia.co.jp/news/article/2612/01/2000003579/" />
+    <updated>2026-12-01T07:30:54+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>米Googleは11月29日（現地時間）、Googleアカウントの不正利用を検知する自動システムの改善に取り組んでいると、公式Xアカウントで発表した。誤検知によってアカウントが停止された場合に、ユーザー自身がSMS認証で復旧できるケースを30日から大幅に拡大する。 発端は、28日のあるエンジニアの投稿だ。同氏はGoogleのAI...</summary>
+  </entry>
+  <entry>
+    <title>ESP32のFreeRTOSを使いこなすための小さなタスクフレームワークを公開しました</title>
+    <id>https://zenn.dev/bishi/articles/20261130a_article</id>
+    <link href="https://zenn.dev/bishi/articles/20261130a_article" />
+    <updated>2026-11-30T20:32:27+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>ESP32（ESP-IDF / FreeRTOS）向けの小さなタスクフレームワーク「eava RTOS Framework for ESP32」を公開しました。略して erf、関数の接頭辞も erf_ です。 FreeRTOS にはタスク・キュー・タイマといった道具がそろっています。ただ、道具があることと、それを使って安定して動くファームウェアを組めることは別の話です。1つのタスクに機能を詰め込み…</summary>
+  </entry>
+  <entry>
+    <title>「目的」って、そんなに重要ですか？</title>
+    <id>https://blog.tinect.jp/?p=91634</id>
+    <link href="https://blog.tinect.jp/?p=91634" />
+    <updated>2026-11-30T10:16:00+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>「この取り組みの目的は何なんですか？」 仕事をしていると、わりと出てくる質問である。 純粋にその目的を確認したい場合にも使われるが、ぼくの肌感では、どちらかというと今やっていることに対する批判や問題点を追及するための質問として使われることが多い気がする。 目的が形骸化してしまって、ただそのことを「や...</summary>
+  </entry>
   <entry>
     <title>AnthropicのアモデイCEO、次期モデルの事前学習を少なくとも6週間延期 暗号解読のうわさが広がる中で</title>
     <id>https://www.itmedia.co.jp/news/article/2612/01/2000003577/</id>
@@ -82,9 +106,9 @@
     <title>Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする</title>
     <id>https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check</id>
     <link href="https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check" />
-    <updated>2026-11-29T13:34:14+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>AI に仕事を任せると、確認が増える。「この文を送っていいですか」「この変更を取り込んでいいですか」。1 つずつは正しい確認でも、数が増えると全部を読むのがつらくなる。私の手元では、ある 3 作業日 (私が仕事をした日で 3 日) に AI からの確認が 180 回あり、答えられたのは 97 回だった。 この記事で答える問い...</summary>
+    <updated>2026-11-28T21:38:14+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>AI に仕事を任せると、確認が増える。「この文を送っていいですか」「この変更を取り込んでいいですか」。1 つずつは正しい確認でも、数が増えると全部を読むのがつらくなる。私の手元では、ある 3 作業日 (私が仕事をした日で 3 日) に AI からの確認が 180 回あり、答えられたのは 97 回だった。 この記事で答える問いは 1 つ。AI が「聞くか、自分で進めるか」「何を勧めるか」を、もっと適…</summary>
   </entry>
   <entry>
     <title>[藤岡雅宣の「モバイル技術百景」] 5Gスマホでも電話は4G？ VoLTEからVoNRへの進化</title>
@@ -781,29 +805,5 @@
     <updated>2026-11-30T10:56:48+09:00</updated>
     <category term="はてブ IT" />
     <summary>自民党の国家サイバーセキュリティ戦略本部長を務める平氏は、科学誌Natureが記事を紹介したXの投稿を引用した。平氏は自身の投稿で、米国などの同盟国・同志国や、最先端のAIを開発する企業、国際社会と危機感を共有し、連携を強めるよう政府に求めた。 RSAは、データの暗号化や電子署名に使われる公開鍵暗号方式の一つ...</summary>
-  </entry>
-  <entry>
-    <title>AI 時代のオンボーディング</title>
-    <id>https://zenn.dev/dress_code/articles/c2daa990d4a52f</id>
-    <link href="https://zenn.dev/dress_code/articles/c2daa990d4a52f" />
-    <updated>2026-11-30T10:00:07+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>こんにちは！11 月に join した @kimukei です。 AI のおかげで、新しい分野や仕組みを学ぶハードルがかなり下がりました。これは新しいチームに入ったときのオンボーディングにもそのまま当てはまると思っていて、せっかくなら AI 時代ならではの進め方を試してみたいと考えました。 そこで今回は、オンボーディングの時間を「説明を聞くだけの場」ではなく「理解のすり合わせの場」にするために、私…</summary>
-  </entry>
-  <entry>
-    <title>ITエンジニア採用広報入門</title>
-    <id>https://zenn.dev/tbpgr/books/5c603f123db36d</id>
-    <link href="https://zenn.dev/tbpgr/books/5c603f123db36d" />
-    <updated>2026-11-30T07:20:36+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>本書は、ITエンジニアの採用広報を立ち上げ、継続的に機能する仕組みへと育てていくための実践的なガイドです。 採用広報は、ITエンジニア採用における認知拡大や魅力づけだけでなく、組織の実態を正しく伝えて入社後のミスマッチを防ぐうえでも重要な役割を担います。一方で、兼任や少人数体制によるリソース不足や、現場の巻き込みの難しさ、単発の発信に留まり採用活動や組織づくりと分断されてしまうといった課題も少なく…</summary>
-  </entry>
-  <entry>
-    <title>AI にデータを丸ごと読ませてない？</title>
-    <id>https://zenn.dev/motimotinotch/articles/afa2b7300c7680</id>
-    <link href="https://zenn.dev/motimotinotch/articles/afa2b7300c7680" />
-    <updated>2026-11-29T19:32:36+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>手元にリポジトリが24個ある（この記事の数字は、断りが無ければ 2026-11-27 時点のもの）。共通の道具を入れ替えるとき（たとえば Cloudflare の CLI を新しいものに替えるとき）に、どのプロジェクトが影響を受けるかを毎回記憶から組み立てていた。それをやめたくて、全部のリポジトリを走査して、何を使っているかをタグにして1つのファイルに書き出す小さなスクリプトを作った。 週に1回、…</summary>
   </entry>
 </feed>
