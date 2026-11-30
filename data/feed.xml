@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-11-30T16:30:14.465001+09:00</updated>
+  <updated>2026-11-30T17:00:15.240015+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>データベースが太平洋を渡るまで - kickflow Tech Blog</title>
+    <id>https://tech.kickflow.co.jp/entry/2026/11/30/150656</id>
+    <link href="https://tech.kickflow.co.jp/entry/2026/11/30/150656" />
+    <updated>2026-11-30T16:31:45+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>約500GBのデータベースを、米国東部から東京へ移しました こんにちは。プロダクト開発本部でバックエンドエンジニアをしているワイハナです。 kickflowは、2026年10月12日にインフラをHerokuからGoogle Cloudへ切り替えました。 移行の経緯や全体像は、HerokuからGoogle Cloudへ移行しましたで紹介しています。 この記事...</summary>
+  </entry>
+  <entry>
+    <title>ノートアプリ「Obsidian」に公式コネクター、「Claude」「ChatGPT」に繋げてAIの“知識”に／幅広いAIエージェントと連携、ただしアプリ本体はAI非搭載を貫く</title>
+    <id>https://forest.watch.impress.co.jp/docs/news/2160294.html</id>
+    <link href="https://forest.watch.impress.co.jp/docs/news/2160294.html" />
+    <updated>2026-11-30T14:41:26+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>ノートアプリ「Obsidian」に公式コネクター、「Claude」「ChatGPT」に繋げてAIの“知識”に／幅広いAIエージェントと連携、ただしアプリ本体はAI非搭載を貫く</summary>
+  </entry>
   <entry>
     <title>グラボの光る機能がNVIDIAのドライバーと干渉してゲームのパフォーマンスが低下</title>
     <id>https://gigazine.net/news/20261130-gigabyte-gcc-performance/</id>
@@ -789,21 +805,5 @@
     <updated>2026-11-28T18:25:50+09:00</updated>
     <category term="はてブ IT" />
     <summary>保存したファイルが増えていくと目的のファイルを探し出すだけでなく、内容を確認して別のユーザーに共有する作業にも手間がかかります。そこで、インデックスを使った高速検索や画像・動画・文書のプレビュー、パスワードや有効期限付きのファイル共有などに対応した無料のファイルマネージャーが「FileBrowser Quantum...</summary>
-  </entry>
-  <entry>
-    <title>GitHub - Root0ne/gguf-radar: Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.</title>
-    <id>https://github.com/Root0ne/gguf-radar</id>
-    <link href="https://github.com/Root0ne/gguf-radar" />
-    <updated>2026-11-28T16:31:49+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>GGUF Radar checks LLM model files for hidden malware and poisoned chat templates. It never runs the model or its template. If it finds something in a GGUF file, it can also build a clean copy of that…</summary>
-  </entry>
-  <entry>
-    <title>Claude Code プラグイン入門、3スコープの書き込み先と安全確認を実機で検証した</title>
-    <id>https://qiita.com/kai_kou/items/e0401d98b44711e0c7a4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/kai_kou/items/e0401d98b44711e0c7a4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-11-28T16:09:07+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに claude plugin install は 1 行で終わるので、npm パッケージを足すくらいの感覚で試したくなります。ところが公式ドキュメントは、インストールしたプラグインが「ユーザー権限で任意のコードを実行しうる」と明記しています。では、入れる前に何を見...</summary>
   </entry>
 </feed>
