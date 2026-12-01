@@ -2,10 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-01T13:30:17.618853+09:00</updated>
+  <updated>2026-12-01T14:00:14.134997+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (公開)</title>
+    <id>https://www.jpcert.or.jp/at/2026/at260036.html</id>
+    <link href="https://www.jpcert.or.jp/at/2026/at260036.html" />
+    <updated>2026-12-01T13:20:00+09:00</updated>
+    <category term="JPCERT" />
+  </entry>
+  <entry>
+    <title>「ロリポップ!」漏えい、なぜパスワードを平文保存？ GMOペパボに聞いてみたけれど……</title>
+    <id>https://www.itmedia.co.jp/news/article/2612/01/2000003585/</id>
+    <link href="https://www.itmedia.co.jp/news/article/2612/01/2000003585/" />
+    <updated>2026-12-01T11:35:37+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>GMOペパボのレンタルサーバ「ロリポップ！レンタルサーバー」と関連サービスへの不正アクセスで、平文で保存されていたパスワード計11万8100件が漏えいしたことについて、SNSでは「なぜ平文で保存していたのか」「2026年にあり得ない実装」といった声が出ている。 ITmedia NEWSは同社に対して、平文保存の理由を取材した...</summary>
+  </entry>
+  <entry>
+    <title>Tabelog Advent Calendar 2026 開幕！AIで激変した1年を振り返る - Tabelog Tech Blog</title>
+    <id>https://tech-blog.tabelog.com/entry/advent-calendar-20261201</id>
+    <link href="https://tech-blog.tabelog.com/entry/advent-calendar-20261201" />
+    <updated>2026-12-01T11:19:48+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>本日からTabelog Advent Calendar 2026が始まりました🎉 この記事は 食べログアドベントカレンダー2026 の1日目の記事です🎄🎅🎄 初日は、FE基盤チームと食べログノートチームのチームリーダーを兼務している辻が担当します✨ 今年は、カレンダー全体のテーマ設定はありません！ 枠にとらわれず、メンバー一人ひとりが「...</summary>
+  </entry>
+  <entry>
+    <title>Webサイト公開前のチェックリスト – TAKLOG</title>
+    <id>https://www.tak-dcxi.com/article/website-pre-launch-checklist/</id>
+    <link href="https://www.tak-dcxi.com/article/website-pre-launch-checklist/" />
+    <updated>2026-12-01T09:42:11+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Webサイトを公開する前に確かめる50項目を、セキュリティ、運用、SEO、メール、品質、パフォーマンス、法務の7つに分けてまとめました。各項目では何をなぜ確かめるかを書き、その下に確かめ方（使うツール、見る場所、打つコマンド）と合格の条件を並べています。 50項目のすべてがどのサイトにも当てはまるわけではあ...</summary>
+  </entry>
   <entry>
     <title>たった2万円で10年脳が若返った？自宅で完結！遺伝子検査×AI＝自分専用サプリメント設計を作る全手順｜木谷 一登／Kitani Kazuto</title>
     <id>https://note.com/kitaniwine/n/ne4885124453c</id>
@@ -615,6 +646,14 @@
     <summary>「iモード」の取材でケータイ業界にどっぷり 世界をリードした日本のモバイルビジネスをiPhoneが継承：私とモバイルの25年 ITmedia Mobile、創刊25周年、おめでとうございます。 自分がこの業界で仕事を始めたのは1998年になりますので、3年ほど先輩になります。 1998年夏、出版社の新入社員として、関西セルラー、九州...</summary>
   </entry>
   <entry>
+    <title>エージェントと画面の間に AG-UI を推す理由</title>
+    <id>https://zenn.dev/chot/articles/agui-between-agent-and-ui</id>
+    <link href="https://zenn.dev/chot/articles/agui-between-agent-and-ui" />
+    <updated>2026-12-01T06:51:37+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>AI エージェントを画面につなぐと、エージェントを動かす実行基盤（ランタイム）と画面の間で「何を、どの形で送るか」を決めることになります。回答の本文、ツールの呼び出し、承認待ち、実行の終了といった情報です。この通信の形式を定めた公開仕様が AG-UI です。 筆者が携わったプロダクトでは、複数のランタイムに...</summary>
+  </entry>
+  <entry>
     <title>TypeScript 製プロパティベーステストフレームワーク fast-check 入門</title>
     <id>https://azukiazusa.dev/blog/fast-check-property-based-testing/</id>
     <link href="https://azukiazusa.dev/blog/fast-check-property-based-testing/" />
@@ -629,14 +668,6 @@
     <updated>2026-11-30T18:11:55+09:00</updated>
     <category term="はてブ IT" />
     <summary>9月以降のサイバー攻撃で日本の主要企業の4割が、個人情報の漏洩やシステム停止などの実害を受けたことが日本経済新聞の調査でわかった。全体の6割は重大な脆弱性が発覚した時に社内への報告規定がなかった。サイバー攻撃への対応が未整備な企業が多い状況が浮き彫りとなった。相次ぐサイバー攻撃を受けて、日本経済新聞...</summary>
-  </entry>
-  <entry>
-    <title>エージェントと画面の間に AG-UI を推す理由</title>
-    <id>https://zenn.dev/chot/articles/agui-between-agent-and-ui</id>
-    <link href="https://zenn.dev/chot/articles/agui-between-agent-and-ui" />
-    <updated>2026-11-30T15:47:29+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>AI エージェントを画面につなぐと、エージェントを動かす実行基盤（ランタイム）と画面の間で「何を、どの形で送るか」を決めることになります。回答の本文、ツールの呼び出し、承認待ち、実行の終了といった情報です。この通信の形式を定めた公開仕様が AG-UI です。 筆者が携わったプロダクトでは、複数のランタイムにまたがるエージェントと画面の通信を AG-UI に揃えてきました。受信側には TanStac…</summary>
   </entry>
   <entry>
     <title>アメリカ空軍の中枢クラウド基盤「Cloud One」がハッキングされる、戦術・人事・兵站など膨大なデータが流出した可能性</title>
@@ -773,37 +804,5 @@
     <updated>2026-11-30T18:37:22+09:00</updated>
     <category term="はてブ IT" />
     <summary>インターネットで広く使われている「RSA暗号」が人工知能（AI）で解読される可能性があるとの見方が専門家の間で広がっている。英科学誌ネイチャーが報じ、実業家イーロン・マスク氏や日本の閣僚経験者も言及した。事実ならば通信の安全性が脅かされるおそれがある。ネイチャーが26日に「AIはインターネットの暗号を解読...</summary>
-  </entry>
-  <entry>
-    <title>スズキ、電動車いすの技術を「ロボットの足」に 多目的電動台車「MITRA」を事業化2027年2月出荷開始へ</title>
-    <id>https://car.watch.impress.co.jp/docs/news/2160542.html</id>
-    <link href="https://car.watch.impress.co.jp/docs/news/2160542.html" />
-    <updated>2026-11-30T18:34:13+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>スズキ、電動車いすの技術を「ロボットの足」に 多目的電動台車「MITRA」を事業化2027年2月出荷開始へ</summary>
-  </entry>
-  <entry>
-    <title>Amazon S3 now supports reading parts of multipart uploads in progress - AWS</title>
-    <id>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/</id>
-    <link href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/" />
-    <updated>2026-11-30T18:24:55+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>88% of agent pilots stall. Learn what the rest do differently</summary>
-  </entry>
-  <entry>
-    <title>IIJのISP向けメールシステムに不正アクセス、最大約31万件のメールアドレス・パスワード情報が漏えいした可能性</title>
-    <id>https://internet.watch.impress.co.jp/docs/news/2160549.html</id>
-    <link href="https://internet.watch.impress.co.jp/docs/news/2160549.html" />
-    <updated>2026-11-30T17:54:31+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>IIJのISP向けメールシステムに不正アクセス、最大約31万件のメールアドレス・パスワード情報が漏えいした可能性</summary>
-  </entry>
-  <entry>
-    <title>Gmailで外部のメールアドレスを使って送信する機能が2027年1月に終了へ</title>
-    <id>https://gigazine.net/news/20261130-gmail-send-as-end/</id>
-    <link href="https://gigazine.net/news/20261130-gmail-send-as-end/" />
-    <updated>2026-11-30T16:52:11+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Googleが2027年1月に、Google以外が管理するメールアドレスを差出人に指定してGmailからメールを送信する機能の提供を終了する予定であることが分かりました。Cloudflareの無料メール転送サービスとGmailを組み合わせて独自ドメインのメールを送受信しているユーザーにも影響が及びます。 Gmail でのサードパーティ メー...</summary>
   </entry>
 </feed>
