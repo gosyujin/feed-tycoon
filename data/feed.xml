@@ -2,10 +2,82 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-01T11:00:17.104108+09:00</updated>
+  <updated>2026-12-01T11:24:40.777570+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>テスト設計を自動化！Claude Artifactsを利用したQA基盤『MirraQ』 - Mirrativ Tech Blog</title>
+    <id>https://tech.mirrativ.stream/entry/2026/12/01/110310</id>
+    <link href="https://tech.mirrativ.stream/entry/2026/12/01/110310" />
+    <updated>2026-12-01T11:07:26+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめに こんにちは。株式会社ミラティブ 技術戦略本部 品質保証部の木川広基です。 2026年9月より新たに発足した当組織の部長として入社いたしました。 これまで、第三者検証会社におけるQA事業の責任者や、事業会社での内製QA組織の立ち上げを経験してきました。テストを「請け負う側」と社内でQAの組織・文化を「創...</summary>
+  </entry>
+  <entry>
+    <title>AI 時代にアンドパッドで活躍する人材像の再定義と給与テーブル改定 - ANDPAD Tech Blog</title>
+    <id>https://tech.andpad.co.jp/entry/2026/12/01/100000</id>
+    <link href="https://tech.andpad.co.jp/entry/2026/12/01/100000" />
+    <updated>2026-12-01T10:20:41+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめに アンドパッドで執行役員・開発本部長をしている佐藤（@tricknotes）です。 開発本部では2026年10月、ソフトウェアエンジニア・PdM をはじめとする開発系職種の給与テーブルを改定しました。あわせて、AI 時代にアンドパッドで活躍する人の姿をあらためて定義しています。要点は次の3つです。 すべてのグレード...</summary>
+  </entry>
+  <entry>
+    <title>SendGrid Event Webhook で 届かなかったメールを拾う</title>
+    <id>https://zenn.dev/porters_tech/articles/c0c9ff0c92eecd</id>
+    <link href="https://zenn.dev/porters_tech/articles/c0c9ff0c92eecd" />
+    <updated>2026-12-01T10:00:07+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>SendGrid を利用してメールを配信する際、送信 API が 202 Accepted を返したことで、メールが正常に送信されたと判断していないでしょうか。 私が開発・運用を担当しているサービスでも、これまでは API のレスポンスをもとに送信の成否を管理していました。 しかし、SendGrid が送信リクエストを正常に受け付けることと、実際にメールが宛先に届くことは別の話です。 そこで、Se…</summary>
+  </entry>
+  <entry>
+    <title>Apple、「Siri AI」のニュース回答強化で報道機関と商業契約 BBCやAP通信など</title>
+    <id>https://www.itmedia.co.jp/news/article/2612/01/2000003582/</id>
+    <link href="https://www.itmedia.co.jp/news/article/2612/01/2000003582/" />
+    <updated>2026-12-01T08:41:09+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>米Appleは11月30日（現地時間）、AIアシスタント「Siri AI」の回答にニュースコンテンツを活用するため、世界各国の報道機関と商業契約を締結したと発表した。提携先の報道を回答に取り入れることで、情報の正確性と速報性を高める狙いだ。 初期の提携先には、米国のAP通信、CNN、Axios、The Washington Post、Los Angel...</summary>
+  </entry>
+  <entry>
+    <title>ssh 先の Claude Code に手元のマイクで音声入力する話</title>
+    <id>https://zenn.dev/daiius/articles/micmux-ssh-microphone-forwarding</id>
+    <link href="https://zenn.dev/daiius/articles/micmux-ssh-microphone-forwarding" />
+    <updated>2026-12-01T07:30:05+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>リモート開発サーバーに Claude Code を常駐させ、手元の端末から ssh 接続する方 Claude アプリからでなく、ターミナルから使用することが中心の方 手元の端末のマイクから、ssh 先マシンで音声入力を使用したい方 remote control を使用すれば Claude アプリから音声入力できます。 ですが最初に claude コマンドをリポジトリ中で打つときにはターミナル +…</summary>
+  </entry>
+  <entry>
+    <title>並列開発していたら http.ServeMux の二重登録で panic した話</title>
+    <id>https://zenn.dev/handy_inc/articles/5328a133042b68</id>
+    <link href="https://zenn.dev/handy_inc/articles/5328a133042b68" />
+    <updated>2026-12-01T06:00:06+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>こんにちは。ハンディの中村です！ 普段はプロダクトエンジニアとして、プロダクトを伸ばすために必要なことはまるっと何でも開発しています。技術領域としてはバックエンドが好きです。 さて、皆さんはコーディングエージェントを使っていますか？ 自分は今でこそ使っていますが、導入は割と遅めでした。手でコードを書くのが好きなタイプで、ずっとその半分謎のこだわりを貫いてきました。ただ、コーディングエージェントを使…</summary>
+  </entry>
+  <entry>
+    <title>botterのAIエージェント活用状況まとめ｜UKI</title>
+    <id>https://note.com/uki_profit/n/n02299eeb0900</id>
+    <link href="https://note.com/uki_profit/n/n02299eeb0900" />
+    <updated>2026-12-01T01:35:26+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>UKIです。 今年もアドベントカレンダーの季節がやってきましたね！本記事は、botter／AI投資 Advent Calendar 2026 の1日目の記事となります。初日担当ということで包括的な記事にしたいと考え、このテーマを選定しました。 今回の記事では、Claude CodeにX APIのクレジットを与えてbotterのAIエージェント活用に関する...</summary>
+  </entry>
+  <entry>
+    <title>M5Stack StopWatchで作る自作スマートウォッチ</title>
+    <id>https://zenn.dev/jigjp_engineer/articles/m5stack-stopwatch-watch</id>
+    <link href="https://zenn.dev/jigjp_engineer/articles/m5stack-stopwatch-watch" />
+    <updated>2026-12-01T00:00:08+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事はjig.jp Advent Calendar 2026の12月1日分の記事です。 こんにちは。jig.jpでサーバーサイドエンジニアをしているtake20mです。 この記事では、ファームウェアや3Dプリンター製のアダプタを自作し、M5Stack StopWatchを毎日使えるスマートウォッチに改造した話を紹介します。 ファームウェアと3DデータはGitHubで公開しています。 ある日、社…</summary>
+  </entry>
+  <entry>
+    <title>技術広報だけでなく、採用広報も大事｜中村修三(ShuzoN)</title>
+    <id>https://note.com/shuzon__/n/nc6c6f459a84c</id>
+    <link href="https://note.com/shuzon__/n/nc6c6f459a84c" />
+    <updated>2026-11-30T20:38:21+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめにCARTAで技術広報チーム・マネージャーをしている @ShuzoN です。2023年から技術広報を担当し、カンファレンスでの登壇やスポンサー、テックブログなど、エンジニアが集まる「技術の場」に出ていく活動を続けてきました。 続けるうちに気になったのは、技術の場で出会った人が「〇〇ってどんな会社？」と調べたと...</summary>
+  </entry>
   <entry>
     <title>AI エージェントはあなたのウェブサイトをどう読み、どう操作するのか</title>
     <id>https://blog.agektmr.com/ja/2026/11/ai-agent-web-browsing.html</id>
@@ -234,9 +306,9 @@
     <title>Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする</title>
     <id>https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check</id>
     <link href="https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check" />
-    <updated>2026-11-29T13:34:14+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>AI に仕事を任せると、確認が増える。「この文を送っていいですか」「この変更を取り込んでいいですか」。1 つずつは正しい確認でも、数が増えると全部を読むのがつらくなる。私の手元では、ある 3 作業日 (私が仕事をした日で 3 日) に AI からの確認が 180 回あり、答えられたのは 97 回だった。 この記事で答える問い...</summary>
+    <updated>2026-11-28T21:38:14+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>AI に仕事を任せると、確認が増える。「この文を送っていいですか」「この変更を取り込んでいいですか」。1 つずつは正しい確認でも、数が増えると全部を読むのがつらくなる。私の手元では、ある 3 作業日 (私が仕事をした日で 3 日) に AI からの確認が 180 回あり、答えられたのは 97 回だった。 この記事で答える問いは 1 つ。AI が「聞くか、自分で進めるか」「何を勧めるか」を、もっと適…</summary>
   </entry>
   <entry>
     <title>[藤岡雅宣の「モバイル技術百景」] 5Gスマホでも電話は4G？ VoLTEからVoNRへの進化</title>
@@ -733,77 +805,5 @@
     <updated>2026-11-30T09:36:59+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>はじめに 最近何かとセキュリティの問題が頻発していますよね。そんな中、今回はセキュアバイデザインとTautoというプログラミング言語で行う、セキュアなソフトウェア開発についての勉強会に参加してきました。この記事では勉強会で何をしたのか、どのような気づきや学びがあったのか...</summary>
-  </entry>
-  <entry>
-    <title>語ることが制度を変える——「財源がない」論の解体から証拠に基づく政策立案へ : システム設計視点の行動経済学 (70)</title>
-    <id>https://qiita.com/maskot1977/items/bfc96908a978c32ee14d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/maskot1977/items/bfc96908a978c32ee14d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-11-30T09:36:19+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>user: 「システム設計視点の行動経済学」、第70回を始めましょう。その前に、まず前回の復習として、 「財源がない」が特定の政策にのみ向かう非対称——選択的財源幻想の行動経済学 : システム設計視点の行動経済学 (69) https://qiita.com/maskot...</summary>
-  </entry>
-  <entry>
-    <title>AI $100〜プランでもらえるAPI有効活用できてる？</title>
-    <id>https://qiita.com/i-icc/items/7b00331186a86c5a6919?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/i-icc/items/7b00331186a86c5a6919?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-11-30T08:39:47+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに こんにちは、某猫です。 皆さん、AI に課金していますか？ 無料プランで使ってますか？ それとも、よくある月 $20 くらいのプラン？ 「ガチで使うぞ！」ってことで、月 $100 以上のプランに入っている人もいるかもしれません。 実は ChatGPT も Cl...</summary>
-  </entry>
-  <entry>
-    <title>仕様を書けばAI開発の品質は上がるのか？研究結果と運用コストから考える</title>
-    <id>https://qiita.com/figueiredoluiz/items/031dd836c33b9fcb1fe9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/figueiredoluiz/items/031dd836c33b9fcb1fe9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-11-30T00:56:15+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに AIでコードを書く時間が短くなったとき、私たちは何をもって「開発が速くなった」と判断しているのでしょうか。 その数字から、ソフトウェアエンジニアの役割まで小さくなったと判断できるのでしょうか。 AIに渡す仕様を詳しく書けば、生成されるコードの品質が上がるという話...</summary>
-  </entry>
-  <entry>
-    <title>【JISSEN】安全なソフトウェアを開発する実践勉強会に参加しました</title>
-    <id>https://qiita.com/ryu0947/items/9199d6ec5062def43d93?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/ryu0947/items/9199d6ec5062def43d93?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-11-30T00:28:10+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに プログラミングコミュニティJISSENが主催する「AI ×セキュリティ×設計で安全なソフトウェアを開発する実践勉強会」に参加しました。 忘れないうちに勉強会で学んだことをまとめます。 学習の4段階 学習の4段階は人が学習して新しい知識やスキルを獲得する過...</summary>
-  </entry>
-  <entry>
-    <title>生成AIによって「士業」の仕事が見直されるのでは？という意見に、公務員も影響を受けるのでは？という疑問が出たが、現実はそう簡単ではなさそう</title>
-    <id>https://togetter.com/li/2776499</id>
-    <link href="https://togetter.com/li/2776499" />
-    <updated>2026-11-29T22:59:02+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>産経ニュース @Sankei_news 「ロボタクシー」普及を議論、「士業」の在り方見直しも 政府が規制改革へ作業部会新設 sankei.com/article/202611… 中司宏規制改革担当相は記者会見で「どの規制を変えるかの前に、どんな暮らしを実現したいかを問う。改革の成果を早く届ける」と意気込んだ。 2026-11-27 20:14:51 「ロボタ...</summary>
-  </entry>
-  <entry>
-    <title>テスト実行でRaycastを使おう</title>
-    <id>https://qiita.com/55ymzn/items/5f2a74bc17fe23377f8b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/55ymzn/items/5f2a74bc17fe23377f8b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-11-29T18:27:51+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに 本記事はRaycast Advent Calendar 2026の記事です。 私がテスト実行（とくに探索的テスト）でRaycastをどのように使っているかを紹介します。 Raycastとは以下。 Raycastの機能をひとつずつ分解すると、実はすべて...</summary>
-  </entry>
-  <entry>
-    <title>データベースが太平洋を渡るまで - kickflow Tech Blog</title>
-    <id>https://tech.kickflow.co.jp/entry/2026/11/30/150656</id>
-    <link href="https://tech.kickflow.co.jp/entry/2026/11/30/150656" />
-    <updated>2026-11-30T16:31:45+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>約500GBのデータベースを、米国東部から東京へ移しました こんにちは。プロダクト開発本部でバックエンドエンジニアをしているワイハナです。 kickflowは、2026年10月12日にインフラをHerokuからGoogle Cloudへ切り替えました。 移行の経緯や全体像は、HerokuからGoogle Cloudへ移行しましたで紹介しています。 この記事...</summary>
-  </entry>
-  <entry>
-    <title>ノートアプリ「Obsidian」に公式コネクター、「Claude」「ChatGPT」に繋げてAIの“知識”に／幅広いAIエージェントと連携、ただしアプリ本体はAI非搭載を貫く</title>
-    <id>https://forest.watch.impress.co.jp/docs/news/2160294.html</id>
-    <link href="https://forest.watch.impress.co.jp/docs/news/2160294.html" />
-    <updated>2026-11-30T14:41:26+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>ノートアプリ「Obsidian」に公式コネクター、「Claude」「ChatGPT」に繋げてAIの“知識”に／幅広いAIエージェントと連携、ただしアプリ本体はAI非搭載を貫く</summary>
-  </entry>
-  <entry>
-    <title>グラボの光る機能がNVIDIAのドライバーと干渉してゲームのパフォーマンスが低下</title>
-    <id>https://gigazine.net/news/20261130-gigabyte-gcc-performance/</id>
-    <link href="https://gigazine.net/news/20261130-gigabyte-gcc-performance/" />
-    <updated>2026-11-30T12:18:28+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>GIGABYTEが提供するグラフィックボードのRGBライト制御機能が、NVIDIAのグラフィックドライバーと干渉を起こしてゲームのパフォーマンスに影響を与えていることが分かりました。 bilibili 51972 analyzed another "amdip" case. after a month of investigation, he eventually found that the s…</summary>
   </entry>
 </feed>
