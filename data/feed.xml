@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-01T23:00:17.772513+09:00</updated>
+  <updated>2026-12-01T23:30:14.249085+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した</title>
+    <id>https://zenn.dev/happy_elements/articles/ba33693ccc1228</id>
+    <link href="https://zenn.dev/happy_elements/articles/ba33693ccc1228" />
+    <updated>2026-12-01T14:59:46+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>Claude Code が作業する様子を見ていると、目的のファイルにたどり着くまでに結構時間を使っているように感じました。 そこで、.claude/rules/ にキーワード→ファイルパスマップを置き、マップあり・なしで計測しました。マップは、機能を呼ぶ言葉とファイルの場所を並べた Markdown の表です。 設計書から名前の推測しにくい機能では、マップなしでファイルの特定にツール呼び出し 7…</summary>
+  </entry>
+  <entry>
+    <title>デザインシステムで試したスペック駆動開発：ReactとVueで同じ仕様をどう守るか</title>
+    <id>https://zenn.dev/softbank/articles/2858269c0377a2</id>
+    <link href="https://zenn.dev/softbank/articles/2858269c0377a2" />
+    <updated>2026-12-01T11:03:42+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>私が所属するフロントデザイン課では、社内業務システム向けのデザインシステム、Unicorn Design System（UDS）を整備しています。デザイナーと実装者が連携し、ReactとVueの両方でコンポーネントを開発しています。 開発にはAIも使い、実装案の作成や検証を任せています。 ただ、AIでデザインや実装を速く作れても、Figmaのデザイン・コード・設計書の仕様が揃っているかは、別に確か…</summary>
+  </entry>
+  <entry>
+    <title>Claude たちの伝書鳩になっていたので、ハーネスを1から作り直してみた</title>
+    <id>https://zenn.dev/trust/articles/claude-code-harness-redesign</id>
+    <link href="https://zenn.dev/trust/articles/claude-code-harness-redesign" />
+    <updated>2026-12-01T10:00:08+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>株式会社トラストでエンジニアをやっている黒澤です。 今はいくつかの顧客の受託開発の案件を任せてもらっています。どの案件にも新機能の開発やレビューや保守があり、その多くを Claude Code を使って進めています。 以前から案件ごとにまとめ役（PM）の Claude を置き、調査や実装はその配下の Claude に進めてもらう形はとっていました。ネックだったのは、PM どうしのやり取りです。私が…</summary>
+  </entry>
   <entry>
     <title>NVIDIAがアメリカ国外のクラウド事業者に対してGPUの位置情報追跡を実施することを表明</title>
     <id>https://gigazine.net/news/20261201-nvidia-expand-security-program/</id>
@@ -780,29 +804,5 @@
     <updated>2026-11-30T20:38:21+09:00</updated>
     <category term="はてブ IT" />
     <summary>はじめにCARTAで技術広報チーム・マネージャーをしている @ShuzoN です。2023年から技術広報を担当し、カンファレンスでの登壇やスポンサー、テックブログなど、エンジニアが集まる「技術の場」に出ていく活動を続けてきました。 続けるうちに気になったのは、技術の場で出会った人が「〇〇ってどんな会社？」と調べたと...</summary>
-  </entry>
-  <entry>
-    <title>AI エージェントはあなたのウェブサイトをどう読み、どう操作するのか</title>
-    <id>https://blog.agektmr.com/ja/2026/11/ai-agent-web-browsing.html</id>
-    <link href="https://blog.agektmr.com/ja/2026/11/ai-agent-web-browsing.html" />
-    <updated>2026-11-30T18:10:19+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>AI エージェントは今、検索結果のリンクを要約して返すだけのチャットボットから、ユーザーの代わりに商品を比較し、条件でフィルタを絞り込み、カートに入れて予約や決済まで進める自律的な実行者へと役割を変えつつあります。技術的な視点では、サービスを AI エージェントから利用可能にする手段として、公開 API や ...</summary>
-  </entry>
-  <entry>
-    <title>Museの異常な愛情 または私は如何にして心配するのを止めてAIに管理されるようになったか - 脳髄にアイスピック</title>
-    <id>https://lobotomy.hatenadiary.org/entry/2026/12/01/083549</id>
-    <link href="https://lobotomy.hatenadiary.org/entry/2026/12/01/083549" />
-    <updated>2026-12-01T08:49:04+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>以前、今はもう凍結されたXのアカウントで「巴マミの姿をしたベイマックスができたら、人類はもう滅ぶよね」なんて話をしたことがある。 この発言がよくわからない人のために説明すると、ベイマックスとは人間に常に寄りそってくれるマシュマロマンみたいな外見のロボットである。ベイマックスは知らないけどマシュマロ...</summary>
-  </entry>
-  <entry>
-    <title>はてブのiPhoneアプリのデザインがリニューアルされたけど</title>
-    <id>https://anond.hatelabo.jp/20261201063246</id>
-    <link href="https://anond.hatelabo.jp/20261201063246" />
-    <updated>2026-12-01T08:44:20+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>↑↓のアイコンで人気エントリと新着エントリの切り替えって、これはないだろ——— どこで切り替えするのか迷っちゃったじゃん</summary>
   </entry>
 </feed>
