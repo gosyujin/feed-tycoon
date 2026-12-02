@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-02T12:30:15.833649+09:00</updated>
+  <updated>2026-12-02T13:00:14.307445+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>15年前に技術力評価会を作った。いまは「何を伸ばすか」より、「どんな状況なら力が出るか」を考えている / yapc-tokyo-2026</title>
+    <id>https://speakerdeck.com/makoga/yapc-tokyo-2026</id>
+    <link href="https://speakerdeck.com/makoga/yapc-tokyo-2026" />
+    <updated>2026-12-02T11:36:30+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>2026年11月29日のYAPC::Tokyo 2026(Day 2・Track C)で登壇したときの資料です。 15年前、事業会社のCTOとして「技術力評価会」を作り、技術力を評価して伸ばす仕組みを運用してきました。続けるなかで、同じ能力でも、誰と組むか、どんな役割を担うかによって成果が変わるこ…</summary>
+  </entry>
   <entry>
     <title>【AWS re:Invent 2026】コンピューティングサービスのプロが語る大規模推論エンジンの裏側 - カミナシ エンジニアブログ</title>
     <id>https://kaminashi-developer.hatenablog.jp/entry/2026/12/02/reinvent-inference-engine-tips</id>
@@ -463,28 +471,28 @@
     <summary>88% of agent pilots stall. Learn what the rest do differently</summary>
   </entry>
   <entry>
+    <title>［速報］AWS、多数のDuckDBによる大規模分散処理を可能にする「DuckDB Scales」発表</title>
+    <id>https://www.publickey1.jp/blog/26/awsduckdbduckdb_scales.html</id>
+    <link href="https://www.publickey1.jp/blog/26/awsduckdbduckdb_scales.html" />
+    <updated>2026-12-02T06:32:48+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Amazon Web Services（AWS）は、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、AWS傘下のDuckLabs共同創業者 Hannes Mühleisen氏は、数十から数千ものDuckDBによる大規模分散処理によりペタバイト級の大容量データの分析...</summary>
+  </entry>
+  <entry>
+    <title>［速報］AWS、「DuckDB SQL」をAWS共通のデータ分析言語に採用。Amazon Athena、Amazon EMR、Amazon Redshiftが同じクエリ言語に</title>
+    <id>https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html</id>
+    <link href="https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html" />
+    <updated>2026-12-02T06:29:28+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>［速報］AWS、「DuckDB SQL」をAWS共通のデータ分析言語に採用。Amazon Athena、Amazon EMR、Amazon Redshiftが同じクエリ言語に Amazon Web Services（AWS）は、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、同社C…</summary>
+  </entry>
+  <entry>
     <title>［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル</title>
     <id>https://www.publickey1.jp/blog/26/awsamazon_ergoai.html</id>
     <link href="https://www.publickey1.jp/blog/26/awsamazon_ergoai.html" />
     <updated>2026-12-02T05:55:39+09:00</updated>
     <category term="はてブ IT" />
     <summary>Amazon Web Services（AWS）は、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、ソフトウェア開発やAIエージェント向けにAmazonが独自開発した推論モデル「Amazon Ergo」を発表しました。 Amazon Ergoはオープンウェイト...</summary>
-  </entry>
-  <entry>
-    <title>［速報］AWS、「DuckDB SQL」をAWS共通のデータ分析言語に採用。Amazon Athena、Amazon EMR、Amazon Redshiftが同じクエリ言語に</title>
-    <id>https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html</id>
-    <link href="https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html" />
-    <updated>2026-12-02T05:39:36+09:00</updated>
-    <category term="Publickey" />
-    <summary>Amazon Web Services（AWS）は、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、同社CEOのMatt ...</summary>
-  </entry>
-  <entry>
-    <title>［速報］AWS、多数のDuckDBによる大規模分散処理を可能にする「DuckDB Scales」発表</title>
-    <id>https://www.publickey1.jp/blog/26/awsduckdbduckdb_scales.html</id>
-    <link href="https://www.publickey1.jp/blog/26/awsduckdbduckdb_scales.html" />
-    <updated>2026-12-02T05:36:35+09:00</updated>
-    <category term="Publickey" />
-    <summary>Amazon Web Services（AWS）は、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、AWS傘下のDuckL...</summary>
   </entry>
   <entry>
     <title>［速報］AWSがAIネイティブなOffice製品群「Quick Docs」「Quick Sheets」「Quick Slides」発表</title>
@@ -797,13 +805,5 @@
     <updated>2026-12-01T19:17:35+09:00</updated>
     <category term="はてブ IT" />
     <summary>複数のAIモデルを利用できるプラットフォーム「OpenRouter」の集計で、ユーザーが1日にAIモデルに費やした金額においてGoogleが2026年内で初めてAnthropicを上回ったことが明らかになりました。 Yesterday, OpenRouter users spent more on models from Google than from Anthropic for the fir…</summary>
-  </entry>
-  <entry>
-    <title>キーボードもスティックも備えた8型ゲーミングPC「GPD WIN Mini Ultra」が出資受付</title>
-    <id>https://pc.watch.impress.co.jp/docs/news/2160920.html</id>
-    <link href="https://pc.watch.impress.co.jp/docs/news/2160920.html" />
-    <updated>2026-12-01T19:00:31+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>キーボードもスティックも備えた8型ゲーミングPC「GPD WIN Mini Ultra」が出資受付</summary>
   </entry>
 </feed>
