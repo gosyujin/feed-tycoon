@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-02T19:30:15.487317+09:00</updated>
+  <updated>2026-12-02T20:00:23.230155+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>RISC-Vアセンブリに型を付けて、Lean 4でメモリ安全性を証明してみた話</title>
+    <id>https://zenn.dev/koukyosyumei/articles/645ac48f0b9789</id>
+    <link href="https://zenn.dev/koukyosyumei/articles/645ac48f0b9789" />
+    <updated>2026-12-01T21:42:35+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>こんにちは。コロンビア大学でシステムセキュリティ・ソフトウェア検証などを研究している Koukyosyumei です。 さて、今回は「Rustのような型システムによるメモリ安全性の検査を参考に、アセンブリそのものにも型を付け、機械語レベルでメモリ安全性を保障し、その型検査器が正しいことも Lean 4 で形式検証してみた」という話です。 昨今どんどん流行りつつあるRustでは、型システムによってコ…</summary>
+  </entry>
   <entry>
     <title>OpenStackを食べた - NTT docomo Business Engineers' Blog</title>
     <id>https://engineers.ntt.com/entry/202612-adventcalender-day2-edible-openstack/entry</id>
@@ -797,13 +805,5 @@
     <updated>2026-12-02T09:07:00+09:00</updated>
     <category term="JPCERT" />
     <summary>複数のASUS製品に脆弱性</summary>
-  </entry>
-  <entry>
-    <title>Weekly Report: 複数のAdobe製品に脆弱性</title>
-    <id>https://www.jpcert.or.jp/wr/2026/wr261202.html#9</id>
-    <link href="https://www.jpcert.or.jp/wr/2026/wr261202.html#9" />
-    <updated>2026-12-02T09:07:00+09:00</updated>
-    <category term="JPCERT" />
-    <summary>複数のAdobe製品に脆弱性</summary>
   </entry>
 </feed>
