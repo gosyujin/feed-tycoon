@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-02T08:30:14.604835+09:00</updated>
+  <updated>2026-12-02T09:00:15.485947+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Apache-2.0はモデルウェイトの公開に適しているのか？</title>
+    <id>https://shujisado.com/2026/12/02/apache_2_0_model_weights/</id>
+    <link href="https://shujisado.com/2026/12/02/apache_2_0_model_weights/" />
+    <updated>2026-12-02T08:37:44+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>著作物を前提とするライセンスの構造的限界 AIモデルのウェイトを公開する際にApache License 2.0(以下、Apache-2.0)がライセンスに選ばれることは多い。ソフトウェアの分野で広く使われ、企業にとっても受け入れやすく、そして特許の許諾が明示されていることを考えれば、その選択には十分な理由がある。しかし、そのよ...</summary>
+  </entry>
+  <entry>
+    <title>大昔にWindowsのプログラムを作ろうとして絶望したとき - 覚書</title>
+    <id>https://satoru-takeuchi.hatenablog.com/entry/2026/12/01/233239</id>
+    <link href="https://satoru-takeuchi.hatenablog.com/entry/2026/12/01/233239" />
+    <updated>2026-12-02T07:35:25+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>この記事は最近ではなく、私がプログラミングを始めた約30年前の話です。当時の私が実力不足の状態でWindowsのプログラミングをしようとして挫折したという笑い話です。ためになることは多分ないです。 当時の私はCで単純なデータ処理、テキスト処理をするプログラムを作ることができました。コードはmain関数から始まり...</summary>
+  </entry>
+  <entry>
+    <title>教員や保育士らの「性犯罪歴」をチェックするシステムに深刻な脆弱性 作り直しへ--こども家庭庁</title>
+    <id>https://japan.cnet.com/article/35255649/</id>
+    <link href="https://japan.cnet.com/article/35255649/" />
+    <updated>2026-12-01T15:14:34+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>こども家庭庁は12月1日、学校や認可保育所などで子どもと接する業務に就く人の性犯罪歴を確認する制度「日本版DBS」の専用システムを作り直すと発表した。制度の根拠となるこども性暴力防止法は12月25日に施行される。新システムが稼働するまでは、紙などで申請を受け付ける方向で検討する。</summary>
+  </entry>
   <entry>
     <title>【ブクマ推奨】 AI時代対応版 「売上の地図」と「想起の地図」アップデート詳細解説｜池田紀行@トライバル代表</title>
     <id>https://note.com/ikedanoriyuki/n/na840be877324</id>
@@ -781,29 +805,5 @@
     <updated>2026-12-01T09:00:24+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>Social Databank Advent Calendar 2026 の1日目です。 QA1「よし！すべての不具合修正・テスト実施が完了した！」 QA2「問題なし！リリース！」 ……数日後、本番環境でのみ不具合が発生。ローカルでは再現しない。 開発「修正リリースされました！」 QA「了解！確認します」 ……直ってない……？ こんなやりとり、どこかで見たことがないでしょうか。 今回は、私がQAと…</summary>
-  </entry>
-  <entry>
-    <title>アウトプットをアウトカムに昇華させる覚悟</title>
-    <id>https://zenn.dev/kubell/articles/9d10af80187fd4</id>
-    <link href="https://zenn.dev/kubell/articles/9d10af80187fd4" />
-    <updated>2026-11-30T19:45:47+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>こんにちは！2025年に新卒でkubellに入社した水谷祐生です。AIプロダクトグループで、営業や顧客ヒアリング、要件整理、開発、導入支援など、AIエージェントのプロジェクトに幅広く携わってきました。 この記事は、kubell Advent Calendar 2026の1日目です。トップバッターを務めます！ 初日から技術の話を離れ、ポエムチックになってしまったのですが、新規プロダクト開発を通じて考…</summary>
-  </entry>
-  <entry>
-    <title>僕はYAPCに何かを還元できただろうか | risou's Lithograph</title>
-    <id>https://blog.risouf.net/entry/2026-12-01-giving-back-to-yapc.html</id>
-    <link href="https://blog.risouf.net/entry/2026-12-01-giving-back-to-yapc.html" />
-    <updated>2026-12-01T13:02:19+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>なんかすごい長文になった。これはただの日記です。 開催発表から前日まで YAPC::Tokyo 2026の全ての日程に参加した。 あれは7月に開催された大吉祥寺.pmの後の飲みの席だっただろうか。 yusukebeさんとmoznionさんと「最後のYAPCに登壇するぞ！ ベストトーク賞取りに行くぞ」みたいな会話をしたような記憶がある。 自...</summary>
-  </entry>
-  <entry>
-    <title>「RSA暗号が解読された」騒動、Anthropicも火消し--「現在のセキュリティに影響なし」</title>
-    <id>https://japan.cnet.com/article/35255636/</id>
-    <link href="https://japan.cnet.com/article/35255636/" />
-    <updated>2026-12-01T11:12:33+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>米Anthropicは12月1日（日本時間）、未公開の「Claude」が発見した格子暗号に関する研究成果を、4本の論文と数学的な証明とともに公開した。AIが「RSA暗号」などを破ったとの噂が広がっていたが、今回の成果は、むしろ「RSA暗号などに代わる次世代の暗号技術」に関するものだ。同社は、現在のセキュリティーシステムに実...</summary>
   </entry>
 </feed>
