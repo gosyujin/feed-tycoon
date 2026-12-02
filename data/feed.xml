@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-03T02:00:24.787312+09:00</updated>
+  <updated>2026-12-03T02:30:15.918161+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>iOSアプリを作るならCloudKitは外せない - Lento con forza</title>
+    <id>https://kouki.hatenadiary.com/entry/2026/12/03/001136</id>
+    <link href="https://kouki.hatenadiary.com/entry/2026/12/03/001136" />
+    <updated>2026-12-03T00:18:14+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>これはkouki_dan ひとりアドベントカレンダー3日目の記事です。 p.hatena.ne.jp 僕はAppleファンエンジニアとして、よくiOSアプリを作っています。今年はたくさんリリースすることを目標にやってきていて、1日目に紹介した今年リリースしてきたサービスのうち、2/3はiOSアプリでした。 そんなiOSアプリ開発ですが、デベ...</summary>
+  </entry>
+  <entry>
+    <title>2000件のリグレッションテストを捨てて、パターン網羅型からユーザーストーリーベースへ</title>
+    <id>https://zenn.dev/bitkey_dev/articles/14e14a3f223874</id>
+    <link href="https://zenn.dev/bitkey_dev/articles/14e14a3f223874" />
+    <updated>2026-12-02T10:00:10+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>ビットキーで workhub の開発プロセス改善に取り組んでいる takumi_sakao です。 E2Eテストを軸に、テスト結果を可視化して改善につなげる仕組みをつくったり、変更の影響範囲を確認・検証を実施しています。 2025年11月にQAからSETに転身しました。開発経験はほぼゼロの状態からのスタートで、2026年1月からE2Eテストに取り組んできました。 今は開発チームの一員として「自分た…</summary>
+  </entry>
+  <entry>
+    <title>NotebookLM を Claude Code で使う：公式 MCP でメモを入れ、原本は Git に残す</title>
+    <id>https://zenn.dev/motowo/articles/notebooklm-mcp-claude-code</id>
+    <link href="https://zenn.dev/motowo/articles/notebooklm-mcp-claude-code" />
+    <updated>2026-12-02T08:00:07+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>スクラップが 300 件を超え、どこに何を書いたかを grep では探しきれなくなりました。原本は Git に残したまま、NotebookLM（現 Gemini Notebook）に Claude Code から公式の MCP サーバー（以下、公式 MCP）で写しを入れ、Gemini アプリで複数のノートブックをまたいで聞くところまでは、公式の方法でできます。MCP は、AI のアプリに外部のツー…</summary>
+  </entry>
   <entry>
     <title>SAAに合格してからAWS SimuLearnをやったら、資格勉強の前にやっておけばよかったと後悔した話 - Qiita</title>
     <id>https://qiita.com/keikeigo/items/82c5ee9c9235c9d85b0a?utm_campaign=post_article&amp;utm_medium=twitter&amp;utm_source=twitter_share</id>
@@ -781,29 +805,5 @@
     <updated>2026-12-02T10:58:40+09:00</updated>
     <category term="はてブ IT" />
     <summary>はじめに カミナシの認証認可チームのKen（GitHub: dorakemon、X: @dorakemon569）です。ラスベガスにて11月30日から12月4日まで開催されているAWS re:Inventに、今年初めて参加しています。この記事では、初日に参加した以下のワークショップについて記載します。 CMP321-R: Build an agentic AI system on Amazon E…</summary>
-  </entry>
-  <entry>
-    <title>【AWS re:Invent 2026】DynamoDB のベクトル検索はどう動いているのか (DAT441 参加レポート) - カミナシ エンジニアブログ</title>
-    <id>https://kaminashi-developer.hatenablog.jp/entry/2026/12/02/reinvent-dynamodb-vector-search</id>
-    <link href="https://kaminashi-developer.hatenablog.jp/entry/2026/12/02/reinvent-dynamodb-vector-search" />
-    <updated>2026-12-02T10:50:39+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>カミナシの認証認可チームのトモ=ロウ（@kobutomokoro）です。11 月 30 日から 12 月 4 日までラスベガスで開催されている AWS re:Invent 2026 に参加しています。 この記事では、初日に参加した次のセッションについて書きます。 DynamoDB: the database designed for trillion-scale vector search (DA…</summary>
-  </entry>
-  <entry>
-    <title>【AWS re:Invent 2026】自動推論チェックで構築する、正しさを証明可能なゼロトラスト AI エージェント - カミナシ エンジニアブログ</title>
-    <id>https://kaminashi-developer.hatenablog.jp/entry/2026/12/02/082023</id>
-    <link href="https://kaminashi-developer.hatenablog.jp/entry/2026/12/02/082023" />
-    <updated>2026-12-02T08:20:42+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>【AWS re:Invent 2026】自動推論チェックで構築する、正しさを証明可能なゼロトラスト AI エージェント はじめに カミナシ CTO のトリ（@toricls）です。アメリカ時間で今週1週間ラスベガスにて開催される AWS re:Invent に来ています。この記事は、初日に参加したワークショップの一つ、”Build provable Zero-Trust age...</summary>
-  </entry>
-  <entry>
-    <title>切符のQRコード化、思った以上のパラダイムシフトで磁気券の時は切符の側に全ての利用情報があったのがQR券では丸ごとサーバーで管理するのか これシステムダウンした時に切符使えなくならない？何らかの形で別に支払って後か ら無手数料で払い戻し？途中下車が絡むとややこしくなりそう🤔→「改札機の前に駅員が立って1枚1枚目視したらいかがでやんしょ」</title>
-    <id>https://posfie.com/@petaritape/p/vmbnZVI</id>
-    <link href="https://posfie.com/@petaritape/p/vmbnZVI" />
-    <updated>2026-12-02T00:34:15+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>なつめ @myindividualism 切符のQRコード化、思った以上のパラダイムシフトで磁気券の時は切符の側に全ての利用情報があったのがQR券では丸ごとサーバーで管理するのか これシステムダウンした時に切符使えなくならない？何らかの形で別に支払って後か ら無手数料で払い戻し？途中下車が絡むとややこしくなりそう🤔 2026...</summary>
   </entry>
 </feed>
