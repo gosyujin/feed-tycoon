@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-03T03:00:20.667639+09:00</updated>
+  <updated>2026-12-03T03:30:14.865787+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Announcing database branching for Amazon Aurora PostgreSQL (Preview) - AWS</title>
+    <id>https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/</id>
+    <link href="https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/" />
+    <updated>2026-12-03T02:10:11+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>88% of agent pilots stall. Learn what the rest do differently</summary>
+  </entry>
   <entry>
     <title>iOSアプリを作るならCloudKitは外せない - Lento con forza</title>
     <id>https://kouki.hatenadiary.com/entry/2026/12/03/001136</id>
@@ -797,13 +805,5 @@
     <updated>2026-12-02T06:27:00+09:00</updated>
     <category term="はてブ IT" />
     <summary>普段ブラウザでログやイベント情報をため込んだ際にタブを閉じても残ってほしいなと思うことがあります。 この問題を解決するために DuckDB-Wasm の OPFS 連携を保存先として使っていました。ただ DuckDB-Wasm は SharedWorker に非対応ということもあり、複数タブ経由で使うことができない上に、かなりメンテナンスに難...</summary>
-  </entry>
-  <entry>
-    <title>【AWS re:Invent 2026】AWSでAIの推論コストを格段に抑えよう - カミナシ エンジニアブログ</title>
-    <id>https://kaminashi-developer.hatenablog.jp/entry/2026/12/02/reinvent-cpu-inference-cost</id>
-    <link href="https://kaminashi-developer.hatenablog.jp/entry/2026/12/02/reinvent-cpu-inference-cost" />
-    <updated>2026-12-02T10:58:40+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>はじめに カミナシの認証認可チームのKen（GitHub: dorakemon、X: @dorakemon569）です。ラスベガスにて11月30日から12月4日まで開催されているAWS re:Inventに、今年初めて参加しています。この記事では、初日に参加した以下のワークショップについて記載します。 CMP321-R: Build an agentic AI system on Amazon E…</summary>
   </entry>
 </feed>
