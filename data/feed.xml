@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-02T14:00:16.213122+09:00</updated>
+  <updated>2026-12-02T14:30:13.864010+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話</title>
+    <id>https://zenn.dev/koukyosyumei/articles/c12422d128b9c6</id>
+    <link href="https://zenn.dev/koukyosyumei/articles/c12422d128b9c6" />
+    <updated>2026-12-02T09:16:31+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>こんにちは。コロンビア大学でシステムセキュリティ・ソフトウェア検証などを研究している Koukyosyumei です。 前回の記事では、Rustのような型システムをアセンブリそのものに導入することで、機械語レベルでメモリ安全性を検査し、さらにその型検査器の健全性をLean 4で証明するNoCompilerというツールを紹介しました...</summary>
+  </entry>
+  <entry>
+    <title>誰が作っても同じ品質に。Claude×Figmaで組む「映像デザインハーネス」の作り方 / 開発者向けブログ・イベント | GMO Developers</title>
+    <id>https://developers.gmo.jp/technology/87369/</id>
+    <link href="https://developers.gmo.jp/technology/87369/" />
+    <updated>2026-12-02T07:27:06+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>この記事は GMOインターネットグループ Advent Calendar 2026 2日目の記事です。 動画の仕上がりは、誰が作るかでけっこう変わります。この記事ではFigmaにデザインシステム、Notionに判断の記録、Claudeに制作の中心を置いて、誰が作っても同じトンマナの映像になる組み方を紹介します。ただし、その基準をつくり育てて...</summary>
+  </entry>
   <entry>
     <title>インド版Kindleストア、突然のサービス終了発表。購入済みコンテンツはどうなる？【やじうまWatch】</title>
     <id>https://internet.watch.impress.co.jp/docs/yajiuma/2161098.html</id>
@@ -71,20 +87,20 @@
     <summary>88% of agent pilots stall. Learn what the rest do differently</summary>
   </entry>
   <entry>
+    <title>フロントエンドもバックエンドもなくなる。これからはプロダクトエンジニアの時代だと思う話</title>
+    <id>https://zenn.dev/mugend_ai/articles/9d3fd3d5f5f3f7</id>
+    <link href="https://zenn.dev/mugend_ai/articles/9d3fd3d5f5f3f7" />
+    <updated>2026-12-01T05:44:54+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめに mugendAIでプロダクトマネジャー兼エンジニアをしているペレスです。現在は自社プロダクト「アオマル」を担当しています。 今回は技術の話ではなく、エンジニアのこれからのキャリアについて、最近ずっと考えていることを書きます。先に断っておくと、これはあくまで僕個人の経験から見た話です。スタートアッ...</summary>
+  </entry>
+  <entry>
     <title>ITエンジニア求人の10年 職種と年収の変化 2026年版 - Forkwell 記事</title>
     <id>https://jobs.forkwell.com/medias/engineer-job-trends-2026</id>
     <link href="https://jobs.forkwell.com/medias/engineer-job-trends-2026" />
     <updated>2026-11-30T20:16:47+09:00</updated>
     <category term="はてブ IT" />
     <summary>Forkwellに掲載されたITエンジニア求人を2016年から2026年まで分析。募集職種の構成比、求人票に記載された年収の下限・上限、エンジニアリングマネージャーの提示年収、フルリモート可の求人割合がどう変わったかをグラフで紹介します。</summary>
-  </entry>
-  <entry>
-    <title>フロントエンドもバックエンドもなくなる。これからはプロダクトエンジニアの時代だと思う話</title>
-    <id>https://zenn.dev/mugend_ai/articles/9d3fd3d5f5f3f7</id>
-    <link href="https://zenn.dev/mugend_ai/articles/9d3fd3d5f5f3f7" />
-    <updated>2026-11-30T13:58:07+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>mugendAIでプロダクトマネジャー兼エンジニアをしているペレスです。現在は自社プロダクト「アオマル」を担当しています。 今回は技術の話ではなく、エンジニアのこれからのキャリアについて、最近ずっと考えていることを書きます。先に断っておくと、これはあくまで僕個人の経験から見た話です。スタートアップでしか経験を積んでいないので、大手企業がどうなっているかは正直わかりません。ただ、時間差はあっても、い…</summary>
   </entry>
   <entry>
     <title>15年前に技術力評価会を作った。いまは「何を伸ばすか」より、「どんな状況なら力が出るか」を考えている / yapc-tokyo-2026</title>
@@ -789,21 +805,5 @@
     <updated>2026-12-01T10:00:08+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>株式会社トラストでエンジニアをやっている黒澤です。 今はいくつかの顧客の受託開発の案件を任せてもらっています。どの案件にも新機能の開発やレビューや保守があり、その多くを Claude Code を使って進めています。 以前から案件ごとにまとめ役（PM）の Claude を置き、調査や実装はその配下の Claude に進めてもらう形はとっていました。ネックだったのは、PM どうしのやり取りです。私が…</summary>
-  </entry>
-  <entry>
-    <title>NVIDIAがアメリカ国外のクラウド事業者に対してGPUの位置情報追跡を実施することを表明</title>
-    <id>https://gigazine.net/news/20261201-nvidia-expand-security-program/</id>
-    <link href="https://gigazine.net/news/20261201-nvidia-expand-security-program/" />
-    <updated>2026-12-01T12:43:17+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>NVIDIAの製品が意図せずアメリカの敵対国に渡っている問題に対応するため、NVIDIAが国家安全保障および輸出規制順守プログラムの拡充を発表しました。密輸や転用を防ぐために位置情報を可視化する機能の搭載を義務付けるなど、より厳格なルールが敷かれます。 NVIDIA Announces Expanded National Security and Export C...</summary>
-  </entry>
-  <entry>
-    <title>各種AIに作らせた3Dゲームを実際にプレイして比較できる「AA-3D Explorer」、最先端モデルの能力がよく分かりローカルモデルも健闘</title>
-    <id>https://gigazine.net/news/20261201-aa-3d-explorer/</id>
-    <link href="https://gigazine.net/news/20261201-aa-3d-explorer/" />
-    <updated>2026-12-01T19:10:40+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>最先端AIモデルは3Dモデルや3DCGゲームを作成することもできます。Artificial Analysisが公開している「AA-3D Explorer」では、OpenAIやAnthropicなどのAIモデルに同一の指示を与えて3Dコンテンツを作成させた結果が多数公開されており、各モデルの性能を垣間見ることができます。 AA-3D Explorer | Artificial Analysis...</summary>
   </entry>
 </feed>
