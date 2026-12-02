@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-02T20:00:23.230155+09:00</updated>
+  <updated>2026-12-02T20:30:15.705622+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Jellykit: 540+ Free Online Tools, No Upload</title>
+    <id>https://jellykit.site/</id>
+    <link href="https://jellykit.site/" />
+    <updated>2026-11-30T23:34:41+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Everything you need. Right in your browser.Images. PDFs. Data. Code. Files. All processed directly inside your browser, your files never leave this device.</summary>
+  </entry>
   <entry>
     <title>RISC-Vアセンブリに型を付けて、Lean 4でメモリ安全性を証明してみた話</title>
     <id>https://zenn.dev/koukyosyumei/articles/645ac48f0b9789</id>
@@ -410,9 +418,9 @@
     <title>AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話</title>
     <id>https://zenn.dev/koukyosyumei/articles/c12422d128b9c6</id>
     <link href="https://zenn.dev/koukyosyumei/articles/c12422d128b9c6" />
-    <updated>2026-12-02T07:42:35+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>こんにちは。コロンビア大学でシステムセキュリティ・ソフトウェア検証などを研究している Koukyosyumei です。 前回の記事では、Rustのような型システムをアセンブリそのものに導入することで、機械語レベルでメモリ安全性を検査し、さらにその型検査器の健全性をLean 4で証明するNoCompilerというツールを紹介しました。 さて、今回はNoCompilerに、2つの機械語プログラムの機能…</summary>
+    <updated>2026-12-02T09:16:31+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>こんにちは。コロンビア大学でシステムセキュリティ・ソフトウェア検証などを研究している Koukyosyumei です。 前回の記事では、Rustのような型システムをアセンブリそのものに導入することで、機械語レベルでメモリ安全性を検査し、さらにその型検査器の健全性をLean 4で証明するNoCompilerというツールを紹介しました...</summary>
   </entry>
   <entry>
     <title>誰が作っても同じ品質に。Claude×Figmaで組む「映像デザインハーネス」の作り方 / 開発者向けブログ・イベント | GMO Developers</title>
@@ -797,13 +805,5 @@
     <updated>2026-12-02T09:07:00+09:00</updated>
     <category term="JPCERT" />
     <summary>複数のVMware製品に脆弱性</summary>
-  </entry>
-  <entry>
-    <title>Weekly Report: 複数のASUS製品に脆弱性</title>
-    <id>https://www.jpcert.or.jp/wr/2026/wr261202.html#8</id>
-    <link href="https://www.jpcert.or.jp/wr/2026/wr261202.html#8" />
-    <updated>2026-12-02T09:07:00+09:00</updated>
-    <category term="JPCERT" />
-    <summary>複数のASUS製品に脆弱性</summary>
   </entry>
 </feed>
