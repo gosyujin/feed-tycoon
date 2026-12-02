@@ -2,10 +2,58 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-02T18:00:17.603461+09:00</updated>
+  <updated>2026-12-02T18:30:15.198380+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>アプリがすべて生成されるOS。AIはついにOSそのものを変えてしまった</title>
+    <id>https://wirelesswire.jp/2026/12/95023/</id>
+    <link href="https://wirelesswire.jp/2026/12/95023/" />
+    <updated>2026-12-02T16:37:22+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>コンピュータを買ったら、まず何をするか。 必要なアプリケーションをインストールする。 考えてみれば、筆者がコンピュータを使い始めてから何十年もの間、この行為はほとんど変わっていない。フロッピーディスクがCD-ROMになり、DVDになり、インターネットからのダウンロードになり、やがてApp Storeになった。 しかし...</summary>
+  </entry>
+  <entry>
+    <title>AI生成の“修正パッチ”、4回に3回は「欠陥あり」 1PasswordがChatGPT＆Claudeで6080件検証</title>
+    <id>https://www.itmedia.co.jp/news/article/2612/02/2000003599/</id>
+    <link href="https://www.itmedia.co.jp/news/article/2612/02/2000003599/" />
+    <updated>2026-12-02T12:20:44+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>2019年の開始以来、多様な最新論文を取り上げている連載「Innovative Tech」。ここではその番外編として“ちょっと昔”に発表された世界中の個性的な研究論文を独自視点で厳選、解説する。執筆は研究論文メディア「Seamless」（シームレス）を主宰し、日課として数多くの論文に目を通す山下氏が担当。イラストや漫画は、同...</summary>
+  </entry>
+  <entry>
+    <title>GitHub Packages の npm 認証トークンを安全に扱うための工夫 - iimon TECH BLOG</title>
+    <id>https://tech.iimon.co.jp/entry/2026/12/02</id>
+    <link href="https://tech.iimon.co.jp/entry/2026/12/02" />
+    <updated>2026-12-02T10:04:06+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめに こんにちは、11月に入社したエンジニアの おか です。 本記事は iimon アドベントカレンダー 2日目の記事です。 GitHub Packages で公開されている npm パッケージを利用する際、どのように認証トークンを管理していますか？ .npmrc やシェルの設定ファイルにトークンを直接記載するケースも多いですが、昨今は...</summary>
+  </entry>
+  <entry>
+    <title>状態を上書きするか、操作を記録するかで変わるデータモデリング</title>
+    <id>https://zenn.dev/hacobell_dev/articles/crud-vs-event-based-modeling</id>
+    <link href="https://zenn.dev/hacobell_dev/articles/crud-vs-event-based-modeling" />
+    <updated>2026-12-02T09:30:05+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は「Hacobell Developers Advent Calendar 2026」ー 2日目の記事です。 データ設計では、データを 1 行で持ち、変更があるたびに UPDATE で書き換える、CRUD をベースにしたモデリングがよく使われます。一方で、状態を上書きせず、行われた操作を 1 件ずつ記録していくモデリングもあります。直近の開発で、この 2 つを比べる機会がありました。 この…</summary>
+  </entry>
+  <entry>
+    <title>ty 1.0: an extremely fast Python type checker and language server</title>
+    <id>https://astral.sh/blog/ty-1.0</id>
+    <link href="https://astral.sh/blog/ty-1.0" />
+    <updated>2026-12-02T07:57:07+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>TL;DR: ty is an extremely fast Python type checker and language server, written in Rust, and designed as an alternative to tools like mypy, Pyright, and Pyrefly. Today, we're announcing the 1.0 releas…</summary>
+  </entry>
+  <entry>
+    <title>無料のCloudflareでMinecraftサーバーを動かす</title>
+    <id>https://zenn.dev/yadokani389/articles/workers-ws-minecraft-20261202</id>
+    <link href="https://zenn.dev/yadokani389/articles/workers-ws-minecraft-20261202" />
+    <updated>2026-12-02T00:00:07+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>Cloudflare WorkersのFreeプランでMinecraft Javaサーバーを動かし、手元のブリッジ経由で接続できるようにしました。 CloudflareがRustの wasm32-unknown-emscripten ターゲットをWorkersで実験的にサポートしました。 発表記事の最後には、Rust製のMinecraft Javaサーバー「Pumpkin」をDurable Obj…</summary>
+  </entry>
   <entry>
     <title>馬喰町駅での女性の突き落とし事件について、犯行の瞬間を捉えたかのようなAI画像が拡散していた - 電脳塵芥</title>
     <id>https://nou-yunyun.hatenablog.com/entry/2026/12/02/150000</id>
@@ -271,14 +319,6 @@
     <summary>こんにちはSREの黒田です1。 エンジニアでなくても、AI（Claude）が使う知識をチームで溜めて共有できる仕組みを作って、社内に広げました。社内では「AIスコープフォルダ」と呼んでいます。 いま社内を見渡すと、フォルダがたくさんできて、中に知識がどんどん溜まっているのが見えます。今日はその仕組みと、非エンジ...</summary>
   </entry>
   <entry>
-    <title>LLMアプリケーション評価のアンチパターン7選</title>
-    <id>https://zenn.dev/aishift/articles/7246500ac3064f</id>
-    <link href="https://zenn.dev/aishift/articles/7246500ac3064f" />
-    <updated>2026-12-02T14:13:24+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>はじめに こんにちは、AI Shift AIチームの林崎 (@u_hyszk) です。 筆者は新卒でAI Shiftに入社し、お客様向けに構築したLLMアプリケーションの評価全般を担当しています。ここでの「評価」とは、LLMの入出力だけでなく、ユーザーの行動ログやフィードバックも利用して、品質を確認する取り組み全般を指します。 評価の...</summary>
-  </entry>
-  <entry>
     <title>AIエージェントをつないだら、人が暗黙でやっていたことが分かった - Tabelog Tech Blog</title>
     <id>https://tech-blog.tabelog.com/entry/advent-calendar-20261202</id>
     <link href="https://tech-blog.tabelog.com/entry/advent-calendar-20261202" />
@@ -293,6 +333,14 @@
     <updated>2026-12-02T13:03:36+09:00</updated>
     <category term="はてブ IT" />
     <summary>使わなくなったAndroidを音楽専用機に「reTONE」が正式版に。iOS/Windows Mobile版開発中</summary>
+  </entry>
+  <entry>
+    <title>LLMアプリケーション評価のアンチパターン7選</title>
+    <id>https://zenn.dev/aishift/articles/7246500ac3064f</id>
+    <link href="https://zenn.dev/aishift/articles/7246500ac3064f" />
+    <updated>2026-12-02T07:00:06+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事はCyberAgent 26th Fresh Engineer's Advent Calendar 2026の2日目の記事です。 こんにちは、AI Shift AIチームの林崎 (@u_hyszk) です。 筆者は新卒でAI Shiftに入社し、お客様向けに構築したLLMアプリケーションの評価全般を担当しています。ここでの「評価」とは、LLMの入出力だけでなく、ユーザーの行動ログやフィード…</summary>
   </entry>
   <entry>
     <title>CKAを受験して合格しました【2025年改訂後カリキュラム対応】</title>
@@ -330,9 +378,9 @@
     <title>AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話</title>
     <id>https://zenn.dev/koukyosyumei/articles/c12422d128b9c6</id>
     <link href="https://zenn.dev/koukyosyumei/articles/c12422d128b9c6" />
-    <updated>2026-12-02T09:16:31+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>こんにちは。コロンビア大学でシステムセキュリティ・ソフトウェア検証などを研究している Koukyosyumei です。 前回の記事では、Rustのような型システムをアセンブリそのものに導入することで、機械語レベルでメモリ安全性を検査し、さらにその型検査器の健全性をLean 4で証明するNoCompilerというツールを紹介しました...</summary>
+    <updated>2026-12-02T07:42:35+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>こんにちは。コロンビア大学でシステムセキュリティ・ソフトウェア検証などを研究している Koukyosyumei です。 前回の記事では、Rustのような型システムをアセンブリそのものに導入することで、機械語レベルでメモリ安全性を検査し、さらにその型検査器の健全性をLean 4で証明するNoCompilerというツールを紹介しました。 さて、今回はNoCompilerに、2つの機械語プログラムの機能…</summary>
   </entry>
   <entry>
     <title>誰が作っても同じ品質に。Claude×Figmaで組む「映像デザインハーネス」の作り方 / 開発者向けブログ・イベント | GMO Developers</title>
@@ -757,53 +805,5 @@
     <updated>2026-12-02T09:07:00+09:00</updated>
     <category term="JPCERT" />
     <summary>複数のElastic製品に脆弱性</summary>
-  </entry>
-  <entry>
-    <title>Weekly Report: Google Chromeに不適切な入力検証の脆弱性</title>
-    <id>https://www.jpcert.or.jp/wr/2026/wr261202.html#13</id>
-    <link href="https://www.jpcert.or.jp/wr/2026/wr261202.html#13" />
-    <updated>2026-12-02T09:07:00+09:00</updated>
-    <category term="JPCERT" />
-    <summary>Google Chromeに不適切な入力検証の脆弱性</summary>
-  </entry>
-  <entry>
-    <title>Weekly Report: 複数のHPE製品に脆弱性</title>
-    <id>https://www.jpcert.or.jp/wr/2026/wr261202.html#14</id>
-    <link href="https://www.jpcert.or.jp/wr/2026/wr261202.html#14" />
-    <updated>2026-12-02T09:07:00+09:00</updated>
-    <category term="JPCERT" />
-    <summary>複数のHPE製品に脆弱性</summary>
-  </entry>
-  <entry>
-    <title>Weekly Report: JPCERT/CCが「TSUBAMEレポート Overflow（2026年7-9月）」を公開</title>
-    <id>https://www.jpcert.or.jp/wr/2026/wr261202.html#15</id>
-    <link href="https://www.jpcert.or.jp/wr/2026/wr261202.html#15" />
-    <updated>2026-12-02T09:07:00+09:00</updated>
-    <category term="JPCERT" />
-    <summary>JPCERT/CCが「TSUBAMEレポート Overflow（2026年7-9月）」を公開</summary>
-  </entry>
-  <entry>
-    <title>情報漏洩の楽天証券、顧客が億円単位の他社移管 新事業延期で成長に影 - 日本経済新聞</title>
-    <id>https://www.nikkei.com/article/DGXZQOUB013WW0R01C26A2000000/</id>
-    <link href="https://www.nikkei.com/article/DGXZQOUB013WW0R01C26A2000000/" />
-    <updated>2026-12-02T07:16:27+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>不正アクセスによる情報漏洩問題で、楽天証券の事業に影響が出始めた。顧客がライバルのネット証券に資産を移管する動きが相次いでいるほか、新規顧客獲得に向けた「実店舗」の開店も延期した。長期化すれば成長戦略に影を落としかねない。「楽天証券から1件数億円単位の資産移管があった」。あるSBI証券の幹部は明かす...</summary>
-  </entry>
-  <entry>
-    <title>フジテレビ、AIで番組企画書を採点 「鉄板ネタばかり評価」から脱却 - 日本経済新聞</title>
-    <id>https://www.nikkei.com/article/DGXZQOUC134Y60T11C26A0000000/</id>
-    <link href="https://www.nikkei.com/article/DGXZQOUC134Y60T11C26A0000000/" />
-    <updated>2026-12-02T07:15:55+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>フジテレビジョンは新番組の企画に人工知能（AI）を導入した。年齢や性別の違う「仮想視聴者」が企画書を採点する。過去データの分析が得意なAIは、王道ジャンルばかりを高い評価にしてしまった。どのようにして活用できるレベルまで改善したのか。「定番番組だらけじゃないか」。新番組を決めていく立場にある上原寿一...</summary>
-  </entry>
-  <entry>
-    <title>XR Kaigi 2026 - 3DGS ＆ XGRIDS - 基礎 &amp;応用術 v2 | ドクセル</title>
-    <id>https://www.docswell.com/s/lileaLab/K6NXY9-261201</id>
-    <link href="https://www.docswell.com/s/lileaLab/K6NXY9-261201" />
-    <updated>2026-12-01T19:17:07+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>🍅藤原龍 Ryo Fujiwara / ホロラボ HoloLab Inc. 📸仕事＆趣味で物理空間をフォトグラメトリ、3D Gaussian Splatting、レーザースキャンで3DデジタルアーカイブしてVRやARのデジタルツインコンテンツつくったりしてる人 🎨制作も承ってますよ～</summary>
   </entry>
 </feed>
