@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-02T10:00:14.705107+09:00</updated>
+  <updated>2026-12-02T10:30:16.561550+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>NVIDIA GPU用のRust製Linuxカーネルドライバー「nvdriver」</title>
+    <id>https://gigazine.net/news/20261202-nvdriver/</id>
+    <link href="https://gigazine.net/news/20261202-nvdriver/" />
+    <updated>2026-12-02T07:12:09+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>「nvdriver」はNVIDIA製GPU向けにクリーンルームで開発されたオープンソースのLinuxカーネルドライバーです。NVIDIAのプロプライエタリなドライバーに代わる完全互換品として機能し、ユーザーが所有するNVIDIA製GPUを完全に制御することを目的としています。 QuixiAI/nvdriver https://github.com/QuixiAI/nvdriver nvdr...</summary>
+  </entry>
+  <entry>
+    <title>米メタ、キーホルダー型のAI端末発売 4万8000円で「ミューズ」専用 - 日本経済新聞</title>
+    <id>https://www.nikkei.com/article/DGXZQOGN01CPM0R01C26A2000000/</id>
+    <link href="https://www.nikkei.com/article/DGXZQOGN01CPM0R01C26A2000000/" />
+    <updated>2026-12-02T07:10:37+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>【シリコンバレー=山田遼太郎】米メタは1日、人工知能（AI）専用の小型端末「ミューズ・チャーム」を米国で発売すると発表した。ネットでの買い物などを代行する自社AIの利用に特化する。キーホルダーのように携帯でき、価格は299ドル（約4万8000円）。同日からメタのAIエージェント「ミューズ」のアプリから注文を受け...</summary>
+  </entry>
+  <entry>
+    <title>Amazon-FMR/Ergo · Hugging Face</title>
+    <id>https://huggingface.co/Amazon-FMR/Ergo</id>
+    <link href="https://huggingface.co/Amazon-FMR/Ergo" />
+    <updated>2026-12-02T04:28:19+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>","eos_token":" ","unk_token":" ","pad_token":" "},"chat_template_jinja":"{#- Ergo chat format. Each turn is `Label ... ` and turns are joined by a newline. -#}\n{%- set labels = {'system': 'System',…</summary>
+  </entry>
   <entry>
     <title>新しいAWS Amplify（Amplify Gen 3）を試してみた | DevelopersIO</title>
     <id>https://dev.classmethod.jp/articles/aws-amplify-gen3-getting-started/</id>
@@ -781,29 +805,5 @@
     <updated>2026-12-01T07:09:42+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>はじめに 私は10月に株式会社Sapeetに入社したのですが、その直前までコーヒー屋を経営していました（現在、移転準備中です）。ある日突然AIに絶望して、何を血迷ったのか、店舗勤務の経験もないままコーヒー屋をやろうと思い立ち、焙煎機を買ってひたすら豆を焼きまくっていた時期...</summary>
-  </entry>
-  <entry>
-    <title>ブラウザだけで SD-WAN・SSE・SCC・CCC の実機連携を遊び尽くす「SASE 体験ツアー」を作ってみた</title>
-    <id>https://qiita.com/KoheiYamashita1/items/e3b54fad52e298892747?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/KoheiYamashita1/items/e3b54fad52e298892747?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-01T07:09:38+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに Cisco Systems 合同会社 従業員有志 による Advent Calendar の投稿の 1 つです。 過去のカレンダーはこちら https://qiita.com/advent-calendar/2017/cisco https://qiita.co...</summary>
-  </entry>
-  <entry>
-    <title>Pythonで地震を解析するならObsPy。地震波形の取得から可視化・周波数解析まで</title>
-    <id>https://qiita.com/kkqiitasystemi/items/ff60abdf6381b36ec3ff?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/kkqiitasystemi/items/ff60abdf6381b36ec3ff?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-01T07:09:11+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>Pythonで地震を解析するならObsPy。地震波形の取得から可視化・周波数解析まで この記事は「システムアイ Advent Calendar 2026」の 1 日目の記事です。 はじめに 世界中の地震計のデータの多くは、実は 誰でも無料でダウンロードできます。 そして...</summary>
-  </entry>
-  <entry>
-    <title>CLAUDE.md は「令和の Excel マクロ」だった</title>
-    <id>https://qiita.com/TaichiYamasaki/items/9226c32f8877616722e7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/TaichiYamasaki/items/9226c32f8877616722e7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-01T07:09:03+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに Claude Code を毎日使っていると、AI に守ってほしいルールがどんどん増えていきます。「この形式で書いて」「このコマンドは使わないで」と、気づいたそばから CLAUDE.md や Skill に書き足していくのは、もはや日常茶飯事です。しかも最近は、会...</summary>
   </entry>
 </feed>
