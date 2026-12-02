@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-03T04:30:18.590868+09:00</updated>
+  <updated>2026-12-03T05:00:18.683083+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Microsoft Copilotへのダメ出しを、次の仕事に活かす仕組みがとてもよかった - Qiita</title>
+    <id>https://qiita.com/yuyanz/items/157311f02ee40910fc22</id>
+    <link href="https://qiita.com/yuyanz/items/157311f02ee40910fc22" />
+    <updated>2026-12-03T00:22:54+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめに Copilotに日程調整メールを書いてもらう。 ⇒「あ、候補日には曜日も入れてほしい」とダメ出しをする。 ⇒その場では直る。 ⇒次に別のチャットでメールを頼んだ際、また同じことを指摘する。 ・・・面倒ですよね。 これを解決する方法の１つとして、「いいなぁ」と思った記事を検証したので紹介します。 その場の...</summary>
+  </entry>
   <entry>
     <title>Announcing database branching for Amazon Aurora PostgreSQL (Preview) - AWS</title>
     <id>https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/</id>
@@ -797,13 +805,5 @@
     <updated>2026-12-02T07:59:14+09:00</updated>
     <category term="はてブ IT" />
     <summary>Why we’re introducing a Voluntary Departure and Support Programme, and what this means for our products and customers. Today we’re introducing a Voluntary Departure and Support Programme that gives el…</summary>
-  </entry>
-  <entry>
-    <title>ブラウザ向けの追記専用のストレージエンジンを公開した</title>
-    <id>https://voluntas.ghost.io/publish-ake/</id>
-    <link href="https://voluntas.ghost.io/publish-ake/" />
-    <updated>2026-12-02T06:27:00+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>普段ブラウザでログやイベント情報をため込んだ際にタブを閉じても残ってほしいなと思うことがあります。 この問題を解決するために DuckDB-Wasm の OPFS 連携を保存先として使っていました。ただ DuckDB-Wasm は SharedWorker に非対応ということもあり、複数タブ経由で使うことができない上に、かなりメンテナンスに難...</summary>
   </entry>
 </feed>
