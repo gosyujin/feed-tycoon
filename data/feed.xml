@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-03T13:30:16.694213+09:00</updated>
+  <updated>2026-12-03T14:00:17.397965+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Amazon Aurora のリーダーエンドポイントとアプリの Blue/Green デプロイの相性が悪かった話 - ANDPAD Tech Blog</title>
+    <id>https://tech.andpad.co.jp/entry/2026/12/03/100000</id>
+    <link href="https://tech.andpad.co.jp/entry/2026/12/03/100000" />
+    <updated>2026-12-03T10:10:47+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>こんにちは。アンドパッドSWEのレオです。ANDPAD Advent Calendar 2026 3日目の記事です！ アンドパッドの Ruby on Rails アプリケーションは、Blue/Green デプロイでリリースしています。この仕組みは数年前に導入されて以来安定していますが、デプロイによっては、直後に Amazon Aurora MySQL のリーダーインスタンス...</summary>
+  </entry>
+  <entry>
+    <title>AI時代に大学は必要だ｜Pogo / gmoriki</title>
+    <id>https://note.com/pogohopper8/n/n3374ae2d8a7c</id>
+    <link href="https://note.com/pogohopper8/n/n3374ae2d8a7c" />
+    <updated>2026-12-03T09:02:57+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>私はAI時代の大学不要論に強く反対しています。むしろAI時代にこそ大学が必要なのだと言いたいのです。AIが大学を壊すと言えば威勢は良いもののAIは本当にSaaS is Deadを起こしましたか？一部の強いSaaSが生き残っただけですよね。大学 is Deadも同様です。大学は幾度となく死を乗り越えて今に至るのであり、今後も一部...</summary>
+  </entry>
+  <entry>
+    <title>AIで管理職の「やらないといけないけど、やっても価値があるわけではない仕事」を減らす - Qiita</title>
+    <id>https://qiita.com/kskwtnk/items/6d759f2e4cbcaf58f381</id>
+    <link href="https://qiita.com/kskwtnk/items/6d759f2e4cbcaf58f381" />
+    <updated>2026-12-03T05:46:46+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>概要 管理職の仕事には、メンバーの提出物が漏れなく出しているか確認し、必要に応じてリマインドすることもあると思います。 これ自体は必要な動きですが、確認やリマインド自体は新しい価値を生んではいません。 しかし、管理職としての管理責任からいって、完全に放っておくわけにもいきません。 「提出物くらいちゃ...</summary>
+  </entry>
   <entry>
     <title>不正ログイン対策サービスに不正アクセス AOKIのネット通販で個人情報漏えいか</title>
     <id>https://www.itmedia.co.jp/news/article/2612/03/2000003677/</id>
@@ -781,29 +805,5 @@
     <updated>2026-12-02T07:08:19+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>はじめに 日付の文字列 2026-11-12 を Zend_Date の setDate() で読み込む処理が、特定のユーザーの環境でだけエラーを吐きました。 ロケールを指定せずに setDate() する処理になっており、ユーザーのブラウザの言語設定が英語になっていたた...</summary>
-  </entry>
-  <entry>
-    <title>AI ハーネスエンジニアリングを実践してAI開発の品質を検証みました</title>
-    <id>https://qiita.com/magic10r/items/0c0b6b1a68e4af6e0c5e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/magic10r/items/0c0b6b1a68e4af6e0c5e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-02T07:08:04+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに 今回は会社のイベントで Advent Calendar に参加しての記事になります。 私が Qiita の記事を書こうとしたキッカケは、前々回の「2024 Qiita Advent Calendar 」でした。 このキッカケがなければ、Qiita に投稿せず記...</summary>
-  </entry>
-  <entry>
-    <title>Muse飲みやってみた【人間主権喪失】</title>
-    <id>https://qiita.com/kusa_wall/items/10fb9a2b0a10fe2fa16e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/kusa_wall/items/10fb9a2b0a10fe2fa16e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-02T07:06:55+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>「Muse飲みがしたい」 こんにちは、Sapeetでコミュニケーションデザイナーをしています、くさかべです。 10月末に彗星のごとくローンチされた、AIエージェント「Muse」。 「なんか気になる。使ってみたい。」と思っていた矢先、 「Museに全部おまかせで頼んだ」 と...</summary>
-  </entry>
-  <entry>
-    <title>探索的テストを「ツアー×セッションベースドテスト×AI」で仕組み化してみた話</title>
-    <id>https://qiita.com/ISummer/items/b05a8739d6f690527d1c?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/ISummer/items/b05a8739d6f690527d1c?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-02T07:05:59+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに 皆さま、こんにちは。 突然ですが、探索的テストを「とりあえず触ってみる時間」として運用していないでしょうか。 私の担当タイトルでも探索的テスト自体は行っていましたが、リリースによってやったりやらなかったりで、何をしたか、その結果だけが書かれたシートが残っているだ...</summary>
   </entry>
 </feed>
