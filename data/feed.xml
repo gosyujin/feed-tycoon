@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-04T01:00:20.350494+09:00</updated>
+  <updated>2026-12-04T01:30:19.892629+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>npm・pnpm・Bun、2026年末の自分ならどれを選ぶか</title>
+    <id>https://zenn.dev/mavericks/articles/e56d1c99eaeedf</id>
+    <link href="https://zenn.dev/mavericks/articles/e56d1c99eaeedf" />
+    <updated>2026-12-03T16:42:32+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は Mavs Advent Calendar 2026 の3日目の記事です。 昨日のAI時代の歩き方の記事で予告したとおり、今日はパッケージマネージャーの話です。 今のプロジェクトでは、モノレポに対応しやすく、安定して使えそうなものということで pnpm を選んでいました。 ただ、直近の追加機能もありますし、あらためて考えると npm、pnpm、Bun、結局どれが良いのかは変わってくるのか…</summary>
+  </entry>
+  <entry>
+    <title>身体 Reliability Engineering</title>
+    <id>https://zenn.dev/knowledgework/articles/body-reliability-engineering</id>
+    <link href="https://zenn.dev/knowledgework/articles/body-reliability-engineering" />
+    <updated>2026-12-03T12:00:05+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は ナレッジワーク Advent Calendar 2026 3日目の記事です。 お久しぶりです yuma です。 AI によるパラダイムシフトの中でいかがお過ごしでしょうか？ AI がどれだけ発達しようと身体を動かす喜びは残り続けるだろうと感じています。 なので、今日は僕が実践している健康習慣を SRE っぽく紹介しようと思います。 コンセプトは意志の力に頼らず、頑張らなくても回る仕組み…</summary>
+  </entry>
+  <entry>
+    <title>Claude TagのようなAI社員botを作って社内の一部業務を肩代わりさせる</title>
+    <id>https://zenn.dev/kauche/articles/f8ca28fa05885f</id>
+    <link href="https://zenn.dev/kauche/articles/f8ca28fa05885f" />
+    <updated>2026-12-03T11:23:44+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事はカウシェ (Part 2) Advent Calendar 2026の3日目の記事です。 こんにちは、カウシェのつかびー(@tsukaby0) です。 カウシェは「100人で企業価値1兆円」を掲げていて、人数を増やさずにAIで価値を生む組織を目指しています。 エンジニアの間ではClaude Codeを使うのが当たり前になりましたが、社内を見渡すと、まだAIを使えていない業務や、活用がこれ…</summary>
+  </entry>
   <entry>
     <title>AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能</title>
     <id>https://www.publickey1.jp/blog/26/awspostgresql.html</id>
@@ -781,29 +805,5 @@
     <updated>2026-12-03T00:35:11+09:00</updated>
     <category term="はてブ IT" />
     <summary>最近、「本文組版」という作業をAIにかなりの部分まで任せられることがわかった。 ようは紙の本のページの上に文字をきれいにレイアウトしていく作業のことだ。 こちらで作った見本レイアウトとある程度の方針、原稿データを渡せば、それに合わせてAIがルールを読み取り、残りのページを組んでくれる。おかしな箇所があ...</summary>
-  </entry>
-  <entry>
-    <title>ローソン、調理ロボで作る本格ラーメンを399円から 東京・神奈川の3店舗で</title>
-    <id>https://japan.cnet.com/article/35255731/</id>
-    <link href="https://japan.cnet.com/article/35255731/" />
-    <updated>2026-12-02T18:53:42+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>ローソンは12月2日、調理ロボットを使ったラーメン5品を東京・神奈川の3店舗で12月3日から順次発売すると発表した。注文を受けてから店内でロボットが麺とスープを加熱する。価格は税込399〜699円。</summary>
-  </entry>
-  <entry>
-    <title>発売150日で1億本 「ギルティ炭酸 NOPE」はなぜ健康志向の時代にヒットしたのか</title>
-    <id>https://www.watch.impress.co.jp/docs/topic/2158985.html</id>
-    <link href="https://www.watch.impress.co.jp/docs/topic/2158985.html" />
-    <updated>2026-12-02T12:55:50+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>発売150日で1億本 「ギルティ炭酸 NOPE」はなぜ健康志向の時代にヒットしたのか</summary>
-  </entry>
-  <entry>
-    <title>The GitHub command palette, rebuilt</title>
-    <id>https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/</id>
-    <link href="https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/" />
-    <updated>2026-12-02T05:30:50+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>ReleaseDecember 1, 2026•1 minute read The GitHub command palette, rebuilt GitHub's command palette has been rebuilt from the ground up, and it's now generally available. After five years in feature pr…</summary>
   </entry>
 </feed>
