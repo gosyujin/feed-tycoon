@@ -2,10 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-03T20:30:16.569853+09:00</updated>
+  <updated>2026-12-03T21:00:17.660732+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>NSAによる耐量子暗号への移行勧告は一体何を意味するのか？</title>
+    <id>https://gigazine.net/news/20261203-nsa-post-quantum-cryptography-summary/</id>
+    <link href="https://gigazine.net/news/20261203-nsa-post-quantum-cryptography-summary/" />
+    <updated>2026-12-03T19:24:50+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>2026年12月2日、アメリカ国家安全保障局(NSA)が、量子コンピューターによる暗号解読に高い耐性を持つ「耐量子暗号(ポスト量子暗号)」への移行を呼びかけました。この呼びかけはどう解釈すべきなのか、そもそもNSAが言う「耐量子暗号」とは一体何を指すのかについて、暗号工学エンジニアが解説しています。 What to Make ...</summary>
+  </entry>
+  <entry>
+    <title>ウェブサイトを人間のように見て操作するオープンなAIエージェント「MolmoWeb 2」が登場、複雑なブラウザ操作でClaude Opus 4.6を上回る</title>
+    <id>https://gigazine.net/news/20261203-ai2-molmoweb-2/</id>
+    <link href="https://gigazine.net/news/20261203-ai2-molmoweb-2/" />
+    <updated>2026-12-03T17:48:14+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>アメリカのアレン人工知能研究所(Ai2)が、ウェブサイトの画面を読み取って人間と同じようにブラウザを操作するAIエージェント「MolmoWeb 2」を発表しました。実際のウェブサイトを操作しながら学習することで従来よりも複雑なタスクをこなせるようになったほか、モデルの重みや学習データ、学習用のコードなども公開され...</summary>
+  </entry>
+  <entry>
+    <title>Kaggleコンペ紹介：Google - The Gemma 4 Developer Agent Competition</title>
+    <id>https://zenn.dev/rktm/articles/bc8bcc604d431c</id>
+    <link href="https://zenn.dev/rktm/articles/bc8bcc604d431c" />
+    <updated>2026-12-03T16:57:26+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>こんにちは、Rickです。 今回は、Kaggleで開催された「Google - The Gemma 4 Developer Agent Competition」に5人のチームで参加しました。結果は7,238チーム中2,799位と結果は振るいませんでしたが、いろいろな取り組みを行ったので、コンペの概要や1位の解法とあわせて共有したいと思います。 Claude CodeやCodexのように、issue…</summary>
+  </entry>
+  <entry>
+    <title>人気のWebフレームワーク「Laravel」、今度は「Go」言語に対応／コンパイルが速く、シンプルな構文が魅力。「PHP」でも「Rust」でもない選択肢</title>
+    <id>https://forest.watch.impress.co.jp/docs/news/2161500.html</id>
+    <link href="https://forest.watch.impress.co.jp/docs/news/2161500.html" />
+    <updated>2026-12-03T14:09:11+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>人気のWebフレームワーク「Laravel」、今度は「Go」言語に対応／コンパイルが速く、シンプルな構文が魅力。「PHP」でも「Rust」でもない選択肢</summary>
+  </entry>
+  <entry>
+    <title>NTTデータ、AIでCOBOLをJavaにリビルド 「可変状態」の保持が重要</title>
+    <id>https://xtech.nikkei.com/atcl/nxt/column/18/00001/12205/</id>
+    <link href="https://xtech.nikkei.com/atcl/nxt/column/18/00001/12205/" />
+    <updated>2026-12-03T10:00:38+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>NTTデータは、COBOLなどで開発されたレガシーシステムを生成AI（人工知能）を使ってモダナイズするサービス「クリーンモダナイゼーション」を提供開始した。AIで既存システムの業務仕様を復元し、保守しやすい構造へ再設計したうえでJavaアプリケーションを生成する。NTTデータAI事業本部の岡田譲二AIテクノロジー事業部...</summary>
+  </entry>
   <entry>
     <title>【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧 | NHKニュース</title>
     <id>https://news.web.nhk/newsweb/na/nd-20261203de85590</id>
@@ -765,45 +805,5 @@
     <updated>2026-12-03T02:10:11+09:00</updated>
     <category term="はてブ IT" />
     <summary>88% of agent pilots stall. Learn what the rest do differently</summary>
-  </entry>
-  <entry>
-    <title>iOSアプリを作るならCloudKitは外せない - Lento con forza</title>
-    <id>https://kouki.hatenadiary.com/entry/2026/12/03/001136</id>
-    <link href="https://kouki.hatenadiary.com/entry/2026/12/03/001136" />
-    <updated>2026-12-03T00:18:14+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>これはkouki_dan ひとりアドベントカレンダー3日目の記事です。 p.hatena.ne.jp 僕はAppleファンエンジニアとして、よくiOSアプリを作っています。今年はたくさんリリースすることを目標にやってきていて、1日目に紹介した今年リリースしてきたサービスのうち、2/3はiOSアプリでした。 そんなiOSアプリ開発ですが、デベ...</summary>
-  </entry>
-  <entry>
-    <title>2000件のリグレッションテストを捨てて、パターン網羅型からユーザーストーリーベースへ</title>
-    <id>https://zenn.dev/bitkey_dev/articles/14e14a3f223874</id>
-    <link href="https://zenn.dev/bitkey_dev/articles/14e14a3f223874" />
-    <updated>2026-12-02T10:00:10+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>ビットキーで workhub の開発プロセス改善に取り組んでいる takumi_sakao です。 E2Eテストを軸に、テスト結果を可視化して改善につなげる仕組みをつくったり、変更の影響範囲を確認・検証を実施しています。 2025年11月にQAからSETに転身しました。開発経験はほぼゼロの状態からのスタートで、2026年1月からE2Eテストに取り組んできました。 今は開発チームの一員として「自分た…</summary>
-  </entry>
-  <entry>
-    <title>NotebookLM を Claude Code で使う：公式 MCP でメモを入れ、原本は Git に残す</title>
-    <id>https://zenn.dev/motowo/articles/notebooklm-mcp-claude-code</id>
-    <link href="https://zenn.dev/motowo/articles/notebooklm-mcp-claude-code" />
-    <updated>2026-12-02T08:00:07+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>スクラップが 300 件を超え、どこに何を書いたかを grep では探しきれなくなりました。原本は Git に残したまま、NotebookLM（現 Gemini Notebook）に Claude Code から公式の MCP サーバー（以下、公式 MCP）で写しを入れ、Gemini アプリで複数のノートブックをまたいで聞くところまでは、公式の方法でできます。MCP は、AI のアプリに外部のツー…</summary>
-  </entry>
-  <entry>
-    <title>SAAに合格してからAWS SimuLearnをやったら、資格勉強の前にやっておけばよかったと後悔した話 - Qiita</title>
-    <id>https://qiita.com/keikeigo/items/82c5ee9c9235c9d85b0a?utm_campaign=post_article&amp;utm_medium=twitter&amp;utm_source=twitter_share</id>
-    <link href="https://qiita.com/keikeigo/items/82c5ee9c9235c9d85b0a?utm_campaign=post_article&amp;utm_medium=twitter&amp;utm_source=twitter_share" />
-    <updated>2026-12-02T20:28:11+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? はじめに 先日、AWS Certified Solutions Architect - Associate（SAA）に合格しました。 その後、…</summary>
-  </entry>
-  <entry>
-    <title>世界初の無料・データセンター不要・100％オープンなAIを構築する「CrowdGPT」、みんなのPCでアプリを実行してAIモデルの精度向上</title>
-    <id>https://gigazine.net/news/20261202-crowdgpt/</id>
-    <link href="https://gigazine.net/news/20261202-crowdgpt/" />
-    <updated>2026-12-02T18:13:32+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>データセンターを使わずにAIをトレーニングすることを目的としたオープンソースのフレームワーク「CrowdGPT」が公開されました。大きく話題を集めたことでユーザー数が爆増し、サーバーがクラッシュする事態にまでなっています。 CrowdGPT https://www.crowdgpt.net/#home GitHub - Vxtzq/CrowdGPT: CrowdGPT is an open...</summary>
   </entry>
 </feed>
