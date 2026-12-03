@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-03T15:00:18.003406+09:00</updated>
+  <updated>2026-12-03T15:30:15.340939+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
@@ -23,6 +23,14 @@
     <summary>※この記事は「COUNTERWORKS Advent Calendar」の3日目の記事です。 はじめに こんにちは。株式会社カウンターワークスにて、テックリードとして、リーシングのDXを実現するクラウド管理システム 「ショップカウンター エンタープライズ」（以下 SCE）を開発しております shim です。 前回の UUID移行編に続いて、今回は...</summary>
   </entry>
   <entry>
+    <title>Skills over MCP で作業手順をスキル化し、共通の AGENTS.md を約1/3にした</title>
+    <id>https://zenn.dev/marvelousu/articles/skills-over-mcp-practice</id>
+    <link href="https://zenn.dev/marvelousu/articles/skills-over-mcp-practice" />
+    <updated>2026-12-03T08:01:23+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Codex や Claude Code などで使う共通の AGENTS.md が長くなり、自宅でコードを直すときにもクラウド環境への同期手順まで読ませていました。作業ごとの手順をスキルに移して、必要なときに読む形にしました。使うエージェントが変わっても同じスキルを読めるように、MCP サーバーも作ってみました。 TL;DR 作業ごとの手...</summary>
+  </entry>
+  <entry>
     <title>AIエージェントと34,039サイトを調査した裏側 / 開発者向けブログ・イベント | GMO Developers</title>
     <id>https://developers.gmo.jp/technology/88109/</id>
     <link href="https://developers.gmo.jp/technology/88109/" />
@@ -37,14 +45,6 @@
     <updated>2026-12-03T02:38:22+09:00</updated>
     <category term="はてブ IT" />
     <summary>FORT MEADE, Md. — NSA advises National Security Systems (NSS) owners, operators, and vendors to immediately accelerate the transition to post-quantum cryptography (PQC). Delaying modernization exposes…</summary>
-  </entry>
-  <entry>
-    <title>Skills over MCP で作業手順をスキル化し、共通の AGENTS.md を約1/3にした</title>
-    <id>https://zenn.dev/marvelousu/articles/skills-over-mcp-practice</id>
-    <link href="https://zenn.dev/marvelousu/articles/skills-over-mcp-practice" />
-    <updated>2026-12-02T19:11:11+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>Codex や Claude Code などで使う共通の AGENTS.md が長くなり、自宅でコードを直すときにもクラウド環境への同期手順まで読ませていました。作業ごとの手順をスキルに移して、必要なときに読む形にしました。使うエージェントが変わっても同じスキルを読めるように、MCP サーバーも作ってみました。 作業ごとの手順を SKILL.md に書き、必要なときに MCP のリソースとして取得…</summary>
   </entry>
   <entry>
     <title>会議音声をローカルで話者分離し文字起こしする</title>
