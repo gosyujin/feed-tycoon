@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-04T00:00:11.966357+09:00</updated>
+  <updated>2026-12-04T00:30:17.574427+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか</title>
+    <id>https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1</id>
+    <link href="https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1" />
+    <updated>2026-12-03T17:17:22+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>佐藤一憲（Google Cloud, Developer Advocate） English version テスト用アプリに 4 体の worker で /swarm をかけた実際の実行を、Antigravity の Swarm UI の Hive ビューで再生したもの（15 分間の 15 件の投稿を早送り）。 AI コーディングエージェントを使うとき、いま主流のやり方は大きく 2 つあります。…</summary>
+  </entry>
+  <entry>
+    <title>LLM RL 学習が崩壊する場合にまず調査すべきこと</title>
+    <id>https://zenn.dev/noetra_techblog/articles/3a812979343f05</id>
+    <link href="https://zenn.dev/noetra_techblog/articles/3a812979343f05" />
+    <updated>2026-12-03T17:00:33+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>LLM RL では学習が途中で崩壊してしまうことは珍しくありません。その原因は多岐にわたりますが、中でも比較的発生しやすくかつ調査もしやすいため最初に確認すべき要因として Training/Inference Mismatch があります。 LLM RL では大規模な計算を効率化するために学習と生成を担当するパッケージがそれぞれ独立した設計になっていることが一般的です。 Noetra 事後学習チー…</summary>
+  </entry>
+  <entry>
+    <title>テレビ東京、最大62万件の情報漏洩の恐れ 委託先に不正アクセス - 日本経済新聞</title>
+    <id>https://www.nikkei.com/article/DGXZQOUC032X50T01C26A2000000/</id>
+    <link href="https://www.nikkei.com/article/DGXZQOUC032X50T01C26A2000000/" />
+    <updated>2026-12-03T12:24:35+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>テレビ東京は2日、動画配信サービスのメール配信業務などを委託する外部サービス「KARTE（カルテ）」が不正アクセスを受け、会員らの氏名やメールアドレスなど最大約62万8000件の個人情報が漏洩した可能性があると発表した。経済動画配信サービス「テレ東BIZ」の会員や解約者、メールマガジンの会員が対象。氏名とメール...</summary>
+  </entry>
   <entry>
     <title>Cloudflare will be fully post-quantum in 2027</title>
     <id>https://blog.cloudflare.com/project-quantum-leap/</id>
@@ -781,29 +805,5 @@
     <updated>2026-12-02T11:48:43+09:00</updated>
     <category term="はてブ IT" />
     <summary>この記事のポイント プログラミング言語「Goose」が登場し、RustやC++などの既存のプログラミング言語とは何が違うのか、気になっている方もいるのではないでしょうか。 この記事では、GooseとRust・C++の違いについて、初心者向けに解説します。 Goose・Rust・C++それぞれの設計思想とメモリ管理、安全性に関する仕組み...</summary>
-  </entry>
-  <entry>
-    <title>「Microsoft To Do」の代替アプリ4選--2027年のサービス終了前に試すべし</title>
-    <id>https://japan.zdnet.com/article/35255380/</id>
-    <link href="https://japan.zdnet.com/article/35255380/" />
-    <updated>2026-12-02T22:14:28+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>タスク管理に「Microsoft To Do」を利用しているユーザーは、2027年までに代替アプリを見つける必要がある。 Windows Latestが報じた最近のサポートドキュメントにおいてMicrosoftは、Microsoft To Doアプリを米国時間2027年6月30日に廃止すると発表した。この措置により、職場や学校、個人向けを含む全てのMicrosoftア...</summary>
-  </entry>
-  <entry>
-    <title>KV Cache Deep Dive</title>
-    <id>https://speakerdeck.com/nttcom/kv-cache-deep-dive</id>
-    <link href="https://speakerdeck.com/nttcom/kv-cache-deep-dive" />
-    <updated>2026-12-02T18:41:04+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>2026年12月2日の沖縄クラウドネイティブ勉強会2026で発表した「KV Cache Deep Dive」の講演資料です。講演詳細についてはこちらを御覧ください（https://ool.connpass.com/event/404909/）</summary>
-  </entry>
-  <entry>
-    <title>ソニー、写真がAIではなく実写だと証明できるサービス 個人にも開放</title>
-    <id>https://japan.cnet.com/article/35255709/</id>
-    <link href="https://japan.cnet.com/article/35255709/" />
-    <updated>2026-12-02T14:59:32+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>ソニーは12月2日、写真が実際にカメラで撮影されたものであることや、編集の概要をURLで示せるサービス「Camera Verify」の提供を始めたと発表した。報道機関向けに提供してきた写真の検証技術を活用し、プロや個人の写真家にも対象を広げた。 対応カメラで撮影した写真には、撮影時に電子署名を付与できる。この写真をC...</summary>
   </entry>
 </feed>
