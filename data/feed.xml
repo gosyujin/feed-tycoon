@@ -2,10 +2,58 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-03T14:30:15.478495+09:00</updated>
+  <updated>2026-12-03T15:00:18.003406+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Joint statement on transition to post-quantum cryptography</title>
+    <id>https://www.anthropic.com/news/joint-statement-post-quantum-cryptography</id>
+    <link href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography" />
+    <updated>2026-12-03T12:51:01+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle: We strongly support the guidance issued by the U.S. government urging organizations to move to the a…</summary>
+  </entry>
+  <entry>
+    <title>UUIDだけではユーザーが困るので、表示用IDと連番IDを併用した話（マルチテナント化連載 第6回・代替キー・URL対応編）</title>
+    <id>https://zenn.dev/counterworks/articles/c4288069df0b62</id>
+    <link href="https://zenn.dev/counterworks/articles/c4288069df0b62" />
+    <updated>2026-12-03T11:14:08+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>※この記事は「COUNTERWORKS Advent Calendar」の3日目の記事です。 はじめに こんにちは。株式会社カウンターワークスにて、テックリードとして、リーシングのDXを実現するクラウド管理システム 「ショップカウンター エンタープライズ」（以下 SCE）を開発しております shim です。 前回の UUID移行編に続いて、今回は...</summary>
+  </entry>
+  <entry>
+    <title>AIエージェントと34,039サイトを調査した裏側 / 開発者向けブログ・イベント | GMO Developers</title>
+    <id>https://developers.gmo.jp/technology/88109/</id>
+    <link href="https://developers.gmo.jp/technology/88109/" />
+    <updated>2026-12-03T07:28:14+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>この記事は GMOインターネットグループ Advent Calendar 2026 3日目の記事です。 AIエージェントと作ったツールで、上場企業の34,039サイトを調べました。本番のスキャンは26,014件で止まり、残りは未処理8,021件とエラー4件。そのまま再開するか、最初からやり直すか。現場で人が判断した場面と、それを支えた設計を紹...</summary>
+  </entry>
+  <entry>
+    <title>NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security</title>
+    <id>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</id>
+    <link href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" />
+    <updated>2026-12-03T02:38:22+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>FORT MEADE, Md. — NSA advises National Security Systems (NSS) owners, operators, and vendors to immediately accelerate the transition to post-quantum cryptography (PQC). Delaying modernization exposes…</summary>
+  </entry>
+  <entry>
+    <title>Skills over MCP で作業手順をスキル化し、共通の AGENTS.md を約1/3にした</title>
+    <id>https://zenn.dev/marvelousu/articles/skills-over-mcp-practice</id>
+    <link href="https://zenn.dev/marvelousu/articles/skills-over-mcp-practice" />
+    <updated>2026-12-02T19:11:11+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>Codex や Claude Code などで使う共通の AGENTS.md が長くなり、自宅でコードを直すときにもクラウド環境への同期手順まで読ませていました。作業ごとの手順をスキルに移して、必要なときに読む形にしました。使うエージェントが変わっても同じスキルを読めるように、MCP サーバーも作ってみました。 作業ごとの手順を SKILL.md に書き、必要なときに MCP のリソースとして取得…</summary>
+  </entry>
+  <entry>
+    <title>会議音声をローカルで話者分離し文字起こしする</title>
+    <id>https://zenn.dev/algomatic/articles/926bce0dc019d0</id>
+    <link href="https://zenn.dev/algomatic/articles/926bce0dc019d0" />
+    <updated>2026-12-02T15:49:50+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>今年の9月からAlgomaticでFDPMをしている坂井です。普段PdMやPM業務を行なっています。 業務を円滑に進めるためにAIエージェントを頻繁に利用していますが、エージェントの出力の質は渡すコンテキストの質で大きく変わります。会議の議事録もそのコンテキストの1つです。 エージェントにとっての議事録の良し悪しにはいろいろな観点がありますが、その1つが「誰が何を話しているか」です。 話者が分離さ…</summary>
+  </entry>
   <entry>
     <title>Amazon Aurora のリーダーエンドポイントとアプリの Blue/Green デプロイの相性が悪かった話 - ANDPAD Tech Blog</title>
     <id>https://tech.andpad.co.jp/entry/2026/12/03/100000</id>
@@ -757,53 +805,5 @@
     <updated>2026-12-02T15:45:23+09:00</updated>
     <category term="はてブ IT" />
     <summary>JR東日本グループのクレジットカード「ビューカード」を発行するビューカードは12月2日、会員サイト「VIEW's NET」が外部から不正アクセスを受け、顧客の氏名など個人情報4838件が漏えいしたと発表した。 VIEW's NETとビューカードアプリのサービスは一時停止しており、利用者からは「引き落とし額が分からなくて困って...</summary>
-  </entry>
-  <entry>
-    <title>Exastroが構成情報と自動化手順を分ける仕組み ―― WhatとHowの分離とTrusted Autonomy</title>
-    <id>https://qiita.com/Exastro-community/items/2e3cb5c89429f98bb472?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/Exastro-community/items/2e3cb5c89429f98bb472?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-02T13:45:29+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>本記事について 対象読者は、システムの構築・運用の自動化に携わるエンジニアと、自動化の仕組みづくりを検討している方です。Ansible や Terraform、GitOps などの自動化の考え方に触れたことがある方を想定しています。 本記事は、Exastro IT Aut...</summary>
-  </entry>
-  <entry>
-    <title>「愛人に〈バカ〉〈死ね〉と罵詈雑言を…」 GMO・熊谷代表と美人モデルの不倫 「家賃200万円のマンションを用意」（デイリー新潮） - Yahoo!ニュース</title>
-    <id>https://news.yahoo.co.jp/articles/3d56d6228a0fd37847d9a30870bf0da6f422246e</id>
-    <link href="https://news.yahoo.co.jp/articles/3d56d6228a0fd37847d9a30870bf0da6f422246e" />
-    <updated>2026-12-02T13:44:56+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>GMOの熊谷正寿代表（新潮社）【全2回（前編/後編）の前編】 不倫はプライバシーの範疇（はんちゅう）だ、との主張が通用しない立場がある、というのはエヌビディアの例で明らかだろう。GMO、熊谷正寿代表（63）の涙の会見から1カ月。そんな折に判明した「美人モデル」との不倫疑惑について、本人はいかなる弁明をしたの...</summary>
-  </entry>
-  <entry>
-    <title>AWS re:Invent 2026 国際交流</title>
-    <id>https://qiita.com/har1101/items/916fad6827d96139fe92?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/har1101/items/916fad6827d96139fe92?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-02T12:55:32+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>こんにちは、ふくちと申します。 私はAWS re:Invent 2026にて、海外のエンジニアとちゃんと技術の話をするということを軸においていたのでその成果をここに書きためていきます。もちろん個人が特定されない、話せる範囲でですが。そんなに話せるかもわかりませんが話せた範囲...</summary>
-  </entry>
-  <entry>
-    <title>Obsidianを何に使ってんの？</title>
-    <id>https://qiita.com/baclam/items/1b6c91f4249127b314d4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/baclam/items/1b6c91f4249127b314d4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-02T10:09:02+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>この記事は「システムアイ Advent Calendar 2026」の 2 日目の記事です。 はじめに 「え、まだObsidian使ってんの？」となる日も近いかも、という気がしなくも無い今日この頃ですが、まだまだ使っているので自分の振り返りも兼ねて今の使い方を書いてみよう...</summary>
-  </entry>
-  <entry>
-    <title>日本新聞協会技術委員会賞を受賞したので、文字起こしサービス「ALOFA」を自慢させてください！</title>
-    <id>https://qiita.com/yamaguchi-m25/items/5e1fdb9f1b4e572b3b0a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/yamaguchi-m25/items/5e1fdb9f1b4e572b3b0a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-02T09:58:58+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>こんにちは！朝日新聞社で文字起こしサービス「ALOFA（アロファ）」の開発をしている山口です。 タイトルにも書きましたが、なんと今年度、私たちが開発しているALOFAが 日本新聞協会技術委員会賞を受賞しました！ 🎉 自分たちが作っているサービスで賞をいただけるのは、やっぱ...</summary>
-  </entry>
-  <entry>
-    <title>Zend_Dateは、ロケールを指定しないとブラウザの言語に合わせて日付を読む</title>
-    <id>https://qiita.com/nkp25/items/b108590f8a87f13ec7d2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/nkp25/items/b108590f8a87f13ec7d2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-02T07:08:19+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに 日付の文字列 2026-11-12 を Zend_Date の setDate() で読み込む処理が、特定のユーザーの環境でだけエラーを吐きました。 ロケールを指定せずに setDate() する処理になっており、ユーザーのブラウザの言語設定が英語になっていたた...</summary>
   </entry>
 </feed>
