@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-04T02:30:14.564553+09:00</updated>
+  <updated>2026-12-04T03:00:16.479614+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Next.js App RouterでCookie操作制約について — Server ActionとRoute Handlerの使い分け</title>
+    <id>https://zenn.dev/wn_engineering/articles/99acbb3b5c6d17</id>
+    <link href="https://zenn.dev/wn_engineering/articles/99acbb3b5c6d17" />
+    <updated>2026-12-02T12:00:07+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は「ウェルスナビ アドベントカレンダー2026」の記事です こんにちは、フロントエンドエンジニアの金城です。 Next.js（App Router）で開発中、たまに以下のエラーに出くわすことがあります。 「Server ActionかRoute HandlerでしかCookieを変更できない」という内容はわかるのでさっと対応することが多いのですが、いつも次のような疑問が浮かんできます。 そ…</summary>
+  </entry>
   <entry>
     <title>npm・pnpm・Bun、2026年末の自分ならどれを選ぶか</title>
     <id>https://zenn.dev/mavericks/articles/e56d1c99eaeedf</id>
@@ -797,13 +805,5 @@
     <updated>2026-12-03T05:34:31+09:00</updated>
     <category term="はてブ IT" />
     <summary>ラピダスが先端半導体の量産を2段階で始めることがわかった。2027年度後半に回路線幅2ナノ（ナノは10億分の1）メートルの半導体生産を始め、超高性能品は28年度以降に先送りする。技術難易度が高まったことで量産計画を見直す。ラピダスは先端半導体を27年度後半に量産する目標を掲げてきた。「顧客の追加要求が重なった...</summary>
-  </entry>
-  <entry>
-    <title>AIに組版を手伝ってもらったら、本の作り方そのものが変わりそうだったはなし｜いぬのせなか座</title>
-    <id>https://note.com/inunosenakaza/n/nbc5ce7589610</id>
-    <link href="https://note.com/inunosenakaza/n/nbc5ce7589610" />
-    <updated>2026-12-03T00:35:11+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>最近、「本文組版」という作業をAIにかなりの部分まで任せられることがわかった。 ようは紙の本のページの上に文字をきれいにレイアウトしていく作業のことだ。 こちらで作った見本レイアウトとある程度の方針、原稿データを渡せば、それに合わせてAIがルールを読み取り、残りのページを組んでくれる。おかしな箇所があ...</summary>
   </entry>
 </feed>
