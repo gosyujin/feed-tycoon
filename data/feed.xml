@@ -2,10 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-04T18:49:39.400841+09:00</updated>
+  <updated>2026-12-04T19:00:21.203941+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>人間の脳活動データを大規模言語モデルに直接入力して思考を文章化する技術が登場</title>
+    <id>https://gigazine.net/news/20261204-thought-transfer-into-qwen/</id>
+    <link href="https://gigazine.net/news/20261204-thought-transfer-into-qwen/" />
+    <updated>2026-12-04T10:59:49+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>AIの内部構造や安全性を研究するRuxyTraceが、人間の脳活動データを大規模言語モデル「Qwen2.5-7B」の内部に直接入力し、被験者が頭の中で唱えた文章を復元する実験に成功したと2026年12月3日に発表しました。大規模言語モデル自体に追加学習を施すことなく、小規模なニューラルネットワークを介して人間の脳からAIへ情...</summary>
+  </entry>
+  <entry>
+    <title>GitHub Actions の cron が7時間遅れたのでCloudflare Workers から起動するようにした</title>
+    <id>https://zenn.dev/fusic/articles/36d293c5202806</id>
+    <link href="https://zenn.dev/fusic/articles/36d293c5202806" />
+    <updated>2026-12-04T09:06:50+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>Xに作品の紹介を投稿していたのですが、毎回自分で紹介文を書き画像も作っていて正直めんどうだったので自動化することにしました。 いまは1日2回、定時に投稿するbotとして動いています。流れはこんな感じです。 12:00に下書き（紹介文と画像）を作ってSlackに「確認してください」と送る 確認してOKならSlackのメッセージに✅を押す 20:00と22:00に✅のついた下書きを投稿する 全部おまか…</summary>
+  </entry>
+  <entry>
+    <title>フロントエンドリプレイスのつまずきから考える、AI時代のテスト設計</title>
+    <id>https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design</id>
+    <link href="https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design" />
+    <updated>2026-12-04T09:00:13+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>ハコベルのシステム開発部でエンジニアをしている磯貝です。 Hacobell Developers Advent Calendar 2026 4日目の記事になります。 ハコベルではフロントエンドを Vue.js から React へ置き換えるリプレイスプロジェクトを進めています。 この記事では、そのリプレイスでテスト設計に AI をどう活用してきたか、それから、その反省について書いていきます。 この…</summary>
+  </entry>
+  <entry>
+    <title>薬局でもらう説明書から見る、薬剤のモデリング</title>
+    <id>https://zenn.dev/lincwell_inc/articles/71821d23ec0ac1</id>
+    <link href="https://zenn.dev/lincwell_inc/articles/71821d23ec0ac1" />
+    <updated>2026-12-04T08:30:05+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は、Linc'well Advent Calendar 2026の4日目の記事です。 前日はTake さんの FlutterでAmplitude Guides &amp; Surveysを使ってアプリ内にガイドを出すまで でした 薬局で薬を受け取ると、薬の写真と飲み方が並んだ紙を一緒に渡されます。この紙を、この記事では説明書と呼びます。 薬のデータを扱うときの基本の単位は、この説明書の1行に書かれ…</summary>
+  </entry>
+  <entry>
+    <title>DGX Spark(x2) 購入記</title>
+    <id>https://zenn.dev/nsi/articles/bdc1e81d101e3d</id>
+    <link href="https://zenn.dev/nsi/articles/bdc1e81d101e3d" />
+    <updated>2026-12-04T07:00:06+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事はGENDA Advent Calendar 4日目の記事です。 先日プライベートでDGX Spark(HP ZGX Nano G1n AI Station)を2台購入しました。購入してから今に至るまで基本的に常時推論が動き続けており、12月現在では暖房器具として大変助かっている状況です。この記事では、購入に至るまでの経緯から現在どう使っているかまでを書いていきます。 元々個人でChatG…</summary>
+  </entry>
   <entry>
     <title>楽天証券の情報漏えい、原因は検証環境に置いた未加工の本番データ WAFの設定漏れを突かれSQLインジェクションで侵入 | テクノエッジ TechnoEdge</title>
     <id>https://www.techno-edge.net/article/2026/12/04/5908.html</id>
@@ -765,45 +805,5 @@
     <updated>2026-12-03T07:07:48+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>はじめに これまでの2日間で、Google Meet の議事録と、そこから生まれるタスクを、手元に自動で集める仕組みを作りました。 タスクがたまってくると、「期限切れのタスクは何件？」のような集計を AI に任せたくなります。 ただ、「まだ終わっていない」に保留を入...</summary>
-  </entry>
-  <entry>
-    <title>AIを実装者という体にするとレビュー指摘の心理的負荷が下がる（かもね）</title>
-    <id>https://qiita.com/subject/items/b230342aee43c7f109d8?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/subject/items/b230342aee43c7f109d8?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-03T07:06:46+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>この記事はHubble Advent Calendar 2026の3日目の記事です。 はじめに こんにちは。 Hubbleでバックエンドエンジニアをやっています@subject です。 Hubbleでは世間のご多分に漏れずAIを活用した効率化やクオリティの向上を図っ...</summary>
-  </entry>
-  <entry>
-    <title>よかれと思ったリファクタリングで実地検証を吹き飛ばした話</title>
-    <id>https://qiita.com/kuru-to/items/56fb13cf4a5f6bc181eb?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/kuru-to/items/56fb13cf4a5f6bc181eb?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-03T07:06:28+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに 数年前の話ですが、「これくらいの変更なら大丈夫だろう」という軽い気持ちでコードを整理した結果、お客様にご協力いただく予定だった実地検証の機会を吹き飛ばしてしまいました。 本記事は、そんな私のやらかしと、なぜこのようなことが起きてしまったのか、同じ失敗を防ぐにはど...</summary>
-  </entry>
-  <entry>
-    <title>App ID prefix に苦しめられた話</title>
-    <id>https://qiita.com/kz_kazuki/items/997f89126c65be0a07bf?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/kz_kazuki/items/997f89126c65be0a07bf?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-03T07:06:11+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>アプリの認証基盤を入れ替える開発で、実機ではログインできるのにシミュレーターではできない、という状態が続いていました。原因はアプリ本体の App ID prefix が Team ID と違っていたことです。Apple に依頼して、prefix を Team ID に揃えて...</summary>
-  </entry>
-  <entry>
-    <title>M5Stack製ロボット スタックチャンに私専属のAWSコンサルタントになってもらいました</title>
-    <id>https://qiita.com/yoshimi0227/items/a44d0975cbe9bc6bb3a9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/yoshimi0227/items/a44d0975cbe9bc6bb3a9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-03T07:03:40+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>とても可愛いスタックチャンを、AWSコンサルタントとしてお家にお迎えしてみました！ M5Stackとスタックチャンとは M5Stackとは小型のマイコンモジュールで、手軽にIoT開発ができる製品として人気のプロダクトです。 スタックチャンは、そんなM5Stackで構築され...</summary>
-  </entry>
-  <entry>
-    <title>【本気で学ぶOCI】テナンシとコンパートメントから始めるOCIの構造入門</title>
-    <id>https://qiita.com/na-tamura/items/96a8e6428823ee804dea?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/na-tamura/items/96a8e6428823ee804dea?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-02T23:58:58+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに こんにちは！ 本記事は「本気で学ぶOCI」シリーズの第2回です。 【本気で学ぶOCI】OCIはOracle Databaseのためのクラウドなのか？国内の事例から整理してみた 前回は OCI がどんな場面で使われているのかを、事例と直近の発表から見てきました。 ...</summary>
   </entry>
 </feed>
