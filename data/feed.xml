@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-05T00:30:14.170248+09:00</updated>
+  <updated>2026-12-05T01:00:14.752038+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>macOS標準のsshで耐量子暗号が優先されていない件 - hnwの日記</title>
+    <id>https://hnw.hatenablog.com/entry/2026/12/04/214758</id>
+    <link href="https://hnw.hatenablog.com/entry/2026/12/04/214758" />
+    <updated>2026-12-04T23:22:56+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>2026年12月2日、米国家安全保障局（NSA）が耐量子計算機暗号（PQC）への移行を急ぐよう勧告を出しました。 米政府の共同声明によると、AIによる数学上の新たな発見があり、現在使われている暗号の一部の安全性に影響があるとのことです。具体的な内容は公表されていませんが、256bitの楕円曲線暗号（特にNIST P-256）が...</summary>
+  </entry>
   <entry>
     <title>ワイヤレスイヤホンのおすすめ教えて「今年はSONYのM6が最強」「Xiaomiが3000円以下で高コスパ」</title>
     <id>https://togetter.com/li/2777776</id>
@@ -797,13 +805,5 @@
     <updated>2026-12-03T23:20:27+09:00</updated>
     <category term="はてブ IT" />
     <summary>Windows 11は多機能な反面、広告の表示やテレメトリの送信に加え、多数のプリインストールアプリやバックグラウンドプロセスが常駐してCPU使用率やメモリ使用量を押し上げがちです。こうしたバックグラウンドの負荷や不要なデータ収集を削減し、無料でWindows 11をゲームや作業向けの軽量環境へと調整できるオープンソー...</summary>
-  </entry>
-  <entry>
-    <title>Why the NSA wants you to hurry</title>
-    <id>https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/</id>
-    <link href="https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/" />
-    <updated>2026-12-03T17:42:16+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Yesterday I wrote about what it would take to make cryptography boring. Today the NSA urged the people who own, operate, and supply National Security Systems to speed up their move to post-quantum cry…</summary>
   </entry>
 </feed>
