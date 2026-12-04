@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-05T02:30:20.911875+09:00</updated>
+  <updated>2026-12-05T03:00:13.698633+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>aws-vaultからAWS Credential Daemonへ移行してみた | DevelopersIO</title>
+    <id>https://dev.classmethod.jp/articles/migrate-aws-vault-to-aws-credential-daemon/</id>
+    <link href="https://dev.classmethod.jp/articles/migrate-aws-vault-to-aws-credential-daemon/" />
+    <updated>2026-12-04T22:47:07+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>aws loginの平文キャッシュが気になりaws-vaultを使い続けていた方へ。re:Invent 2026で登場したAWS Credential Daemon(aws-loginプロバイダー)なら、長期キー廃止とセキュアな保管を両立できます。設定比較や誤アカウント防止の検証結果を紹介します データ事業本部の大谷(おおや)です。 これまでローカル開発の AWS 認...</summary>
+  </entry>
+  <entry>
+    <title>コーディングエージェントのハーネスは自作せよ（このように）</title>
+    <id>https://zenn.dev/finatext/articles/5f8e8dc8a4bc41</id>
+    <link href="https://zenn.dev/finatext/articles/5f8e8dc8a4bc41" />
+    <updated>2026-12-04T21:03:52+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>ナウキャストCTOの隅田です。 コーディングエージェント周りで面白いトピックが社内にたくさんあり、何とか時間を確保して発信していかねばと思っています。いいね&amp;ブクマしてもらえると私が発信に時間を使う理由がちゃんと出来るので、面白いと思って頂ければ是非お願いします！ 余談ですが、テックブログの執筆スタイルも変えることにしました。AIで生成された長大かつ均一的な文章が蔓延る世の中、個人としての思想/主…</summary>
+  </entry>
+  <entry>
+    <title>当社サービスへの不正アクセスに関するご報告 | ジョーシス - アイデンティティセキュリティ基盤</title>
+    <id>https://www.josys.com/jp/news/notice-unauthorized-access-20261204</id>
+    <link href="https://www.josys.com/jp/news/notice-unauthorized-access-20261204" />
+    <updated>2026-12-04T20:10:58+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>このたび、当社が提供する「Josys」において第三者による不正アクセスが発生し、お客様にご登録いただいていた外部アプリケーション連携用のアクセスキーが窃取された可能性があることが判明いたしました。 ご利用企業の皆様、ならびに関係する皆様に多大なるご迷惑とご心配をおかけしておりますことを、深くお詫び申し...</summary>
+  </entry>
   <entry>
     <title>独立モデルとミューテーション検証で仕様を守る TanStack Oracles 入門</title>
     <id>https://azukiazusa.dev/blog/tanstack-oracles/</id>
@@ -781,29 +805,5 @@
     <updated>2026-12-04T00:00:37+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>最近は業務でもローカルLLMの実行環境について調査することが多くなってきました。 LLMを動かすとなるとGPUの性能やメモリ容量などが気になるところですが、今回は少し違った方向性で、1979年に発売されたPC-8001でローカルLLMを利用する環境を作ってみました。 以前、Z80を使った自作PCについての記事を書きました。 その後、Z80のアセンブラやエミュレータなどを実装したりしていたのですが、…</summary>
-  </entry>
-  <entry>
-    <title>AIによって現実になった形式仕様駆動開発 / AI Makes Formal Specification–Driven Development a Reality</title>
-    <id>https://speakerdeck.com/nrslib/ai-makes-formal-specification-driven-development-a-reality</id>
-    <link href="https://speakerdeck.com/nrslib/ai-makes-formal-specification-driven-development-a-reality" />
-    <updated>2026-12-03T19:57:50+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>クリエーションラインのイベント『AI駆動開発まつり2026』における講演資料です 形式手法の説明から TAKT での実践までを説明しています イベント概要：https://creationline.connpass.com/event/408628/ 講演はドットロフトの提供です（http…</summary>
-  </entry>
-  <entry>
-    <title>機械学習エンジニアは「エンジニア」ではないかもしれない──配属1年で変わった、技術と成果への向き合い方</title>
-    <id>https://zenn.dev/dmmdata/articles/ml-engineer-one-year-in</id>
-    <link href="https://zenn.dev/dmmdata/articles/ml-engineer-one-year-in" />
-    <updated>2026-12-03T19:26:47+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>DMM でレコメンドを作っている田中です。 新卒で DMM に入り、今の部署に配属されてから1年と4ヶ月が経ちました。 社会人になる前の期待・不安、配属されてからの焦燥感も落ち着いて、まぁそこそこ独り立ちできたかなという気持ち…… 振り返ると、就活していた頃の漠然としたイメージとは、全然違う社会人をやっている気がする。 学生時代の自分にも伝えるつもりで、昔と今とのギャップを順番に振り返っていこうと…</summary>
-  </entry>
-  <entry>
-    <title>NitroUIファーストインプレッション - Reactで書ける、ハイパフォーマンスなモバイルアプリのフレームワーク</title>
-    <id>https://zenn.dev/tellernovel_inc/articles/nitro-ui-first-impression</id>
-    <link href="https://zenn.dev/tellernovel_inc/articles/nitro-ui-first-impression" />
-    <updated>2026-12-03T18:22:54+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>こんにちは！テラーノベルでiOS/Android/Webとフロントエンド周りを担当している@kazutoyoです！ React Native界隈で有名なMargeloから、「NitroUI」という、ReactとTypeScriptでネイティブアプリを作る新しいフレームワークが公開されました。 （ちなみにMargeloはNitro ModulesやVisionCameraの開発元で、最近Callst…</summary>
   </entry>
 </feed>
