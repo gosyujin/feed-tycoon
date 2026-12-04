@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-04T15:30:13.946829+09:00</updated>
+  <updated>2026-12-04T16:00:16.217686+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
@@ -399,20 +399,20 @@
     <summary>はじめに こんにちは！一人アドカレ三日目のロホマン シャヒンです！ この記事は、VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Advent Calendar 2026 の3日目です。 この記事が少...</summary>
   </entry>
   <entry>
+    <title>Antigravity で始めるエージェントスウォーム開発（後編）：12 時間ベンチマークと agy swarm playbook</title>
+    <id>https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2</id>
+    <link href="https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2" />
+    <updated>2026-12-03T18:06:43+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>佐藤一憲（Google Cloud, Developer Advocate） English version 前編では、スウォーム開発が求められる理由と Antigravity の /swarm の仕組みを紹介しました。前編の最後で触れたとおり、92 件のバックログを素の /swarm に渡して 12 時間走らせると、スコアは 65.8 点にとどまりました。ワーカーはまとめ役の指示待ち...</summary>
+  </entry>
+  <entry>
     <title>脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話</title>
     <id>https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
     <link href="https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
     <updated>2026-12-03T17:31:57+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>🐛この記事の概要 生成AIの普及により、攻撃の自動化や、AIを組み込んだアプリ特有の脆弱性が話題になることが増えてきました。そのような状況で、改めて脆弱性について調べている人も多いのではないかと思います。そして、こんなことを思うこともあるのではないでしょうか？ 「脆弱性に...</summary>
-  </entry>
-  <entry>
-    <title>Antigravity で始めるエージェントスウォーム開発（後編）：12 時間ベンチマークと agy swarm playbook</title>
-    <id>https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2</id>
-    <link href="https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2" />
-    <updated>2026-12-03T17:17:55+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>佐藤一憲（Google Cloud, Developer Advocate） English version 前編では、スウォーム開発が求められる理由と Antigravity の /swarm の仕組みを紹介しました。前編の最後で触れたとおり、92 件のバックログを素の /swarm に渡して 12 時間走らせると、スコアは 65.8 点にとどまりました。ワーカーはまとめ役の指示待ちになり（平均…</summary>
   </entry>
   <entry>
     <title>Copilot Chat にもスキルが来たので エージェントとスキルの使い分けを整理してみる</title>
@@ -618,9 +618,9 @@
     <title>AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能</title>
     <id>https://www.publickey1.jp/blog/26/awspostgresql.html</id>
     <link href="https://www.publickey1.jp/blog/26/awspostgresql.html" />
-    <updated>2026-12-04T00:34:06+09:00</updated>
-    <category term="Publickey" />
-    <summary>Amazon Web Servicesは、マネージドサービスとして提供しているAmazon Aurora PostgreSQLの新機能としてデータベースのブランチ作成機能をプレビュー公開しました。 Aurora PostgreSQL now...</summary>
+    <updated>2026-12-04T08:07:22+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能 Amazon Web Servicesは、マネージドサービスとして提供しているAmazon Aurora PostgreSQLの新機能としてデータベースのブランチ作成機能をプレビュー公開しました。 Aurora PostgreSQL now supports data...</summary>
   </entry>
   <entry>
     <title>「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ</title>
@@ -666,9 +666,9 @@
     <title>Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか</title>
     <id>https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1</id>
     <link href="https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1" />
-    <updated>2026-12-03T17:17:22+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>佐藤一憲（Google Cloud, Developer Advocate） English version テスト用アプリに 4 体の worker で /swarm をかけた実際の実行を、Antigravity の Swarm UI の Hive ビューで再生したもの（15 分間の 15 件の投稿を早送り）。 AI コーディングエージェントを使うとき、いま主流のやり方は大きく 2 つあります。…</summary>
+    <updated>2026-12-03T23:25:34+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか 佐藤一憲（Google Cloud, Developer Advocate） English version テスト用アプリに 4 体の worker で /swarm をかけた実際の実行を、Antigravity の Swarm UI の Hive ビューで再生したもの（15…</summary>
   </entry>
   <entry>
     <title>LLM RL 学習が崩壊する場合にまず調査すべきこと</title>
