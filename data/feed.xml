@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-04T14:30:18.161906+09:00</updated>
+  <updated>2026-12-04T15:00:14.505670+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Terraform provider</title>
+    <id>https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform</id>
+    <link href="https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform" />
+    <updated>2026-12-04T08:12:37+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>The Terraform provider is in beta. Resource types and their arguments can change during the beta. Commit your lock file to choose when you adopt the changes. Requirements Terraform 1.11 or later The a…</summary>
+  </entry>
   <entry>
     <title>物理メディアの大勝利？ いったんは終了したBlu-rayソフトの販売、米Best Buyが再開へ【やじうまWatch】</title>
     <id>https://internet.watch.impress.co.jp/docs/yajiuma/2161915.html</id>
@@ -658,9 +666,9 @@
     <title>Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか</title>
     <id>https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1</id>
     <link href="https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1" />
-    <updated>2026-12-03T23:25:34+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか 佐藤一憲（Google Cloud, Developer Advocate） English version テスト用アプリに 4 体の worker で /swarm をかけた実際の実行を、Antigravity の Swarm UI の Hive ビューで再生したもの（15…</summary>
+    <updated>2026-12-03T17:17:22+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>佐藤一憲（Google Cloud, Developer Advocate） English version テスト用アプリに 4 体の worker で /swarm をかけた実際の実行を、Antigravity の Swarm UI の Hive ビューで再生したもの（15 分間の 15 件の投稿を早送り）。 AI コーディングエージェントを使うとき、いま主流のやり方は大きく 2 つあります。…</summary>
   </entry>
   <entry>
     <title>LLM RL 学習が崩壊する場合にまず調査すべきこと</title>
@@ -797,13 +805,5 @@
     <updated>2026-12-03T17:48:14+09:00</updated>
     <category term="はてブ IT" />
     <summary>アメリカのアレン人工知能研究所(Ai2)が、ウェブサイトの画面を読み取って人間と同じようにブラウザを操作するAIエージェント「MolmoWeb 2」を発表しました。実際のウェブサイトを操作しながら学習することで従来よりも複雑なタスクをこなせるようになったほか、モデルの重みや学習データ、学習用のコードなども公開され...</summary>
-  </entry>
-  <entry>
-    <title>Kaggleコンペ紹介：Google - The Gemma 4 Developer Agent Competition</title>
-    <id>https://zenn.dev/rktm/articles/bc8bcc604d431c</id>
-    <link href="https://zenn.dev/rktm/articles/bc8bcc604d431c" />
-    <updated>2026-12-03T16:57:26+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>こんにちは、Rickです。 今回は、Kaggleで開催された「Google - The Gemma 4 Developer Agent Competition」に5人のチームで参加しました。結果は7,238チーム中2,799位と結果は振るいませんでしたが、いろいろな取り組みを行ったので、コンペの概要や1位の解法とあわせて共有したいと思います。 Claude CodeやCodexのように、issue…</summary>
   </entry>
 </feed>
