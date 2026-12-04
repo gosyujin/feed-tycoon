@@ -2,10 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-04T19:30:15.273261+09:00</updated>
+  <updated>2026-12-04T20:00:16.310537+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>楽天証券、漏えいの原因を公表──「ステージング環境」で設定漏れ 本番データの例外手続きも取らず</title>
+    <id>https://www.itmedia.co.jp/news/article/2612/04/2000003740/</id>
+    <link href="https://www.itmedia.co.jp/news/article/2612/04/2000003740/" />
+    <updated>2026-12-04T18:23:33+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>楽天証券は12月4日、顧客情報の漏えいについて第3報を発表した。システム公開前の最終確認に使う「ステージング環境」で、不正な通信を遮断する仕組みの設定が一部漏れていたことが、攻撃者の侵入につながったという。 同社によると、攻撃者は10月27日、ステージング環境にある外部の業者が提供するAPIへの不正アクセス...</summary>
+  </entry>
+  <entry>
+    <title>自宅のPCでAIに「Slay the Spire」を1380万回プレイさせたところ最高難度で勝率90％に到達</title>
+    <id>https://gigazine.net/news/20261204-ai-play-slay-the-spire/</id>
+    <link href="https://gigazine.net/news/20261204-ai-play-slay-the-spire/" />
+    <updated>2026-12-04T15:15:20+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>ローグライクカードゲーム「Slay the Spire」を攻略するAI「Amber Eye」が個人開発者によって開発されました。開発者は自宅のPCで約1カ月にわたってAIに1380万回ものゲームをプレイさせた結果、最高難度で隠しボスまで撃破する勝率が90％に達したと報告しています。 Amber Eye: a Slay the Spire engine approaching top...</summary>
+  </entry>
+  <entry>
+    <title>責任から検証へ ― AI 時代のレビューを考える - Qiita</title>
+    <id>https://qiita.com/pyto86pri/items/6b4bf4589d302aa90c11</id>
+    <link href="https://qiita.com/pyto86pri/items/6b4bf4589d302aa90c11" />
+    <updated>2026-12-04T13:56:47+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめに こんにちは。ソーシャル経済メディア「NewsPicks」のエンジニアの荒井です。 今年は AI が一気に広がり、そして進化した年でした。とくにエンジニアの仕事の仕方は大きく変わりました。もうコードはほとんど書いていないという方も多いと思いますし、レビューも徐々に AI に任せつつあるのではないでしょうか。...</summary>
+  </entry>
+  <entry>
+    <title>「富岳」不正アクセス、ソフトウェア脆弱性でなく「設定の組み合わせ」突かれる 「AIを活用した最先端の対策」後に再開へ</title>
+    <id>https://www.itmedia.co.jp/news/article/2612/04/2000003715/</id>
+    <link href="https://www.itmedia.co.jp/news/article/2612/04/2000003715/" />
+    <updated>2026-12-04T12:02:12+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>富岳の運用は11月14日から停止中。「AIを活用した最先端のセキュリティ対策」などを講じた上で、再開を判断するとしている。 ダッシュボード足がかりに運用系内部ネットワークに不正アクセス 不正アクセスは11月10日～13日に発生。インターネット上に公開していた富岳の稼働状況を表示するダッシュボードを足がかりに、...</summary>
+  </entry>
+  <entry>
+    <title>NVIDIAのフアンCEO、米上院公聴会で自社AI半導体の中国密輸の存在を認める トランプ大統領はSNSで擁護</title>
+    <id>https://www.itmedia.co.jp/news/article/2612/04/2000003710/</id>
+    <link href="https://www.itmedia.co.jp/news/article/2612/04/2000003710/" />
+    <updated>2026-12-04T07:56:30+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>公聴会のテーマは「Protecting America’s AI Advantage: Oversight of U.S. Export Controls」（米国のAI優位性を守る：米国の輸出規制の監督）。フアン氏は冒頭声明で、9歳で渡米し、高校時代には週末にレストランのDenny'sで皿洗いをしていたという自身の経歴を紹介した上で、世界のAIインフラが米国の技術で構築され...</summary>
+  </entry>
   <entry>
     <title>日本語で人間っぽく会話できるAI「Haru-122B-A10B-Preview」が登場＆実際に話せるデモサイトも公開される</title>
     <id>https://gigazine.net/news/20261204-haru-122b-a10b-preview/</id>
@@ -765,45 +805,5 @@
     <updated>2026-12-03T08:21:56+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>最近、Muse のような AI エージェントを常駐させて、調べものから実装、定時ジョブまで任せる使い方が広がっています。私も自分のエージェントを VM 上で動かし、日々の作業のかなりの部分を任せています。 任せる仕事が増えると、エージェントの外側で走る処理も増えてきます。手...</summary>
-  </entry>
-  <entry>
-    <title>「前と同じメンバーにならないチーム分け」をプリザンターのサーバスクリプトで作った</title>
-    <id>https://qiita.com/implem-mashiko/items/72fa8b6f3a87cc46a9bc?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/implem-mashiko/items/72fa8b6f3a87cc46a9bc?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-03T07:12:21+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>この記事は「OSSのノーコード・ローコード開発ツール「プリザンター」 Advent Calendar 2026」の 3 日目の記事です。 はじめに 株式会社インプリムの DX 部でエンジニアをしています。昨日の 2 日目「Claude Code に作業ログを書かせて、日報...</summary>
-  </entry>
-  <entry>
-    <title>Golden Kubestronaut認定までの道のりと学んだこと</title>
-    <id>https://qiita.com/takahiro_fukushima/items/fb0cbb6fc14633c1de62?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/takahiro_fukushima/items/fb0cbb6fc14633c1de62?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-03T07:11:51+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>概要 2026年10月27日、CNCF認定プログラムであるGolden Kubestronautに認定されました。 おおよそになりますが、日本では38番目、世界で570番代後半のタイミングので認定です。 最初はKubernetesの知識を体系的に身につけることが目的でした...</summary>
-  </entry>
-  <entry>
-    <title>ゲームの「守り」を担う審査チームが自社の技術カンファレンスでブース出展した際の工夫や苦労について</title>
-    <id>https://qiita.com/kuniyosh1/items/ac1803d5115e44994f34?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/kuniyosh1/items/ac1803d5115e44994f34?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-03T07:11:44+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに こんにちは！ CPS部で審査業務を担当している@kuniyosh1です。 いきなりですが、皆さんは GTC（GREE Tech Conference） をご存知でしょうか？ GTCとは、2020年から開催している、グリーの技術的な取り組みやチャレンジを外部向けに...</summary>
-  </entry>
-  <entry>
-    <title>AWS マイクロクレデンシャル10種を受けて思ったこと</title>
-    <id>https://qiita.com/Hiromitsu-asaoka/items/262c90ce64a762aa3fee?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/Hiromitsu-asaoka/items/262c90ce64a762aa3fee?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-03T07:11:31+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>2026年11月27日、AWS が「2027 Japan All AWS Credentials Engineers」の申し込み要件を発表しました。今回大きかったのは、対象の AWS 認定12種に加え、マイクロクレデンシャル10種が初めて要件に入ったことです。 AWS の公...</summary>
-  </entry>
-  <entry>
-    <title>dotsと音声会話で開発 ~社内で独り言を言ってるヤバいやつになってみた~</title>
-    <id>https://qiita.com/watanabe_masaru/items/04049d02be7f03dfc288?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/watanabe_masaru/items/04049d02be7f03dfc288?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-03T07:09:49+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>SapeetでPMとSWEをやっている渡辺です。 ロックマンエグゼやアイアンマンに憧れて、AI と話しながら開発できる環境を作りました。ChatGPT dots に口で頼むと、裏で Claude Code や Codex が動く、そんな「独り言」作業環境を紹介します。 ...</summary>
   </entry>
 </feed>
