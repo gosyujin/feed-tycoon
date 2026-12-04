@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-04T20:00:16.310537+09:00</updated>
+  <updated>2026-12-04T20:30:15.405724+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>不正アクセス発生による個人情報漏えいのおそれに関するお知らせ | 株式会社じゃんぱら</title>
+    <id>https://about.janpara.co.jp/985/</id>
+    <link href="https://about.janpara.co.jp/985/" />
+    <updated>2026-12-04T18:31:15+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>不正アクセス発生による個人情報漏えいのおそれに関するお知らせを掲載いたしました。 不正アクセス発生による個人情</summary>
+  </entry>
+  <entry>
+    <title>Microsoft、音声認識モデル「MAI Transcribe 2.5」を発表 ～1時間の音声を6秒未満で書き起こし／対応言語は65に拡大、キーワードは最大1万語まで指定可能</title>
+    <id>https://forest.watch.impress.co.jp/docs/news/2161831.html</id>
+    <link href="https://forest.watch.impress.co.jp/docs/news/2161831.html" />
+    <updated>2026-12-04T12:03:03+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Microsoft、音声認識モデル「MAI Transcribe 2.5」を発表 ～1時間の音声を6秒未満で書き起こし／対応言語は65に拡大、キーワードは最大1万語まで指定可能</summary>
+  </entry>
   <entry>
     <title>楽天証券、漏えいの原因を公表──「ステージング環境」で設定漏れ 本番データの例外手続きも取らず</title>
     <id>https://www.itmedia.co.jp/news/article/2612/04/2000003740/</id>
@@ -391,20 +407,20 @@
     <summary>こんにちは。AWS全社管理チームのリーダーの高塚です。 AWSの「全体統制」や「マルチアカウント管理」と聞くと、運用と保守が中心で、挑戦や改善の余地がない領域と思う方も多いのではないでしょうか。私もこのチームに入るまではそう思っていましたが、実際にはむしろ改善の余地しかありませんでした。 この記事では、Z...</summary>
   </entry>
   <entry>
-    <title>この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった</title>
-    <id>https://zenn.dev/mkj/articles/deaf2850ac7e69</id>
-    <link href="https://zenn.dev/mkj/articles/deaf2850ac7e69" />
-    <updated>2026-12-04T09:42:52+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>はじめに 松尾研究所のデータサイエンスチームのマネージャーをしております、長谷です。 データサイエンスチームのメインの業務はAIの先端技術を理解・活用し、顧客の課題解決を行うことで、技術戦略などの上流からR&amp;Dからプロダクト開発など様々なフェーズの開発を担っております。その中で私の業務は複数の技術開発プ...</summary>
-  </entry>
-  <entry>
     <title>Pod のメモリについては requests = limits にしろって偉い人が言ってました</title>
     <id>https://zenn.dev/ntk221/articles/7ee645d6176432</id>
     <link href="https://zenn.dev/ntk221/articles/7ee645d6176432" />
     <updated>2026-12-04T07:00:07+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>Qiita 3-shake Advent Calendar 2026 (シリーズ2) 4日目どす。 Natan Yellin さんが What Everyone Should Know About Kubernetes Memory Limits というブログで書いています。しかもその中で、Kubernetes のメンテナである Tim Hockin さんの「Always set memory l…</summary>
+  </entry>
+  <entry>
+    <title>この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった</title>
+    <id>https://zenn.dev/mkj/articles/deaf2850ac7e69</id>
+    <link href="https://zenn.dev/mkj/articles/deaf2850ac7e69" />
+    <updated>2026-12-04T00:00:40+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>松尾研究所のデータサイエンスチームのマネージャーをしております、長谷です。 データサイエンスチームのメインの業務はAIの先端技術を理解・活用し、顧客の課題解決を行うことで、技術戦略などの上流からR&amp;Dからプロダクト開発など様々なフェーズの開発を担っております。その中で私の業務は複数の技術開発プロジェクトのディレクション、開発補助、新規プロジェクトの提案、組織運営、育成、社内R&amp;D等の社内プロジェク…</summary>
   </entry>
   <entry>
     <title>空気が重かったチームを、愚者のふりをして立て直した話 - Qiita</title>
@@ -789,21 +805,5 @@
     <updated>2026-12-03T11:22:12+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>この記事はこんな人におすすめ S3でのファイル保存を初めて設計する方 共通化の範囲とローカルでのテスト方法に迷っている方 この記事で得られること 認可・キーの決定・DBへの記録と、保存操作を分ける考え方 取得用の署名付きURLと、Docker内外の接続先を設計す...</summary>
-  </entry>
-  <entry>
-    <title>「完全オフラインのAI試着アプリ」を設計してみた</title>
-    <id>https://qiita.com/william_wale/items/6ae6684066ff26a458fc?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/william_wale/items/6ae6684066ff26a458fc?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-03T08:37:43+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに この記事は会社のAdvent Calendar 2026 12月3日の記事です。 今回は趣味で「スマホの中だけで完結するAI試着アプリ」の設計に挑戦しています。 きっかけは、彼女が毎朝服選びで悩んでいるのを助けたいと思い、手持ちの服を全部スマホに登録して、コーデ...</summary>
-  </entry>
-  <entry>
-    <title>AI エージェントに任せた長時間ジョブの完了検知をどう設計するか</title>
-    <id>https://qiita.com/mitsuakiejima/items/33b482d0e3fad8fae759?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/mitsuakiejima/items/33b482d0e3fad8fae759?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-03T08:21:56+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>最近、Muse のような AI エージェントを常駐させて、調べものから実装、定時ジョブまで任せる使い方が広がっています。私も自分のエージェントを VM 上で動かし、日々の作業のかなりの部分を任せています。 任せる仕事が増えると、エージェントの外側で走る処理も増えてきます。手...</summary>
   </entry>
 </feed>
