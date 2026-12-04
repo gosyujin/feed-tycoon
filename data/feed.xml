@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-05T01:30:13.759965+09:00</updated>
+  <updated>2026-12-05T02:00:13.346326+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>独立モデルとミューテーション検証で仕様を守る TanStack Oracles 入門</title>
+    <id>https://azukiazusa.dev/blog/tanstack-oracles/</id>
+    <link href="https://azukiazusa.dev/blog/tanstack-oracles/" />
+    <updated>2026-12-04T22:29:28+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>ソフトウェアテストにおける「テストオラクル（test oracle）」とは、任意の入力に対して本来の正しい期待結果を教えてくれる判断基準や仕組みを指す専門用語です。語源は「神託（正しい答えを授ける存在）」を意味するラテン語の oraculum にあり、アラン・チューリングの計算理論（神託機械）を経て、1970〜80 年代の...</summary>
+  </entry>
   <entry>
     <title>勢いに乗るゲームエンジン「Godot」、コンソール向け移植機能を無償化へ。最低でも“年間約13万円”の利用料がタダに - AUTOMATON</title>
     <id>https://automaton-media.com/articles/newsjp/20261204-482805/</id>
@@ -797,13 +805,5 @@
     <updated>2026-12-03T18:22:54+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>こんにちは！テラーノベルでiOS/Android/Webとフロントエンド周りを担当している@kazutoyoです！ React Native界隈で有名なMargeloから、「NitroUI」という、ReactとTypeScriptでネイティブアプリを作る新しいフレームワークが公開されました。 （ちなみにMargeloはNitro ModulesやVisionCameraの開発元で、最近Callst…</summary>
-  </entry>
-  <entry>
-    <title>GitHub Copilot FusionとAutoの違い、どのモデルが使われたかを確認する方法</title>
-    <id>https://zenn.dev/headwaters/articles/copilot-fusion-vs-auto</id>
-    <link href="https://zenn.dev/headwaters/articles/copilot-fusion-vs-auto" />
-    <updated>2026-12-03T17:12:51+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>GitHub Universe 2026（2026年10月28日）でGitHub Copilot FusionがGAになりました。 Fusionは「モデルを選ばなくていい」機能です。ただ、選ばなくていいからこそ「で、実際どのモデルが動いたの？」「AI Creditsはどのモデルに消えたの？」が気になります。 特にBusiness / Enterpriseで管理者をしている方や、チームのクレジット消…</summary>
   </entry>
 </feed>
