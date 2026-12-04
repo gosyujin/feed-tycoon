@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-04T17:30:14.995327+09:00</updated>
+  <updated>2026-12-04T18:00:16.819319+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>ローカルで動く高性能AI「Qwen4-35B-A3B」が登場、Qwen3.8-Flash-Nextと同等性能</title>
+    <id>https://gigazine.net/news/20261204-qwen4-35b-a3b/</id>
+    <link href="https://gigazine.net/news/20261204-qwen4-35b-a3b/" />
+    <updated>2026-12-04T12:55:37+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>中国の大手テクノロジー企業であるAlibabaがAIモデル「Qwen4-35B-A3B」を公開しました。 Qwen4-35B-A3B is open-weight under Apache 2.0, ready to tackle your real-world tasks! 🎉 ⚡ Qwen4-35B-A3B: - A native multimodal MoE model (35B total…</summary>
+  </entry>
+  <entry>
+    <title>Cryptographic Algorithm Plans and Recommendations</title>
+    <id>https://letsencrypt.org/2026/12/03/crypto-algorithms</id>
+    <link href="https://letsencrypt.org/2026/12/03/crypto-algorithms" />
+    <updated>2026-12-04T09:35:18+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>In light of recent warnings regarding the security of various cryptographic algorithms, including this week’s NSA advisory, we would like to provide some information about our plans going forward. Pos…</summary>
+  </entry>
   <entry>
     <title>AIチャット画面を自作したので、ついでにAPIとクライアント/サーバ方式を理解する</title>
     <id>https://qiita.com/hoshi_yama/items/6d8247684826c5e086a3?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
@@ -591,20 +607,20 @@
     <summary>はじめに こんにちは！一人アドカレ三日目のロホマン シャヒンです！ この記事は、VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Advent Calendar 2026 の3日目です。 この記事が少...</summary>
   </entry>
   <entry>
+    <title>Antigravity で始めるエージェントスウォーム開発（後編）：12 時間ベンチマークと agy swarm playbook</title>
+    <id>https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2</id>
+    <link href="https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2" />
+    <updated>2026-12-03T18:06:43+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>佐藤一憲（Google Cloud, Developer Advocate） English version 前編では、スウォーム開発が求められる理由と Antigravity の /swarm の仕組みを紹介しました。前編の最後で触れたとおり、92 件のバックログを素の /swarm に渡して 12 時間走らせると、スコアは 65.8 点にとどまりました。ワーカーはまとめ役の指示待ち...</summary>
+  </entry>
+  <entry>
     <title>脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話</title>
     <id>https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
     <link href="https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
     <updated>2026-12-03T17:31:57+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>🐛この記事の概要 生成AIの普及により、攻撃の自動化や、AIを組み込んだアプリ特有の脆弱性が話題になることが増えてきました。そのような状況で、改めて脆弱性について調べている人も多いのではないかと思います。そして、こんなことを思うこともあるのではないでしょうか？ 「脆弱性に...</summary>
-  </entry>
-  <entry>
-    <title>Antigravity で始めるエージェントスウォーム開発（後編）：12 時間ベンチマークと agy swarm playbook</title>
-    <id>https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2</id>
-    <link href="https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2" />
-    <updated>2026-12-03T17:17:55+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>佐藤一憲（Google Cloud, Developer Advocate） English version 前編では、スウォーム開発が求められる理由と Antigravity の /swarm の仕組みを紹介しました。前編の最後で触れたとおり、92 件のバックログを素の /swarm に渡して 12 時間走らせると、スコアは 65.8 点にとどまりました。ワーカーはまとめ役の指示待ちになり（平均…</summary>
   </entry>
   <entry>
     <title>Copilot Chat にもスキルが来たので エージェントとスキルの使い分けを整理してみる</title>
@@ -789,21 +805,5 @@
     <updated>2026-12-03T16:42:32+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>この記事は Mavs Advent Calendar 2026 の3日目の記事です。 昨日のAI時代の歩き方の記事で予告したとおり、今日はパッケージマネージャーの話です。 今のプロジェクトでは、モノレポに対応しやすく、安定して使えそうなものということで pnpm を選んでいました。 ただ、直近の追加機能もありますし、あらためて考えると npm、pnpm、Bun、結局どれが良いのかは変わってくるのか…</summary>
-  </entry>
-  <entry>
-    <title>身体 Reliability Engineering</title>
-    <id>https://zenn.dev/knowledgework/articles/body-reliability-engineering</id>
-    <link href="https://zenn.dev/knowledgework/articles/body-reliability-engineering" />
-    <updated>2026-12-03T12:00:05+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事は ナレッジワーク Advent Calendar 2026 3日目の記事です。 お久しぶりです yuma です。 AI によるパラダイムシフトの中でいかがお過ごしでしょうか？ AI がどれだけ発達しようと身体を動かす喜びは残り続けるだろうと感じています。 なので、今日は僕が実践している健康習慣を SRE っぽく紹介しようと思います。 コンセプトは意志の力に頼らず、頑張らなくても回る仕組み…</summary>
-  </entry>
-  <entry>
-    <title>Claude TagのようなAI社員botを作って社内の一部業務を肩代わりさせる</title>
-    <id>https://zenn.dev/kauche/articles/f8ca28fa05885f</id>
-    <link href="https://zenn.dev/kauche/articles/f8ca28fa05885f" />
-    <updated>2026-12-03T11:23:44+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事はカウシェ (Part 2) Advent Calendar 2026の3日目の記事です。 こんにちは、カウシェのつかびー(@tsukaby0) です。 カウシェは「100人で企業価値1兆円」を掲げていて、人数を増やさずにAIで価値を生む組織を目指しています。 エンジニアの間ではClaude Codeを使うのが当たり前になりましたが、社内を見渡すと、まだAIを使えていない業務や、活用がこれ…</summary>
   </entry>
 </feed>
