@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-05T23:00:17.225016+09:00</updated>
+  <updated>2026-12-05T23:30:14.334044+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Unity の落とし穴を CLAUDE.md に7行書いたら、Claude Code が踏む回数が70回中10回→0回になった</title>
+    <id>https://zenn.dev/masaki_mori72/articles/38499661c3c555</id>
+    <link href="https://zenn.dev/masaki_mori72/articles/38499661c3c555" />
+    <updated>2026-12-05T03:25:44+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>Claude Code に Unity のスクリプトを頼むと、ときどき古い書き方や落とし穴のある書き方が出てきます。おもしろいのは、正しい書き方を知っているのに使わない ことがある点です。 コメントで linearVelocity に触れておきながら、コードは非推奨の rb.velocity のままです。 そこで、プロジェクトの CLAUDE.md に「やってはいけない書き方と代わりの書き方」を7…</summary>
+  </entry>
   <entry>
     <title>AWS Greenlight for Agentsを自動推論 as a Serviceとして使ってみる | DevelopersIO</title>
     <id>https://dev.classmethod.jp/articles/aws-greenlight-automated-reasoning-as-a-service/</id>
@@ -34,9 +42,9 @@
     <title>47年前のPCでLLM</title>
     <id>https://zenn.dev/churadata/articles/f1d7b6de0ee52e</id>
     <link href="https://zenn.dev/churadata/articles/f1d7b6de0ee52e" />
-    <updated>2026-12-04T13:30:48+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>最近は業務でもローカルLLMの実行環境について調査することが多くなってきました。 LLMを動かすとなるとGPUの性能やメモリ容量などが気になるところですが、今回は少し違った方向性で、1979年に発売されたPC-8001でローカルLLMを利用する環境を作ってみました。 以前、Z80を使った自作PCについての記事を書きました。 そ...</summary>
+    <updated>2026-12-04T00:00:37+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>最近は業務でもローカルLLMの実行環境について調査することが多くなってきました。 LLMを動かすとなるとGPUの性能やメモリ容量などが気になるところですが、今回は少し違った方向性で、1979年に発売されたPC-8001でローカルLLMを利用する環境を作ってみました。 以前、Z80を使った自作PCについての記事を書きました。 その後、Z80のアセンブラやエミュレータなどを実装したりしていたのですが、…</summary>
   </entry>
   <entry>
     <title>misskeyドメインとその後について - アザラシの雑記</title>
@@ -204,7 +212,7 @@
     <link href="https://onk.hatenablog.jp/entry/2026/12/05/021603" />
     <updated>2026-12-05T03:18:51+09:00</updated>
     <category term="はてブ IT" />
-    <summary>これは はてなエンジニア Advent Calendar 2026 の 5 日目の記事です。昨日は id:kmuto の ストレージ故障を予知するためのMackerelプラグイン「mackerel-plugin-smart」を作ってみた - kmuto’s blog でした。 では本題。 Markdown の見出しから a 要素の id を生成していたら、Claude に「ページの JavaScr…</summary>
+    <summary>これは はてなエンジニア Advent Calendar 2026 の 5 日目の記事です。昨日は id:kmuto の ストレージ故障を予知するためのMackerelプラグイン「mackerel-plugin-smart」を作ってみた - kmuto’s blog でした。 では本題。 Markdown の見出しから HTML の h1-6 要素に id を付けていたら、Claude に「ページ…</summary>
   </entry>
   <entry>
     <title>数学でサンタさんの足音をクリスマスっぽくしてみた</title>
@@ -354,9 +362,9 @@
     <title>Claude Code のサブスクリプションで e2e を動かす</title>
     <id>https://zenn.dev/ubie_dev/articles/ec5badae9082af</id>
     <link href="https://zenn.dev/ubie_dev/articles/ec5badae9082af" />
-    <updated>2026-12-05T10:48:04+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>この記事は e2e Advent Calendar の5日目です。 こんにちは！みんなテストしてますか！ 先日ご紹介した AIエージェント時代のE2E自動テストフレームワーク "e2e" ですが、動かすにはもちろんAIが必要になります。コマンド一発でセットアップ出来ます。早速やってみましょう。 ◆ Which model for agent steps? No API key...</summary>
+    <updated>2026-12-05T00:53:37+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は e2e Advent Calendar の5日目です。 こんにちは！みんなテストしてますか！ 先日ご紹介した AIエージェント時代のE2E自動テストフレームワーク "e2e" ですが、動かすにはもちろんAIが必要になります。コマンド一発でセットアップ出来ます。早速やってみましょう。 ……おや？Claude Code が無いですね？ 実は、Claudeのサブスクリプションは外部のエージェ…</summary>
   </entry>
   <entry>
     <title>キヤノンのフォトコンテスト入賞作品に「AI生成では？」と大激論…→被写体や撮影技術、RAWデータ…写真の真正性はどう証明できるのか？</title>
@@ -626,9 +634,9 @@
     <title>コーディングエージェントのハーネスは自作せよ（このように）</title>
     <id>https://zenn.dev/finatext/articles/5f8e8dc8a4bc41</id>
     <link href="https://zenn.dev/finatext/articles/5f8e8dc8a4bc41" />
-    <updated>2026-12-04T22:28:14+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>導入 ナウキャストCTOの隅田です。 コーディングエージェント周りで面白いトピックが社内にたくさんあり、何とか時間を確保して発信していかねばと思っています。いいね&amp;ブクマしてもらえると私が発信に時間を使う理由がちゃんと出来るので、面白いと思って頂ければ是非お願いします！ 余談ですが、テックブログの執筆ス...</summary>
+    <updated>2026-12-04T21:03:52+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>ナウキャストCTOの隅田です。 コーディングエージェント周りで面白いトピックが社内にたくさんあり、何とか時間を確保して発信していかねばと思っています。いいね&amp;ブクマしてもらえると私が発信に時間を使う理由がちゃんと出来るので、面白いと思って頂ければ是非お願いします！ 余談ですが、テックブログの執筆スタイルも変えることにしました。AIで生成された長大かつ均一的な文章が蔓延る世の中、個人としての思想/主…</summary>
   </entry>
   <entry>
     <title>当社サービスへの不正アクセスに関するご報告 | ジョーシス - アイデンティティセキュリティ基盤</title>
@@ -797,13 +805,5 @@
     <updated>2026-12-04T18:47:01+09:00</updated>
     <category term="はてブ IT" />
     <summary>EUのデジタル・ヨーロッパ計画の支援を受けて2025年に発足した、全公用語および社会・経済的に重要な言語に対応した完全オープンソースの基盤大規模言語モデル(LLM)群を開発するヨーロッパの官民共同プロジェクトが「OpenEuroLLM」です。そんなOpenEuroLLMが、初のオープンモデルとなる「Prelude 9B」を発表しました。 P...</summary>
-  </entry>
-  <entry>
-    <title>NTTデータ漏えいで8金融機関がローン申し込みシステム停止 京都銀行はローン申込者情報1万人分漏えい</title>
-    <id>https://www.itmedia.co.jp/news/article/2612/04/2000003730/</id>
-    <link href="https://www.itmedia.co.jp/news/article/2612/04/2000003730/" />
-    <updated>2026-12-04T18:05:03+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>ローンデジタルプラットフォームは、個人ローンの申し込みから契約までの手続きをデジタル化するSaaS型のサービス。提供先として発表済みなのは京都銀行と愛媛銀行、三十三銀行、北洋銀行に、りそな銀行などりそなグループの4行を加えた計8行だ。 NTTデータは不正アクセスの経路について、セキュリティの観点から回答が...</summary>
   </entry>
 </feed>
