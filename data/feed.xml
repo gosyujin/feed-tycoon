@@ -2,10 +2,42 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-05T11:30:13.246009+09:00</updated>
+  <updated>2026-12-05T12:00:18.111522+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Perplexityへの自律型AIエージェントによる攻撃についてまとめてみた - piyolog</title>
+    <id>https://piyolog.hatenadiary.jp/entry/2026/12/05/032943</id>
+    <link href="https://piyolog.hatenadiary.jp/entry/2026/12/05/032943" />
+    <updated>2026-12-05T07:19:15+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>2026年12月2日、Perplexityは自律型AIエージェントによる同社基盤への探索を検知して封じ込め、攻撃者のサーバーで他の企業を標的にした作戦も見つかったと公表しました。ここでは関連する情報をまとめます。 新規アカウントによる探索をログで検知 2026年10月下旬から11月上旬にかけ、攻撃者が自律型のLLMエージェント...</summary>
+  </entry>
+  <entry>
+    <title>英閣僚、予備の銀行口座開設を国民に推奨 金融機関へのサイバー攻撃に備え - BBCニュース</title>
+    <id>https://www.bbc.com/japanese/articles/cmj4rlvgv72zo</id>
+    <link href="https://www.bbc.com/japanese/articles/cmj4rlvgv72zo" />
+    <updated>2026-12-04T19:13:30+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>イギリスのカニシュカ・ナラヤンAI担当相は2日、AI関連の混乱から身を守るため、イギリスに住むすべての人が、予備の銀行口座の開設を検討すべきだと述べた。 複数の口座を持っていれば、一つの銀行がサイバー攻撃を受けたり、あるいは（より可能性が高い）システム障害に見舞われたりした場合に、別の口座から現金を引...</summary>
+  </entry>
+  <entry>
+    <title>Storybook の見た目の差分を GitHub Actions で PR ごとに確認できるようにした</title>
+    <id>https://zenn.dev/pksha/articles/de30c8af29b068</id>
+    <link href="https://zenn.dev/pksha/articles/de30c8af29b068" />
+    <updated>2026-12-04T15:16:17+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>PKSHA Technology でソフトウェアエンジニアをしている林です。 皆様は、UI コンポーネントを変えた PR をレビューするとき、見た目の変化をどのようにレビューしていますか？ 正直なところ、見た目がどう変わったのかを確かめるのはかなり面倒です。base と head の Storybook を手で開いて見比べるのも、あまり現実的ではありません。また、見た目の変更はエンジニアだけでなく…</summary>
+  </entry>
+  <entry>
+    <title>HTML-in-Canvasで作るアクセシブルなUI</title>
+    <id>https://zenn.dev/gemcook/articles/css-accessibility-tips5</id>
+    <link href="https://zenn.dev/gemcook/articles/css-accessibility-tips5" />
+    <updated>2026-12-04T11:58:09+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>HTML-in-Canvasとは、ボタンや見出しなどのHTML要素をCanvasに描画するためのAPIです。 ただ、Canvasに図形と文字だけでボタンを描くと、Tabキーでフォーカスを当てられず、スクリーンリーダーにもボタンとして伝わらないなど、アクセシビリティに課題が残ります。 そこで今回は、HTML-in-Canvasを使いながらアクセシブルなUIを作る方法について解説します。 本記事は20…</summary>
+  </entry>
   <entry>
     <title>YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも</title>
     <id>https://www.itmedia.co.jp/news/article/2612/05/2000003748/</id>
@@ -773,37 +805,5 @@
     <updated>2026-12-04T16:27:04+09:00</updated>
     <category term="はてブ IT" />
     <summary>こんにちは、債権請求書領域のエンジニアの hachi です。freee Developers Advent Calendar 2026 の12月4日(金)の記事です。 さて、先日会社の同僚と飲んでいたら、「hachi san はいつも仕事を楽しそうにしているのがいいですよね」と言われました。 確かになぁということで、自分が楽しく仕事するために心がけているこ...</summary>
-  </entry>
-  <entry>
-    <title>世の中の理系学部生は「どれだけ頑張っても月1000円のAIに何もかも負けている」という事実にどう折り合いをつけているのか？→AIによって今後の理系や文系のあり方が議論に</title>
-    <id>https://togetter.com/li/2778513</id>
-    <link href="https://togetter.com/li/2778513" />
-    <updated>2026-12-04T15:57:40+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>。枕 @910mkr 世の中の理系学部生は、どれだけ頑張っても月1000円のAIに何もかも負けているという事実にどう折り合いをつけているのか気になる 俺は化学系だからまだ研究の道に行けば人である理由が出来るけど学部卒なら文字通りの属人性が全くないし、情報系とか数学系の人はもう院にすら意味なさそう 2026-12-04 11:05...</summary>
-  </entry>
-  <entry>
-    <title>Keeping HTTPS Connections Safe in Chrome</title>
-    <id>https://blog.google/security/keeping-https-connections-safe-in-chrome/</id>
-    <link href="https://blog.google/security/keeping-https-connections-safe-in-chrome/" />
-    <updated>2026-12-04T15:00:53+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Chrome has been making substantial progress towards advancing PQC across the web for over a decade, and is working to shift the ecosystem at a further accelerated pace to reflect increased urgency. As…</summary>
-  </entry>
-  <entry>
-    <title>中国が人型ロボット向けに「感情停止スイッチ」を提案、「親密な身体的接触」にユーザーの承認を求める案も</title>
-    <id>https://gigazine.net/news/20261204-china-humanoid-robot-kill-switch/</id>
-    <link href="https://gigazine.net/news/20261204-china-humanoid-robot-kill-switch/" />
-    <updated>2026-12-04T11:42:56+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>中国でAIを搭載した人型ロボットが介護・育児などの分野に浸透し始めていること受け、中国当局が人型ロボットに対する規制案を提案しました。厳格な倫理規定を求め、人間が感情的に依存しないような規制を求めるものです。 我国拟制定标准规范人形机器人伦理设计要求-新华网 https://www.news.cn/20261202/7f09109049264...</summary>
-  </entry>
-  <entry>
-    <title>WireGuardがAIによる暗号解読の進展に対応しポスト量子暗号や「WireGuard v2」について公表</title>
-    <id>https://gigazine.net/news/20261204-post-quantum-wireguard-v2/</id>
-    <link href="https://gigazine.net/news/20261204-post-quantum-wireguard-v2/" />
-    <updated>2026-12-04T07:07:47+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>オープンソースのVPNアプリを開発するWireGuardのプロジェクトリーダーを務めるジェイソン・ドネンフェルド氏は、AIの進化による暗号解読の進展が暗号セキュリティに与える影響に対してメッセージを発信し、将来を見据えた具体的な対策を講じていることを明らかにしました。 Post Quantum WireGuard, WireGuard v2, ongo...</summary>
   </entry>
 </feed>
