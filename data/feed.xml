@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-06T01:00:13.480946+09:00</updated>
+  <updated>2026-12-06T01:30:13.126722+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>#28 Rex</title>
+    <id>https://blog.lai.so/2026-12-05/</id>
+    <link href="https://blog.lai.so/2026-12-05/" />
+    <updated>2026-12-05T21:26:15+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>前回のOrca Botsの記事で少し触れた、Ghostty 作者の Mitchell Hashimoto らの新会社 Superlogical が出した端末・マルチプレクサー Rex が、パブリックテストを経て誰でも試せるようになりました。ただし現在 Mac と iOS のアプリのみで、Windows や Linux、Android のクライアントアプリはまだアルファ版でDiscordから...</summary>
+  </entry>
+  <entry>
+    <title>Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions - AWS</title>
+    <id>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/</id>
+    <link href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/" />
+    <updated>2026-12-03T13:21:43+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>88% of agent pilots stall. Learn what the rest do differently</summary>
+  </entry>
   <entry>
     <title>AIで失敗しがちなHTMLコーディング</title>
     <id>https://speakerdeck.com/clockmaker/261205-ai-slop</id>
@@ -90,9 +106,9 @@
     <title>47年前のPCでLLM</title>
     <id>https://zenn.dev/churadata/articles/f1d7b6de0ee52e</id>
     <link href="https://zenn.dev/churadata/articles/f1d7b6de0ee52e" />
-    <updated>2026-12-04T00:00:37+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>最近は業務でもローカルLLMの実行環境について調査することが多くなってきました。 LLMを動かすとなるとGPUの性能やメモリ容量などが気になるところですが、今回は少し違った方向性で、1979年に発売されたPC-8001でローカルLLMを利用する環境を作ってみました。 以前、Z80を使った自作PCについての記事を書きました。 その後、Z80のアセンブラやエミュレータなどを実装したりしていたのですが、…</summary>
+    <updated>2026-12-04T13:30:48+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>最近は業務でもローカルLLMの実行環境について調査することが多くなってきました。 LLMを動かすとなるとGPUの性能やメモリ容量などが気になるところですが、今回は少し違った方向性で、1979年に発売されたPC-8001でローカルLLMを利用する環境を作ってみました。 以前、Z80を使った自作PCについての記事を書きました。 そ...</summary>
   </entry>
   <entry>
     <title>misskeyドメインとその後について - アザラシの雑記</title>
@@ -410,9 +426,9 @@
     <title>Claude Code のサブスクリプションで e2e を動かす</title>
     <id>https://zenn.dev/ubie_dev/articles/ec5badae9082af</id>
     <link href="https://zenn.dev/ubie_dev/articles/ec5badae9082af" />
-    <updated>2026-12-05T00:53:37+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事は e2e Advent Calendar の5日目です。 こんにちは！みんなテストしてますか！ 先日ご紹介した AIエージェント時代のE2E自動テストフレームワーク "e2e" ですが、動かすにはもちろんAIが必要になります。コマンド一発でセットアップ出来ます。早速やってみましょう。 ……おや？Claude Code が無いですね？ 実は、Claudeのサブスクリプションは外部のエージェ…</summary>
+    <updated>2026-12-05T10:48:04+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>この記事は e2e Advent Calendar の5日目です。 こんにちは！みんなテストしてますか！ 先日ご紹介した AIエージェント時代のE2E自動テストフレームワーク "e2e" ですが、動かすにはもちろんAIが必要になります。コマンド一発でセットアップ出来ます。早速やってみましょう。 ◆ Which model for agent steps? No API key...</summary>
   </entry>
   <entry>
     <title>キヤノンのフォトコンテスト入賞作品に「AI生成では？」と大激論…→被写体や撮影技術、RAWデータ…写真の真正性はどう証明できるのか？</title>
@@ -682,9 +698,9 @@
     <title>コーディングエージェントのハーネスは自作せよ（このように）</title>
     <id>https://zenn.dev/finatext/articles/5f8e8dc8a4bc41</id>
     <link href="https://zenn.dev/finatext/articles/5f8e8dc8a4bc41" />
-    <updated>2026-12-04T21:03:52+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>ナウキャストCTOの隅田です。 コーディングエージェント周りで面白いトピックが社内にたくさんあり、何とか時間を確保して発信していかねばと思っています。いいね&amp;ブクマしてもらえると私が発信に時間を使う理由がちゃんと出来るので、面白いと思って頂ければ是非お願いします！ 余談ですが、テックブログの執筆スタイルも変えることにしました。AIで生成された長大かつ均一的な文章が蔓延る世の中、個人としての思想/主…</summary>
+    <updated>2026-12-04T22:28:14+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>導入 ナウキャストCTOの隅田です。 コーディングエージェント周りで面白いトピックが社内にたくさんあり、何とか時間を確保して発信していかねばと思っています。いいね&amp;ブクマしてもらえると私が発信に時間を使う理由がちゃんと出来るので、面白いと思って頂ければ是非お願いします！ 余談ですが、テックブログの執筆ス...</summary>
   </entry>
   <entry>
     <title>当社サービスへの不正アクセスに関するご報告 | ジョーシス - アイデンティティセキュリティ基盤</title>
@@ -789,21 +805,5 @@
     <updated>2026-12-04T13:55:35+09:00</updated>
     <category term="はてブ IT" />
     <summary>「Google Antigravity」が「Eclipse」に対応、無料枠でも利用できる拡張機能が登場／「VS Code」、「Visual Studio」、「JetBrains」、「Xcode」、「Zed」に続く公式提供</summary>
-  </entry>
-  <entry>
-    <title>YAPC::Tokyo 2026 で登壇、そして好奇心とキャリア</title>
-    <id>https://zenn.dev/koyo/articles/cb09888be48cd3</id>
-    <link href="https://zenn.dev/koyo/articles/cb09888be48cd3" />
-    <updated>2026-12-04T12:58:50+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>昨年福岡で開催されていた YAPC に参加しました。実はそれが初参加で、その時に「ここで発表できたらいいなぁ」と思っていたところ、なんと今年は採択いただき登壇できることになりました。 発表内容は、どこかで本っっっっっっっ当に話したいと思っていた内容で、昨年書いた記事をベースにそこに至るまでの経緯についてもまとめた内容となりました。 発表自体は泥臭い内容なんですが「現実的に切実な課題を、多くのステー…</summary>
-  </entry>
-  <entry>
-    <title>ウォーレン・バフェットが「最後の投資先」に選んだ“AI企業”の実名【保有額は6兆円を超えた】</title>
-    <id>https://diamond.jp/articles/-/404958</id>
-    <link href="https://diamond.jp/articles/-/404958" />
-    <updated>2026-12-04T09:54:07+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>「投資の神様」ウォーレン・バフェット氏が生前最後の大型投資先に選んだのは、あるAI関連企業でした。同氏のCEO退任後もバークシャーは買い増しを続け、保有額は6兆円規模に。AIバブルの崩壊が懸念される中、なぜAI投資を仕掛けたのか。バフェット氏が貫いた3つの投資原則から、AI時代に勝ち残る企業の条件を読み解く。...</summary>
   </entry>
 </feed>
