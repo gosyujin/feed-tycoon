@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-06T07:00:14.237234+09:00</updated>
+  <updated>2026-12-06T07:30:09.567652+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>zstd-rs に性能改善提案をいただいて約 2 倍早くなった</title>
+    <id>https://voluntas.ghost.io/rapid-zstd-rs/</id>
+    <link href="https://voluntas.ghost.io/rapid-zstd-rs/" />
+    <updated>2026-12-05T21:44:05+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>時雨堂では WebAssembly (WasM) で Zstd を使っているため、Wasm に特化した Zstd を Rust で実装しました。性能は正直あまり考えず堅牢性を最優先実装しました。 その結果、公式を Emscripten で Wasm 化したライブラリより 2-3 倍遅い Zstd ライブラリができあがりました。圧縮率は特に変わらないのでとても満足してい...</summary>
+  </entry>
   <entry>
     <title>AI特徴量や分析ログが飽和する時代に DuckDB × S3 で作る低コスト時系列データレイクとその活用方法</title>
     <id>https://zenn.dev/gamella/articles/4b5cdb7db100fc</id>
@@ -250,9 +258,9 @@
     <title>47年前のPCでLLM</title>
     <id>https://zenn.dev/churadata/articles/f1d7b6de0ee52e</id>
     <link href="https://zenn.dev/churadata/articles/f1d7b6de0ee52e" />
-    <updated>2026-12-04T13:30:48+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>最近は業務でもローカルLLMの実行環境について調査することが多くなってきました。 LLMを動かすとなるとGPUの性能やメモリ容量などが気になるところですが、今回は少し違った方向性で、1979年に発売されたPC-8001でローカルLLMを利用する環境を作ってみました。 以前、Z80を使った自作PCについての記事を書きました。 そ...</summary>
+    <updated>2026-12-04T00:00:37+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>最近は業務でもローカルLLMの実行環境について調査することが多くなってきました。 LLMを動かすとなるとGPUの性能やメモリ容量などが気になるところですが、今回は少し違った方向性で、1979年に発売されたPC-8001でローカルLLMを利用する環境を作ってみました。 以前、Z80を使った自作PCについての記事を書きました。 その後、Z80のアセンブラやエミュレータなどを実装したりしていたのですが、…</summary>
   </entry>
   <entry>
     <title>misskeyドメインとその後について - アザラシの雑記</title>
@@ -570,9 +578,9 @@
     <title>Claude Code のサブスクリプションで e2e を動かす</title>
     <id>https://zenn.dev/ubie_dev/articles/ec5badae9082af</id>
     <link href="https://zenn.dev/ubie_dev/articles/ec5badae9082af" />
-    <updated>2026-12-05T10:48:04+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>この記事は e2e Advent Calendar の5日目です。 こんにちは！みんなテストしてますか！ 先日ご紹介した AIエージェント時代のE2E自動テストフレームワーク "e2e" ですが、動かすにはもちろんAIが必要になります。コマンド一発でセットアップ出来ます。早速やってみましょう。 ◆ Which model for agent steps? No API key...</summary>
+    <updated>2026-12-05T00:53:37+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は e2e Advent Calendar の5日目です。 こんにちは！みんなテストしてますか！ 先日ご紹介した AIエージェント時代のE2E自動テストフレームワーク "e2e" ですが、動かすにはもちろんAIが必要になります。コマンド一発でセットアップ出来ます。早速やってみましょう。 ……おや？Claude Code が無いですね？ 実は、Claudeのサブスクリプションは外部のエージェ…</summary>
   </entry>
   <entry>
     <title>キヤノンのフォトコンテスト入賞作品に「AI生成では？」と大激論…→被写体や撮影技術、RAWデータ…写真の真正性はどう証明できるのか？</title>
@@ -797,13 +805,5 @@
     <updated>2026-12-04T00:02:43+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>なぜ、初代 DN1 で 3.3.1 を起動したいのか 初代 Cisco Catalyst Center アプライアンス（DN1-HW-APL、以下 DN1）は、2019 年 2 月 15 日に EoL のアナウンスが出ており、公式サポートの最終リリースは 2.3.7.9 ...</summary>
-  </entry>
-  <entry>
-    <title>AIで食事管理してズボラでもデブ =&gt; 細マッチョになりたい</title>
-    <id>https://qiita.com/HERUESTA/items/8ac123594c7c6cde1070?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/HERUESTA/items/8ac123594c7c6cde1070?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-03T20:49:04+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>※これは「株式会社ネクスウェイ Advent Calendar 2026」4日目の記事です🎄 あらゆるコミュニケーションを支援する株式会社ネクスウェイの開発メンバーが、好きな技術・取り組み・学びをゆるく書いていきます はじめに 事の初めは9月ごろに健康診断を受けた際に、...</summary>
   </entry>
 </feed>
