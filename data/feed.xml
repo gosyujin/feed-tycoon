@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-07T05:30:17.744623+09:00</updated>
+  <updated>2026-12-07T06:00:15.973146+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Chrome の P-256 CA サポート廃止予告（2027年3月）を受けて、ACM で発行した証明書チェーンを確認してみた | DevelopersIO</title>
+    <id>https://dev.classmethod.jp/articles/acm-chrome-p256-ca-chain/</id>
+    <link href="https://dev.classmethod.jp/articles/acm-chrome-p256-ca-chain/" />
+    <updated>2026-12-06T21:55:01+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Chrome の P-256 CA サポート廃止予告（2027年3月）を受けて、ACM で発行した証明書チェーンを確認してみた | DevelopersIO</summary>
+  </entry>
   <entry>
     <title>【期限あり】年末年始までに確認したい GitHub の変更 12 件：pull_request_target・code review 課金・モデルルール廃止ほか</title>
     <id>https://qiita.com/shahin0809/items/5a80b542d256cc2f0bae?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
@@ -119,20 +127,20 @@
     <summary>You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reloa…</summary>
   </entry>
   <entry>
-    <title>マンションの屋上にStarlinkを置かせてもらった話</title>
-    <id>https://zenn.dev/oukoda/articles/d3f7bfa8771698</id>
-    <link href="https://zenn.dev/oukoda/articles/d3f7bfa8771698" />
-    <updated>2026-12-06T09:07:18+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>こちらは、GENDA Advent Calendar 2026 シリーズ3 4日目の記事です。 はじめに こんにちは！ みなさんは時間帯によって通信速度がガクッと落ちて困った経験はありませんか？ 私はマンションに住んでいるんですが、夜になるとネットが遅くなることにずっと悩まされていました。 夜（20〜23時台）は平均で8Mbpsくらいしか...</summary>
-  </entry>
-  <entry>
     <title>Google Apps Scriptをローカルで開発する</title>
     <id>https://zenn.dev/bita/articles/a78c1aac88a69b</id>
     <link href="https://zenn.dev/bita/articles/a78c1aac88a69b" />
     <updated>2026-12-06T09:00:07+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>🎅 本記事はbitA Tech Blog Advent Calendar 2026 6日目の記事です。 弊社ではGoogle Workspaceを導入しており、私はGoogle Apps Script（以下、Apps Script）を使って、ちょっとしたツールを作ったり、作業を自動化したりしています。 Apps Scriptはブラウザ上で編集が可能ですが、claspを導入することでローカルでも開発…</summary>
+  </entry>
+  <entry>
+    <title>マンションの屋上にStarlinkを置かせてもらった話</title>
+    <id>https://zenn.dev/oukoda/articles/d3f7bfa8771698</id>
+    <link href="https://zenn.dev/oukoda/articles/d3f7bfa8771698" />
+    <updated>2026-12-04T05:00:57+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>こちらは、GENDA Advent Calendar 2026 シリーズ3 4日目の記事です。 こんにちは！ みなさんは時間帯によって通信速度がガクッと落ちて困った経験はありませんか？ 私はマンションに住んでいるんですが、夜になるとネットが遅くなることにずっと悩まされていました。 夜（20〜23時台）は平均で8Mbpsくらいしか出ていませんでした。 最終的にStarlinkを導入したところ、導入直…</summary>
   </entry>
   <entry>
     <title>Claude Duet からできることがややこしい</title>
@@ -346,9 +354,9 @@
     <title>仕様書を、AI が読める形にした：取得・整形・振り分けの設計</title>
     <id>https://zenn.dev/mediba/articles/8ac621d40b67da</id>
     <link href="https://zenn.dev/mediba/articles/8ac621d40b67da" />
-    <updated>2026-12-06T13:59:44+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>仕様書が社内の wiki に大量にあり、人が探すのも大変です。AI に聞くと、もっと困りました。私が使った範囲では、書いていないことをそれらしく補って答えてしまうことがあったためです。 そこで、仕様書をまるごとローカルの Markdown に取り込み、AI が探索しやすい形に整えました。この記事では、その設計を、取得・...</summary>
+    <updated>2026-12-06T07:00:05+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>仕様書が社内の wiki に大量にあり、人が探すのも大変です。AI に聞くと、もっと困りました。私が使った範囲では、書いていないことをそれらしく補って答えてしまうことがあったためです。 そこで、仕様書をまるごとローカルの Markdown に取り込み、AI が探索しやすい形に整えました。この記事では、その設計を、取得・整形・振り分けの 3 つに分けて書きます。 先に、前提を 3 つ断っておきます。…</summary>
   </entry>
   <entry>
     <title>AIに任せて作った個人ツールたち</title>
@@ -797,13 +805,5 @@
     <updated>2026-12-05T07:09:38+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>はじめに 先日副業で受けた Web システムのモックが、2回目のデプロイで落ちるという事象がありました。 今回はその原因と対応を備忘録として残しておこうと思い、執筆しました。 デプロイが落ちた際の概要は以下の通り。 ローカルでは問題なく動き、1回目のデプロイも成功していま...</summary>
-  </entry>
-  <entry>
-    <title>ポケモン151匹で一番長くなるしりとりを見つけたい①【深さ優先探索編】</title>
-    <id>https://qiita.com/ishi720/items/8e108332ffed2b833587?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/ishi720/items/8e108332ffed2b833587?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-05T07:07:56+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに ポケモンしりとりで、一番長く続けられる最強の並びを知っていたら、ポケモンしりとりマスターになれると思いませんか？ ということで、初代ポケモン151匹で一番長く続くしりとりの並びを見つけて、ポケモンしりとりマスターを目指すことにしました。 151匹の並べ方は膨大で...</summary>
   </entry>
 </feed>
