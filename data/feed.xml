@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-07T01:30:18.650125+09:00</updated>
+  <updated>2026-12-07T02:00:16.092228+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>暗号技術を知ろう</title>
+    <id>https://speakerdeck.com/tetsu1008/angou-gijutsu-o-shirou</id>
+    <link href="https://speakerdeck.com/tetsu1008/angou-gijutsu-o-shirou" />
+    <updated>2026-12-06T17:59:27+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Annual Pro sale · Save $30 Have presentations of your own? Share with private links, password protection, and more control over your work.</summary>
+  </entry>
   <entry>
     <title>GitHub - sohzm/winedroid: run android apps on web, linux, macOS and windows</title>
     <id>https://github.com/sohzm/winedroid</id>
@@ -15,20 +23,20 @@
     <summary>You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reloa…</summary>
   </entry>
   <entry>
+    <title>マンションの屋上にStarlinkを置かせてもらった話</title>
+    <id>https://zenn.dev/oukoda/articles/d3f7bfa8771698</id>
+    <link href="https://zenn.dev/oukoda/articles/d3f7bfa8771698" />
+    <updated>2026-12-06T09:07:18+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>こちらは、GENDA Advent Calendar 2026 シリーズ3 4日目の記事です。 はじめに こんにちは！ みなさんは時間帯によって通信速度がガクッと落ちて困った経験はありませんか？ 私はマンションに住んでいるんですが、夜になるとネットが遅くなることにずっと悩まされていました。 夜（20〜23時台）は平均で8Mbpsくらいしか...</summary>
+  </entry>
+  <entry>
     <title>Google Apps Scriptをローカルで開発する</title>
     <id>https://zenn.dev/bita/articles/a78c1aac88a69b</id>
     <link href="https://zenn.dev/bita/articles/a78c1aac88a69b" />
     <updated>2026-12-06T09:00:07+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>🎅 本記事はbitA Tech Blog Advent Calendar 2026 6日目の記事です。 弊社ではGoogle Workspaceを導入しており、私はGoogle Apps Script（以下、Apps Script）を使って、ちょっとしたツールを作ったり、作業を自動化したりしています。 Apps Scriptはブラウザ上で編集が可能ですが、claspを導入することでローカルでも開発…</summary>
-  </entry>
-  <entry>
-    <title>マンションの屋上にStarlinkを置かせてもらった話</title>
-    <id>https://zenn.dev/oukoda/articles/d3f7bfa8771698</id>
-    <link href="https://zenn.dev/oukoda/articles/d3f7bfa8771698" />
-    <updated>2026-12-04T05:00:57+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>こちらは、GENDA Advent Calendar 2026 シリーズ3 4日目の記事です。 こんにちは！ みなさんは時間帯によって通信速度がガクッと落ちて困った経験はありませんか？ 私はマンションに住んでいるんですが、夜になるとネットが遅くなることにずっと悩まされていました。 夜（20〜23時台）は平均で8Mbpsくらいしか出ていませんでした。 最終的にStarlinkを導入したところ、導入直…</summary>
   </entry>
   <entry>
     <title>Claude Duet からできることがややこしい</title>
@@ -87,20 +95,20 @@
     <summary>はじめに 私が担当する Web SaaS プロダクトでは、チーム全体ですべての開発を AI コーディングエージェントで行っている。 その中で、複数の子 Issue からなる中〜大規模な機能開発（Epic）を安定して任せるための開発プロセスを整備し、実際の開発で運用した。 設計と動作確認チェックリストの作成を Gemini 4 Neon（...</summary>
   </entry>
   <entry>
-    <title>ミッチェル・ハシモト氏が開発を主導するターミナルマルチプレクサ「Rex」Mac版が正式リリース、Windows版もアーリーアクセスで提供開始</title>
-    <id>https://www.publickey1.jp/blog/26/rexmacwindows.html</id>
-    <link href="https://www.publickey1.jp/blog/26/rexmacwindows.html" />
-    <updated>2026-12-07T01:01:51+09:00</updated>
-    <category term="Publickey" />
-    <summary>HashiCorpの共同創業者ミッチェル・ハシモト氏が現在CEO兼創業者を務めるSuperlogicalは、同社初のプロダクトとなるターミナルマルチプレクサ「Rex」のMac版を正式にリリースしました。 iOS版も提供が開始され、Windo...</summary>
-  </entry>
-  <entry>
     <title>Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に</title>
     <id>https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html</id>
     <link href="https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html" />
     <updated>2026-12-07T00:58:21+09:00</updated>
     <category term="Publickey" />
     <summary>Vercelは同社が開発するWebアプリケーションフレームワークの最新版となる「Next.js 16.5」をリリースしました。 Next.jsは、ReactをベースとしたオープンソースのWebアプリケーションフレームワークです。ルーティング...</summary>
+  </entry>
+  <entry>
+    <title>ミッチェル・ハシモト氏が開発を主導するターミナルマルチプレクサ「Rex」Mac版が正式リリース、Windows版もアーリーアクセスで提供開始</title>
+    <id>https://www.publickey1.jp/blog/26/rexmacwindows.html</id>
+    <link href="https://www.publickey1.jp/blog/26/rexmacwindows.html" />
+    <updated>2026-12-06T23:41:27+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>HashiCorpの共同創業者ミッチェル・ハシモト氏が現在CEO兼創業者を務めるSuperlogicalは、同社初のプロダクトとなるターミナルマルチプレクサ「Rex」のMac版を正式にリリースしました。 iOS版も提供が開始され、Windows版とLinux版はアーリーアクセス版として提供が開始されました。 Meet Rex, now publicly available. ...</summary>
   </entry>
   <entry>
     <title>ただでさえ強いMuseにimozuruを導入して最高にしよう｜煮卵</title>
@@ -242,9 +250,9 @@
     <title>仕様書を、AI が読める形にした：取得・整形・振り分けの設計</title>
     <id>https://zenn.dev/mediba/articles/8ac621d40b67da</id>
     <link href="https://zenn.dev/mediba/articles/8ac621d40b67da" />
-    <updated>2026-12-06T07:00:05+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>仕様書が社内の wiki に大量にあり、人が探すのも大変です。AI に聞くと、もっと困りました。私が使った範囲では、書いていないことをそれらしく補って答えてしまうことがあったためです。 そこで、仕様書をまるごとローカルの Markdown に取り込み、AI が探索しやすい形に整えました。この記事では、その設計を、取得・整形・振り分けの 3 つに分けて書きます。 先に、前提を 3 つ断っておきます。…</summary>
+    <updated>2026-12-06T13:59:44+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>仕様書が社内の wiki に大量にあり、人が探すのも大変です。AI に聞くと、もっと困りました。私が使った範囲では、書いていないことをそれらしく補って答えてしまうことがあったためです。 そこで、仕様書をまるごとローカルの Markdown に取り込み、AI が探索しやすい形に整えました。この記事では、その設計を、取得・...</summary>
   </entry>
   <entry>
     <title>AIに任せて作った個人ツールたち</title>
@@ -797,13 +805,5 @@
     <updated>2026-12-03T21:05:38+09:00</updated>
     <category term="はてブ IT" />
     <summary>Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? 🐛この記事の概要 生成AIの普及により、攻撃の自動化や、AIを組み込んだアプリ特有の脆弱性が話題になることが増えてきました。そのような状況で、…</summary>
-  </entry>
-  <entry>
-    <title>ソフトウェアエンジニアの通常業務がサブロク協定の枠外、無制限残業の対象に！？</title>
-    <id>https://miyakawataku.hatenablog.com/entry/20261205/1796479829</id>
-    <link href="https://miyakawataku.hatenablog.com/entry/20261205/1796479829" />
-    <updated>2026-12-05T23:11:36+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>サイバー攻撃を口実として、国家サイバー統括室がムチャクチャな方針を検討している。ソフトウェアの設計、開発、運用、管理にかかわる労働者の通常業務について、会社が無制限に残業を命じられるようになるかもしれない。 企業のサイバー対応業務、残業上限規制の例外に 政府が指針検討（日経新聞、2026年12月5日Web版...</summary>
   </entry>
 </feed>
