@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-06T21:30:13.178747+09:00</updated>
+  <updated>2026-12-06T22:00:13.901156+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>TrustedHTML - Web API | MDN</title>
+    <id>https://developer.mozilla.org/ja/docs/Web/API/TrustedHTML</id>
+    <link href="https://developer.mozilla.org/ja/docs/Web/API/TrustedHTML" />
+    <updated>2026-12-06T18:15:27+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>TrustedHTML は信頼型 API のインターフェイスで、開発者が注入先に挿入して HTML としてレンダリングできる文字列を表します。これらのオブジェクトは TrustedTypePolicy.createHTML() によって作成されるため、コンストラクターはありません。 TrustedHTML オブジェクトの値は、オブジェクトの作成時に設定され、公開...</summary>
+  </entry>
+  <entry>
+    <title>LLMを利用したクリプトbotに関する考察・注意点｜あいかわ ひびき(Hibiki Aikawa)</title>
+    <id>https://note.com/brave_acacia668/n/nfa0a46d09e0b</id>
+    <link href="https://note.com/brave_acacia668/n/nfa0a46d09e0b" />
+    <updated>2026-12-06T13:51:32+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>こちらは botter／AI投資 Advent Calendar 2026 6日目の記事です。 あいかわと申します。 つい先日2ヶ月間かけて15ドルから20000ドルを超える水準まで資産を増やすことに成功し月次A級を達成しました。 この記事では上記のBotに関する個人的知見を共有できればと思っています。 作成したBotについて一般に"クリプトbot"...</summary>
+  </entry>
+  <entry>
+    <title>My second-hand 5G router came with a Tailscale backdoor named after me</title>
+    <id>https://blog.euhe.eu/posts/second-hand-router-backdoor/</id>
+    <link href="https://blog.euhe.eu/posts/second-hand-router-backdoor/" />
+    <updated>2026-12-06T09:23:30+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>My second-hand 5G router came with a Tailscale backdoor named after me I bought a Telstra 5G Modem 2 on Bazoš. It arrived logged in to a stranger's Tailscale network as an exit node with access to my…</summary>
+  </entry>
   <entry>
     <title>AIで「自律化」するドローン兵器 開発者が「死ぬほど恐れる」未来：朝日新聞</title>
     <id>https://www.asahi.com/articles/ASVD342CDVD3UEFT00BM.html</id>
@@ -82,9 +106,9 @@
     <title>仕様書を、AI が読める形にした：取得・整形・振り分けの設計</title>
     <id>https://zenn.dev/mediba/articles/8ac621d40b67da</id>
     <link href="https://zenn.dev/mediba/articles/8ac621d40b67da" />
-    <updated>2026-12-06T07:00:05+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>仕様書が社内の wiki に大量にあり、人が探すのも大変です。AI に聞くと、もっと困りました。私が使った範囲では、書いていないことをそれらしく補って答えてしまうことがあったためです。 そこで、仕様書をまるごとローカルの Markdown に取り込み、AI が探索しやすい形に整えました。この記事では、その設計を、取得・整形・振り分けの 3 つに分けて書きます。 先に、前提を 3 つ断っておきます。…</summary>
+    <updated>2026-12-06T13:59:44+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>仕様書が社内の wiki に大量にあり、人が探すのも大変です。AI に聞くと、もっと困りました。私が使った範囲では、書いていないことをそれらしく補って答えてしまうことがあったためです。 そこで、仕様書をまるごとローカルの Markdown に取り込み、AI が探索しやすい形に整えました。この記事では、その設計を、取得・...</summary>
   </entry>
   <entry>
     <title>AIに任せて作った個人ツールたち</title>
@@ -781,29 +805,5 @@
     <updated>2026-12-05T14:38:50+09:00</updated>
     <category term="はてブ IT" />
     <summary>某MAプラットフォームの情報流出をきっかけに、企業が自社のデータをSaaSに預けることの是非が議論されている。外部ベンダーやSaaSへの依存を見直す動きの中で再び注目を集めているのが「内製開発」だ。 2010年代後半には DXの遅れに対する危機感や新興テック企業の台頭という外圧に押されて伝統的企業の内製化が進んだ...</summary>
-  </entry>
-  <entry>
-    <title>脆弱性判断AI Agentのおかげで安眠できる</title>
-    <id>https://zenn.dev/wwwave/articles/9ceb0469e24c1e</id>
-    <link href="https://zenn.dev/wwwave/articles/9ceb0469e24c1e" />
-    <updated>2026-12-04T23:58:57+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>連日、フレームワークやパッケージの様々な脆弱性が報告され、エンジニアは対応に追われていますね。PHPの脆弱性ではニュースになるほどで、自分もなんとなくドキドキしてあまり眠れませんでした。 そこで、脆弱性対応に関しての課題を解決するAI Agent作成し、運用を開始しましたので、紹介します。 毎日多くの脆弱性が公開されていますね。調べてみたら、脆弱性の報告数自体は6年で4.3倍増えているそうです。(…</summary>
-  </entry>
-  <entry>
-    <title>AIが運用する時代のSaaS DB構成考察 - re:Invent 2026での発表を添えて -</title>
-    <id>https://speakerdeck.com/myfinder/agent-native-saas-db-dot-pptx</id>
-    <link href="https://speakerdeck.com/myfinder/agent-native-saas-db-dot-pptx" />
-    <updated>2026-12-05T17:10:43+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>ENGINEERING COMMUNITY / 15 MIN AIが運用する時代の SaaS DB構成考察 ― re:Invent 2026での発表を添えて ― 人間中心の DB Branching AI中心の運用 開発者が操作・管理 安全な試行錯誤 制約の中で自律実行 AIに運用を任せられる DBは、どんな構成か？ AI-NATIVE SAAS DATABASE / re:Invent 2026…</summary>
-  </entry>
-  <entry>
-    <title>5.4億円の行政相談システム AI活用1時間で作成できたと問題提起</title>
-    <id>https://news.tv-asahi.co.jp/news_politics/articles/900205974.html</id>
-    <link href="https://news.tv-asahi.co.jp/news_politics/articles/900205974.html" />
-    <updated>2026-12-05T16:05:21+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>3 政府が5億円余りの開発費用などをかけた、行政に関する相談を受け付けるチャットボットがあります。チームみらいの安野貴博党首は、これと同等のシステムをライブ配信しながら1時間ほどで作成してみせ、使いにくさやお金をかけすぎだと問題提起しました。 （「グッド！モーニング」2026年12月5日放送分より） 行政相...</summary>
   </entry>
 </feed>
