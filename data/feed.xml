@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-06T17:30:13.061538+09:00</updated>
+  <updated>2026-12-06T17:58:35.451542+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>脆弱性検知ツール作ってみた</title>
+    <id>https://zenn.dev/wwwave/articles/25eedc6bb7a468</id>
+    <link href="https://zenn.dev/wwwave/articles/25eedc6bb7a468" />
+    <updated>2026-12-05T18:14:00+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は、社内アドベントカレンダー12/5の記事です。 最近、脆弱性の情報が次から次へと発表されて大変ですよね。 どういう脆弱性なのか、自分たちのプロダクトには関係あるのかなどなど 情報のキャッチアップと対応の判断がとにかく求められて大変です。 今回はその問題を少しでも解決するための脆弱性検知ツールを作成してみました。 今回はGASのWebアプリとして作りました。 画面はこんな感じ。 ※テスト用…</summary>
+  </entry>
   <entry>
     <title>手動診断でしか見つからない脆弱性の話</title>
     <id>https://qiita.com/OedoSheeran/items/a1de3ee9ed1821d26ca3?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
@@ -674,9 +682,9 @@
     <title>脆弱性判断AI Agentのおかげで安眠できる</title>
     <id>https://zenn.dev/wwwave/articles/9ceb0469e24c1e</id>
     <link href="https://zenn.dev/wwwave/articles/9ceb0469e24c1e" />
-    <updated>2026-12-05T05:34:23+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>連日、フレームワークやパッケージの様々な脆弱性が報告され、エンジニアは対応に追われていますね。PHPの脆弱性ではニュースになるほどで、自分もなんとなくドキドキしてあまり眠れませんでした。 そこで、脆弱性対応に関しての課題を解決するAI Agent作成し、運用を開始しましたので、紹介します。 課題 毎日多くの脆...</summary>
+    <updated>2026-12-04T23:58:57+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>連日、フレームワークやパッケージの様々な脆弱性が報告され、エンジニアは対応に追われていますね。PHPの脆弱性ではニュースになるほどで、自分もなんとなくドキドキしてあまり眠れませんでした。 そこで、脆弱性対応に関しての課題を解決するAI Agent作成し、運用を開始しましたので、紹介します。 毎日多くの脆弱性が公開されていますね。調べてみたら、脆弱性の報告数自体は6年で4.3倍増えているそうです。(…</summary>
   </entry>
   <entry>
     <title>AIが運用する時代のSaaS DB構成考察 - re:Invent 2026での発表を添えて -</title>
@@ -797,13 +805,5 @@
     <updated>2026-12-04T18:13:04+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>はじめに この記事は クロスマート・テック Advent Calendar 2026 4日目の記事です。 クロスマートでバックエンドをメインに開発しているたけG（@pouhiroshi）です。 今日はコードやアーキテクチャの細かい話ではなく、最近のAIとの向き合い方につい...</summary>
-  </entry>
-  <entry>
-    <title>そろそろ Active Directory は終わりにしようか</title>
-    <id>https://qiita.com/murasamelabo/items/df5879377310054004a7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/murasamelabo/items/df5879377310054004a7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-04T17:35:58+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>※こんなタイトルを付けましたが、オンプレミス Active Directory を終息して、Entra ID に移行しよう、という記事ではありません。 TL;DR Active Directory の各概念について、概要、詳細、実機での動きまでを説明するドキュメント「Ho...</summary>
   </entry>
 </feed>
