@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-06T10:30:13.322728+09:00</updated>
+  <updated>2026-12-06T11:00:16.071730+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>バラバラだったUIコンポーネントをReact Ariaで揃えていく - Timee Product Team Blog</title>
+    <id>https://tech.timee.co.jp/entry/Introduction-react-aria</id>
+    <link href="https://tech.timee.co.jp/entry/Introduction-react-aria" />
+    <updated>2026-12-06T07:29:53+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>この記事は、Timee Product Advent Calendar 2026 シリーズ2の6日目の記事です。 はじめまして、ryuです。今年、新卒入社したエンジニアです。 今回はReact Ariaの導入をしたので、その紹介をします。 はじめに React Aria の概要 React Aria を選んだ理由 React Aria での実装例 className を合成するヘルパー cx Se…</summary>
+  </entry>
+  <entry>
+    <title>Railsから盗んだもの盗まなかったもの</title>
+    <id>https://speakerdeck.com/moznion/shounanka7</id>
+    <link href="https://speakerdeck.com/moznion/shounanka7" />
+    <updated>2026-12-05T17:12:30+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>湘.なんか #7の発表資料です #湘なんか https://shonanka.connpass.com/event/408918/</summary>
+  </entry>
+  <entry>
+    <title>なぜパスキーは安全だと言われている？自分の言葉で説明できますか？ - Qiita</title>
+    <id>https://qiita.com/TooMe/items/d7a8c1821456a5db8464</id>
+    <link href="https://qiita.com/TooMe/items/d7a8c1821456a5db8464" />
+    <updated>2026-12-05T07:54:48+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>英語も Auth まで同じなので、それぞれ AuthN、AuthZ と略して区別されることがあります。 英語の意味から理解する 英語の意味から考えると、2つの違いがはっきりします。 authenticate は「本人であること(本物であること)を確かめる」という意味です。 Google Authenticator や Microsoft Authenticator というアプリ...</summary>
+  </entry>
   <entry>
     <title>AnthropicとOpenAIが未公開のAIモデルで「既存の暗号技術の弱点」を発見したと共同声明、耐量子暗号への移行を2027年前半に前倒し</title>
     <id>https://gigazine.net/news/20261206-anthropic-openai-statement-on-cryptography/</id>
@@ -338,9 +362,9 @@
     <title>47年前のPCでLLM</title>
     <id>https://zenn.dev/churadata/articles/f1d7b6de0ee52e</id>
     <link href="https://zenn.dev/churadata/articles/f1d7b6de0ee52e" />
-    <updated>2026-12-04T13:30:48+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>最近は業務でもローカルLLMの実行環境について調査することが多くなってきました。 LLMを動かすとなるとGPUの性能やメモリ容量などが気になるところですが、今回は少し違った方向性で、1979年に発売されたPC-8001でローカルLLMを利用する環境を作ってみました。 以前、Z80を使った自作PCについての記事を書きました。 そ...</summary>
+    <updated>2026-12-04T00:00:37+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>最近は業務でもローカルLLMの実行環境について調査することが多くなってきました。 LLMを動かすとなるとGPUの性能やメモリ容量などが気になるところですが、今回は少し違った方向性で、1979年に発売されたPC-8001でローカルLLMを利用する環境を作ってみました。 以前、Z80を使った自作PCについての記事を書きました。 その後、Z80のアセンブラやエミュレータなどを実装したりしていたのですが、…</summary>
   </entry>
   <entry>
     <title>misskeyドメインとその後について - アザラシの雑記</title>
@@ -418,9 +442,9 @@
     <title>脆弱性判断AI Agentのおかげで安眠できる</title>
     <id>https://zenn.dev/wwwave/articles/9ceb0469e24c1e</id>
     <link href="https://zenn.dev/wwwave/articles/9ceb0469e24c1e" />
-    <updated>2026-12-05T05:34:23+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>連日、フレームワークやパッケージの様々な脆弱性が報告され、エンジニアは対応に追われていますね。PHPの脆弱性ではニュースになるほどで、自分もなんとなくドキドキしてあまり眠れませんでした。 そこで、脆弱性対応に関しての課題を解決するAI Agent作成し、運用を開始しましたので、紹介します。 課題 毎日多くの脆...</summary>
+    <updated>2026-12-04T23:58:57+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>連日、フレームワークやパッケージの様々な脆弱性が報告され、エンジニアは対応に追われていますね。PHPの脆弱性ではニュースになるほどで、自分もなんとなくドキドキしてあまり眠れませんでした。 そこで、脆弱性対応に関しての課題を解決するAI Agent作成し、運用を開始しましたので、紹介します。 毎日多くの脆弱性が公開されていますね。調べてみたら、脆弱性の報告数自体は6年で4.3倍増えているそうです。(…</summary>
   </entry>
   <entry>
     <title>AIが運用する時代のSaaS DB構成考察 - re:Invent 2026での発表を添えて -</title>
@@ -658,9 +682,9 @@
     <title>Claude Code のサブスクリプションで e2e を動かす</title>
     <id>https://zenn.dev/ubie_dev/articles/ec5badae9082af</id>
     <link href="https://zenn.dev/ubie_dev/articles/ec5badae9082af" />
-    <updated>2026-12-05T10:48:04+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>この記事は e2e Advent Calendar の5日目です。 こんにちは！みんなテストしてますか！ 先日ご紹介した AIエージェント時代のE2E自動テストフレームワーク "e2e" ですが、動かすにはもちろんAIが必要になります。コマンド一発でセットアップ出来ます。早速やってみましょう。 ◆ Which model for agent steps? No API key...</summary>
+    <updated>2026-12-05T00:53:37+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は e2e Advent Calendar の5日目です。 こんにちは！みんなテストしてますか！ 先日ご紹介した AIエージェント時代のE2E自動テストフレームワーク "e2e" ですが、動かすにはもちろんAIが必要になります。コマンド一発でセットアップ出来ます。早速やってみましょう。 ……おや？Claude Code が無いですね？ 実は、Claudeのサブスクリプションは外部のエージェ…</summary>
   </entry>
   <entry>
     <title>キヤノンのフォトコンテスト入賞作品に「AI生成では？」と大激論…→被写体や撮影技術、RAWデータ…写真の真正性はどう証明できるのか？</title>
@@ -781,29 +805,5 @@
     <updated>2026-12-04T17:33:27+09:00</updated>
     <category term="はてブ IT" />
     <summary>2026年11月30日、イタリアのデジタル権利団体Osservatorio NessunoがスパイウェアUltraMobの解析結果を公表しました。イタリアの利用者に向けて配布されたAndroidとiPhone向けのスパイウェアで、iOS版はApp Storeに掲載されていました。ここでは関連する情報をまとめます。 UltraMobとは何か Osservatorio Nessunoが「lo...</summary>
-  </entry>
-  <entry>
-    <title>Windowsの余計な機能やOneDrive・Copilotなどを選んで削除できる「Winhance」、別PCにも簡単に繰り返し適用可能で初期設定の手間を減らせる</title>
-    <id>https://gigazine.net/news/20261204-winhance/</id>
-    <link href="https://gigazine.net/news/20261204-winhance/" />
-    <updated>2026-12-04T23:07:29+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Windowsの初期設定では普段使わない標準機能やOneDrive・Copilotの整理に時間がかかるうえ、別のPCをセットアップするたびに同じ作業を繰り返すことになります。そこで、こうした余計な機能を無料で選んで削除しアップデート後の再インストールも防げるほか、設定を保存して別PCにも簡単に繰り返し適用できるユーティリ...</summary>
-  </entry>
-  <entry>
-    <title>ZOZO、取引先1506社の振込口座情報も漏えい 開発環境、顧客データはマスキングも他は対象外</title>
-    <id>https://www.itmedia.co.jp/news/article/2612/04/2000003745/</id>
-    <link href="https://www.itmedia.co.jp/news/article/2612/04/2000003745/" />
-    <updated>2026-12-04T20:19:26+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>ZOZOは12月4日、ZOZOTOWNの開発環境のデータベースで保存していた取引先や従業員の情報が漏えいした、もしくはその可能性があると発表した。同社は11月27日、最大594万人分の注文情報が漏えいした可能性を発表しており、その後の調査で追加の流出が判明した。 新たに漏えいした情報は、取引先の会社名もしくは屋号、住所...</summary>
-  </entry>
-  <entry>
-    <title>レベル4自動運転、事故に至らない「ヒヤリハット」も報告義務化へ 国交省が指針</title>
-    <id>https://japan.cnet.com/article/35255842/</id>
-    <link href="https://japan.cnet.com/article/35255842/" />
-    <updated>2026-12-04T18:28:23+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>国土交通省は12月3日、レベル4の自動運転車が赤信号で交差点に進入するなど、システムの安全性に重大な影響を及ぼすおそれのある事故や異常が起きた場合、タクシー事業者など車の使用者に報告を義務づける方針を発表した。2027年中にも無人タクシーの商用運行が始まると見込み、制度整備を進める。</summary>
   </entry>
 </feed>
