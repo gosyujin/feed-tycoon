@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-07T00:30:13.223553+09:00</updated>
+  <updated>2026-12-07T01:00:15.411345+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Claude Duet からできることがややこしい</title>
+    <id>https://levelset.space/posts/claude-duet-sessions/</id>
+    <link href="https://levelset.space/posts/claude-duet-sessions/" />
+    <updated>2026-12-06T23:33:59+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Duet は，Claude Code Remote の list_events で，スレッド，クラウドセッション，RC セッションのどの記録も読める．例外は，信頼済みデバイスからしか使えない状態になったセッションだ（後述）． チャンネル Duet では，メインのチャットとは別に，話題ごとのチャンネルを作れる．チャンネルごとに別の Claude が動き...</summary>
+  </entry>
+  <entry>
+    <title>さいきんの文章の書き方や開発方法について</title>
+    <id>https://nyosegawa.com/posts/recent-writing-and-development/</id>
+    <link href="https://nyosegawa.com/posts/recent-writing-and-development/" />
+    <updated>2026-12-06T22:07:19+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>こんにちは！逆瀬川ちゃん (@gyakuse) です！ 今日はCoding Agentと一緒に文章を書いたり開発したりするときにさいきんどうしているのかを共有してみたいと思います。 文章 何を書くか 調べたものをまとめるだけの記事はあんまり書かなくなりました。調べてまとめるところまではAgentがやってくれるので、読むひとも自分...</summary>
+  </entry>
   <entry>
     <title>GitHub - microsoft/FreeHand: Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code</title>
     <id>https://github.com/microsoft/FreeHand</id>
@@ -202,9 +218,9 @@
     <title>仕様書を、AI が読める形にした：取得・整形・振り分けの設計</title>
     <id>https://zenn.dev/mediba/articles/8ac621d40b67da</id>
     <link href="https://zenn.dev/mediba/articles/8ac621d40b67da" />
-    <updated>2026-12-06T13:59:44+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>仕様書が社内の wiki に大量にあり、人が探すのも大変です。AI に聞くと、もっと困りました。私が使った範囲では、書いていないことをそれらしく補って答えてしまうことがあったためです。 そこで、仕様書をまるごとローカルの Markdown に取り込み、AI が探索しやすい形に整えました。この記事では、その設計を、取得・...</summary>
+    <updated>2026-12-06T07:00:05+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>仕様書が社内の wiki に大量にあり、人が探すのも大変です。AI に聞くと、もっと困りました。私が使った範囲では、書いていないことをそれらしく補って答えてしまうことがあったためです。 そこで、仕様書をまるごとローカルの Markdown に取り込み、AI が探索しやすい形に整えました。この記事では、その設計を、取得・整形・振り分けの 3 つに分けて書きます。 先に、前提を 3 つ断っておきます。…</summary>
   </entry>
   <entry>
     <title>AIに任せて作った個人ツールたち</title>
@@ -789,21 +805,5 @@
     <updated>2026-12-05T04:53:17+09:00</updated>
     <category term="はてブ IT" />
     <summary>家事代行サービスを手がける「ベアーズ」は、不正アクセスを受け、サービスの利用者9万7000人分余りの氏名、住所、電話番号、メールアドレス、口座情報、それに鍵を管理する情報などが漏えいしたと発表しました…</summary>
-  </entry>
-  <entry>
-    <title>Unity の落とし穴を CLAUDE.md に7行書いたら、Claude Code が踏む回数が70回中10回→0回になった</title>
-    <id>https://zenn.dev/masaki_mori72/articles/38499661c3c555</id>
-    <link href="https://zenn.dev/masaki_mori72/articles/38499661c3c555" />
-    <updated>2026-12-05T03:25:44+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>Claude Code に Unity のスクリプトを頼むと、ときどき古い書き方や落とし穴のある書き方が出てきます。おもしろいのは、正しい書き方を知っているのに使わない ことがある点です。 コメントで linearVelocity に触れておきながら、コードは非推奨の rb.velocity のままです。 そこで、プロジェクトの CLAUDE.md に「やってはいけない書き方と代わりの書き方」を7…</summary>
-  </entry>
-  <entry>
-    <title>AWS Greenlight for Agentsを自動推論 as a Serviceとして使ってみる | DevelopersIO</title>
-    <id>https://dev.classmethod.jp/articles/aws-greenlight-automated-reasoning-as-a-service/</id>
-    <link href="https://dev.classmethod.jp/articles/aws-greenlight-automated-reasoning-as-a-service/" />
-    <updated>2026-12-05T00:36:34+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>テストが「用意した道を実際に歩いてみる」方法だとすると、自動推論は「地図全体を調べて、抜け道が1本もないかを確かめる」方法です。ただし、調べるのは地図（モデル）に描かれた範囲だけです。ツールの内部実装や実際の戻り値、IAM権限などは、分析の対象外です。 また、分析エンジンには制限時間があるため、成立と...</summary>
   </entry>
 </feed>
