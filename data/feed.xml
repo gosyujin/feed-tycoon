@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-07T02:00:16.092228+09:00</updated>
+  <updated>2026-12-07T02:30:13.687389+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>各社 ontology プロダクトの思想を比較する</title>
+    <id>https://zenn.dev/aishift/articles/22a98ea5311bed</id>
+    <link href="https://zenn.dev/aishift/articles/22a98ea5311bed" />
+    <updated>2026-12-06T09:00:07+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は AI Shift Advent Calendar 2026 の 6 日目の記事です🎄 こんにちは。AIチームの村田 ( @em_portero ) です。 LLM の性能が向上し続ける近年 "何を彼らに入力するか" という問いが常に議論されているように感じます。 ChatGPT 登場後の prompt engineering に始まり、context engineering として一般…</summary>
+  </entry>
   <entry>
     <title>暗号技術を知ろう</title>
     <id>https://speakerdeck.com/tetsu1008/angou-gijutsu-o-shirou</id>
@@ -23,20 +31,20 @@
     <summary>You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reloa…</summary>
   </entry>
   <entry>
-    <title>マンションの屋上にStarlinkを置かせてもらった話</title>
-    <id>https://zenn.dev/oukoda/articles/d3f7bfa8771698</id>
-    <link href="https://zenn.dev/oukoda/articles/d3f7bfa8771698" />
-    <updated>2026-12-06T09:07:18+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>こちらは、GENDA Advent Calendar 2026 シリーズ3 4日目の記事です。 はじめに こんにちは！ みなさんは時間帯によって通信速度がガクッと落ちて困った経験はありませんか？ 私はマンションに住んでいるんですが、夜になるとネットが遅くなることにずっと悩まされていました。 夜（20〜23時台）は平均で8Mbpsくらいしか...</summary>
-  </entry>
-  <entry>
     <title>Google Apps Scriptをローカルで開発する</title>
     <id>https://zenn.dev/bita/articles/a78c1aac88a69b</id>
     <link href="https://zenn.dev/bita/articles/a78c1aac88a69b" />
     <updated>2026-12-06T09:00:07+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>🎅 本記事はbitA Tech Blog Advent Calendar 2026 6日目の記事です。 弊社ではGoogle Workspaceを導入しており、私はGoogle Apps Script（以下、Apps Script）を使って、ちょっとしたツールを作ったり、作業を自動化したりしています。 Apps Scriptはブラウザ上で編集が可能ですが、claspを導入することでローカルでも開発…</summary>
+  </entry>
+  <entry>
+    <title>マンションの屋上にStarlinkを置かせてもらった話</title>
+    <id>https://zenn.dev/oukoda/articles/d3f7bfa8771698</id>
+    <link href="https://zenn.dev/oukoda/articles/d3f7bfa8771698" />
+    <updated>2026-12-04T05:00:57+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>こちらは、GENDA Advent Calendar 2026 シリーズ3 4日目の記事です。 こんにちは！ みなさんは時間帯によって通信速度がガクッと落ちて困った経験はありませんか？ 私はマンションに住んでいるんですが、夜になるとネットが遅くなることにずっと悩まされていました。 夜（20〜23時台）は平均で8Mbpsくらいしか出ていませんでした。 最終的にStarlinkを導入したところ、導入直…</summary>
   </entry>
   <entry>
     <title>Claude Duet からできることがややこしい</title>
@@ -250,9 +258,9 @@
     <title>仕様書を、AI が読める形にした：取得・整形・振り分けの設計</title>
     <id>https://zenn.dev/mediba/articles/8ac621d40b67da</id>
     <link href="https://zenn.dev/mediba/articles/8ac621d40b67da" />
-    <updated>2026-12-06T13:59:44+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>仕様書が社内の wiki に大量にあり、人が探すのも大変です。AI に聞くと、もっと困りました。私が使った範囲では、書いていないことをそれらしく補って答えてしまうことがあったためです。 そこで、仕様書をまるごとローカルの Markdown に取り込み、AI が探索しやすい形に整えました。この記事では、その設計を、取得・...</summary>
+    <updated>2026-12-06T07:00:05+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>仕様書が社内の wiki に大量にあり、人が探すのも大変です。AI に聞くと、もっと困りました。私が使った範囲では、書いていないことをそれらしく補って答えてしまうことがあったためです。 そこで、仕様書をまるごとローカルの Markdown に取り込み、AI が探索しやすい形に整えました。この記事では、その設計を、取得・整形・振り分けの 3 つに分けて書きます。 先に、前提を 3 つ断っておきます。…</summary>
   </entry>
   <entry>
     <title>AIに任せて作った個人ツールたち</title>
@@ -797,13 +805,5 @@
     <updated>2026-12-05T22:17:34+09:00</updated>
     <category term="はてブ IT" />
     <summary>AIが生成したHTMLコードを読むと、不要な属性や回りくどい処理が目につきます。とっくにサポートの切れた古いブラウザ向けのフィールバックのコード。アクセシビリティ対応のコードが逆にスクリーンリーダーに過剰で、かえって操作しにくくなることも。こういったHTML・CSS・JavaScriptに現れるAIによ…</summary>
-  </entry>
-  <entry>
-    <title>脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話 - Qiita</title>
-    <id>https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a</id>
-    <link href="https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a" />
-    <updated>2026-12-03T21:05:38+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? 🐛この記事の概要 生成AIの普及により、攻撃の自動化や、AIを組み込んだアプリ特有の脆弱性が話題になることが増えてきました。そのような状況で、…</summary>
   </entry>
 </feed>
