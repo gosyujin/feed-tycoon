@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-06T19:00:15.218694+09:00</updated>
+  <updated>2026-12-06T19:30:10.950919+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>仕様書を、AI が読める形にした：取得・整形・振り分けの設計</title>
+    <id>https://zenn.dev/mediba/articles/8ac621d40b67da</id>
+    <link href="https://zenn.dev/mediba/articles/8ac621d40b67da" />
+    <updated>2026-12-06T07:00:05+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>仕様書が社内の wiki に大量にあり、人が探すのも大変です。AI に聞くと、もっと困りました。私が使った範囲では、書いていないことをそれらしく補って答えてしまうことがあったためです。 そこで、仕様書をまるごとローカルの Markdown に取り込み、AI が探索しやすい形に整えました。この記事では、その設計を、取得・整形・振り分けの 3 つに分けて書きます。 先に、前提を 3 つ断っておきます。…</summary>
+  </entry>
+  <entry>
+    <title>AIに任せて作った個人ツールたち</title>
+    <id>https://zenn.dev/babyjob/articles/introduction-to-personal-tools</id>
+    <link href="https://zenn.dev/babyjob/articles/introduction-to-personal-tools" />
+    <updated>2026-12-06T00:00:07+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は BABY JOB Advent Calendar 2026 の 6 日目の記事です。 AIが登場してから、その活用方法についてたくさんの話題が上がっています。 プロンプトエンジニアリング、ガードレール、ループエンジニアリング、ソフトウェアファクトリー……。毎週のように新しい言葉が生まれ、追いかけるだけでも一苦労... 正直なところ、AI関連の話題に少し疲れてきた方もいるのではないでしょ…</summary>
+  </entry>
   <entry>
     <title>英MI6長官、AIの「再帰的自己改善」が目前に迫っていると警告 開発企業に3つの要請</title>
     <id>https://www.itmedia.co.jp/news/article/2612/06/2000003754/</id>
@@ -698,9 +714,9 @@
     <title>脆弱性判断AI Agentのおかげで安眠できる</title>
     <id>https://zenn.dev/wwwave/articles/9ceb0469e24c1e</id>
     <link href="https://zenn.dev/wwwave/articles/9ceb0469e24c1e" />
-    <updated>2026-12-05T05:34:23+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>連日、フレームワークやパッケージの様々な脆弱性が報告され、エンジニアは対応に追われていますね。PHPの脆弱性ではニュースになるほどで、自分もなんとなくドキドキしてあまり眠れませんでした。 そこで、脆弱性対応に関しての課題を解決するAI Agent作成し、運用を開始しましたので、紹介します。 課題 毎日多くの脆...</summary>
+    <updated>2026-12-04T23:58:57+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>連日、フレームワークやパッケージの様々な脆弱性が報告され、エンジニアは対応に追われていますね。PHPの脆弱性ではニュースになるほどで、自分もなんとなくドキドキしてあまり眠れませんでした。 そこで、脆弱性対応に関しての課題を解決するAI Agent作成し、運用を開始しましたので、紹介します。 毎日多くの脆弱性が公開されていますね。調べてみたら、脆弱性の報告数自体は6年で4.3倍増えているそうです。(…</summary>
   </entry>
   <entry>
     <title>AIが運用する時代のSaaS DB構成考察 - re:Invent 2026での発表を添えて -</title>
@@ -789,21 +805,5 @@
     <updated>2026-12-05T03:18:51+09:00</updated>
     <category term="はてブ IT" />
     <summary>これは はてなエンジニア Advent Calendar 2026 の 5 日目の記事です。昨日は id:kmuto の ストレージ故障を予知するためのMackerelプラグイン「mackerel-plugin-smart」を作ってみた - kmuto’s blog でした。 では本題。 Markdown の見出しから HTML の h1-6 要素に id を付けていたら、Claude に「ページ…</summary>
-  </entry>
-  <entry>
-    <title>数学でサンタさんの足音をクリスマスっぽくしてみた</title>
-    <id>https://qiita.com/yui949/items/4e54859318daf7e26a37?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/yui949/items/4e54859318daf7e26a37?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-05T01:29:25+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>目次 1.はじめに 2.数学むずい 3.授業で習ったこと 4.やってみるよ 5.さいごに 1. はじめに こんにちは！開いてくれて謝謝です。watnowのゆいです。 https://qiita.com/yui949/items/d5920433d580b3f12426 ...</summary>
-  </entry>
-  <entry>
-    <title>未経験から就活1ヶ月で内定をもらうまで：学習期間と就活の振り返り</title>
-    <id>https://qiita.com/Elu_72b/items/b59d84d40a8bea72fb14?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/Elu_72b/items/b59d84d40a8bea72fb14?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-04T23:11:35+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに この記事は RUNTEQ Advent Calendar 2026 の 4日目の記事です。 こんにちは、エリュです。 酒類販売の仕事を約2年、事務職を約1年経験したあと、2025年8月からRUNTEQでWeb開発の学習を始めました。 就活は約1ヶ月で、自...</summary>
   </entry>
 </feed>
