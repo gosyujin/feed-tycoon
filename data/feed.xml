@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-07T00:00:11.344734+09:00</updated>
+  <updated>2026-12-07T00:30:13.223553+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>GitHub - microsoft/FreeHand: Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code</title>
+    <id>https://github.com/microsoft/FreeHand</id>
+    <link href="https://github.com/microsoft/FreeHand" />
+    <updated>2026-12-04T09:36:03+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>🧭 Freehand is part of the AgentOpt series, which covers each part of an agent system: SkillLens · SkillOpt · Resource2Skill · EnvOpt · EvalOpt · Freehand. See the AgentOpt series page. An agent harnes…</summary>
+  </entry>
   <entry>
     <title>企業のサイバー対応業務を「残業上限の例外」とする政府方針に現場から悲鳴と怒りの声があがるが「サービス残業を防ぎ正当な残業代を払わせるための措置では」との指摘も</title>
     <id>https://togetter.com/li/2779472</id>
@@ -797,13 +805,5 @@
     <updated>2026-12-05T00:36:34+09:00</updated>
     <category term="はてブ IT" />
     <summary>テストが「用意した道を実際に歩いてみる」方法だとすると、自動推論は「地図全体を調べて、抜け道が1本もないかを確かめる」方法です。ただし、調べるのは地図（モデル）に描かれた範囲だけです。ツールの内部実装や実際の戻り値、IAM権限などは、分析の対象外です。 また、分析エンジンには制限時間があるため、成立と...</summary>
-  </entry>
-  <entry>
-    <title>Functional Vertical Slice Architecture というフロントエンドアーキテクチャのすすめ</title>
-    <id>https://zenn.dev/imaimai17468/articles/c786a7991bc272</id>
-    <link href="https://zenn.dev/imaimai17468/articles/c786a7991bc272" />
-    <updated>2026-12-05T11:59:20+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>Reactをはじめとする現代のWebフロントエンドでは、宣言的なUI、状態管理の抽象化、サーバーサイドレンダリング、非同期処理の宣言的な制御など、アプリケーション開発者が直接記述する命令的な処理を減らす仕組みが発展してきました。 一方で、アプリケーションそのもののアーキテクチャについては、依然として多くの設計上の課題が存在します。 ある機能を変更するために、複数のディレクトリを横断する必要がある…</summary>
   </entry>
 </feed>
