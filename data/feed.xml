@@ -2,10 +2,42 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-06T23:30:16.728616+09:00</updated>
+  <updated>2026-12-07T00:00:11.344734+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>企業のサイバー対応業務を「残業上限の例外」とする政府方針に現場から悲鳴と怒りの声があがるが「サービス残業を防ぎ正当な残業代を払わせるための措置では」との指摘も</title>
+    <id>https://togetter.com/li/2779472</id>
+    <link href="https://togetter.com/li/2779472" />
+    <updated>2026-12-06T20:55:36+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>企業のサイバー対応業務を「残業上限の例外」とする政府方針に現場から悲鳴と怒りの声があがるが「サービス残業を防ぎ正当な残業代を払わせるための措置では」との指摘も</summary>
+  </entry>
+  <entry>
+    <title>1台のRTX 3060Tiだけで作った言語モデル「Lyra-326M」が登場、開発者は14歳</title>
+    <id>https://gigazine.net/news/20261206-lyra-326m/</id>
+    <link href="https://gigazine.net/news/20261206-lyra-326m/" />
+    <updated>2026-12-06T19:09:17+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>NVIDIAのGeForce RTX 3060Tiを1個だけ使って学習した言語モデル「Lyra-326M」が公開されました。開発者のLuka氏はセルビア在住の14歳とのことです。 Lyra-326M - Technical Documentation https://luka0x12.github.io/Lyra/ GitHub - luka0x12/Lyra: A 326M-parameter…</summary>
+  </entry>
+  <entry>
+    <title>Microsoft Copilot が作るHTMLに、ちょっとした工夫を加えてみることにハマっている件 - Qiita</title>
+    <id>https://qiita.com/yuyanz/items/8072ab2500b0eef8d3d9</id>
+    <link href="https://qiita.com/yuyanz/items/8072ab2500b0eef8d3d9" />
+    <updated>2026-12-06T18:13:02+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめに 最近、Microsoft CopilotにHTMLを作ってもらうことにハマっています。 調べものをした結果や、何かを比較した結果など、とりあえずHTMLにしてもらうと、結構見やすいんですよね。 で、最近は見やすくしてもらうだけでなく、HTMLにちょっとした機能をつけてもらうことにもハマっています。 今回は、どんな工夫を...</summary>
+  </entry>
+  <entry>
+    <title>AIエージェントに大型機能を任せて、初回実装でチェックリスト一致率97.6%を出した開発プロセス</title>
+    <id>https://zenn.dev/hukusuke/articles/8ad9b1a07c64a9</id>
+    <link href="https://zenn.dev/hukusuke/articles/8ad9b1a07c64a9" />
+    <updated>2026-12-06T13:59:58+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめに 私が担当する Web SaaS プロダクトでは、チーム全体ですべての開発を AI コーディングエージェントで行っている。 その中で、複数の子 Issue からなる中〜大規模な機能開発（Epic）を安定して任せるための開発プロセスを整備し、実際の開発で運用した。 設計と動作確認チェックリストの作成を Gemini 4 Neon（...</summary>
+  </entry>
   <entry>
     <title>ミッチェル・ハシモト氏が開発を主導するターミナルマルチプレクサ「Rex」Mac版が正式リリース、Windows版もアーリーアクセスで提供開始</title>
     <id>https://www.publickey1.jp/blog/26/rexmacwindows.html</id>
@@ -773,37 +805,5 @@
     <updated>2026-12-05T11:59:20+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>Reactをはじめとする現代のWebフロントエンドでは、宣言的なUI、状態管理の抽象化、サーバーサイドレンダリング、非同期処理の宣言的な制御など、アプリケーション開発者が直接記述する命令的な処理を減らす仕組みが発展してきました。 一方で、アプリケーションそのもののアーキテクチャについては、依然として多くの設計上の課題が存在します。 ある機能を変更するために、複数のディレクトリを横断する必要がある…</summary>
-  </entry>
-  <entry>
-    <title>自分で作ったものをやめた話</title>
-    <id>https://zenn.dev/genda_jp/articles/35b17f3aa32b76</id>
-    <link href="https://zenn.dev/genda_jp/articles/35b17f3aa32b76" />
-    <updated>2026-12-05T08:00:06+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>おはこんばんにちは！ 株式会社GENDAのケンシロウです！ この記事は "株式会社GENDA アドベントカレンダー2026 5日目" の記事です。 散々作りました！という話をしましたが、 今回は作ったけどやめました。という話をします。 1.作成して今期やめたもの 2.やめた理由 3.作ることとやめること 4.まとめ Difyセルフホスト版 店舗のAP機の通信ログを受け取る監視基盤(昨年BTCONJ…</summary>
-  </entry>
-  <entry>
-    <title>47年前のPCでLLM</title>
-    <id>https://zenn.dev/churadata/articles/f1d7b6de0ee52e</id>
-    <link href="https://zenn.dev/churadata/articles/f1d7b6de0ee52e" />
-    <updated>2026-12-04T00:00:37+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>最近は業務でもローカルLLMの実行環境について調査することが多くなってきました。 LLMを動かすとなるとGPUの性能やメモリ容量などが気になるところですが、今回は少し違った方向性で、1979年に発売されたPC-8001でローカルLLMを利用する環境を作ってみました。 以前、Z80を使った自作PCについての記事を書きました。 その後、Z80のアセンブラやエミュレータなどを実装したりしていたのですが、…</summary>
-  </entry>
-  <entry>
-    <title>misskeyドメインとその後について - アザラシの雑記</title>
-    <id>https://azarasing.hatenablog.com/entry/whywaita-advent-2026-misskey-dropcatch</id>
-    <link href="https://azarasing.hatenablog.com/entry/whywaita-advent-2026-misskey-dropcatch" />
-    <updated>2026-12-05T05:16:11+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>whywaita Advent Calendar 2026 5日目の記事です。 どうも、MMA(19)のあざらしです。whyさんと同じサークルにいましたが、物理アバターを拝む機会はそう多くないといいう関係性で、こんな人間でも記事を書いていいのだろうかと思っていましたが、最近(と言っても一年前)にお会いした際には僕のことをある程度認知はされ...</summary>
-  </entry>
-  <entry>
-    <title>Synaptics社はオープンソースのDisplayLinkドライバを阻止するために法的脅迫を用いている</title>
-    <id>https://gigazine.net/news/20261205-synaptics-blocks-vino-driver/</id>
-    <link href="https://gigazine.net/news/20261205-synaptics-blocks-vino-driver/" />
-    <updated>2026-12-05T18:02:07+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>ハードウェアレビュー系ニュースサイトのPhoronixにより2026年11月4日、SynapticsがオープンソースのDisplayLinkドライバー「Vino」の開発を法的に阻止した可能性が高いと報じられました。 Synaptics Appears To Use Legal Threats To Block Open-Source DisplayLink Driver - Phoronix ht…</summary>
   </entry>
 </feed>
