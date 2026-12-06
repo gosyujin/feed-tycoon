@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-06T15:00:11.333506+09:00</updated>
+  <updated>2026-12-06T15:30:17.471293+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>ISUCON 2026 Perl実装の技術選定 あるいはPerlでの非同期Webアプリケーションについて - 酒日記 はてな支店</title>
+    <id>https://sfujiwara.hatenablog.com/entry/perl-async-await</id>
+    <link href="https://sfujiwara.hatenablog.com/entry/perl-async-await" />
+    <updated>2026-12-06T09:43:08+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Perl Advent Calendar 2026、6日目の記事です。 私が出題に関わった、ISUCON 2026 の話をしようと思います。 ISUCON の Perl 参考実装は、初回の2011年から14回、すべて Kossy で書かれてきました(初回はCPANに存在しなかった、という豆知識)。ところが ISUCON 2026 では、これまでの伝統を打ち破り Mojolicious になっ...</summary>
+  </entry>
   <entry>
     <title>業務理解をSkill化し、二度と考えなくてよい状態へ。開発投資に充てる割合を50%増やした話 - Speee DEVELOPER BLOG</title>
     <id>https://tech.speee.jp/entry/solve-once-never-again</id>
@@ -797,13 +805,5 @@
     <updated>2026-12-04T11:58:09+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>HTML-in-Canvasとは、ボタンや見出しなどのHTML要素をCanvasに描画するためのAPIです。 ただ、Canvasに図形と文字だけでボタンを描くと、Tabキーでフォーカスを当てられず、スクリーンリーダーにもボタンとして伝わらないなど、アクセシビリティに課題が残ります。 そこで今回は、HTML-in-Canvasを使いながらアクセシブルなUIを作る方法について解説します。 本記事は20…</summary>
-  </entry>
-  <entry>
-    <title>YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも</title>
-    <id>https://www.itmedia.co.jp/news/article/2612/05/2000003748/</id>
-    <link href="https://www.itmedia.co.jp/news/article/2612/05/2000003748/" />
-    <updated>2026-12-05T09:50:36+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>米Google傘下のYouTubeは12月4日（現地時間）、AIによる音楽制作が広がる中、人間のアーティストを保護するための新たな取り組みを発表した。完全にAIで生成された楽曲を音楽サブスクリプションの収益分配の対象から外すほか、アーティストの歌声をAIで模倣したコンテンツを検出するツールを提供する。AI生成楽曲の配信...</summary>
   </entry>
 </feed>
