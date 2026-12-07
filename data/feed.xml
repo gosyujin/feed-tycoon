@@ -2,10 +2,58 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-08T07:30:13.710566+09:00</updated>
+  <updated>2026-12-08T07:57:50.984341+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>GoogleとMozillaが楕円曲線暗号方式「P-256」のCA証明書を信頼するのをやめる方針を表明</title>
+    <id>https://gigazine.net/news/20261207-google-mozilla-p-256/</id>
+    <link href="https://gigazine.net/news/20261207-google-mozilla-p-256/" />
+    <updated>2026-12-07T23:02:50+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>暗号化通信や電子署名、パスキーなどで幅広く用いられている楕円曲線暗号方式「P-256」の信頼性に疑いが浮上し、Google Chrome開発元のGoogleとFirefox開発元のMozillaが、それぞれP-256のCA証明書を廃止していく方針を明らかにしています。 Keeping HTTPS Connections Safe in Chrome https://blog.google/secu…</summary>
+  </entry>
+  <entry>
+    <title>普段使っているAIエージェントにブラウザ操作を丸投げできる無料＆オープンソースの「BrowserOS neo」を使ってみた</title>
+    <id>https://gigazine.net/news/20261207-browseros-neo/</id>
+    <link href="https://gigazine.net/news/20261207-browseros-neo/" />
+    <updated>2026-12-07T23:02:26+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>無料で使えるオープンソースの「BrowserOS neo」はClaude CodeやCodexなどのAIエージェントと接続できるウェブブラウザです。自分がログインした状態のウェブサービスをAIエージェントに操作させることが可能なほか、AIエージェントがタスクを実行している間もユーザーが別のタブでウェブサイトを閲覧できたり、AIエージ...</summary>
+  </entry>
+  <entry>
+    <title>楽天、ダークウェブへの情報漏えい報道に「現時点で関連性は確認されていない」</title>
+    <id>https://k-tai.watch.impress.co.jp/docs/news/2162648.html</id>
+    <link href="https://k-tai.watch.impress.co.jp/docs/news/2162648.html" />
+    <updated>2026-12-07T23:01:47+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>楽天、ダークウェブへの情報漏えい報道に「現時点で関連性は確認されていない」</summary>
+  </entry>
+  <entry>
+    <title>Cloudflare Gateway + Workers：欲しい機能を「自分で書ける」セキュア Web ゲートウェイ（SWG）</title>
+    <id>https://zenn.dev/oymk/articles/689cb2a60f2a92</id>
+    <link href="https://zenn.dev/oymk/articles/689cb2a60f2a92" />
+    <updated>2026-12-07T16:00:05+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>2026 年 10 月に Cloudflare が A fully programmable secure web gateway を発表しました。 Cloudflare Gateway（セキュア Web ゲートウェイ：SWG：HTTP フォワードプロキシー）にも Worker を噛ませることができるようになりました。 これまで管理者は、各ベンダーのセキュア Web ゲートウェイが提供する限られた…</summary>
+  </entry>
+  <entry>
+    <title>国産LLMの生成が最大約2倍速に！LLM-jp-4.1向けドラフトモデル</title>
+    <id>https://pc.watch.impress.co.jp/docs/news/2162361.html</id>
+    <link href="https://pc.watch.impress.co.jp/docs/news/2162361.html" />
+    <updated>2026-12-07T11:22:52+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>国産LLMの生成が最大約2倍速に！LLM-jp-4.1向けドラフトモデル</summary>
+  </entry>
+  <entry>
+    <title>445KBの自作AIで、日本語も英語もなぞり入力できるようにした話 — データゼロからAndroidキーボードに載せるまで</title>
+    <id>https://zenn.dev/4g/articles/e68a37bc57bffc</id>
+    <link href="https://zenn.dev/4g/articles/e68a37bc57bffc" />
+    <updated>2026-12-07T10:46:56+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>個人開発している Android 向けの日本語キーボードアプリ（IME）Sumire（JapaneseKeyboard） の v1.7.175 で、日本語ローマ字と英語の両方で使えるなぞり入力（グライド入力）をリリースしました。 iOS 18 から標準キーボードで日本語ローマ字のなぞり入力ができるようになりましたが、Android のオープンソースなキーボードでは、オフラインかつ軽量に動く日本語グ…</summary>
+  </entry>
   <entry>
     <title>Windowsの余計な機能を選んで削除できる「WinUtil」、削除だけでなく別PCにも簡単に繰り返し適用可能で手間を減らせる</title>
     <id>https://gigazine.net/news/20261207-winutil/</id>
@@ -757,53 +805,5 @@
     <updated>2026-12-07T12:05:20+09:00</updated>
     <category term="はてブ IT" />
     <summary>2019年の開始以来、多様な最新論文を取り上げている連載「Innovative Tech」。ここではその番外編として“ちょっと昔”に発表された世界中の個性的な研究論文を独自視点で厳選、解説する。執筆は研究論文メディア「Seamless」（シームレス）を主宰し、日課として数多くの論文に目を通す山下氏が担当。イラストや漫画は、同...</summary>
-  </entry>
-  <entry>
-    <title>電子書籍読み放題サービス「J:COMブックス」、サービス終了を発表も大きな混乱はなし【やじうまWatch】</title>
-    <id>https://internet.watch.impress.co.jp/docs/yajiuma/2162389.html</id>
-    <link href="https://internet.watch.impress.co.jp/docs/yajiuma/2162389.html" />
-    <updated>2026-12-07T12:03:36+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>電子書籍読み放題サービス「J:COMブックス」、サービス終了を発表も大きな混乱はなし【やじうまWatch】</summary>
-  </entry>
-  <entry>
-    <title>ダークウェブ上に「楽天会員情報」流出か メアドや氏名…トクリュウや詐欺に悪用の懸念</title>
-    <id>https://www.itmedia.co.jp/news/article/2612/07/2000003764/</id>
-    <link href="https://www.itmedia.co.jp/news/article/2612/07/2000003764/" />
-    <updated>2026-12-07T11:48:32+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>楽天証券の情報漏えいが問題視されている。年収や資産保有額などが流出したことで、別の犯罪被害を誘発する恐れがあるからだ。ダークWeb（闇サイト群）にはメールアドレスや氏名などのさまざまな個人情報が流出しており、犯罪者グループは情報を組み合わせて犯行を計画する。パスワードなどの情報を狙った詐欺行為の増加...</summary>
-  </entry>
-  <entry>
-    <title>ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか</title>
-    <id>https://zenn.dev/dalab/articles/574b7fd4c42313</id>
-    <link href="https://zenn.dev/dalab/articles/574b7fd4c42313" />
-    <updated>2026-12-07T09:00:08+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>データアナリティクスラボ株式会社 データソリューション事業部の赤川です。 LLMのオープンウェイトモデルは、この1年で次々に新しくなり、公開のたびに性能の向上が伝えられてきました。しかし、高性能な計算機を前提とした大きなモデルも多いため、手元のPCで動く大きさに量子化したときに、何がどれだけ変わったのかは分かりにくいと感じていました。 そこで、2021年に発売されたミドルレンジのGPUであるRTX…</summary>
-  </entry>
-  <entry>
-    <title>Unity：CoreCLR が来るので、C# 14 / .NET 10 までに増えた機能をおさらいする</title>
-    <id>https://zenn.dev/ruccho/articles/unity-coreclr-features</id>
-    <link href="https://zenn.dev/ruccho/articles/unity-coreclr-features" />
-    <updated>2026-12-07T00:00:05+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事は Unity Advent Calendar 2026 7日目の記事です。 Unity 7.0 alpha で CoreCLR への対応が進む中、2026 年 11 月にリリースされた Unity 7000.0.0a22 では遂に C# 14 と .NET 10 を使うコードのコンパイルが可能になりました。Unity は過去数年にわたって C# 9 と .NET Standard 2.1…</summary>
-  </entry>
-  <entry>
-    <title>PRレビューのダブルミートプロキシ問題</title>
-    <id>https://zenn.dev/karamage/articles/9448158b5e898f</id>
-    <link href="https://zenn.dev/karamage/articles/9448158b5e898f" />
-    <updated>2026-12-05T17:02:32+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>ワイ氏のとある１日 10時、ワイがチケットをClaude Codeへ投げ、出てきた差分をざっと眺めて「ま、だいじょうでしょ」とPRを立てる 13時、レビュワーが通知を見てため息をつき、差分を別のAIへ食わせ返ってきた指摘文を整えてGitHubのPRのコメント欄に貼る 15時、ワイが「ご指摘ありがとうございます、直します」と返し、その指摘をClaude Codeへコピペして修正してプッシュ 16時、…</summary>
-  </entry>
-  <entry>
-    <title>CSの学士になるために人生2度目の大学生になりました - プププなエッセイ</title>
-    <id>https://essay.inorinrinrin.com/entry/2026/12/06/205900</id>
-    <link href="https://essay.inorinrinrin.com/entry/2026/12/06/205900" />
-    <updated>2026-12-07T11:23:14+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>かねてからコンピューターサイエンス(以降CS)の学位(学士)を取りたいと思っていたのですが、TOEIC 785 の英語能力要件をクリアしたところでようやくUoPに入学しました。来年の1月から人生2度目の大学生です。それまでに英文の卒業証明書や成績証明書*1を用意したり、単位移換の準備を進めています*2。 CSの学位がほしい...</summary>
   </entry>
 </feed>
