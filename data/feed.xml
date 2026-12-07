@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-07T10:30:14.494294+09:00</updated>
+  <updated>2026-12-07T11:00:15.442691+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>TDD を指示すると設計は良くなる説は本当か？Claude Code で実験してみた - 若くない何かの悩み</title>
+    <id>https://blog.kuniwak.com/entry/tdd-expt</id>
+    <link href="https://blog.kuniwak.com/entry/tdd-expt" />
+    <updated>2026-12-07T08:51:26+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>こんにちは。Kuniwak です。 コーディングエージェントに自然言語で機能追加を依頼し続ける開発、いわゆる vibe coding が当たり前になりつつあります。 みなさんはリポジトリ直下の CLAUDE.md などに「テスト駆動開発（TDD）を行え」と書いていますか？ 「テストを先に書かせれば品質が上がるし、良い設計になって後半...</summary>
+  </entry>
+  <entry>
+    <title>手動診断でしか見つからない脆弱性の話 - Qiita</title>
+    <id>https://qiita.com/OedoSheeran/items/a1de3ee9ed1821d26ca3</id>
+    <link href="https://qiita.com/OedoSheeran/items/a1de3ee9ed1821d26ca3" />
+    <updated>2026-12-06T21:13:38+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>こんにちは、株式会社ドットログのひよっこセキュリティエンジニアです。 今回は、私の生業としている脆弱性診断の強みでもある手動診断について、自動スキャンとの違いを交えながらお話しします。 目次 はじめに 自動スキャンが得意なこと 自動・手動・コードレビューの役割分担 自動スキャンが見落とすもの 1. ビジネ...</summary>
+  </entry>
+  <entry>
+    <title>「あなたはいくつ知ってる？ コードの品質を上げる自動テスト手法n選」というタイトルで登壇しました #funabashidev | DevelopersIO</title>
+    <id>https://dev.classmethod.jp/articles/lt-funabashi-dev-7-ai-driven-testing-methods/</id>
+    <link href="https://dev.classmethod.jp/articles/lt-funabashi-dev-7-ai-driven-testing-methods/" />
+    <updated>2026-12-05T17:52:11+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>こんにちは、つくぼし(tsukuboshi0755)です！ 2026/12/5に開催された【第07回】Funabashi.dev supported by KIKKAKE CREATIONにて、「あなたはいくつ知ってる？ コードの品質を上げる自動テスト手法n選」というタイトルで登壇しました！ 登壇では、AIが書いた例示テストに足したい6つの自動テスト手法を、すぐ足せる3つ...</summary>
+  </entry>
   <entry>
     <title>480回計測して分かった、Claude Codeのトークン節約 - Findy Tech Blog</title>
     <id>https://tech.findy.co.jp/entry/2026/12/07/070000</id>
@@ -34,9 +58,9 @@
     <title>フロントエンドリプレイスのつまずきから考える、AI時代のテスト設計</title>
     <id>https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design</id>
     <link href="https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design" />
-    <updated>2026-12-04T09:00:13+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>ハコベルのシステム開発部でエンジニアをしている磯貝です。 Hacobell Developers Advent Calendar 2026 4日目の記事になります。 ハコベルではフロントエンドを Vue.js から React へ置き換えるリプレイスプロジェクトを進めています。 この記事では、そのリプレイスでテスト設計に AI をどう活用してきたか、それから、その反省について書いていきます。 この…</summary>
+    <updated>2026-12-05T00:20:06+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>いわゆる仕様駆動開発ですね。 既存実装から仕様を書き出し、その仕様をもとに実装とテストケースの作成を行うという、一見合理的なプロセスです。 実際に発生した障害 実際に起きた障害はリクエストパラメータの不備でした。 画面上から異常を検知しづらく、障害の発覚も遅れてしまいました。 直接的な対策としては新旧...</summary>
   </entry>
   <entry>
     <title>戦争や軍事作戦でAIを使って標的を殺すかどうか判断する「AIキルチェーン」はどのようなものになるのか？</title>
@@ -159,7 +183,7 @@
     <summary>はじめに こんにちは！一人アドカレ６日目のロホマン シャヒンです！ この記事は、VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Advent Calendar 2026の６日目です。 この記事が少し...</summary>
   </entry>
   <entry>
-    <title>ブラウザのデータ保存、どれが安全なのか？ IndexedDB など7 種の保存先を「XSS耐性・容量・暗号化・消去リスク」で比較してみた（ LocalStorage・IndexedDB・Cookie・chrome.storage・OPFS など）</title>
+    <title>ブラウザのデータ保存、どれが安全なのか？ IndexedDB など7 種の保存先を「XSS耐性・容量・暗号化・リスク」で比較してみた（ LocalStorage・IndexedDB・Cookie・chrome.storage・OPFS など）</title>
     <id>https://qiita.com/songchong/items/b535cffe00b67e9cf65f?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
     <link href="https://qiita.com/songchong/items/b535cffe00b67e9cf65f?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
     <updated>2026-12-06T17:10:12+09:00</updated>
@@ -490,9 +514,9 @@
     <title>仕様書を、AI が読める形にした：取得・整形・振り分けの設計</title>
     <id>https://zenn.dev/mediba/articles/8ac621d40b67da</id>
     <link href="https://zenn.dev/mediba/articles/8ac621d40b67da" />
-    <updated>2026-12-06T07:00:05+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>仕様書が社内の wiki に大量にあり、人が探すのも大変です。AI に聞くと、もっと困りました。私が使った範囲では、書いていないことをそれらしく補って答えてしまうことがあったためです。 そこで、仕様書をまるごとローカルの Markdown に取り込み、AI が探索しやすい形に整えました。この記事では、その設計を、取得・整形・振り分けの 3 つに分けて書きます。 先に、前提を 3 つ断っておきます。…</summary>
+    <updated>2026-12-06T13:59:44+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>仕様書が社内の wiki に大量にあり、人が探すのも大変です。AI に聞くと、もっと困りました。私が使った範囲では、書いていないことをそれらしく補って答えてしまうことがあったためです。 そこで、仕様書をまるごとローカルの Markdown に取り込み、AI が探索しやすい形に整えました。この記事では、その設計を、取得・...</summary>
   </entry>
   <entry>
     <title>AIに任せて作った個人ツールたち</title>
@@ -781,29 +805,5 @@
     <updated>2026-12-05T07:54:48+09:00</updated>
     <category term="はてブ IT" />
     <summary>英語も Auth まで同じなので、それぞれ AuthN、AuthZ と略して区別されることがあります。 英語の意味から理解する 英語の意味から考えると、2つの違いがはっきりします。 authenticate は「本人であること(本物であること)を確かめる」という意味です。 Google Authenticator や Microsoft Authenticator というアプリ...</summary>
-  </entry>
-  <entry>
-    <title>AnthropicとOpenAIが未公開のAIモデルで「既存の暗号技術の弱点」を発見したと共同声明、耐量子暗号への移行を2027年前半に前倒し</title>
-    <id>https://gigazine.net/news/20261206-anthropic-openai-statement-on-cryptography/</id>
-    <link href="https://gigazine.net/news/20261206-anthropic-openai-statement-on-cryptography/" />
-    <updated>2026-12-06T05:29:06+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>AnthropicとOpenAIが2026年12月5日に共同声明を発表し、未公開のAIモデルのテストを通じて、インターネットの安全性を支える暗号技術の一部に弱点を発見したことを明らかにしました。両社は自社システムの耐量子暗号(ポスト量子暗号、PQC)への移行完了時期を2027年前半に前倒しするとともに、AIモデルによる暗号技術への...</summary>
-  </entry>
-  <entry>
-    <title>Googleがブラウザで2D・3Dゲームを作るAIツール「Pillowfort」公開、日本でも提供開始 画面に丸を描いて修正を指示 | テクノエッジ TechnoEdge</title>
-    <id>https://www.techno-edge.net/article/2026/12/04/5894.html</id>
-    <link href="https://www.techno-edge.net/article/2026/12/04/5894.html" />
-    <updated>2026-12-04T13:04:55+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Googleは12月3日（現地時間）、ブラウザ上で2D・3Dゲームを制作、共有する実験的なツール「Pillowfort」を公開しました。Google Labsが提供し、最初の対象国は米国、インド、日本、メキシコ、ナイジェリア、パキスタン、フィリピンの7か国です。18歳以上が利用でき、そのほかの地域ではウェイトリストに登録します。 Pil...</summary>
-  </entry>
-  <entry>
-    <title>【日記】Museをインストールしてから1週間が経った｜JAKE</title>
-    <id>https://note.com/guiltyjake/n/n44ef90bc0d8b</id>
-    <link href="https://note.com/guiltyjake/n/n44ef90bc0d8b" />
-    <updated>2026-11-26T18:05:23+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>【前置き】この記事はMuseの使用を推奨したり、逆に非推奨とする内容ではありません。 絶賛する訳でもなく、批難する訳でもありません。 ただ自分がMuseをインストールしてからの1週間で起きたことや、その感想を取り留めもなく書いているだけで、特にオチとかもありません。たぶん。 読みたい人だけ読んでください。 【...</summary>
   </entry>
 </feed>
