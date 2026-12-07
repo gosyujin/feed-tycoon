@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-08T04:00:15.501894+09:00</updated>
+  <updated>2026-12-08T04:34:10.244944+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>HashiCorp GitHub リポジトリ群へのソフトウェアサプライチェーン攻撃の概要と対応指針 - GMO Flatt Security Blog</title>
+    <id>https://blog.flatt.tech/entry/hashicorp_repo_compromise</id>
+    <link href="https://blog.flatt.tech/entry/hashicorp_repo_compromise" />
+    <updated>2026-12-08T03:06:42+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>2026 年 12 月 5 日（UTC）、何者かにより、HashiCorp の自動化用 bot アカウント 2 つ（hc-github-team-secure-vault-core と hashibot-web）が乗っ取られたことが報じられています。本稿では、その攻撃手法や影響範囲を考察し、今後の対応方針を概説します。 TL;DR：対応指針 はじめに タイムライン 侵害の流れ 侵入経...</summary>
+  </entry>
   <entry>
     <title>もっと暇になろう。そして実験をしよう。</title>
     <id>https://zenn.dev/gennei/articles/c930a338308701</id>
@@ -426,9 +434,9 @@
     <title>TanStack Oracles を導入して、仕様を法則で守るテストを始めました</title>
     <id>https://zenn.dev/dress_code/articles/113cf87a4b76e6</id>
     <link href="https://zenn.dev/dress_code/articles/113cf87a4b76e6" />
-    <updated>2026-12-07T15:33:00+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>はじめに こんにちは。ぷーじ（@yug1224）です。 判定ロジックのテスト、例を並べる形で書いていませんか？ 私たちのチームもそうでした。書いた組み合わせは確かめられますが、書かれていない組み合わせや、どのテストも見ていない分岐は、テストを書いた人が気づいた範囲でしか見つかりません。 AI が実装の大部分を書...</summary>
+    <updated>2026-12-07T15:00:05+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>こんにちは。ぷーじ（@yug1224）です。 判定ロジックのテスト、例を並べる形で書いていませんか？ 私たちのチームもそうでした。書いた組み合わせは確かめられますが、書かれていない組み合わせや、どのテストも見ていない分岐は、テストを書いた人が気づいた範囲でしか見つかりません。 AI が実装の大部分を書くようになり、私たちのチームでは「ルールに合っているかの判定は CI と AI に寄せ、人は判断に…</summary>
   </entry>
   <entry>
     <title>論文ってAIに読ませていいの？──調べてみたら驚きの事実が発覚、研究者として色々考え直した話｜つまづき緩和ケア医</title>
@@ -797,13 +805,5 @@
     <updated>2026-12-07T00:36:55+09:00</updated>
     <category term="はてブ IT" />
     <summary>ポケットサイズの5.5型ミニPC「TENKU PICO 5」が予約開始、Core i3-N300やWindows 11 Pro搭載</summary>
-  </entry>
-  <entry>
-    <title>言われた解決方法を作る前に、業務の前提を変える提案をする - Speee DEVELOPER BLOG</title>
-    <id>https://tech.speee.jp/entry/change-business-premise-before-building</id>
-    <link href="https://tech.speee.jp/entry/change-business-premise-before-building" />
-    <updated>2026-12-07T11:31:33+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>※この記事は、2026 Speee Advent Calendar7日目の記事です。 昨日の記事はこちら はじめまして。不動産DX事業本部でエンジニアをしている渋谷です。普段は不動産売却を希望する売主様と不動産会社様のマッチングを支援するサービス「すまいステップ」の開発を担当しています。 3年目になり、自身の開発物だけでなくチー...</summary>
   </entry>
 </feed>
