@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-08T00:00:09.563690+09:00</updated>
+  <updated>2026-12-08T00:30:17.898607+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>「AIによって暗号化が突破されたのでは？」という推測の続報、新しいアルゴリズムによってNビット楕円曲線鍵がN/2ビットからN/3ビットに低下</title>
+    <id>https://gigazine.net/news/20261207-encryption-breached/</id>
+    <link href="https://gigazine.net/news/20261207-encryption-breached/" />
+    <updated>2026-12-07T21:34:53+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>アメリカ国家安全保障局(NSA)は2026年12月2日に暗号解読に高い耐性を持つ「耐量子暗号(ポスト量子暗号)」への移行を国家安全保障に関わる機関に呼びかけました。NSAの勧告の理由として、AI企業による暗号技術に関する研究成果が原因だとウワサされていましたが、より具体的なウワサとして広く使われている「楕円曲線暗号...</summary>
+  </entry>
+  <entry>
+    <title>GitHub AppのSingle fileパーミッションが地味に便利な件</title>
+    <id>https://zenn.dev/tmknom/articles/github-single-file-permission</id>
+    <link href="https://zenn.dev/tmknom/articles/github-single-file-permission" />
+    <updated>2026-12-07T11:47:00+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>GitHub Actionsを使っていると、別リポジトリのファイルを読み書きしたいことがあります。こういったクロスリポジトリアクセスでは、基本的にGitHub App Tokenを使います。 筆者自身はこれまで、別リポジトリのファイルアクセスに、何の疑いもなくContentsパーミッション（contents: writeなど）を使っていました。しかし最近、もっとよい方法があることを知りました。それ…</summary>
+  </entry>
+  <entry>
+    <title>LLM UI Smells</title>
+    <id>https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</id>
+    <link href="https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb" />
+    <updated>2026-12-07T07:34:55+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>LLM_UI_SMELLS.md LLM UI Smells &amp; How to Avoid Them "The worst thing you can have in cinema is an unmotivated camera move. If you're panning across a scene, you better be following something moving thr…</summary>
+  </entry>
   <entry>
     <title>あなたはいくつ知ってる？ コードの品質を上げる自動テスト手法n選</title>
     <id>https://speakerdeck.com/tsukuboshi/funabashi-anata-ha-ikutsu-shi-teru-kodo-no-hinshitsu-o-ageru-jidou-tesuto-shuhou-n-sen</id>
@@ -781,29 +805,5 @@
     <updated>2026-12-06T21:13:38+09:00</updated>
     <category term="はてブ IT" />
     <summary>こんにちは、株式会社ドットログのひよっこセキュリティエンジニアです。 今回は、私の生業としている脆弱性診断の強みでもある手動診断について、自動スキャンとの違いを交えながらお話しします。 目次 はじめに 自動スキャンが得意なこと 自動・手動・コードレビューの役割分担 自動スキャンが見落とすもの 1. ビジネ...</summary>
-  </entry>
-  <entry>
-    <title>「あなたはいくつ知ってる？ コードの品質を上げる自動テスト手法n選」というタイトルで登壇しました #funabashidev | DevelopersIO</title>
-    <id>https://dev.classmethod.jp/articles/lt-funabashi-dev-7-ai-driven-testing-methods/</id>
-    <link href="https://dev.classmethod.jp/articles/lt-funabashi-dev-7-ai-driven-testing-methods/" />
-    <updated>2026-12-05T17:52:11+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>こんにちは、つくぼし(tsukuboshi0755)です！ 2026/12/5に開催された【第07回】Funabashi.dev supported by KIKKAKE CREATIONにて、「あなたはいくつ知ってる？ コードの品質を上げる自動テスト手法n選」というタイトルで登壇しました！ 登壇では、AIが書いた例示テストに足したい6つの自動テスト手法を、すぐ足せる3つ...</summary>
-  </entry>
-  <entry>
-    <title>480回計測して分かった、Claude Codeのトークン節約 - Findy Tech Blog</title>
-    <id>https://tech.findy.co.jp/entry/2026/12/07/070000</id>
-    <link href="https://tech.findy.co.jp/entry/2026/12/07/070000" />
-    <updated>2026-12-07T10:09:48+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>こんにちは。ファインディ株式会社でアプリケーションエンジニアをしている西村です。 ファインディのエンジニアはClaude CodeのUltraまたはMaxプランを利用しています。メンバーによっては週間リミットをあっという間に使い切ってしまうことが増えているため、Claude Codeのトークン量を削減する手段を探していました。...</summary>
-  </entry>
-  <entry>
-    <title>「パッチが出てから守る」では遅い。AI時代のセキュリティ設計を考える</title>
-    <id>https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64</id>
-    <link href="https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64" />
-    <updated>2026-12-07T00:00:07+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>生成AIによって、ソフトウェア開発は大きく変わり始めています。 コード生成だけでなく、設計、テスト、レビュー、障害解析など、SDLC（Software Development Life Cycle）の多くの工程でAIが利用されるようになりました。 開発効率や品質が向上するのはもちろん重要です。 しかし、本当に大きな変化はそこではないのかもしれません。 AIを使って速くなるのは、開発者だけではないか…</summary>
   </entry>
 </feed>
