@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-07T09:30:14.437616+09:00</updated>
+  <updated>2026-12-07T10:00:12.753571+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>「パッチが出てから守る」では遅い。フロンティアAI時代のセキュリティ設計を考える</title>
+    <id>https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64</id>
+    <link href="https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64" />
+    <updated>2026-12-07T09:23:35+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめに 生成AIによって、ソフトウェア開発は大きく変わり始めています。 コード生成だけでなく、設計、テスト、レビュー、障害解析など、SDLC（Software Development Life Cycle）の多くの工程でAIが利用されるようになりました。 開発効率や品質が向上するのはもちろん重要です。 しかし、本当に大きな変化はそこでは...</summary>
+  </entry>
+  <entry>
+    <title>宣言的だったつもりのAPIが、外部連携でいつのまにか命令的になっていた話 - Tabelog Tech Blog</title>
+    <id>https://tech-blog.tabelog.com/entry/advent-calendar-20261205</id>
+    <link href="https://tech-blog.tabelog.com/entry/advent-calendar-20261205" />
+    <updated>2026-12-06T09:46:32+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>この記事は 食べログ Advent Calendar 2026 の5日目の記事です🎅🎄 ある土曜日の朝、嵐が過ぎるのを待つ ある月初の土曜日の朝8時過ぎ、枕元に置いていた私のスマホにアラートの電話がかかってきました。 ウトウトしながらも画面を見ると、DBのレプリケーション遅延が閾値を超えたという知らせでした。 慌ててPCを開き、...</summary>
+  </entry>
+  <entry>
+    <title>フロントエンドリプレイスのつまずきから考える、AI時代のテスト設計</title>
+    <id>https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design</id>
+    <link href="https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design" />
+    <updated>2026-12-05T00:20:06+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>いわゆる仕様駆動開発ですね。 既存実装から仕様を書き出し、その仕様をもとに実装とテストケースの作成を行うという、一見合理的なプロセスです。 実際に発生した障害 実際に起きた障害はリクエストパラメータの不備でした。 画面上から異常を検知しづらく、障害の発覚も遅れてしまいました。 直接的な対策としては新旧...</summary>
+  </entry>
   <entry>
     <title>戦争や軍事作戦でAIを使って標的を殺すかどうか判断する「AIキルチェーン」はどのようなものになるのか？</title>
     <id>https://gigazine.net/news/20261207-anatomy-of-ai-kill-chain/</id>
@@ -781,29 +805,5 @@
     <updated>2026-12-06T07:03:10+09:00</updated>
     <category term="はてブ IT" />
     <summary>結論を最初に書く YAPCというカンファレンスの運営を手伝ってきた。今回任されたのは、海外から大物ゲストを招くという胃が痛くなりそうな仕事だった。 その結果、Larry WallとMatz（まつもとゆきひろ氏）の対談、そしてLarry AMAを実現できた。Larry本人にも、参加者の皆さんにも楽しんでもらえたようだ。私自身も楽し...</summary>
-  </entry>
-  <entry>
-    <title>１０９シネマズ公式ウェブサイトへの不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ（第２報）</title>
-    <id>https://109cinemas.net/acrp-maintenance/files/info-leak-2.html</id>
-    <link href="https://109cinemas.net/acrp-maintenance/files/info-leak-2.html" />
-    <updated>2026-12-05T18:20:39+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>平素より１０９シネマズをご利用いただき、誠にありがとうございます。 当社は、2026年12月1日未明に、当社が運営する１０９シネマズ公式ウェブサイトに対する第三者による不正アクセスを検知いたしました。同日、チケット販売ページを含む全てのウェブサービスを停止し、影響範囲の調査を進めたところ、新たに１０９シ...</summary>
-  </entry>
-  <entry>
-    <title>AIが進化する速さで、顧客の仕事を変えられるエンジニアになる - 株式会社ヘンリー エンジニアブログ</title>
-    <id>https://dev.henry.jp/entry/2026/12/04/232918</id>
-    <link href="https://dev.henry.jp/entry/2026/12/04/232918" />
-    <updated>2026-12-04T23:40:31+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>このブログ記事は 株式会社ヘンリー - Qiita Advent Calendar 2026 - Qiita の12月4日の記事です。 前日は id:eller の 公益テクノロジスト (PIT) という生き方 - Kengo's blog という記事でした。この記事で語りたいことにも通じる内容だと思いますので、ぜひご覧ください！ qiita.com blog.kengo-toda.jp さて、今…</summary>
-  </entry>
-  <entry>
-    <title>AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し</title>
-    <id>https://www.itmedia.co.jp/news/article/2612/06/2000003749/</id>
-    <link href="https://www.itmedia.co.jp/news/article/2612/06/2000003749/" />
-    <updated>2026-12-06T07:47:47+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>米Anthropicと米OpenAIは12月5日（現地時間）、両社の研究者が未公開のAIモデルをテストする中で、インターネットを守る暗号技術の一部に弱点を見つけていたと共同声明で明らかにした。 米国家安全保障局（NSA）が12月2日に耐量子暗号（PQC）への即時移行を勧告した際に言及したのは、この発見という。両社は「一般市民...</summary>
   </entry>
 </feed>
