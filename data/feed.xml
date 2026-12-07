@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-07T10:00:12.753571+09:00</updated>
+  <updated>2026-12-07T10:30:14.494294+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>480回計測して分かった、Claude Codeのトークン節約 - Findy Tech Blog</title>
+    <id>https://tech.findy.co.jp/entry/2026/12/07/070000</id>
+    <link href="https://tech.findy.co.jp/entry/2026/12/07/070000" />
+    <updated>2026-12-07T10:09:48+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>こんにちは。ファインディ株式会社でアプリケーションエンジニアをしている西村です。 ファインディのエンジニアはClaude CodeのUltraまたはMaxプランを利用しています。メンバーによっては週間リミットをあっという間に使い切ってしまうことが増えているため、Claude Codeのトークン量を削減する手段を探していました。...</summary>
+  </entry>
   <entry>
     <title>「パッチが出てから守る」では遅い。フロンティアAI時代のセキュリティ設計を考える</title>
     <id>https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64</id>
@@ -26,9 +34,9 @@
     <title>フロントエンドリプレイスのつまずきから考える、AI時代のテスト設計</title>
     <id>https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design</id>
     <link href="https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design" />
-    <updated>2026-12-05T00:20:06+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>いわゆる仕様駆動開発ですね。 既存実装から仕様を書き出し、その仕様をもとに実装とテストケースの作成を行うという、一見合理的なプロセスです。 実際に発生した障害 実際に起きた障害はリクエストパラメータの不備でした。 画面上から異常を検知しづらく、障害の発覚も遅れてしまいました。 直接的な対策としては新旧...</summary>
+    <updated>2026-12-04T09:00:13+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>ハコベルのシステム開発部でエンジニアをしている磯貝です。 Hacobell Developers Advent Calendar 2026 4日目の記事になります。 ハコベルではフロントエンドを Vue.js から React へ置き換えるリプレイスプロジェクトを進めています。 この記事では、そのリプレイスでテスト設計に AI をどう活用してきたか、それから、その反省について書いていきます。 この…</summary>
   </entry>
   <entry>
     <title>戦争や軍事作戦でAIを使って標的を殺すかどうか判断する「AIキルチェーン」はどのようなものになるのか？</title>
@@ -482,9 +490,9 @@
     <title>仕様書を、AI が読める形にした：取得・整形・振り分けの設計</title>
     <id>https://zenn.dev/mediba/articles/8ac621d40b67da</id>
     <link href="https://zenn.dev/mediba/articles/8ac621d40b67da" />
-    <updated>2026-12-06T13:59:44+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>仕様書が社内の wiki に大量にあり、人が探すのも大変です。AI に聞くと、もっと困りました。私が使った範囲では、書いていないことをそれらしく補って答えてしまうことがあったためです。 そこで、仕様書をまるごとローカルの Markdown に取り込み、AI が探索しやすい形に整えました。この記事では、その設計を、取得・...</summary>
+    <updated>2026-12-06T07:00:05+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>仕様書が社内の wiki に大量にあり、人が探すのも大変です。AI に聞くと、もっと困りました。私が使った範囲では、書いていないことをそれらしく補って答えてしまうことがあったためです。 そこで、仕様書をまるごとローカルの Markdown に取り込み、AI が探索しやすい形に整えました。この記事では、その設計を、取得・整形・振り分けの 3 つに分けて書きます。 先に、前提を 3 つ断っておきます。…</summary>
   </entry>
   <entry>
     <title>AIに任せて作った個人ツールたち</title>
@@ -797,13 +805,5 @@
     <updated>2026-11-26T18:05:23+09:00</updated>
     <category term="はてブ IT" />
     <summary>【前置き】この記事はMuseの使用を推奨したり、逆に非推奨とする内容ではありません。 絶賛する訳でもなく、批難する訳でもありません。 ただ自分がMuseをインストールしてからの1週間で起きたことや、その感想を取り留めもなく書いているだけで、特にオチとかもありません。たぶん。 読みたい人だけ読んでください。 【...</summary>
-  </entry>
-  <entry>
-    <title>Larry WallをYAPCに招いてきた | Makoto Nozaki [blogs.perl.org]</title>
-    <id>https://blogs.perl.org/users/makoto_nozaki/2026/12/larry-wallyapc.html</id>
-    <link href="https://blogs.perl.org/users/makoto_nozaki/2026/12/larry-wallyapc.html" />
-    <updated>2026-12-06T07:03:10+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>結論を最初に書く YAPCというカンファレンスの運営を手伝ってきた。今回任されたのは、海外から大物ゲストを招くという胃が痛くなりそうな仕事だった。 その結果、Larry WallとMatz（まつもとゆきひろ氏）の対談、そしてLarry AMAを実現できた。Larry本人にも、参加者の皆さんにも楽しんでもらえたようだ。私自身も楽し...</summary>
   </entry>
 </feed>
