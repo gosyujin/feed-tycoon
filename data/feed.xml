@@ -2,10 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-07T19:00:15.013826+09:00</updated>
+  <updated>2026-12-07T19:30:13.908101+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Androidを自動操作するAIモデル「Sico-GUI」をMicrosoftが公開、操作経験を学習データに変えて性能を向上</title>
+    <id>https://gigazine.net/news/20261207-microsoft-sico-gui/</id>
+    <link href="https://gigazine.net/news/20261207-microsoft-sico-gui/" />
+    <updated>2026-12-07T15:46:49+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Microsoftが2026年12月4日に、Android端末を人間に代わって操作するためのAIモデル「Sico-GUI」を公開しました。Sico-GUIはアプリの画面を認識してタップやスクロール、文字入力などの操作を判断できるAIモデルで、実際の操作から得た経験を学習データに活用して性能を高める仕組みが採用されています。 microsoft/Sico-...</summary>
+  </entry>
+  <entry>
+    <title>Google、言葉だけでゲームを作れるAI「Pillowfort」公開 日本でも無料</title>
+    <id>https://japan.cnet.com/article/35255941/</id>
+    <link href="https://japan.cnet.com/article/35255941/" />
+    <updated>2026-12-07T15:42:49+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Pillowfortはブラウザー上で動作し、個人のGoogleアカウントでログインすれば無料で試せる。ただし、ヘルプによると、ゲームの生成回数には週単位とセッション単位で上限がある。 ゲームのアイデアを文章で伝えるほか、手描きのスケッチや自作の画像を取り込んで制作を始めることもできる。GoogleのAIモデル「Gemini 4」...</summary>
+  </entry>
+  <entry>
+    <title>TanStack Oracles を導入して、仕様を法則で守るテストを始めました</title>
+    <id>https://zenn.dev/dress_code/articles/113cf87a4b76e6</id>
+    <link href="https://zenn.dev/dress_code/articles/113cf87a4b76e6" />
+    <updated>2026-12-07T15:00:05+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>こんにちは。ぷーじ（@yug1224）です。 判定ロジックのテスト、例を並べる形で書いていませんか？ 私たちのチームもそうでした。書いた組み合わせは確かめられますが、書かれていない組み合わせや、どのテストも見ていない分岐は、テストを書いた人が気づいた範囲でしか見つかりません。 AI が実装の大部分を書くようになり、私たちのチームでは「ルールに合っているかの判定は CI と AI に寄せ、人は判断に…</summary>
+  </entry>
+  <entry>
+    <title>論文ってAIに読ませていいの？──調べてみたら驚きの事実が発覚、研究者として色々考え直した話｜つまづき緩和ケア医</title>
+    <id>https://note.com/stumblepall/n/n265a4e30f88a</id>
+    <link href="https://note.com/stumblepall/n/n265a4e30f88a" />
+    <updated>2026-12-07T03:45:17+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>最近、NotebookLMに論文を読ませてインフォグラフィックにしたものをSNSに投稿している人をよく見かけます。 ElicitやPerplexity、SciSpaceなど、論文の扱いに特化したAIツールも増えました。 AIに論文を読み込ませて要約させたり、AIで文献レビューをするのは、もはや日常的に行われていることでしょう。 でもある日、...</summary>
+  </entry>
+  <entry>
+    <title>Google Cloud で作るソフトウェアファクトリー #1：エージェントの実行基盤構築編</title>
+    <id>https://zenn.dev/google_cloud_jp/articles/software-factory-gke-01</id>
+    <link href="https://zenn.dev/google_cloud_jp/articles/software-factory-gke-01" />
+    <updated>2026-12-07T01:13:16+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は Google Cloud Japan Advent Calendar 2026 の 6 日目の記事で、「Google Cloud で作るソフトウェアファクトリー」シリーズの第 1 回です。製品の提供状況や数値は、2026 年 12 月時点の情報です。 コーディングエージェントが PR を作ることは、もう珍しくありません。 Google では、新規コードの 75% は AI が生成しエン…</summary>
+  </entry>
   <entry>
     <title>フォルダーを掴んで離さないアプリはどれ？ 「エクスプローラー」が教えてくれるように</title>
     <id>https://forest.watch.impress.co.jp/docs/news/insiderpre/2162381.html</id>
@@ -490,9 +530,9 @@
     <title>「パッチが出てから守る」では遅い。フロンティアAI時代のセキュリティ設計を考える</title>
     <id>https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64</id>
     <link href="https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64" />
-    <updated>2026-12-07T09:23:35+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>はじめに 生成AIによって、ソフトウェア開発は大きく変わり始めています。 コード生成だけでなく、設計、テスト、レビュー、障害解析など、SDLC（Software Development Life Cycle）の多くの工程でAIが利用されるようになりました。 開発効率や品質が向上するのはもちろん重要です。 しかし、本当に大きな変化はそこでは...</summary>
+    <updated>2026-12-07T00:00:07+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>生成AIによって、ソフトウェア開発は大きく変わり始めています。 コード生成だけでなく、設計、テスト、レビュー、障害解析など、SDLC（Software Development Life Cycle）の多くの工程でAIが利用されるようになりました。 開発効率や品質が向上するのはもちろん重要です。 しかし、本当に大きな変化はそこではないのかもしれません。 AIを使って速くなるのは、開発者だけではないか…</summary>
   </entry>
   <entry>
     <title>宣言的だったつもりのAPIが、外部連携でいつのまにか命令的になっていた話 - Tabelog Tech Blog</title>
@@ -765,45 +805,5 @@
     <updated>2026-12-06T22:07:19+09:00</updated>
     <category term="はてブ IT" />
     <summary>こんにちは！逆瀬川ちゃん (@gyakuse) です！ 今日はCoding Agentと一緒に文章を書いたり開発したりするときにさいきんどうしているのかを共有してみたいと思います。 文章 何を書くか 調べたものをまとめるだけの記事はあんまり書かなくなりました。調べてまとめるところまではAgentがやってくれるので、読むひとも自分...</summary>
-  </entry>
-  <entry>
-    <title>GitHub - microsoft/FreeHand: Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code</title>
-    <id>https://github.com/microsoft/FreeHand</id>
-    <link href="https://github.com/microsoft/FreeHand" />
-    <updated>2026-12-04T09:36:03+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>🧭 Freehand is part of the AgentOpt series, which covers each part of an agent system: SkillLens · SkillOpt · Resource2Skill · EnvOpt · EvalOpt · Freehand. See the AgentOpt series page. An agent harnes…</summary>
-  </entry>
-  <entry>
-    <title>企業のサイバー対応業務を「残業上限の例外」とする政府方針に現場から悲鳴と怒りの声があがるが「サービス残業を防ぎ正当な残業代を払わせるための措置では」との指摘も</title>
-    <id>https://togetter.com/li/2779472</id>
-    <link href="https://togetter.com/li/2779472" />
-    <updated>2026-12-06T20:55:36+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>企業のサイバー対応業務を「残業上限の例外」とする政府方針に現場から悲鳴と怒りの声があがるが「サービス残業を防ぎ正当な残業代を払わせるための措置では」との指摘も</summary>
-  </entry>
-  <entry>
-    <title>1台のRTX 3060Tiだけで作った言語モデル「Lyra-326M」が登場、開発者は14歳</title>
-    <id>https://gigazine.net/news/20261206-lyra-326m/</id>
-    <link href="https://gigazine.net/news/20261206-lyra-326m/" />
-    <updated>2026-12-06T19:09:17+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>NVIDIAのGeForce RTX 3060Tiを1個だけ使って学習した言語モデル「Lyra-326M」が公開されました。開発者のLuka氏はセルビア在住の14歳とのことです。 Lyra-326M - Technical Documentation https://luka0x12.github.io/Lyra/ GitHub - luka0x12/Lyra: A 326M-parameter…</summary>
-  </entry>
-  <entry>
-    <title>Microsoft Copilot が作るHTMLに、ちょっとした工夫を加えてみることにハマっている件 - Qiita</title>
-    <id>https://qiita.com/yuyanz/items/8072ab2500b0eef8d3d9</id>
-    <link href="https://qiita.com/yuyanz/items/8072ab2500b0eef8d3d9" />
-    <updated>2026-12-06T18:13:02+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>はじめに 最近、Microsoft CopilotにHTMLを作ってもらうことにハマっています。 調べものをした結果や、何かを比較した結果など、とりあえずHTMLにしてもらうと、結構見やすいんですよね。 で、最近は見やすくしてもらうだけでなく、HTMLにちょっとした機能をつけてもらうことにもハマっています。 今回は、どんな工夫を...</summary>
-  </entry>
-  <entry>
-    <title>AIエージェントに大型機能を任せて、初回実装でチェックリスト一致率97.6%を出した開発プロセス</title>
-    <id>https://zenn.dev/hukusuke/articles/8ad9b1a07c64a9</id>
-    <link href="https://zenn.dev/hukusuke/articles/8ad9b1a07c64a9" />
-    <updated>2026-12-06T13:59:58+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>はじめに 私が担当する Web SaaS プロダクトでは、チーム全体ですべての開発を AI コーディングエージェントで行っている。 その中で、複数の子 Issue からなる中〜大規模な機能開発（Epic）を安定して任せるための開発プロセスを整備し、実際の開発で運用した。 設計と動作確認チェックリストの作成を Gemini 4 Neon（...</summary>
   </entry>
 </feed>
