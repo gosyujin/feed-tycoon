@@ -2,10 +2,58 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-07T23:00:18.315826+09:00</updated>
+  <updated>2026-12-07T23:30:16.611286+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>OpenAI Dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表</title>
+    <id>https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html</id>
+    <link href="https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html" />
+    <updated>2026-12-08T00:16:33+09:00</updated>
+    <category term="Publickey" />
+    <summary>米SalesforceとOpenAIは提携を強化し、両社のプロダクトを統合した「ChatGPTforce」を発表しました。 ChatGPTforceは、ChatGPTにヘッドレスのSalesforceを直接組み込んだものです。OpenAIの...</summary>
+  </entry>
+  <entry>
+    <title>Kubernetes上で仮想マシンを扱える「KubeVirt」、十分成熟したとしてCNCFの卒業プロジェクトに。今後もGPU対応改善や機密機能など強化継続</title>
+    <id>https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html</id>
+    <link href="https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html" />
+    <updated>2026-12-08T00:14:26+09:00</updated>
+    <category term="Publickey" />
+    <summary>Cloud Native Computing Foundation（CNCF）は、Kubernetes上でコンテナと同じように仮想マシンを扱える「KubeVirt」が十分成熟した段階に入ったとして、卒業プロジェクトになったことを発表しました...</summary>
+  </entry>
+  <entry>
+    <title>本日の一部報道について | 楽天グループ株式会社</title>
+    <id>https://corp.rakuten.co.jp/news/press/2026/1207_01.html</id>
+    <link href="https://corp.rakuten.co.jp/news/press/2026/1207_01.html" />
+    <updated>2026-12-07T21:07:04+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>本日の一部報道において、ダークウェブ上で楽天グループの会員情報が販売されている可能性があると報じられております。お客様におかれましては、ご不安を感じていらっしゃることと存じます。 本年10月にインターネット上で同様の情報が確認されて以降、当社では24時間体制でダークウェブの監視を強化し続けておりますが...</summary>
+  </entry>
+  <entry>
+    <title>Intel、露光限界の9倍の巨大パッケージを生産開始</title>
+    <id>https://pc.watch.impress.co.jp/docs/news/2162539.html</id>
+    <link href="https://pc.watch.impress.co.jp/docs/news/2162539.html" />
+    <updated>2026-12-07T20:21:07+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Intel、露光限界の9倍の巨大パッケージを生産開始</summary>
+  </entry>
+  <entry>
+    <title>30年以上前のWindows 3.1で最新のUSB機器やNVMe SSDを利用可能にするドライバー群「WINDRV」</title>
+    <id>https://gigazine.net/news/20261207-windrv/</id>
+    <link href="https://gigazine.net/news/20261207-windrv/" />
+    <updated>2026-12-07T17:01:32+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>1981年に登場したMS-DOSや1992年に登場したWindows 3.1で、NVMe SSDやUSB4、Thunderbolt、Intel HD Audioなどの最新ハードウェアを利用できるようにするドライバー群「WINDRV」が開発されています。レトロPCを扱うYouTuberのOmores氏が、現代のPCを含む複数の世代のPCにドライバーを導入し、動作を検証する動画を公開し...</summary>
+  </entry>
+  <entry>
+    <title>AppleがAIエージェント向けのApp Storeを検討中との報道</title>
+    <id>https://gigazine.net/news/20261207-apple-build-app-store-ai-agents/</id>
+    <link href="https://gigazine.net/news/20261207-apple-build-app-store-ai-agents/" />
+    <updated>2026-12-07T14:12:56+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Apple関連のリーク情報でおなじみのBloombergのマーク・ガーマン記者が、AppleがAI時代に向けてAIエージェント向けのApp Storeの開発を検討していると報じました。 Apple Discusses AI Agent App Store, Exploring Leather-Like TechWoven Replacement - Bloomberg https://www.bl…</summary>
+  </entry>
   <entry>
     <title>サイバー攻撃対策で「年末年始はサービス停止」 予防的措置に踏み切る企業相次ぐ | おたくま経済新聞</title>
     <id>https://otakuma.net/archives/2026120707.html</id>
@@ -242,9 +290,9 @@
     <title>TanStack Oracles を導入して、仕様を法則で守るテストを始めました</title>
     <id>https://zenn.dev/dress_code/articles/113cf87a4b76e6</id>
     <link href="https://zenn.dev/dress_code/articles/113cf87a4b76e6" />
-    <updated>2026-12-07T15:00:05+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>こんにちは。ぷーじ（@yug1224）です。 判定ロジックのテスト、例を並べる形で書いていませんか？ 私たちのチームもそうでした。書いた組み合わせは確かめられますが、書かれていない組み合わせや、どのテストも見ていない分岐は、テストを書いた人が気づいた範囲でしか見つかりません。 AI が実装の大部分を書くようになり、私たちのチームでは「ルールに合っているかの判定は CI と AI に寄せ、人は判断に…</summary>
+    <updated>2026-12-07T15:33:00+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめに こんにちは。ぷーじ（@yug1224）です。 判定ロジックのテスト、例を並べる形で書いていませんか？ 私たちのチームもそうでした。書いた組み合わせは確かめられますが、書かれていない組み合わせや、どのテストも見ていない分岐は、テストを書いた人が気づいた範囲でしか見つかりません。 AI が実装の大部分を書...</summary>
   </entry>
   <entry>
     <title>論文ってAIに読ませていいの？──調べてみたら驚きの事実が発覚、研究者として色々考え直した話｜つまづき緩和ケア医</title>
@@ -757,53 +805,5 @@
     <updated>2026-12-06T09:46:32+09:00</updated>
     <category term="はてブ IT" />
     <summary>この記事は 食べログ Advent Calendar 2026 の5日目の記事です🎅🎄 ある土曜日の朝、嵐が過ぎるのを待つ ある月初の土曜日の朝8時過ぎ、枕元に置いていた私のスマホにアラートの電話がかかってきました。 ウトウトしながらも画面を見ると、DBのレプリケーション遅延が閾値を超えたという知らせでした。 慌ててPCを開き、...</summary>
-  </entry>
-  <entry>
-    <title>フロントエンドリプレイスのつまずきから考える、AI時代のテスト設計</title>
-    <id>https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design</id>
-    <link href="https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design" />
-    <updated>2026-12-04T09:00:13+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>ハコベルのシステム開発部でエンジニアをしている磯貝です。 Hacobell Developers Advent Calendar 2026 4日目の記事になります。 ハコベルではフロントエンドを Vue.js から React へ置き換えるリプレイスプロジェクトを進めています。 この記事では、そのリプレイスでテスト設計に AI をどう活用してきたか、それから、その反省について書いていきます。 この…</summary>
-  </entry>
-  <entry>
-    <title>戦争や軍事作戦でAIを使って標的を殺すかどうか判断する「AIキルチェーン」はどのようなものになるのか？</title>
-    <id>https://gigazine.net/news/20261207-anatomy-of-ai-kill-chain/</id>
-    <link href="https://gigazine.net/news/20261207-anatomy-of-ai-kill-chain/" />
-    <updated>2026-12-07T07:03:03+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>AIを軍事兵器や戦争の作戦立案に統合する動きが進められており、すでにウクライナ・パレスチナ・イランなどへの軍事攻撃にAIが利用されています。AIや安全保障の研究者、ジャーナリストらが、戦争や軍事侵攻の際にAIを用いて人々を殺害する「AIキルチェーン」がどうなっているのかを示したウェブサイト「Anatomy Of An A...</summary>
-  </entry>
-  <entry>
-    <title>新品なのにマルウェア入りAndroidが急増中。買う前に確認しておきたいこと | ギズモード・ジャパン</title>
-    <id>https://www.gizmodo.jp/article/android-malware-pre-installed/</id>
-    <link href="https://www.gizmodo.jp/article/android-malware-pre-installed/" />
-    <updated>2026-12-06T22:18:55+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>新品のスマホでも油断できません。 怪しいリンクは開かない、よくわからないアプリはインストールしない。普段からスマホのセキュリティに気をつけている人も多いと思います。 ところが、新品のAndroidスマホやタブレットに、最初からマルウェア（悪意のあるプログラム）が仕込まれていることがあります。 セキュリティ...</summary>
-  </entry>
-  <entry>
-    <title>AWS Context をマネジメントコンソールでひと通り触ってみた</title>
-    <id>https://zenn.dev/aws_japan/articles/f150a96c913d8a</id>
-    <link href="https://zenn.dev/aws_japan/articles/f150a96c913d8a" />
-    <updated>2026-12-06T18:02:48+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>2026.12 にようやく一般提供となった AWS Context を、コンソールでざっと触ってみたのでブログにまとめます。 AWS Context は、テーブルやドキュメントの中身と、それぞれのつながりをコンテキストグラフにまとめて、エージェントから使えるようにするサービスです。 ネットショップのデータをイメージして、次の 4 つを試してみました。 1/ Glue の用語集（Business g…</summary>
-  </entry>
-  <entry>
-    <title>発表当日の朝30分で丸ごと作り直せる ― AIネイティブなスライド・動画資料づくり</title>
-    <id>https://zenn.dev/nttdata_tech/articles/0e5de22811c1a3</id>
-    <link href="https://zenn.dev/nttdata_tech/articles/0e5de22811c1a3" />
-    <updated>2026-12-06T12:00:06+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>AIハッカソン・もぐもぐ勉強会 X Tokenomics Advent Calendar 2026 の6日目を担当する Yacht です。 2026年11月24日、バンコクで開かれた NTT DATA のイベント「IGNITE」に出展しました。 ブースでは、私が取り組んでいる AI-Ready Knowledge の紹介動画を英語で流していました。ところが当日、英語の動画で足を止める人はあまりおら…</summary>
-  </entry>
-  <entry>
-    <title>Raspberry Pi の上でマルチベンダーな検証ネットワークを作る（アドベントカレンダー2026/12/5） - NTT docomo Business Engineers' Blog</title>
-    <id>https://engineers.ntt.com/entry/202612-advent-day5-clab-on-raspi/entry</id>
-    <link href="https://engineers.ntt.com/entry/202612-advent-day5-clab-on-raspi/entry" />
-    <updated>2026-12-05T08:04:11+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Raspberry Pi 5（8GB）1台の上でJuniper cRPDとArista cEOSを動かし、Cisco NSOで設定できるネットワーク検証環境を作ってみました。 この記事は、NTT docomo Business Advent Calendar 2026 5日目の記事です。 概要 構成 Raspberry Pi で動かすときのポイント 検証ネットワークを起動する NSO から一括で設…</summary>
   </entry>
 </feed>
