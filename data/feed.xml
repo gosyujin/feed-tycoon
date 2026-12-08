@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-08T14:00:14.981063+09:00</updated>
+  <updated>2026-12-08T14:30:07.705429+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>「AIの成果物に責任を持つ」。それって具体的に何をすること？ - MonotaRO Tech Blog</title>
+    <id>https://tech-blog.monotaro.com/entry/2026/12/08/090000</id>
+    <link href="https://tech-blog.monotaro.com/entry/2026/12/08/090000" />
+    <updated>2026-12-08T12:21:30+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>こんにちは。MonotaROでWeb広告運用を効率化・自動化するためのシステム開発を担当している、広告システムチームの早川です。 「AIの成果物に対しては、人が責任を持ちましょう」 普段からAIを使っている方であれば、一度は聞いたことがある言葉ではないでしょうか。私も日々の開発業務でAIを活用しており、この考え方に...</summary>
+  </entry>
+  <entry>
+    <title>ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか</title>
+    <id>https://zenn.dev/dalab/articles/574b7fd4c42313</id>
+    <link href="https://zenn.dev/dalab/articles/574b7fd4c42313" />
+    <updated>2026-12-07T14:45:45+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめに データアナリティクスラボ株式会社 データソリューション事業部の赤川です。 LLMのオープンウェイトモデルは、この1年で次々に新しくなり、公開のたびに性能の向上が伝えられてきました。しかし、高性能な計算機を前提とした大きなモデルも多いため、手元のPCで動く大きさに量子化したときに、何がどれだけ変わ...</summary>
+  </entry>
   <entry>
     <title>ABC予想もAIで証明か リーマン予想を解いた米数学者がXに投稿：朝日新聞</title>
     <id>https://www.asahi.com/articles/ASVD80R46VD8DIFI001M.html</id>
@@ -482,9 +498,9 @@
     <title>ハーネスエンジニアリングの定義を知っておこう</title>
     <id>https://zenn.dev/finatext/articles/a6d0bed1c06f90</id>
     <link href="https://zenn.dev/finatext/articles/a6d0bed1c06f90" />
-    <updated>2026-12-07T21:27:56+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>ナウキャストCTOの隅田です。 先日、ハーネスエンジニアリングについて記事を書きました。 ありがたいことに、たくさんの反響をいただきました。発信に力を入れる理由がしっかり出来そうです！ ところで、記事への様々な反応を見て、プロンプトだけではハーネスにはならないのでは？というコメントをいくつかもらっていることに気づきました。もちろんプロンプト=ハーネスではないです。記事の構成としてプロンプトエンジニ…</summary>
+    <updated>2026-12-08T00:04:21+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>導入 ナウキャストCTOの隅田です。 先日、ハーネスエンジニアリングについて記事を書きました。 ありがたいことに、たくさんの反響をいただきました。発信に力を入れる理由がしっかり出来そうです！ ところで、記事への様々な反応を見て、プロンプトだけではハーネスにはならないのでは？というコメントをいくつかもらっ...</summary>
   </entry>
   <entry>
     <title>「コミュニティに間借りしている」ことを忘れない。カンファレンス協賛で大切にしていること</title>
@@ -789,21 +805,5 @@
     <updated>2026-12-07T18:20:18+09:00</updated>
     <category term="はてブ IT" />
     <summary>モスクワの街にいるハト。遠くにロシア外務省の建物が見える/Alexander Nemenov/AFP/Getty Images （CNN） 公園などにいるハトが、実は政府が監視用に飛ばしているドローン（無人機）だとする荒唐無稽な陰謀論は、長年にわたりネット上で嘲笑の的になってきた。しかし、あるロシアの神経技術企業が展開する驚くべき主張...</summary>
-  </entry>
-  <entry>
-    <title>【AWS re:Invent 2026】確率論的なエージェントを決定論的に制御する - カミナシ エンジニアブログ</title>
-    <id>https://kaminashi-developer.hatenablog.jp/entry/2026/12/07/reinvent-deterministic-agent-control</id>
-    <link href="https://kaminashi-developer.hatenablog.jp/entry/2026/12/07/reinvent-deterministic-agent-control" />
-    <updated>2026-12-07T08:20:45+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>はじめに カミナシの認証認可チームのmanaty（@manaty226）です。3日目は自動推論によるエージェントの統制を中心にセッションを聞いています。この記事は以下の2つのセッションを聞いて整理した内容を書いています。 INV506-R1: Deterministic control for probabilistic agents: proving safety holds INV507: E…</summary>
-  </entry>
-  <entry>
-    <title>「Copilot Code」がプレビュー開始。自然言語でアプリ作成</title>
-    <id>https://pc.watch.impress.co.jp/docs/news/2162576.html</id>
-    <link href="https://pc.watch.impress.co.jp/docs/news/2162576.html" />
-    <updated>2026-12-07T18:22:20+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>「Copilot Code」がプレビュー開始。自然言語でアプリ作成</summary>
   </entry>
 </feed>
