@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-08T10:00:14.898094+09:00</updated>
+  <updated>2026-12-08T10:30:12.929019+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>【re:Invent 2026】Laptop Requiredなワークショップは本当に「Laptop」が必要なのか - カミナシ エンジニアブログ</title>
+    <id>https://kaminashi-developer.hatenablog.jp/entry/2026/12/08/reinvent-why-laptop-required</id>
+    <link href="https://kaminashi-developer.hatenablog.jp/entry/2026/12/08/reinvent-why-laptop-required" />
+    <updated>2026-12-08T08:20:59+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめに カミナシのID管理基盤開発チームのmanaty（@manaty0226）です。今年で3年目のAWS re:Inventですが、re:Inventのセッションの注意事項に関してずっと疑問に思っていたことがありました。今年は疑問を解消するための出張でもありました。 ワークショップの注意事項：Laptop Required AWS re:Inventにはブレイクア...</summary>
+  </entry>
+  <entry>
+    <title>【PHP】PEAR/PECL終了のお知らせ - Qiita</title>
+    <id>https://qiita.com/rana_kualu/items/4720e785840df6958d6b</id>
+    <link href="https://qiita.com/rana_kualu/items/4720e785840df6958d6b" />
+    <updated>2026-12-07T23:38:13+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>PHPのライブラリといえばPackagist・Composerですね。 たくさんの野良ライブラリが公開されており、大盛況となっています。 Composerが市民権を得る前はPHP言語用のライブラリPEAR、C言語用のライブラリPECLが使われていたのですが、様々な事情により、このたび終了されることになりました。 理由としては、まず、そもそ...</summary>
+  </entry>
   <entry>
     <title>それと貴様はひとつC#/.NET に対して大きな誤解をしている - Qiita</title>
     <id>https://qiita.com/ymd65536/items/fe6633f3eb9912b5fdb0</id>
@@ -212,7 +228,7 @@
     <link href="https://blog.flatt.tech/entry/hashicorp_repo_compromise" />
     <updated>2026-12-08T03:06:42+09:00</updated>
     <category term="はてブ IT" />
-    <summary>2026 年 12 月 5 日（UTC）、何者かにより、HashiCorp の自動化用 bot アカウント 2 つ（hc-github-team-secure-vault-core と hashibot-web）が乗っ取られたことが報じられています。本稿では、その攻撃手法や影響範囲を考察し、今後の対応方針を概説します。 TL;DR：対応指針 はじめに タイムライン 侵害の流れ 侵入経...</summary>
+    <summary>2026 年 12 月 5 日（UTC）、何者かにより、HashiCorp の自動化用 bot アカウント 3 つ（hc-github-team-secure-vault-core、hashibot-web、hc-github-team-secure-quality）が乗っ取られ、同社の CI システムに対する攻撃が発生しました。2026 年 12 月 7 日（UTC）には HashiCorp 社…</summary>
   </entry>
   <entry>
     <title>もっと暇になろう。そして実験をしよう。</title>
@@ -789,21 +805,5 @@
     <updated>2026-12-06T14:13:00+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>記事のポイント File-based appsを利用するとプロジェクトファイルを作成せずにC#のプログラムを実行できる 標準入力からC#のソースコードを渡して実行できる 標準入力からNuGetパッケージの利用やASP.NET Coreの起動もできる C#のソースコードを...</summary>
-  </entry>
-  <entry>
-    <title>LQA確認作業が楽になるツール作ってみた</title>
-    <id>https://qiita.com/takuhin/items/a87b996a4565f046b78d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/takuhin/items/a87b996a4565f046b78d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-06T07:11:33+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>1. はじめに こんにちは！「卓越した品質保証」を目指して日々奮闘中のタクヒンです。LQA（翻訳QA）を担当して2年目になりました。 昨年は、LQAの判定のブレをなくすために作った「LQA障害判定表」の導入事例を紹介しました。そして今年のテーマは AI です。 お知らせ・...</summary>
-  </entry>
-  <entry>
-    <title>API のバージョン管理を日付ヘッダーとバージョンゲートで設計する</title>
-    <id>https://qiita.com/aruki/items/77ec2a914a4e711053f6?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/aruki/items/77ec2a914a4e711053f6?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-05T20:59:39+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>API 設計ガイド のシリーズと同じプロジェクトで、API のバージョン管理の方式を決めて実装した。 問題 公開した後でも、設計の変更で API を破壊的に変えなければならないことがある。大きな作り直しに限らず、フィールド名の誤りを直すような小さな修正でも同じである。 {...</summary>
   </entry>
 </feed>
