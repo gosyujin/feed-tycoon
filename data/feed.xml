@@ -2,10 +2,42 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-09T07:30:14.351619+09:00</updated>
+  <updated>2026-12-09T08:00:07.267657+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>壊れる2 Phase Commitと壊れない2 Phase Commit / SpannerやTiDBの2PCとの違い - 理念と共に、最も困難で狂気の選択を考え続けて諦めない</title>
+    <id>https://bootjp.me/2026/12/09/broken-and-safe-2pc</id>
+    <link href="https://bootjp.me/2026/12/09/broken-and-safe-2pc" />
+    <updated>2026-12-09T01:38:21+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>この記事はhacomono Advent Calendar 2026の9日目の記事です。 hacomonoの基盤本部の @bootjp です。 今年は次の2つのイベントで、クラウドネイティブなデータベースがどのように制約を克服してきたのかをお話ししました。 クラウドネイティブ会議 資料: クラウドネイティブDBはいかにして制約を克服したか？ db tech sh...</summary>
+  </entry>
+  <entry>
+    <title>モンベル 個人情報のべ439万件漏えい クレカ番号の一部も | NHKニュース</title>
+    <id>https://news.web.nhk/newsweb/na/nd-20261208de88677</id>
+    <link href="https://news.web.nhk/newsweb/na/nd-20261208de88677" />
+    <updated>2026-12-08T22:42:46+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>アウトドア用品大手の「モンベル」は、自社のウェブサイトが不正アクセスを受け、会員などの個人情報、のべおよそ439万件が漏えいしたと発表しました。 漏えいしたのは、会員やウェブサイトで申し込みをした…</summary>
+  </entry>
+  <entry>
+    <title>AI 駆動開発における継続的品質保証と QA 民主化 - Qiita</title>
+    <id>https://qiita.com/Autest/items/bcc0fcc0c3f3791021a3</id>
+    <link href="https://qiita.com/Autest/items/bcc0fcc0c3f3791021a3" />
+    <updated>2026-12-08T20:17:07+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? はじめに 株式会社 Autest の後藤（@ren510dev）です。 昨今、生成 AI に設計やコーディングを任せる AI 駆動開発が広がっ…</summary>
+  </entry>
+  <entry>
+    <title>Aurora PostgreSQL のデータベースブランチと Lambda Web Functions で PR ごとのプレビュー環境を作る</title>
+    <id>https://zenn.dev/aws_japan/articles/aurora-branch-lambda-web-preview</id>
+    <link href="https://zenn.dev/aws_japan/articles/aurora-branch-lambda-web-preview" />
+    <updated>2026-12-08T12:20:38+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>本記事は「re:Invent アップデート紹介 &amp; やってみた祭り」の参加記事です。期間中に公開した記事は、Zenn のトピック #2026awsjpreinvent からご覧いただけます。X で共有される際は、ハッシュタグ #2026_AWSJP_reinvent_blog をお使いください。 こんにちは！ AWSでソリューションアーキテクトをしている齋藤 拓巳です。 PR ごとのプレビュー環境…</summary>
+  </entry>
   <entry>
     <title>Google DeepMind、数学論文2.5万本を紀元前まで遡りLeanでチェック、815件が不成立</title>
     <id>https://www.sbbit.jp/article/cont1/189093</id>
@@ -773,37 +805,5 @@
     <updated>2026-12-08T12:12:26+09:00</updated>
     <category term="はてブ IT" />
     <summary>全評価項目が最悪のTeamViewer脆弱性、今すぐ更新を</summary>
-  </entry>
-  <entry>
-    <title>Claude Codeのクラウド環境でモバイルアプリ（React Native製）を開発する。MacのXcodeを使わずに。 - Sweet Escape</title>
-    <id>https://www.keisuke69.net/entry/2026/12/07/160336</id>
-    <link href="https://www.keisuke69.net/entry/2026/12/07/160336" />
-    <updated>2026-12-08T09:12:59+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>新たにモバイルアプリを開発しようとしていて、その開発環境をどうするか、Claudeと相談しつつ考えていた。 もともと自分用にTypeScriptで作ってCloudflareに置いていたアプリがあって、これをどうせならプロダクトとして外に出そうと考えた。で、外に出すなら最初の時点ではサーバーも認証も持たずに済むモバイルアプリ...</summary>
-  </entry>
-  <entry>
-    <title>Freehand: The Bitter Lesson Comes to Agent Harnesses</title>
-    <id>https://microsoft.github.io/FreeHand/</id>
-    <link href="https://microsoft.github.io/FreeHand/" />
-    <updated>2026-12-03T06:41:33+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Freehand: The Bitter Lesson Comes to Agent Harnesses</summary>
-  </entry>
-  <entry>
-    <title>SREが営業施策に越境してアプリを作ったら、投稿数が10倍以上になった話 - Nealle Developer's Blog</title>
-    <id>https://nealle-dev.hatenablog.com/entry/2026/12/08/120817</id>
-    <link href="https://nealle-dev.hatenablog.com/entry/2026/12/08/120817" />
-    <updated>2026-12-08T12:11:05+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>はじめに お疲れ様です！SREの大木 ( @2357gi ) です。寒くなってきましたね、自分は来週末シーズンインです🏂。 私は今年、SREの本業の傍らで営業施策用の社内アプリを作って運用していました。「看板選手権」という施策の投稿アプリなのですが、リリース後の投稿数は月平均でリリース前の約11倍、ピークの月には約19倍...</summary>
-  </entry>
-  <entry>
-    <title>わが社の「基本的な対策」は大丈夫？ 情シスも経営層も2027年に知っておきたいセキュリティ用語10選 自社のビジネスを守るための重要キーワード</title>
-    <id>https://internet.watch.impress.co.jp/docs/special/2162573.html</id>
-    <link href="https://internet.watch.impress.co.jp/docs/special/2162573.html" />
-    <updated>2026-12-08T08:47:00+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>わが社の「基本的な対策」は大丈夫？ 情シスも経営層も2027年に知っておきたいセキュリティ用語10選 自社のビジネスを守るための重要キーワード</summary>
   </entry>
 </feed>
