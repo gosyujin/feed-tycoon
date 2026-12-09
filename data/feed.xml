@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-09T14:07:57.968970+09:00</updated>
+  <updated>2026-12-09T14:30:16.596824+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
@@ -31,6 +31,14 @@
     <summary>こんにちは。雑食系エンジニアの勝又です。 今回は、同時に動く処理のバグを見つけるツールである、TLA+とTLCをご紹介させていただきます。私が個人で色々と試した内容を、入門編としてまとめてみました。 ユーザー登録した人数を数える「登録カウンター」の値をDBのトランザクションで書き換えるシンプルな例を題材に、考え方、書き方、動かし方の順に説明していきます。最後にFAQも記載しています。 TLA+は、…</summary>
   </entry>
   <entry>
+    <title>LLMにWeb検索を持たせる4つの方法を、精度・コスト・速度で比較した</title>
+    <id>https://zenn.dev/exwzd/articles/20261208_web_search_comparison</id>
+    <link href="https://zenn.dev/exwzd/articles/20261208_web_search_comparison" />
+    <updated>2026-12-09T02:05:33+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめに エクサウィザーズ Advent Calendar 2026 8日目の記事です。 はじめまして、株式会社エクサウィザーズのCHEN Junfeng（チン・シュンホウ）です！ エクサベース AI プロダクト開発部で、機械学習エンジニアとして開発を担当しています。 最近は、LLMとWeb検索を組み合わせた機能の技術検証に取り組んでおり、本記...</summary>
+  </entry>
+  <entry>
     <title>コーポレートで管理しているSaaS、NWログ監視基盤を内製した話</title>
     <id>https://zenn.dev/genda_jp/articles/3498fce22b887d</id>
     <link href="https://zenn.dev/genda_jp/articles/3498fce22b887d" />
@@ -53,14 +61,6 @@
     <updated>2026-12-08T17:00:00+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>Social Databank Advent Calendar 2026 の8日目です。 こんにちは。森時です。 ソーシャルデータバンク株式会社ではLiny、Lステップ、Liny HRのスマートフォンアプリも提供しています。 私は1年ほど前からスマートフォンアプリの開発を担当するようになりました。 その中でなんだこれ？ということに出くわしたのでここで記事にしようと思います。 これだけ読めば大丈夫で…</summary>
-  </entry>
-  <entry>
-    <title>LLMにWeb検索を持たせる4つの方法を、精度・コスト・速度で比較した</title>
-    <id>https://zenn.dev/exwzd/articles/20261208_web_search_comparison</id>
-    <link href="https://zenn.dev/exwzd/articles/20261208_web_search_comparison" />
-    <updated>2026-12-08T15:49:09+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>エクサウィザーズ Advent Calendar 2026 8日目の記事です。 はじめまして、株式会社エクサウィザーズのCHEN Junfeng（チン・シュンホウ）です！ エクサベース AI プロダクト開発部で、機械学習エンジニアとして開発を担当しています。 最近は、LLMとWeb検索を組み合わせた機能の技術検証に取り組んでおり、本記事ではその検証結果（※）をご紹介します！具体的には、組み込み検索…</summary>
   </entry>
   <entry>
     <title>デザインシステムの約110のコンポーネントの刷新を、Claude Code のスキルで進めた話 - freee Developers Hub</title>
