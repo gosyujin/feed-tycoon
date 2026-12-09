@@ -2,10 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-09T11:30:14.163395+09:00</updated>
+  <updated>2026-12-09T12:00:14.959925+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>AI自動化の「成功事例」はなぜ失敗だったのか。業務をAIに置き換える前に、立ち止まって考えた話 - Speee DEVELOPER BLOG</title>
+    <id>https://tech.speee.jp/entry/think-before-you-automate%3A</id>
+    <link href="https://tech.speee.jp/entry/think-before-you-automate%3A" />
+    <updated>2026-12-09T11:35:09+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>※この記事は Speee Advent Calendar 2026 の 9日目の記事です。 こんにちは、Speeeの連結子会社Re:Factでプロダクトマネージャーをしている嶋です。 去年、商談の議事メモ作成をAIで自動化しました。狙った精度は出せたのですが、利益の増加は目標の水準に届きませんでした。 今年は進め方を変えて、狙った水準で目標を...</summary>
+  </entry>
+  <entry>
+    <title>判断専用AI「Jev」、日本語向け投入 アンソロピックより簡素で安く - 日本経済新聞</title>
+    <id>https://www.nikkei.com/article/DGXZQOGN2314P0T21C26A1000000/</id>
+    <link href="https://www.nikkei.com/article/DGXZQOGN2314P0T21C26A1000000/" />
+    <updated>2026-12-09T07:12:12+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>【シリコンバレー=山田遼太郎】米国の人工知能（AI）新興企業が開発し、業務の「判断」に特化したAIモデル「Jev（ジェブ）」が日本に上陸する。会話ができる従来の生成AIに対し、データを基にした不正検知やタスク分類などを得意とする。Jevはソフトによる判断の自動化に特化し、従来の生成AIのように文章やコードを書く...</summary>
+  </entry>
+  <entry>
+    <title>【大解剖】Claude Codeは裏で何をしている？Opus/Sonnet 5.5でトークン効率が向上した理由 / 開発者向けブログ・イベント | GMO Developers</title>
+    <id>https://developers.gmo.jp/technology/88354/</id>
+    <link href="https://developers.gmo.jp/technology/88354/" />
+    <updated>2026-12-09T07:05:01+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>実験の進め方 公平に比べるために、次のような工夫をしました。 毎回まっさらな環境で動かす：1ランごとに新しい Docker コンテナを作り、終わったら捨てます。前のランによって生成、編集されたファイルや履歴が残らないようにするためです。途中で人が手を出さない：claude -p（対話せずに依頼を1回だけ渡すモード）で...</summary>
+  </entry>
+  <entry>
+    <title>Anthropicが発表した、AIエージェント時代の認可仕様「WAG」とは？ Workload Identityと何が違うのか - Qiita</title>
+    <id>https://qiita.com/minorun365/items/72cfc1c3c877ecf8c911</id>
+    <link href="https://qiita.com/minorun365/items/72cfc1c3c877ecf8c911" />
+    <updated>2026-12-09T06:16:22+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>API キーと 2LO は、鍵やシークレットをエージェント側に持たせておく必要があります。漏れたら誰でも使えてしまうので、置き場所や定期的な交換に気を遣います。 鍵を持たせずに済むWorkload Identity連携 この心配をなくしてくれるのが、3つ目の Workload Identity 連携です。英語では Workload Identity Federation、...</summary>
+  </entry>
+  <entry>
+    <title>エンジニアがよく言うけど一般人には伝わらないワード「すみません嘘つきました」は「調べたら間違ってた、ごめんね」の意味だけど誤解されがち</title>
+    <id>https://togetter.com/li/2780300</id>
+    <link href="https://togetter.com/li/2780300" />
+    <updated>2026-12-08T21:14:01+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>エンジニアがよく言うけど一般人には伝わらないワード「すみません嘘つきました」は「調べたら間違ってた、ごめんね」の意味だけど誤解されがち</summary>
+  </entry>
   <entry>
     <title>みずほ証券、PHP脆弱性対応に「Devin」活用、数日かかる調査を38分で 日本でも広がる「AI駆動開発」</title>
     <id>https://www.itmedia.co.jp/aiplus/article/2612/09/2000003845/</id>
@@ -765,45 +805,5 @@
     <updated>2026-12-07T23:52:25+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>本記事は「re:Invent アップデート紹介 &amp; やってみた祭り」の参加記事です。期間中に公開した記事は、Zenn のトピック #2026awsjpreinvent からご覧いただけます。X で共有される際は、ハッシュタグ #2026_AWSJP_reinvent_blog をお使いください。 2026 年 11 月 30 日、Strands Evals のハーネス最適化（harness opt…</summary>
-  </entry>
-  <entry>
-    <title>誰でも作れる時代に、何をもってエンジニアと名乗るのか</title>
-    <id>https://zenn.dev/nakakiiro/articles/engineering-starts-with-taking-things-apart</id>
-    <link href="https://zenn.dev/nakakiiro/articles/engineering-starts-with-taking-things-apart" />
-    <updated>2026-12-07T18:24:34+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>SNSには「エンジニア」を名乗る人達が多数いて、「エンジニアは〜」という主語デカ主張が度々炎上する昨今ですが、皆様いかがお過ごしでしょうか。 ソフトウェアに絞ってもWeb系やゲーム、インフラで随分と文化は違いますが、開発に必要な技術を勉強して、仕事なり趣味なりで色々なものを作ってきた人達が、自分達のことをエンジニアと名乗ってきたのかなと思います。 そこにCoding Agentが黒船のごとく現れ、…</summary>
-  </entry>
-  <entry>
-    <title>主要ブラウザーがポスト量子暗号への移行を前倒し、Google/Microsoft/Mozillaが声明／超知能（SI）の進展で、一部の現行方式の安全性に懸念</title>
-    <id>https://forest.watch.impress.co.jp/docs/news/2162825.html</id>
-    <link href="https://forest.watch.impress.co.jp/docs/news/2162825.html" />
-    <updated>2026-12-08T17:02:46+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>主要ブラウザーがポスト量子暗号への移行を前倒し、Google/Microsoft/Mozillaが声明／超知能（SI）の進展で、一部の現行方式の安全性に懸念</summary>
-  </entry>
-  <entry>
-    <title>東京メトロ 自動運転実証試験 実現すれば運転士乗務なく運行も | NHKニュース</title>
-    <id>https://news.web.nhk/newsweb/na/nd-20261208de88251</id>
-    <link href="https://news.web.nhk/newsweb/na/nd-20261208de88251" />
-    <updated>2026-12-08T16:09:29+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>東京メトロは、運転士の免許を持たない係員だけでも列車を運行できる新たな自動運転の導入を目指していて、8日、実証試験の様子を公開しました。 実証試験は、8日未明、丸ノ内線で行われました。 試験が行…</summary>
-  </entry>
-  <entry>
-    <title>徳丸本第3版発刊のお知らせ - Qiita</title>
-    <id>https://qiita.com/ockeghem/items/4299d694903a32296018</id>
-    <link href="https://qiita.com/ockeghem/items/4299d694903a32296018" />
-    <updated>2026-12-08T16:28:21+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? このエントリーは、PHP Advent Calendar 2026 の8日目のエントリーです。7日目は @takaram さんの「【2026年…</summary>
-  </entry>
-  <entry>
-    <title>いくつ知ってる？ Pythonバックエンド開発者が知っておきたいライブラリ #こまPy｜柴田淳 - みんなのPythonの著者・機械学習講師</title>
-    <id>https://note.com/shibats/n/n9306b5ced394</id>
-    <link href="https://note.com/shibats/n/n9306b5ced394" />
-    <updated>2026-12-08T11:26:01+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Pythonでバックエンド開発を始める場合、FastAPIやDjangoを学ぶ人は多いと思います。しかし、実際にサービスを開発するとなると、Webフレームワークの知識だけでは十分ではありません。 海外のPythonコミュニティで、バックエンド開発者が学ぶべきPythonライブラリについて、興味深い議論がありました。ここで挙げられた...</summary>
   </entry>
 </feed>
