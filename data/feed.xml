@@ -2,10 +2,42 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-09T15:30:16.474228+09:00</updated>
+  <updated>2026-12-09T16:00:17.961505+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>QuintとLeanで生成コードを決定論的に収束させる方法</title>
+    <id>https://zenn.dev/j5ik2o/articles/42b724a8f7b533</id>
+    <link href="https://zenn.dev/j5ik2o/articles/42b724a8f7b533" />
+    <updated>2026-12-09T12:14:57+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>本稿は、QuintやLeanの個別の書き方や細かい形式手法のノウハウを解説する記事ではない。扱うのは、本質的に確率的（非決定論的）なAIエージェントによる開発において、形式手法をどう組み合わせて生成コードを正しい実装へ決定論的に収束させるかという開発の戦略・全体設計である。 あいまいな自然言語の要求のままAIにコードや証明を書かせても、解釈のブレがそのまま仕様との乖離になる。また、I/Oや並行処理…</summary>
+  </entry>
+  <entry>
+    <title>製品マニュアルの書き方をAIに教えたら、読みやすい文章を書くようになった話 - freee Developers Hub</title>
+    <id>https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day9</id>
+    <link href="https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day9" />
+    <updated>2026-12-09T10:41:37+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>こんにちは。品質企画でQAエンジニアをしているHALです。 freee QA Advent Calendar 2026 9日目です。 今日はAIに自分が製品マニュアルを書くときに注意していること全部教えたら、読みやすい文章を書くようになった話をします。 AIの文章は読みにくい AIの文章は読みにくい。日本語としては正しいはずなのに、なぜか目...</summary>
+  </entry>
+  <entry>
+    <title>CSS Wrapped 2026</title>
+    <id>https://chrome.dev/css-wrapped-2026/</id>
+    <link href="https://chrome.dev/css-wrapped-2026/" />
+    <updated>2026-12-09T10:10:34+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>CSS Wrapped 2026CSS Wrapped 2026CSS Wrapped 2026CSS Wrapped 2026CSS Wrapped 2026CSS Wrapped 2026CSS Wrapped 2026CSS Wrapped 2026CSS Wrapped 2026CSS Wrapped 2026CSS Wrapped 2026CSS Wrapped 2026CSS Wrap…</summary>
+  </entry>
+  <entry>
+    <title>招待メールに、なぜ大阪の話が？ローカルAIとクラウドAIの「AI-Team」は気づくか</title>
+    <id>https://zenn.dev/onepiece/articles/e4d9405556825a</id>
+    <link href="https://zenn.dev/onepiece/articles/e4d9405556825a" />
+    <updated>2026-12-08T20:37:51+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>個人の学習として、マイPCと個人アカウントだけで試しました。業務とは関係ありません。テストに使った氏名や連絡先は、すべて架空です。 マイPCに、AIの会議室「AI-Team」を作りました。メンバーは4人。マイPCの中で動くローカルAIが1人、クラウドのAIが3人です。一度頼むと、4人が役割を分けて話し合い、案を出してくれます。 今回は、AIたちにこんなお願いをしてみました。 田中一郎さんへのクリス…</summary>
+  </entry>
   <entry>
     <title>「ハンコヤドットコム」約18年分の顧客情報最大291万件漏えいか 退会者やゲスト購入者も</title>
     <id>https://www.itmedia.co.jp/news/article/2612/09/2000003853/</id>
@@ -771,37 +803,5 @@
     <updated>2026-12-08T16:31:25+09:00</updated>
     <category term="はてブ IT" />
     <summary>iPhone Duoをレコードプレーヤーに変える「Ripple Player」アプリがXで話題 折りたたみスマホの価値を発揮か 2026年10月に発売されたApple初の折りたたみスマートフォン「iPhone Duo」を、まるで本物のレコードプレーヤーのように変えてしまう――。そんな音楽再生アプリ「Ripple Player」が、X（旧Twitter）を中心に大き...</summary>
-  </entry>
-  <entry>
-    <title>本当に使い続けている無料Windowsソフト10選 - 予防保守ラボ</title>
-    <id>https://mk01.hatenadiary.com/entry/2026/12/08/053603</id>
-    <link href="https://mk01.hatenadiary.com/entry/2026/12/08/053603" />
-    <updated>2026-12-08T06:17:29+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Windowsには数え切れないほどのフリーソフトがあります。 しかし、インストールしたものの数日で使わなくなってしまうソフトも少なくありません。 一方で、何年も使い続けているソフトには共通点があります。 それは「便利だから」ではなく、「無いと困るから」です。 今回は、私がWindows環境で長く使い続けている無料...</summary>
-  </entry>
-  <entry>
-    <title>PostgreSQLの大規模処理を支えるコネクションプーリング、ロードバランシング、ヘルスチェックなどを統合した「PG Proxy」、Datadogがオープンソースで公開</title>
-    <id>https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html</id>
-    <link href="https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html" />
-    <updated>2026-12-09T07:34:53+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>PostgreSQLの大規模処理を支えるコネクションプーリング、ロードバランシング、ヘルスチェックなどを統合した「PG Proxy」、Datadogがオープンソースで公開 SaaS型の可観測ツール「Datadog」を提供している同名のDatadog社は、Goで書かれたPostgreSQLプロキシ「PG Proxy」をオープンソースで公開しました。 We’re open s...</summary>
-  </entry>
-  <entry>
-    <title>私は“AIエージェント”自律の先にあるものは | NHKニュース</title>
-    <id>https://news.web.nhk/newsweb/na/nd-20261208de88281</id>
-    <link href="https://news.web.nhk/newsweb/na/nd-20261208de88281" />
-    <updated>2026-12-08T19:48:43+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>AIが意図しない挙動をして「慌てた」といった声をよく聞くようになりました。 最近では、AIを調べ物や相談相手に使うだけではなく、仕事を任せる人も増えています。 ところが、メールを誤送信したり、必要…</summary>
-  </entry>
-  <entry>
-    <title>源内AI（全国950自治体版）｜自治体AI 標準データベースと連携した派生バージョン</title>
-    <id>https://digital-supporter.net/genai2/</id>
-    <link href="https://digital-supporter.net/genai2/" />
-    <updated>2026-12-08T17:53:59+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>源内AI（全国950自治体版） ｜ デジタル庁が無償OSS公開した ガバメントAI「源内」（AI源内・ガバメントAI源内）。「源内AI（全国950自治体版）」を無料で活用！全国約950自治体の職員17500人が利用中 日本政府のAI戦略の柱となるガバメントAI「源内」を、行政実務に特化した35のアプリへ統合。会員自治体・会員企業の職...</summary>
   </entry>
 </feed>
