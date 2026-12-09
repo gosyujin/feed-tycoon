@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-10T08:00:15.226906+09:00</updated>
+  <updated>2026-12-10T08:30:21.945688+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>「ARTEX」に架空企業を攻撃させた検証報告についてまとめてみた - piyolog</title>
+    <id>https://piyolog.hatenadiary.jp/entry/2026/12/09/213656</id>
+    <link href="https://piyolog.hatenadiary.jp/entry/2026/12/09/213656" />
+    <updated>2026-12-09T22:09:55+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>2026年12月7日、セキュリティ研究サイトのAgentic Incident Responseは侵入を自ら計画し実行するAIエージェントのフレームワーク「ARTEX」に自作の架空の企業を攻撃させた検証の第1回を公表しました。ここでは関連する情報をまとめます。 Azure上に構築した架空のフィンテック企業 ARTEXそのものと、ARTEXを使った攻撃の...</summary>
+  </entry>
+  <entry>
+    <title>AIエージェント「Hermes Agent」がv1.0.0に到達、ベータ版を卒業／デスクトップアプリとWebアプリを一新、「Hermes Cloud」のマシンとも連携</title>
+    <id>https://forest.watch.impress.co.jp/docs/news/2163214.html</id>
+    <link href="https://forest.watch.impress.co.jp/docs/news/2163214.html" />
+    <updated>2026-12-09T19:30:18+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>AIエージェント「Hermes Agent」がv1.0.0に到達、ベータ版を卒業／デスクトップアプリとWebアプリを一新、「Hermes Cloud」のマシンとも連携</summary>
+  </entry>
   <entry>
     <title>にゃるら氏のDiscord鯖の件</title>
     <id>https://anond.hatelabo.jp/20261210013218</id>
@@ -31,7 +47,7 @@
     <summary>2026/12/9に開催された「第04回shirosec セキュリティフレームワーク編」での講演資料です。</summary>
   </entry>
   <entry>
-    <title>富士通CTO、国産CPU「モナカ」は「断トツでNo.1」と自信――NVIDIAやArmにも“強気な姿勢“のワケ</title>
+    <title>富士通CTO、国産CPU「モナカ」は「断トツでNo.1」と自信――NVIDIAやArmにも“強気な姿勢”のワケ</title>
     <id>https://www.itmedia.co.jp/business/articles/2612/09/news064.html</id>
     <link href="https://www.itmedia.co.jp/business/articles/2612/09/news064.html" />
     <updated>2026-12-09T22:14:50+09:00</updated>
@@ -314,9 +330,9 @@
     <title>「AIの急速な進展により、ソフトウェア開発ライフサイクル（SDLC）が再構築される。米ガートナーが2026年以後のソフトウェアエンジニアリングの重要トレンドを予想</title>
     <id>https://www.publickey1.jp/blog/26/aisdlc2026.html</id>
     <link href="https://www.publickey1.jp/blog/26/aisdlc2026.html" />
-    <updated>2026-12-10T00:50:49+09:00</updated>
-    <category term="Publickey" />
-    <summary>米国の調査会社ガートナーは、2026年以後におけるソフトウェアエンジニアリングの戦略的技術に関する重要なトレンドを予想した「Gartner Identifies the Top Strategic Technology Trends in ...</summary>
+    <updated>2026-12-09T22:54:47+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>「AIの急速な進展により、ソフトウェア開発ライフサイクル（SDLC）が再構築される。米ガートナーが2026年以後のソフトウェアエンジニアリングの重要トレンドを予想 米国の調査会社ガートナーは、2026年以後におけるソフトウェアエンジニアリングの戦略的技術に関する重要なトレンドを予想した「Gartner Identifies the T...</summary>
   </entry>
   <entry>
     <title>ソフトウェア幼年期の終り - keroxpのScrapbox</title>
@@ -789,21 +805,5 @@
     <updated>2026-12-09T12:14:57+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>本稿は、QuintやLeanの個別の書き方や細かい形式手法のノウハウを解説する記事ではない。扱うのは、本質的に確率的（非決定論的）なAIエージェントによる開発において、形式手法をどう組み合わせて生成コードを正しい実装へ決定論的に収束させるかという開発の戦略・全体設計である。 あいまいな自然言語の要求のままAIにコードや証明を書かせても、解釈のブレがそのまま仕様との乖離になる。また、I/Oや並行処理…</summary>
-  </entry>
-  <entry>
-    <title>製品マニュアルの書き方をAIに教えたら、読みやすい文章を書くようになった話 - freee Developers Hub</title>
-    <id>https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day9</id>
-    <link href="https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day9" />
-    <updated>2026-12-09T10:41:37+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>こんにちは。品質企画でQAエンジニアをしているHALです。 freee QA Advent Calendar 2026 9日目です。 今日はAIに自分が製品マニュアルを書くときに注意していること全部教えたら、読みやすい文章を書くようになった話をします。 AIの文章は読みにくい AIの文章は読みにくい。日本語としては正しいはずなのに、なぜか目...</summary>
-  </entry>
-  <entry>
-    <title>CSS Wrapped 2026</title>
-    <id>https://chrome.dev/css-wrapped-2026/</id>
-    <link href="https://chrome.dev/css-wrapped-2026/" />
-    <updated>2026-12-09T10:10:34+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>CSS Wrapped 2026CSS Wrapped 2026CSS Wrapped 2026CSS Wrapped 2026CSS Wrapped 2026CSS Wrapped 2026CSS Wrapped 2026CSS Wrapped 2026CSS Wrapped 2026CSS Wrapped 2026CSS Wrapped 2026CSS Wrapped 2026CSS Wrap…</summary>
   </entry>
 </feed>
