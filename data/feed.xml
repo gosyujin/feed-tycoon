@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-09T23:30:16.198892+09:00</updated>
+  <updated>2026-12-10T00:00:12.718387+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>エンジニアの書類選考で職務経歴書をどう読むか - タケハタのブログ</title>
+    <id>https://blog.takehata-engineer.com/entry/reviewing-engineer-resumes</id>
+    <link href="https://blog.takehata-engineer.com/entry/reviewing-engineer-resumes" />
+    <updated>2026-12-09T22:30:30+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>この記事は組織づくりエンジニア タケハタ Advent Calendar 2026の8日目です。 7日目は、これまでに洗い出した採用要件やペルソナをもとにJDを作りました。 今回からは、個々の採用活動について書いていきます。 まずは書類選考の話です。 私はこれまでITエンジニアの採用に多く関わってきました。 その中で、書類選考の...</summary>
+  </entry>
+  <entry>
+    <title>Linuxに管理者権限なしでTCPポートを乗っ取れる脆弱性が発見される、約9年間にわたって存在</title>
+    <id>https://gigazine.net/news/20261209-linux-tcp-port-hijack/</id>
+    <link href="https://gigazine.net/news/20261209-linux-tcp-port-hijack/" />
+    <updated>2026-12-09T17:23:43+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Linuxカーネルに管理者権限を持たないローカルユーザーでも他のユーザーが使用しているTCPポートを乗っ取れる脆弱(ぜいじゃく)性「CVE-2026-143532」が発見されました。脆弱性は2017年にリリースされたLinuxカーネル4.11で混入したもので、約9年間にわたって存在していたことになります。 oss-security - CVE-2026-14353...</summary>
+  </entry>
+  <entry>
+    <title>ビットコイン開発者らがポスト量子アップグレードの詳細を発表、新たなSHRINCS署名方式と従来型の強化版であるP-521楕円曲線のハイブリッド方式</title>
+    <id>https://gigazine.net/news/20261209-bitcoin-cryptography/</id>
+    <link href="https://gigazine.net/news/20261209-bitcoin-cryptography/" />
+    <updated>2026-12-09T16:35:54+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>アメリカ国家安全保障局(NSA)は2026年12月2日に、国家安全保障に関わる機関に対して、暗号解読に高い耐性を持つ「耐量子暗号(ポスト量子暗号)」への移行を呼びかけました。これに対し「仮想通貨の暗号技術が解読されしまうのではないか」という懸念が浮上して市場が動揺を見せた結果、開発者らが新たな署名方式の詳細を2...</summary>
+  </entry>
   <entry>
     <title>MuseとLinearで人生の進捗を管理する｜三雲岳斗</title>
     <id>https://note.com/nimbus_iii/n/nfb7f426b07f9</id>
@@ -779,29 +803,5 @@
     <updated>2026-12-08T21:53:09+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>Applibot Advent Calendar 2026 の8日目の記事です。 1年後にどのくらいここに書いたものを使いつづけているかわかりませんが、とりあえず最近は私はこういうスタイルで日々の開発を進めています。という備忘録です。 未来のためにはクラウドハーネスでチーム・組織単位での再現性を高めていくのがいいのでしょうが、現状モデルの性能や性質は過渡期を極めており、また計算資源の圧迫などを理由…</summary>
-  </entry>
-  <entry>
-    <title>Ruby 4 でメモリが増え続けて一度戻したけど、4.0.10 で上げ直せた話</title>
-    <id>https://zenn.dev/rentio/articles/ruby4-memory-take-two</id>
-    <link href="https://zenn.dev/rentio/articles/ruby4-memory-take-two" />
-    <updated>2026-12-08T17:49:22+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>こんにちは。レンティオ株式会社でエンジニアをしている太田です。 レンティオでは2026年4月に本番の Ruby を 4.0 に上げましたが、メモリが増え続けたので 3.4 に戻し、12月に 4.0.10 で上げ直しました。 先に結論を書くと、以下のとおりです。 Ruby 4.0.0〜4.0.9 には、長時間動くプロセスでメモリが階段状に増えていくバグがあった（Bug #22511） 同じ内容の文字…</summary>
-  </entry>
-  <entry>
-    <title>Playwright CLI は本当に MCP より軽いのか、動作確認で 5 ツールを測ってみた</title>
-    <id>https://zenn.dev/timetree/articles/892c21792a1467</id>
-    <link href="https://zenn.dev/timetree/articles/892c21792a1467" />
-    <updated>2026-12-08T12:44:06+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>おはようございます、こんにちは。TimeTreeでウェブ版の開発をしていますSaul（ソール）と申します。 AIエージェントに動作確認させるときのツールを調べていたところ、Playwright CLI のリポジトリの README に、こう書いてありました。 CLI invocations are more token-efficient: they avoid loading large too…</summary>
-  </entry>
-  <entry>
-    <title>「GitHub Copilot」導入企業、ITエンジニア新規採用が29％減 若手は約4割減 MITとMicrosoftが5414社を分析</title>
-    <id>https://www.itmedia.co.jp/news/article/2612/08/2000003685/</id>
-    <link href="https://www.itmedia.co.jp/news/article/2612/08/2000003685/" />
-    <updated>2026-12-08T12:03:05+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>2019年にスタートした本連載「Innovative Tech」は、世界中の幅広い分野から最先端の研究論文を独自視点で厳選、解説する。執筆は研究論文メディア「Seamless」（シームレス）を主宰し、日課として数多くの論文に目を通す山下氏が担当。イラストや漫画は、同メディア所属のアーティスト・おね氏が手掛けている。X：＠shi...</summary>
   </entry>
 </feed>
