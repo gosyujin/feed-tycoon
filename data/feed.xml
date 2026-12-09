@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-10T03:30:14.216469+09:00</updated>
+  <updated>2026-12-10T04:00:13.600189+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Lean 4で仮定法なし可解を証明し、TypeScriptへ変換して動かすロジックパズル「ぺこらを探せ」を作った</title>
+    <id>https://s.conao3.com/blog/2026/2ce74f</id>
+    <link href="https://s.conao3.com/blog/2026/2ce74f" />
+    <updated>2026-12-09T17:52:26+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>そこで推論規則の健全性と唯一解をLean 4で証明した9×9パズル「ぺこらを探せ」を作りました。証明したロジックは自作の leanfran でTypeScriptへ変換しており、書き直さずにブラウザで動きます。 デモは pekopuzzle.conao3.com で無料かつ広告なしで遊べ、Lean 4の証明とWebアプリの実装はGitHubで公開しています。この...</summary>
+  </entry>
+  <entry>
+    <title>TypeScript 7（tsgo）を約半年、実運用してみて</title>
+    <id>https://zenn.dev/luup_developers/articles/server-kuri-tsgo-20261209</id>
+    <link href="https://zenn.dev/luup_developers/articles/server-kuri-tsgo-20261209" />
+    <updated>2026-12-09T17:00:06+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>本記事は、Luup Advent Calendar 2026の 9 日目の記事です。 こんにちは、株式会社 Luup の栗村です。 今年の 7 月に、Go で書き直されたTypeScript 7 が正式版になり、12 月には7.1 の RCも出ました（本記事では Go 版の TypeScript を tsgo と呼びます）。tsgo がどれくらい速いかは、公式の発表をはじめ、すでに多くの記事で語ら…</summary>
+  </entry>
   <entry>
     <title>明らかにAIを使った営業電話がかかってきたので返事するかわりに卑猥なこと言い続けていたら最終的に怒鳴られた話</title>
     <id>https://togetter.com/li/2780695</id>
@@ -335,20 +351,20 @@
     <summary>こんにちは。松尾研究所 データサイエンティストの穴井です。 この記事は松尾研究所 Advent Calendar 2026の9日目の記事です。 会議は、組織の重要な意思決定が行われる場です。そこで誰が何を言ったかを取りこぼさずに残せるかは、議事録の正確さだけでなく、ステークホルダーごとの要望の整理や、決定事項・Next Actionの追跡にも影響します。 最近はこうした整理をエージェントに任せる場…</summary>
   </entry>
   <entry>
-    <title>【書評】『Ontology Pipeline』を読み始める前に知っておくと面白くなる、図書館情報学とオントロジーの話</title>
-    <id>https://zenn.dev/shisyu_gaku/articles/1a0b070ac5cd00</id>
-    <link href="https://zenn.dev/shisyu_gaku/articles/1a0b070ac5cd00" />
-    <updated>2026-12-09T12:30:25+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>立場ごとに、こんな方に向いていると思います。 データ基盤やセマンティックレイヤーを作っている方: Metadata Schemaの章に、セマンティックレイヤーやMDM(マスターデータ管理)だけではメタデータを扱いきれない理由と、metadata application profile(MAP)で2つをつなぐ方法が書いてあります オントロジーやナレッジグ...</summary>
-  </entry>
-  <entry>
     <title>マイクロソフト社長、AIは「人間の制御を逃れつつある」と警告 法による制限を要請</title>
     <id>https://japan.cnet.com/article/35256058/</id>
     <link href="https://japan.cnet.com/article/35256058/" />
     <updated>2026-12-09T11:50:34+09:00</updated>
     <category term="はてブ IT" />
     <summary>Microsoftの社長兼副会長を務めるBrad Smith氏は米国時間12月8日、公式ブログを更新し、AIの進化が安全強化の速度を上回っているとして、2027年前半に超党派で包括的なAI安全法案を可決するよう米議会へ要請した。同社は同日、提言をまとめた文書を公開し、ワシントンD.C.で関係者の会合も開いている。 Smith氏は投稿の...</summary>
+  </entry>
+  <entry>
+    <title>【書評】『Ontology Pipeline』を読み始める前に知っておくと面白くなる、図書館情報学とオントロジーの話</title>
+    <id>https://zenn.dev/shisyu_gaku/articles/1a0b070ac5cd00</id>
+    <link href="https://zenn.dev/shisyu_gaku/articles/1a0b070ac5cd00" />
+    <updated>2026-12-09T10:50:28+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>▼ Ontology Pipeline: A Framework for Knowledge Engineering / Author: Jessica Talisman この本を初めて目にしたのは、発売された頃にX(旧Twitter)だったと思います。オントロジーという言葉はXでもよく流れてくるので、そのときは、気になる本の1冊として目に留めた程度でした。 ちゃんと手に取ったのは最近です。職場の…</summary>
   </entry>
   <entry>
     <title>The New York Times、SpaceXのAI部門を著作権侵害で提訴 「Grokがペイウォールを回避して記事を出力」</title>
@@ -787,21 +803,5 @@
     <updated>2026-12-09T08:36:23+09:00</updated>
     <category term="はてブ IT" />
     <summary>愛媛電算はサービスを一時停止し、不正アクセスの原因を調べ、再発防止策を検討している。県は現会員と退会者に経緯を知らせて謝罪し、不審なメールや電話に注意するよう呼びかけている。新たな事実が分かれば速やかに公表する方針だ。 新潟県での不正アクセスを受け、鳥取県の「えんトリー」はマッチングシステムを、島...</summary>
-  </entry>
-  <entry>
-    <title>Workload Authorization Grant: an open standard for secure agent access</title>
-    <id>https://claude.com/resources/articles/workload-authorization-grant</id>
-    <link href="https://claude.com/resources/articles/workload-authorization-grant" />
-    <updated>2026-12-09T06:26:19+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Workload Authorization Grant: an open standard for secure agent access Today we're introducing support for Workload Authorization Grant (WAG), an open standard built on OAuth that lets agents access t…</summary>
-  </entry>
-  <entry>
-    <title>AI自動化の「成功事例」はなぜ失敗だったのか。業務をAIに置き換える前に、立ち止まって考えた話 - Speee DEVELOPER BLOG</title>
-    <id>https://tech.speee.jp/entry/think-before-you-automate%3A</id>
-    <link href="https://tech.speee.jp/entry/think-before-you-automate%3A" />
-    <updated>2026-12-09T11:35:09+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>※この記事は Speee Advent Calendar 2026 の 9日目の記事です。 こんにちは、Speeeの連結子会社Re:Factでプロダクトマネージャーをしている嶋です。 去年、商談の議事メモ作成をAIで自動化しました。狙った精度は出せたのですが、利益の増加は目標の水準に届きませんでした。 今年は進め方を変えて、狙った水準で目標を...</summary>
   </entry>
 </feed>
