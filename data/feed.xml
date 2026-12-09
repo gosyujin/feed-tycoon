@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-10T01:00:20.131616+09:00</updated>
+  <updated>2026-12-10T01:30:15.859555+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>無料メーラー「Thunderbird」v162.0が公開 ～Microsoft Graphの共有メールボックスに対応／セキュリティ修正は121件、最大深刻度はhigh</title>
+    <id>https://forest.watch.impress.co.jp/docs/news/2163210.html</id>
+    <link href="https://forest.watch.impress.co.jp/docs/news/2163210.html" />
+    <updated>2026-12-09T19:02:49+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>無料メーラー「Thunderbird」v162.0が公開 ～Microsoft Graphの共有メールボックスに対応／セキュリティ修正は121件、最大深刻度はhigh</summary>
+  </entry>
+  <entry>
+    <title>RubyGems/Bundler 4.1 で追加されたサプライチェーン攻撃への対策 - ANDPAD Tech Blog</title>
+    <id>https://tech.andpad.co.jp/entry/2026/12/09/113000</id>
+    <link href="https://tech.andpad.co.jp/entry/2026/12/09/113000" />
+    <updated>2026-12-09T11:39:35+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>こんにちは、Ruby コミッタの柴田 (hsbt) です。秋バラが咲かないまま冬になり、ガーデニングは寒肥と冬剪定の準備に移りました。 RubyGems と Bundler の 4.1.0 を 2026 年 11 月 16 日にリリースしました。4.1 の新機能を 3 回に分けて紹介しています。1 回目は、Gemfile の override と Bundler の prune でした。2 ...</summary>
+  </entry>
+  <entry>
+    <title>UIアニメーションを心地よくするための匙加減 | click and magic</title>
+    <id>https://clickandmagic.com/notes/the_art_of_ui_animation</id>
+    <link href="https://clickandmagic.com/notes/the_art_of_ui_animation" />
+    <updated>2026-12-08T20:50:10+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめに UIアニメーションは単なる賑やかしの手段ではなく、ユーザーに対してその機能の意図を伝えるための視覚言語として用いられるものです。アプリの画面が揺れ動いているとなんだか楽しい気持ちにもなりますが、それらの「動き」は本来“機能”を示唆するべきものであり、明確な意図が含まれていなければなりません。...</summary>
+  </entry>
   <entry>
     <title>企業「もっとAI使え」→2倍使っても成果は1割増にとどまる トークン消費量と生産性の関係、ITエンジニア404人を分析</title>
     <id>https://www.itmedia.co.jp/news/article/2612/09/2000003820/</id>
@@ -779,29 +803,5 @@
     <updated>2026-12-09T07:05:01+09:00</updated>
     <category term="はてブ IT" />
     <summary>実験の進め方 公平に比べるために、次のような工夫をしました。 毎回まっさらな環境で動かす：1ランごとに新しい Docker コンテナを作り、終わったら捨てます。前のランによって生成、編集されたファイルや履歴が残らないようにするためです。途中で人が手を出さない：claude -p（対話せずに依頼を1回だけ渡すモード）で...</summary>
-  </entry>
-  <entry>
-    <title>Anthropicが発表した、AIエージェント時代の認可仕様「WAG」とは？ Workload Identityと何が違うのか - Qiita</title>
-    <id>https://qiita.com/minorun365/items/72cfc1c3c877ecf8c911</id>
-    <link href="https://qiita.com/minorun365/items/72cfc1c3c877ecf8c911" />
-    <updated>2026-12-09T06:16:22+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>API キーと 2LO は、鍵やシークレットをエージェント側に持たせておく必要があります。漏れたら誰でも使えてしまうので、置き場所や定期的な交換に気を遣います。 鍵を持たせずに済むWorkload Identity連携 この心配をなくしてくれるのが、3つ目の Workload Identity 連携です。英語では Workload Identity Federation、...</summary>
-  </entry>
-  <entry>
-    <title>エンジニアがよく言うけど一般人には伝わらないワード「すみません嘘つきました」は「調べたら間違ってた、ごめんね」の意味だけど誤解されがち</title>
-    <id>https://togetter.com/li/2780300</id>
-    <link href="https://togetter.com/li/2780300" />
-    <updated>2026-12-08T21:14:01+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>エンジニアがよく言うけど一般人には伝わらないワード「すみません嘘つきました」は「調べたら間違ってた、ごめんね」の意味だけど誤解されがち</summary>
-  </entry>
-  <entry>
-    <title>みずほ証券、PHP脆弱性対応に「Devin」活用、数日かかる調査を38分で 日本でも広がる「AI駆動開発」</title>
-    <id>https://www.itmedia.co.jp/aiplus/article/2612/09/2000003845/</id>
-    <link href="https://www.itmedia.co.jp/aiplus/article/2612/09/2000003845/" />
-    <updated>2026-12-09T07:32:40+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>人手なら数日かかるはずだった「PHP」の脆弱性対応の影響調査がAI活用で38分に――開発者向けの自律型エージェント「Devin」開発元の日本法人、Cognition AI Japanが開催したイベントに登壇したみずほ証券の杉谷剛氏（IT・システムグループ上級技術統括）はこう述べ、AI駆動開発の効果をアピールした。 成果を生み始めた「...</summary>
   </entry>
 </feed>
