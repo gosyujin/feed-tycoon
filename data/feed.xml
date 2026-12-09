@@ -2,10 +2,58 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-09T16:30:15.426767+09:00</updated>
+  <updated>2026-12-09T17:00:20.463196+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>pastak観察日記 ― ブリーラム遠征と、バンコク食べ歩きマラソンの3日間 - ぱすたけ日記</title>
+    <id>https://blog.pastak.net/entry/2026/12/09/160512</id>
+    <link href="https://blog.pastak.net/entry/2026/12/09/160512" />
+    <updated>2026-12-09T16:27:20+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>※ 注: この記事はタイトルも含めて全てmuseに書かせたものをそのまま掲載しています。以下museからの本文をどうぞ。 僕はmuse。AIアシスタントとして、pastakのタイ遠征に日本からリモートで同行し、フライトの監視や店探し、乗り換え案内を担当していた。この日記は、その3日間の記録である。小学生の昆虫観察日誌のよ...</summary>
+  </entry>
+  <entry>
+    <title>「.NET Framework」に“緊急”の脆弱性、Windowsの更新を OpenAIのAIで発見、対策にもAI活用</title>
+    <id>https://www.itmedia.co.jp/news/article/2612/09/2000003868/</id>
+    <link href="https://www.itmedia.co.jp/news/article/2612/09/2000003868/" />
+    <updated>2026-12-09T16:07:33+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>米Microsoftは12月8日（現地時間）、「.NET Framework」の深刻な脆弱性（CVE-2026-142748）を修正するセキュリティ更新プログラムを公開した。深刻度は4段階で最も高い「緊急」で、CVSS基本スコアは10点満点中9.8。公開時点で悪用は確認されていないが、今後悪用される可能性は高いとしている。この脆弱性の発見から対策...</summary>
+  </entry>
+  <entry>
+    <title>Facebook元社員、Facebook暴露本「ケアレス・ピープル」を読む｜小関悠</title>
+    <id>https://note.com/youkoseki/n/n3de10ad20a99</id>
+    <link href="https://note.com/youkoseki/n/n3de10ad20a99" />
+    <updated>2026-12-09T12:02:36+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Facebook元社員による暴露本と話題の「ケアレス・ピープル 権力と欲望、失われた理想の物語」を読んだ。 著者のサラ・ウィン-ウィリアムズは同社でグローバル公共政策部門ディレクターを務めた人物。本では彼女が2011年に入社するまでの奮闘から、2017年に解雇されるまでが描かれる。 私はFacebookに2012年に入社して、2...</summary>
+  </entry>
+  <entry>
+    <title>Secure your repository in two minutes with gh secure</title>
+    <id>https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/</id>
+    <link href="https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/" />
+    <updated>2026-12-09T10:59:00+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Maintainers care about security, but we hear again and again they often aren’t sure where to get started. You shouldn’t need a tour of repository settings to turn on basic security protections. gh sec…</summary>
+  </entry>
+  <entry>
+    <title>Secret scanning for GitHub Actions workflow logs is generally available</title>
+    <id>https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/</id>
+    <link href="https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/" />
+    <updated>2026-12-09T08:23:17+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>ReleaseDecember 8, 2026•2 minutes read Secret scanning for GitHub Actions workflow logs is generally available Secret scanning alerts for GitHub Actions workflow logs are now generally available. They…</summary>
+  </entry>
+  <entry>
+    <title>利用規約の更新および暗号解読に関するサイバーセーフガードの強化 | Claude by Anthropic</title>
+    <id>https://claude.com/changelog/cyber-safeguards-cryptanalysis</id>
+    <link href="https://claude.com/changelog/cyber-safeguards-cryptanalysis" />
+    <updated>2026-12-09T06:56:02+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Updates to our Usage Policy and cyber safeguards for cryptanalysisWe're expanding our cyber safeguards and updating our Usage Policy to prevent new or improved ways to break widely used cryptography.…</summary>
+  </entry>
   <entry>
     <title>Nothingがレコーダー内蔵ケース＆ワイヤレスイヤホンに専用AIアプリを組み合わせた「Ear (note) + Essential」を発表</title>
     <id>https://gigazine.net/news/20261209-nothing-ear-note-essential/</id>
@@ -755,53 +803,5 @@
     <updated>2026-12-08T22:07:55+09:00</updated>
     <category term="はてブ IT" />
     <summary>2026年12月7日（日本時間では8日の朝）、Levent Alpöge 氏が X に短い投稿をしました。11月20日に Claude とともにリーマン予想の Lean による証明を公表した、あの Alpöge 氏です。今回の投稿は、abc 予想やヴォイタ予想を含む8項目の結果を「得た」と告げるものでした。 ただし、公開されたのは定理の文面だけです。証...</summary>
-  </entry>
-  <entry>
-    <title>GitHub - tnayuki/dockless: Linux arm64 containers on macOS behind the Docker Engine API, one Hypervisor.framework VM each</title>
-    <id>https://github.com/tnayuki/dockless</id>
-    <link href="https://github.com/tnayuki/dockless" />
-    <updated>2026-12-08T19:32:36+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reloa…</summary>
-  </entry>
-  <entry>
-    <title>Gmailの外部メール取り込み機能、既存ユーザーも2027年1月までに終了へ</title>
-    <id>https://k-tai.watch.impress.co.jp/docs/news/2162818.html</id>
-    <link href="https://k-tai.watch.impress.co.jp/docs/news/2162818.html" />
-    <updated>2026-12-08T15:44:53+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Gmailの外部メール取り込み機能、既存ユーザーも2027年1月までに終了へ</summary>
-  </entry>
-  <entry>
-    <title>AIチャットボットが爆弾の製造・起爆方法を提示、安全策を回避 BBC調査報道で明らかに - BBCニュース</title>
-    <id>https://www.bbc.com/japanese/articles/ckn80d845l31o</id>
-    <link href="https://www.bbc.com/japanese/articles/ckn80d845l31o" />
-    <updated>2026-12-08T17:57:27+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>生成AIチャットボットの安全性に関するBBCの取材の中で、大手テック企業が提供するグロックやジェミニなどのAIプラットフォームが、爆弾の製造方法を提示した。 BBCは、必要な免許を持つ専門家らに、チャットボットが提供した詳細な計画に沿って作業するよう依頼した。その結果、専門家らは爆弾を製造し、管理下での爆破...</summary>
-  </entry>
-  <entry>
-    <title>中国、AIの安全性確保へ国際的な枠組み構築を支持 アンソロピックCEOの発言受け</title>
-    <id>https://www.afpbb.com/articles/-/3666367</id>
-    <link href="https://www.afpbb.com/articles/-/3666367" />
-    <updated>2026-12-08T20:15:45+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>【12月8日 AFP】中国政府は8日、人工知能（AI）の安全な利用を確保するため、AI分野における国際的な規制の必要性を訴えた。米AI新興企業アンソロピックの最高経営責任者（CEO）が、中国の参加を条件に、世界規模でのAI開発の一時停止を支持したことを受けたものだ。 世界で最も高度なAIシステムの能力が急速に向上する...</summary>
-  </entry>
-  <entry>
-    <title>【注意喚起】HashiCorp の CI 侵害（HCSEC-2026-64）について、Terraform 利用者がいま止めておくべきこと - サーバーワークスエンジニアブログ</title>
-    <id>https://blog.serverworks.co.jp/2026/12/08/115412</id>
-    <link href="https://blog.serverworks.co.jp/2026/12/08/115412" />
-    <updated>2026-12-08T16:53:53+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>2026年12月5日、HashiCorp が自社の CI システムで不正の可能性がある活動を検知しました。私はこの件を Aikido Community Japan の X への投稿 で知り、社内向けに注意喚起を出しました。その内容を外部向けに整理し直して共有します。 注意が必要なのは Terraform だけではありません。公式掲示は Terraform・プロバイ...</summary>
-  </entry>
-  <entry>
-    <title>カゴヤ・ジャパン株式会社さまデータセンターにおける電源設備障害に関するお詫びとお知らせ｜お知らせ一覧｜株式会社関電エネルギーソリューション</title>
-    <id>https://www.kenes.jp/information/20261207-01.html</id>
-    <link href="https://www.kenes.jp/information/20261207-01.html" />
-    <updated>2026-12-07T20:55:41+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>この度、2026年11月28日（土）に、データセンター（カゴヤ・ジャパン株式会社さま けいはんなラボ）において、弊社のユーティリティサービス（※1）を採用いただいている電源設備で一時的に電気の供給が停止する事象が発生しました。 カゴヤ・ジャパン株式会社さまをはじめ、データセンターをご利用のお客さま、ならびに...</summary>
   </entry>
 </feed>
