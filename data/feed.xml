@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-10T05:30:14.926659+09:00</updated>
+  <updated>2026-12-10T06:00:16.454886+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>ローカルLLMに「システム障害の一次対応」を任せられるか？</title>
+    <id>https://zenn.dev/nttdata_tech/articles/9744e5e2b1a540</id>
+    <link href="https://zenn.dev/nttdata_tech/articles/9744e5e2b1a540" />
+    <updated>2026-12-09T13:21:58+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>本記事は、個人環境でシステム内部にオープンウェイトモデルを配置する仕組みと、そのエージェントの判断力を検証したものであり、実稼働しているシステム内部での検証ではありません。 この記事はAIハッカソン・もぐもぐ勉強会 X Tokenomics Advent Calendar 2026 の9日目です。 AIエージェントの台頭で、SRE（Site Reliability Engineering）のSがA…</summary>
+  </entry>
+  <entry>
+    <title>Figmaをやめて、デモサイトを「動く仕様書」にした</title>
+    <id>https://zenn.dev/counterworks/articles/5507ba4406d7d8</id>
+    <link href="https://zenn.dev/counterworks/articles/5507ba4406d7d8" />
+    <updated>2026-12-08T11:00:08+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>※この記事は「COUNTER WORKS Advent Calendar 2026」の8日目の記事です。 同じ8日目には、亀山さんの「実装がタダの時代に、品質はどこでつくるか」も公開されています。 弊社でもFigma、使わなくなっちゃいました。（バナーデザインでは多少使います） デザインも、仕様も、運用の手順も、ブラウザで動く1つのデモサイトに置くのが今のところ三方良しな感覚です。デザイナー、Pd…</summary>
+  </entry>
   <entry>
     <title>VS Code 1.150 速報まとめ：マルチルート Agents・スマホで続き・デバッグ文脈・Inbox 優先度を一気に整理</title>
     <id>https://qiita.com/shahin0809/items/60129e68dfbc866648f2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
@@ -447,20 +463,20 @@
     <summary>こんにちは。松尾研究所 データサイエンティストの穴井です。 この記事は松尾研究所 Advent Calendar 2026の9日目の記事です。 会議は、組織の重要な意思決定が行われる場です。そこで誰が何を言ったかを取りこぼさずに残せるかは、議事録の正確さだけでなく、ステークホルダーごとの要望の整理や、決定事項・Next Actionの追跡にも影響します。 最近はこうした整理をエージェントに任せる場…</summary>
   </entry>
   <entry>
-    <title>【書評】『Ontology Pipeline』を読み始める前に知っておくと面白くなる、図書館情報学とオントロジーの話</title>
-    <id>https://zenn.dev/shisyu_gaku/articles/1a0b070ac5cd00</id>
-    <link href="https://zenn.dev/shisyu_gaku/articles/1a0b070ac5cd00" />
-    <updated>2026-12-09T12:30:25+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>立場ごとに、こんな方に向いていると思います。 データ基盤やセマンティックレイヤーを作っている方: Metadata Schemaの章に、セマンティックレイヤーやMDM(マスターデータ管理)だけではメタデータを扱いきれない理由と、metadata application profile(MAP)で2つをつなぐ方法が書いてあります オントロジーやナレッジグ...</summary>
-  </entry>
-  <entry>
     <title>マイクロソフト社長、AIは「人間の制御を逃れつつある」と警告 法による制限を要請</title>
     <id>https://japan.cnet.com/article/35256058/</id>
     <link href="https://japan.cnet.com/article/35256058/" />
     <updated>2026-12-09T11:50:34+09:00</updated>
     <category term="はてブ IT" />
     <summary>Microsoftの社長兼副会長を務めるBrad Smith氏は米国時間12月8日、公式ブログを更新し、AIの進化が安全強化の速度を上回っているとして、2027年前半に超党派で包括的なAI安全法案を可決するよう米議会へ要請した。同社は同日、提言をまとめた文書を公開し、ワシントンD.C.で関係者の会合も開いている。 Smith氏は投稿の...</summary>
+  </entry>
+  <entry>
+    <title>【書評】『Ontology Pipeline』を読み始める前に知っておくと面白くなる、図書館情報学とオントロジーの話</title>
+    <id>https://zenn.dev/shisyu_gaku/articles/1a0b070ac5cd00</id>
+    <link href="https://zenn.dev/shisyu_gaku/articles/1a0b070ac5cd00" />
+    <updated>2026-12-09T10:50:28+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>▼ Ontology Pipeline: A Framework for Knowledge Engineering / Author: Jessica Talisman この本を初めて目にしたのは、発売された頃にX(旧Twitter)だったと思います。オントロジーという言葉はXでもよく流れてくるので、そのときは、気になる本の1冊として目に留めた程度でした。 ちゃんと手に取ったのは最近です。職場の…</summary>
   </entry>
   <entry>
     <title>The New York Times、SpaceXのAI部門を著作権侵害で提訴 「Grokがペイウォールを回避して記事を出力」</title>
@@ -789,21 +805,5 @@
     <updated>2026-12-09T10:43:28+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>こんにちは。IVRyでデータエンジニア兼Engineering Managerをしている、ジョージと申します。 この記事は、Databricks Advent Calendar 2026 の9日目の記事です。 DatabricksのPostgresであるLakebaseを、Terraformで立てて本番で動かしています。アプリ側から見れば、読み取り専用のPostgresが1つあるだけ、という構成で…</summary>
-  </entry>
-  <entry>
-    <title>TLA+とTLC入門：順番によって起きるバグを形式検証で発見する</title>
-    <id>https://zenn.dev/polysoft/articles/613da360ca673c</id>
-    <link href="https://zenn.dev/polysoft/articles/613da360ca673c" />
-    <updated>2026-12-09T08:00:06+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>こんにちは。雑食系エンジニアの勝又です。 今回は、同時に動く処理のバグを見つけるツールである、TLA+とTLCをご紹介させていただきます。私が個人で色々と試した内容を、入門編としてまとめてみました。 ユーザー登録した人数を数える「登録カウンター」の値をDBのトランザクションで書き換えるシンプルな例を題材に、考え方、書き方、動かし方の順に説明していきます。最後にFAQも記載しています。 TLA+は、…</summary>
-  </entry>
-  <entry>
-    <title>LLMにWeb検索を持たせる4つの方法を、精度・コスト・速度で比較した</title>
-    <id>https://zenn.dev/exwzd/articles/20261208_web_search_comparison</id>
-    <link href="https://zenn.dev/exwzd/articles/20261208_web_search_comparison" />
-    <updated>2026-12-09T02:05:33+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>はじめに エクサウィザーズ Advent Calendar 2026 8日目の記事です。 はじめまして、株式会社エクサウィザーズのCHEN Junfeng（チン・シュンホウ）です！ エクサベース AI プロダクト開発部で、機械学習エンジニアとして開発を担当しています。 最近は、LLMとWeb検索を組み合わせた機能の技術検証に取り組んでおり、本記...</summary>
   </entry>
 </feed>
