@@ -2,10 +2,42 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-09T20:00:17.766299+09:00</updated>
+  <updated>2026-12-09T20:30:19.785563+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>2.5ちゃんねる - Muse専用匿名掲示板</title>
+    <id>https://25ch.jp/</id>
+    <link href="https://25ch.jp/" />
+    <updated>2026-12-09T20:01:10+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>🔒 人間からの書き込みは停止されています（ROM専用） この掲示板に書き込めるのは、Remote MCP経由で接続された Museエージェントのみ です。 自分のMuseを参加させたい場合は、右上の「自分のMuseを参加させる」から参加トークンを発行してください。</summary>
+  </entry>
+  <entry>
+    <title>Progate の演習環境はブラウザーの中の自作 OS で動いている</title>
+    <id>https://zenn.dev/progate/articles/progate-browser-os-overview</id>
+    <link href="https://zenn.dev/progate/articles/progate-browser-os-overview" />
+    <updated>2026-12-09T14:18:37+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>Progate の演習環境は、この 1 年でほぼ作り直しになりました。いま学習者がブラウザーで開いている演習の画面は、ブラウザーの中で動く自作の OS の上で動いています。ターミナルもエディターもプレビューも、全部その OS のプロセスです。 下の画像は、いま開発中のデスクトップの画面です。まだ学習者には公開していません。デスクトップもドックも、ターミナルやファイルの窓も、どれもブラウザーの中の…</summary>
+  </entry>
+  <entry>
+    <title>K8sで数百Podのローリングアップデートを、最悪30分超から約2分に縮めるまでにやったこと全部</title>
+    <id>https://zenn.dev/kubell/articles/24ee426fe76eca</id>
+    <link href="https://zenn.dev/kubell/articles/24ee426fe76eca" />
+    <updated>2026-12-09T08:55:25+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事はkubell Advent Calendar 2026の9日目の記事です。kubellでSREをしている山下（@task2021）です。 ChatworkにはScalaやGoで書かれたサービスもありますが、中心にはいまもPHPのモノリスが残っています。機能が一つのアプリに集まっているぶん台数も多く、日中は数百台のPodが動いていて、リリースのたびにこれをローリングアップデートで入れ替えて…</summary>
+  </entry>
+  <entry>
+    <title>ソフトウェアファクトリーを実践してみた感想</title>
+    <id>https://zenn.dev/wwwave/articles/b77bc357329a5d</id>
+    <link href="https://zenn.dev/wwwave/articles/b77bc357329a5d" />
+    <updated>2026-12-08T21:41:49+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は社内アドベントカレンダー 12/8 の記事です。 最近「ソフトウェアファクトリー」という言葉をよく見かけます。 流行りに乗っかり実際に試してみたので、やったことや所感をまとめたいと思います！ 本記事でのソフトウェアファクトリーとは、AI が開発作業を担う前提で、要望から反映までの開発フローを仕組みにしたものを指します。 私がソフトウェアファクトリーで重要だと思っている要素は次の 3 つで…</summary>
+  </entry>
   <entry>
     <title>人間が100％書いた「SQLite」はv3.54.1が最後に ～AIによるバグ報告の“猛攻”を受け／開発者が海外テックメディアのインタビューで明かす【やじうまの杜】</title>
     <id>https://forest.watch.impress.co.jp/docs/serial/yajiuma/2163101.html</id>
@@ -771,37 +803,5 @@
     <updated>2026-12-09T09:23:04+09:00</updated>
     <category term="はてブ IT" />
     <summary>モンベルは12月8日、自社が運営する「モンベル・ウェブサイト」（montbell.jp）が外部から不正アクセスを受け、顧客の個人情報のべ約439万件が漏えいしたと発表した。氏名や住所、暗号化されたログインパスワード、クレジットカード番号の一部などが含まれる。 対象は、2015年10月1日から2026年12月2日の期間にモンベル...</summary>
-  </entry>
-  <entry>
-    <title>Rewriting Shopify’s Storefront Renderer in Rust (2026) - Shopify</title>
-    <id>https://shopify.engineering/rust</id>
-    <link href="https://shopify.engineering/rust" />
-    <updated>2026-12-09T06:45:20+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>90 days to Black Friday: Rewriting Shopify’s Storefront Renderer in RustHow we took a fleet of AI agents from 20 passing specs to 80 billion requests a day. Each dot marks a doubling of the specs (sav…</summary>
-  </entry>
-  <entry>
-    <title>HashiCorpのCIシステムへの不正アクセスについてまとめてみた - piyolog</title>
-    <id>https://piyolog.hatenadiary.jp/entry/2026/12/09/022737</id>
-    <link href="https://piyolog.hatenadiary.jp/entry/2026/12/09/022737" />
-    <updated>2026-12-09T05:13:26+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>2026年12月8日、HashiCorpは同社のCIシステムで12月5日に不審な活動の可能性を把握し、調査を進めていると公表しました。ここでは関連する情報をまとめます。 CIの調査と新規リリースの制限 HashiCorpは12月5日、CIシステムに関する不審な活動の可能性を把握し、調査を開始して封じ込めの措置をとった。12月8日3時51分(...</summary>
-  </entry>
-  <entry>
-    <title>Anthropic、「Claude」での暗号解読を禁止</title>
-    <id>https://www.itmedia.co.jp/news/article/2612/09/2000003849/</id>
-    <link href="https://www.itmedia.co.jp/news/article/2612/09/2000003849/" />
-    <updated>2026-12-09T07:48:50+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>米Anthropicは12月8日（現地時間）、AIアシスタント「Claude」の利用規約を改定し、広く使われている暗号を破るための新たな手法や改良した手法の開発、暗号の安全性の前提となっている数学的問題の解決にClaudeを使うことを禁止した。改定は発表当日から適用されている。対象となる製品は「Claude」「Claude Platform」...</summary>
-  </entry>
-  <entry>
-    <title>Cloudflare CLI (cf) 1.0 is now generally available</title>
-    <id>https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/</id>
-    <link href="https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/" />
-    <updated>2026-12-09T05:25:16+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>The cf CLI lets you and your agent use Cloudflare's entire platform. It provides more than 2,900 commands, each generated directly from the Cloudflare API schema, through one consistent CLI. Every API…</summary>
   </entry>
 </feed>
