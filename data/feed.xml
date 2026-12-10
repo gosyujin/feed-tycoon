@@ -2,10 +2,42 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-10T21:00:15.474281+09:00</updated>
+  <updated>2026-12-10T21:30:17.754294+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>【速報】マイクロソフト製品に深刻な脆弱性</title>
+    <id>https://www.47news.jp/15360739.html</id>
+    <link href="https://www.47news.jp/15360739.html" />
+    <updated>2026-12-10T20:14:44+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>経済産業省の所管する独立行政法人の情報処理推進機構（IPA）は10日、米マイクロソフトのソフトウエアに深刻な脆弱性が見つかり「被害が拡大する恐れがある」として、製品の更新プログラムを適用するよう、緊急対応を呼びかけた。</summary>
+  </entry>
+  <entry>
+    <title>「Node.js」「 Java」「VB」……。セキュリティの嵐のなかで“付喪神”を祓うには ――AI時代のWindows業務開発の過去未来（2）【生成AIストリーム】</title>
+    <id>https://forest.watch.impress.co.jp/docs/serial/aistream/2163567.html</id>
+    <link href="https://forest.watch.impress.co.jp/docs/serial/aistream/2163567.html" />
+    <updated>2026-12-10T17:43:40+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>「Node.js」「 Java」「VB」……。セキュリティの嵐のなかで“付喪神”を祓うには ――AI時代のWindows業務開発の過去未来（2）【生成AIストリーム】</summary>
+  </entry>
+  <entry>
+    <title>ドメイン知識は、どこまで AI に任せられるか——輸血機能をソフトウェアファクトリーでつくって確かめたこと - 株式会社ヘンリー エンジニアブログ</title>
+    <id>https://dev.henry.jp/entry/2026/12/10/094420</id>
+    <link href="https://dev.henry.jp/entry/2026/12/10/094420" />
+    <updated>2026-12-10T10:08:28+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>このブログ記事は 株式会社ヘンリー - Qiita Advent Calendar 2026 - Qiita の12月8日の記事です。 前日は kazrin さんの dbtさん、Lightdashさん、夏目漱石さん、今年もお世話になりました という記事でした。 こんにちは！ヘンリーでEMをしてる task ( id:task_kawahara ) です！アドカレ遅刻しましたすいません！！ ...</summary>
+  </entry>
+  <entry>
+    <title>AIが生成したSQLをLeanで形式検証してみた！ - NL2SQLに業務ルールを守らせる - Qiita</title>
+    <id>https://qiita.com/yuji-arakawa/items/f3e36061a023408c2d23</id>
+    <link href="https://qiita.com/yuji-arakawa/items/f3e36061a023408c2d23" />
+    <updated>2026-12-09T20:44:30+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>1,700 万行のコードを機械的に検証した Lean は SQL の検証にも使えるのか？ 先日、リーマン予想がアンソロピック社の数学者のレベント・アルポゲ氏と Claude との協力で証明された件について記事を書きました。証明は全体で約 1,700 万行もあって、人が1行ずつ読んで確かめたわけではなく Lean 4 という定理証明支援系...</summary>
+  </entry>
   <entry>
     <title>Claudeで作られた便利なアプリを無料で使える公式機能「探索」が登場したので触ってみた</title>
     <id>https://gigazine.net/news/20261210-claude-explore/</id>
@@ -772,37 +804,5 @@
     <updated>2026-12-10T01:06:09+09:00</updated>
     <category term="はてブ IT" />
     <summary>Google Workspace pioneered real-time collaboration by moving documents off desktop hard drives so people could work together from anywhere. Next, Workspace Intelligence connected context across Gmail,…</summary>
-  </entry>
-  <entry>
-    <title>GitHub Copilotでコードレビューを自動化して分かった「AIに任せる前にやるべきこと」 - techtekt（テックテクト） | パーソルキャリアのDevelopers Blog</title>
-    <id>https://techtekt.persol-career.co.jp/entry/tech/261207_01</id>
-    <link href="https://techtekt.persol-career.co.jp/entry/tech/261207_01" />
-    <updated>2026-12-08T22:13:24+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>AIコードレビューなのに、まずGitHubから分からなかった まずは、本当に規約違反を指摘できるか試してみる AIが判断できるところまでルールを具体化する それでも判断できない規約は、無理にAIに任せない もう一つの壁になった「クレジット」 では、クレジット消費を最小にすればいいのか 「全部を完璧にする」のをやめ...</summary>
-  </entry>
-  <entry>
-    <title>「ARTEX」に架空企業を攻撃させた検証報告についてまとめてみた - piyolog</title>
-    <id>https://piyolog.hatenadiary.jp/entry/2026/12/09/213656</id>
-    <link href="https://piyolog.hatenadiary.jp/entry/2026/12/09/213656" />
-    <updated>2026-12-09T22:09:55+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>2026年12月7日、セキュリティ研究サイトのAgentic Incident Responseは侵入を自ら計画し実行するAIエージェントのフレームワーク「ARTEX」に自作の架空の企業を攻撃させた検証の第1回を公表しました。ここでは関連する情報をまとめます。 Azure上に構築した架空のフィンテック企業 ARTEXそのものと、ARTEXを使った攻撃の...</summary>
-  </entry>
-  <entry>
-    <title>AIエージェント「Hermes Agent」がv1.0.0に到達、ベータ版を卒業／デスクトップアプリとWebアプリを一新、「Hermes Cloud」のマシンとも連携</title>
-    <id>https://forest.watch.impress.co.jp/docs/news/2163214.html</id>
-    <link href="https://forest.watch.impress.co.jp/docs/news/2163214.html" />
-    <updated>2026-12-09T19:30:18+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>AIエージェント「Hermes Agent」がv1.0.0に到達、ベータ版を卒業／デスクトップアプリとWebアプリを一新、「Hermes Cloud」のマシンとも連携</summary>
-  </entry>
-  <entry>
-    <title>にゃるら氏のDiscord鯖の件</title>
-    <id>https://anond.hatelabo.jp/20261210013218</id>
-    <link href="https://anond.hatelabo.jp/20261210013218" />
-    <updated>2026-12-10T01:33:48+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Discordからペポっと通知が来たので 見たら、なんと公式アカウントからのご連絡。 色々長かったけど要約すると以下の内容 「あなたは、Discordのコミュニティガイドラインに違反しました」 「所属するサーバー「ﾕｸｰﾘしていってね」がポリシー違反しています」 「数日DM禁止ね、あと2年間はペナルティ記録付くぞ」 Ｘで調...</summary>
   </entry>
 </feed>
