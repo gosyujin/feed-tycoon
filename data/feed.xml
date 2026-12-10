@@ -2,10 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-10T19:00:18.540082+09:00</updated>
+  <updated>2026-12-10T19:30:14.669647+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>DGX Spark2台でDeepSeek-V4.1-Flashを高速化した記録</title>
+    <id>https://zenn.dev/bita/articles/504ba1c06f18f3</id>
+    <link href="https://zenn.dev/bita/articles/504ba1c06f18f3" />
+    <updated>2026-12-10T16:55:53+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は bitA Advent Calendar 2026 9日目の記事です。 社内向けコーディング支援基盤（bita-code claude）の推論サーバーを9世代（v1〜v9）にわたって高速化しました。対象は2台のNVIDIA DGX Spark（GB10、アーキテクチャSM121）で動かすDeepSeek-V4.1-Flash-1017-EXL3-2.9bpwです。最終的に単体・複数人の…</summary>
+  </entry>
+  <entry>
+    <title>人類とAIにuseEffectは早すぎたのでLintで禁止した</title>
+    <id>https://zenn.dev/microcms/articles/b46c5028f73452</id>
+    <link href="https://zenn.dev/microcms/articles/b46c5028f73452" />
+    <updated>2026-12-10T16:27:28+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>弊社が開発しているmicroCMSというプロダクトでは、管理画面にReactを使用しています。 このReactにはuseEffectというAPIがありますが、うまく扱うためには絶妙な判断を要し、Reactの習熟度を測るためにも使えるほど扱いが難しいAPIです。 このAIエージェント全盛の時代に、人間にとってもAIエージェントにとっても扱いが難しいuseEffectを、レビューや心がけで正しく使わせ…</summary>
+  </entry>
+  <entry>
+    <title>なぜ、シゴデキは仕事が早いのか？</title>
+    <id>https://zenn.dev/pdfractal/articles/4071656aa595eb</id>
+    <link href="https://zenn.dev/pdfractal/articles/4071656aa595eb" />
+    <updated>2026-12-10T11:03:34+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめに 仕事が早い人と遅い人の違いについて、情報処理能力や仕事の進め方、優先順位の付け方などがよく取り上げられます。しかし、仕事が極めて早い人の行動を観察すると、そもそも仕事を終えるまでに必要としている情報処理の量が異なることに気づきます。同じ仕事を与えられても、ある人は大量の情報を処理しなけれ...</summary>
+  </entry>
+  <entry>
+    <title>ふつうのプロダクト</title>
+    <id>https://zenn.dev/orihorih/articles/72b73dbf446c1b</id>
+    <link href="https://zenn.dev/orihorih/articles/72b73dbf446c1b" />
+    <updated>2026-12-10T07:30:44+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>本記事はREADYFOR Advent Calendar 2026 10日目の記事です。 こんにちは。株式会社READYFORでエンジニアをしているorihorihです。 タイムラインなどで目にする記事やリリース報告の量が、少し前に比べて大変に増えました。 言うまでもなくAIによる影響でしょうが、そのなかに「ふつう」の見た目をしたプロダクトの記憶はありましたか。 今の「ふつう」ってそもそも何でしょ…</summary>
+  </entry>
+  <entry>
+    <title>Find Pekora | Guess-Free Logic Puzzle</title>
+    <id>https://pekopuzzle.conao3.com/</id>
+    <link href="https://pekopuzzle.conao3.com/" />
+    <updated>2026-12-09T18:44:25+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>RulesPlace exactly 1 Pekora in every row, column, and color region. Pekoras cannot touch, even diagonally. ×Tap to mark × where Pekora cannot be. Drag across cells to mark or clear multiple at once. P…</summary>
+  </entry>
   <entry>
     <title>企業向けの「Gemini エージェント」がGoogle Workspaceに直接統合される、特定の用途に特化したエージェントの「minis」も登場</title>
     <id>https://gigazine.net/news/20261210-gemini-agent-minis/</id>
@@ -764,45 +804,5 @@
     <updated>2026-12-09T23:57:54+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>はじめに こんにちは！一人アドカレ９日目のロホマン シャヒンです！ この記事は、VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Advent Calendar 2026 の9日目です。 この記事が少...</summary>
-  </entry>
-  <entry>
-    <title>AI「Claude」で数学の難問「ABC予想」など複数の重要な予想を証明したとAnthropicの研究者が発表</title>
-    <id>https://gigazine.net/news/20261209-claude-math-statements/</id>
-    <link href="https://gigazine.net/news/20261209-claude-math-statements/" />
-    <updated>2026-12-09T20:03:23+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>AI開発企業のAnthropicに所属する数学者のレベント・アルポゲ氏が、AIモデルの「Claude」を活用して数学の難問として知られる「ABC予想」や「ヴォイタ予想」など数論における複数の重要な予想の証明に成功したと発表しました。アルポゲ氏は2026年11月にもClaudeとともにリーマン予想の証明に成功したと発表しています。 ...</summary>
-  </entry>
-  <entry>
-    <title>『言語化のきっかけ』を言語化する</title>
-    <id>https://qiita.com/KURIeIGHT/items/1d169d1a47cf27ddbc57?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/KURIeIGHT/items/1d169d1a47cf27ddbc57?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-09T19:04:33+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに 学生や後輩と話すとき、私はよく「直感」の話をします。直感って何なのか、どうやったら育つのか、という話です。 ただ、直感の話をする前に、いつも先にしている話があります。言語化のきっかけをどう見つけるか、です。 今回はそちらを書きます。 「言語化しよう」と言われて...</summary>
-  </entry>
-  <entry>
-    <title>AIが生成したSQLをLeanで形式検証してみた！ - NL2SQLに業務ルールを守らせる</title>
-    <id>https://qiita.com/yuji-arakawa/items/f3e36061a023408c2d23?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/yuji-arakawa/items/f3e36061a023408c2d23?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-09T08:32:46+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>1,700 万行のコードを機械的に検証した Lean は SQL の検証にも使えるのか？ 先日、リーマン予想がアンソロピック社の数学者のレベント・アルポゲ氏と Claude との協力で証明された件について記事を書きました。証明は全体で約 1,700 万行もあって、人が1行...</summary>
-  </entry>
-  <entry>
-    <title>Donald Knuth, Near The End — LessWrong</title>
-    <id>https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end</id>
-    <link href="https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end" />
-    <updated>2026-12-09T07:23:45+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Cross-posted from Oblomovka. Donald Knuth, the gnomic craftsman of the Art of Programming, gave his annual Christmas Lecture today, titled “Claude and The Art of Computer Programming”. I’ve watched a…</summary>
-  </entry>
-  <entry>
-    <title>ローカル音声合成(TTS)はどれを選ぶ？ 6種類の生成時間とPCへの負荷を比べてみた</title>
-    <id>https://qiita.com/naoto714714/items/39059294fb9deb925d3e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/naoto714714/items/39059294fb9deb925d3e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-09T07:05:36+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>こんにちは、インティメート・マージャーの直人です。 最近はプライベートで動画を作っていて、実況には合成音声を使っています。 セリフの量が増えるとAPIの利用料も気になってくるので、手元のMacでどこまでできるか試してみました。 今回は6種類のローカル音声合成（TTS）をM2...</summary>
   </entry>
 </feed>
