@@ -2,10 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-10T11:30:15.134273+09:00</updated>
+  <updated>2026-12-10T12:00:12.549586+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>AIで作ったモックによって、みんなで「ユーザーにとってより良いものは何か」を試行錯誤できるようになった話 - Speee DEVELOPER BLOG</title>
+    <id>https://tech.speee.jp/entry/ai-mock-better-product</id>
+    <link href="https://tech.speee.jp/entry/ai-mock-better-product" />
+    <updated>2026-12-10T11:35:12+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>この記事は 2026 Speee Advent Calendar 10日目の記事です 昨日の記事はこちら 初めまして、Speee新卒4年目の坂下と申します。Housiiという1事業のプロダクト企画をしながら、直近は少しエンジニアリングの領域に重心を寄せて部署横断の生産性改善のミッションを遂行している者です。 Speeeは「解き尽くす。未来を引きよ...</summary>
+  </entry>
+  <entry>
+    <title>トレンド判定ルールを、LLMで自動改善する仕組み</title>
+    <id>https://zenn.dev/y8dectir/articles/c329ecdd3389d6</id>
+    <link href="https://zenn.dev/y8dectir/articles/c329ecdd3389d6" />
+    <updated>2026-12-10T07:47:08+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>最近、LLMで処理を改善するなら、良くしたい処理を小さく分けて、それぞれに改善ループを作るのが割と有効なんじゃないかと考えています。LLMが候補を出し、同じ基準で試して採否を決め、その結果を次の候補に生かすという単位をまず見つけます。活動の領域を与えて、そのなかでLLMの最大限の価値を発揮してもらう環境をつくることで、高品質な自動改善を実現したいと考えています。 市場やゴールドへの影響を可視化する…</summary>
+  </entry>
+  <entry>
+    <title>あまりにも「iPhone」すぎる電動歯ブラシに驚いた（ミニレビュー）</title>
+    <id>https://japan.cnet.com/article/35256096/</id>
+    <link href="https://japan.cnet.com/article/35256096/" />
+    <updated>2026-12-10T07:11:39+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>「iPhoneに似ている電動歯ブラシ」と言われても、すぐにはピンとこないだろう。筆者が手に入れたのは、中国の家電メーカー、Laifen（ライフェン）の「Wave SE」。これがまさに、そう言いたくなる一台だった。</summary>
+  </entry>
+  <entry>
+    <title>PHPカンファレンス新潟2026に行ってきた — 型の話と、日本酒がデプロイされた日</title>
+    <id>https://zenn.dev/kubell/articles/f6c1981481209c</id>
+    <link href="https://zenn.dev/kubell/articles/f6c1981481209c" />
+    <updated>2026-12-09T11:00:05+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>こんにちは、藤掛大介です。kubellの料金プランチームで開発を担当しています。 11月14日、朱鷺メッセで開かれたPHPカンファレンス新潟2026に、今回も個人スポンサーとして参加しました。新潟のPHPコミュニティが開くこのカンファレンスは、今年で2回目です。 PHPの型や静的解析の話をじっくり聴き、チーム開発や個人開発について考え、合間には新潟のおいしいごはんと日本酒をいただく。勉強もできて、…</summary>
+  </entry>
+  <entry>
+    <title>避けて通れない「AI教養」の本 未来とリスクが見える、部長お薦めの9冊</title>
+    <id>https://bookplus.nikkei.com/atcl/column/100100571/100800006/</id>
+    <link href="https://bookplus.nikkei.com/atcl/column/100100571/100800006/" />
+    <updated>2026-12-04T16:34:59+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>技術系の書籍を編集している部長2人が、今知っておきたい「AI教養」をテーマに厳選した9冊を紹介。AIが変える働き方やAIリスク、生成AIの仕組みを学べる本まで、AIを取り巻く教養が身につく1冊が見つかるでしょう。</summary>
+  </entry>
   <entry>
     <title>写真コンテストの佳作がAIと疑われたことが原因で炎上、主催者側がAIではないと弁明することに→第一印象でAIっぽいと感じてしまうことと、根拠なく叩くことは違うのでは？</title>
     <id>https://togetter.com/li/2780973</id>
@@ -765,45 +805,5 @@
     <updated>2026-12-09T08:40:06+09:00</updated>
     <category term="はてブ IT" />
     <summary>スマホ値引き「4万円の壁」撤廃を議論 ドコモら3社は緩和、楽天は反対【石野純也のモバイル通信SE】</summary>
-  </entry>
-  <entry>
-    <title>SSHトンネルからSSMに変わってDB接続が面倒になったので、Macのダブルクリックで起動できるようにした</title>
-    <id>https://qiita.com/keishin_nishiura/items/ae837fb4ff107d652711?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/keishin_nishiura/items/ae837fb4ff107d652711?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-09T12:10:46+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>1. はじめに ソーイ株式会社の西浦です。 普段の業務では、PostgreSQLのデータ確認に Beekeeper Studio を使っています。 以前はSSHトンネル経由で接続していたので、Beekeeper Studioで接続先を選んで「Connect」を押すだけでし...</summary>
-  </entry>
-  <entry>
-    <title>ADKのload_skill_from_markdownを試したら、SKILL.mdをフォルダに置かなくても使えた</title>
-    <id>https://qiita.com/YuzukiShinohara/items/8bab234016d886dce5c6?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/YuzukiShinohara/items/8bab234016d886dce5c6?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-09T11:48:15+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに 前回、Google CloudのSkill Registry（https://docs.cloud.google.com/gemini-enterprise-agent-platform/build/skill-registry ）にあるスキルをADK（Agen...</summary>
-  </entry>
-  <entry>
-    <title>ADKのGroundingPluginで回答を検証してみたら、事実どおりの短い回答に引用が付かなかった</title>
-    <id>https://qiita.com/YuzukiShinohara/items/83475b41a6933a0f8e4b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/YuzukiShinohara/items/83475b41a6933a0f8e4b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-09T11:47:04+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに ADK（Agent Development Kit）のPython版v2.16.0が2026-12-03に公開されました。CHANGELOGの最初に載っていたのが、エージェントの回答が事実に基づいているかを確かめるGroundingPluginです。 ツールで社...</summary>
-  </entry>
-  <entry>
-    <title>「これ合ってるよね？」を卒業する。確認コストを減らす指示出しの工夫</title>
-    <id>https://qiita.com/mimimimimimi/items/714b0b38d7428743ab01?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/mimimimimimi/items/714b0b38d7428743ab01?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-09T09:20:00+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>いえらぶGROUPで働いている2年目エンジニアです。 Claude Codeを使い始めてから半年以上経ちましたが、生産性爆上げ！はやっぱり難しい…。 そんな中、AIへの指示出しにおいて改善できそうなことがあったのでまとめます！ はじめに Claude Codeを使い始めて...</summary>
-  </entry>
-  <entry>
-    <title>サンタが皆んなにプレゼントを配るゲームを作ったから遊んでみてね🥰</title>
-    <id>https://qiita.com/Gingnose/items/e8e722ae7c3d6c4c303d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/Gingnose/items/e8e722ae7c3d6c4c303d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-09T09:09:14+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>※モバイル向けではありません。 ※商業目的ではありません。アドベントカレンダー用に製作した一時的な作品です。 ※一個人の趣味で作成したゲームです。政治的な意図などはありません。 ※某ゲームに似ているとのことで訴えるような行為はお控えください。 はじめに クリスマスがテーマ...</summary>
   </entry>
 </feed>
