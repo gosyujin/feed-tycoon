@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-11T07:00:15.608477+09:00</updated>
+  <updated>2026-12-11T07:30:15.997766+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>全国銀行個人信用情報センターのインターネット本人申告・本人開示システムに対する不正アクセス発生による個人情報流出の可能性について | 2026年 | 一般社団法人 全国銀行協会</title>
+    <id>https://www.zenginkyo.or.jp/news/2026/n121001/</id>
+    <link href="https://www.zenginkyo.or.jp/news/2026/n121001/" />
+    <updated>2026-12-10T22:41:16+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>この度、全国銀行個人信用情報センター（以下「個信センター」という。）における、個信センター本体システムとは独立して設置されたインターネット本人申告・本人開示システムが不正アクセスを受け、インターネットより本人申告・本人開示サービスをご利用いただいた方の個人情報の一部が外部へ流出した可能性があるこ...</summary>
+  </entry>
   <entry>
     <title>楽天モバイルの「Rakuten Link」、iPhoneの「デフォルトの通話アプリ」に設定できるように</title>
     <id>https://k-tai.watch.impress.co.jp/docs/news/2163769.html</id>
@@ -399,20 +407,20 @@
     <summary>AI「Claude」の開発元であるAnthropicは、著作権で保護されている楽曲を違法に入手してAIのトレーニングに利用したとして、複数の音楽レーベルから訴えられています。修正訴状の中で、Anthropicのダリオ・アモデイCEOが、共同創設者であるベンジャミン・マン氏とBitTorrentでファイルを入手することについて話し合ってい...</summary>
   </entry>
   <entry>
-    <title>人類とAIにuseEffectは早すぎたのでLintで禁止した</title>
-    <id>https://zenn.dev/microcms/articles/b46c5028f73452</id>
-    <link href="https://zenn.dev/microcms/articles/b46c5028f73452" />
-    <updated>2026-12-10T16:56:32+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>はじめに 弊社が開発しているmicroCMSというプロダクトでは、管理画面にReactを使用しています。 このReactにはuseEffectというAPIがありますが、うまく扱うためには絶妙な判断を要し、Reactの習熟度を測るためにも使えるほど扱いが難しいAPIです。 このAIエージェント全盛の時代に、人間にとってもAIエージェントにとっ...</summary>
-  </entry>
-  <entry>
     <title>DGX Spark2台でDeepSeek-V4.1-Flashを高速化した記録</title>
     <id>https://zenn.dev/bita/articles/504ba1c06f18f3</id>
     <link href="https://zenn.dev/bita/articles/504ba1c06f18f3" />
     <updated>2026-12-10T16:55:53+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>この記事は bitA Advent Calendar 2026 9日目の記事です。 社内向けコーディング支援基盤（bita-code claude）の推論サーバーを9世代（v1〜v9）にわたって高速化しました。対象は2台のNVIDIA DGX Spark（GB10、アーキテクチャSM121）で動かすDeepSeek-V4.1-Flash-1017-EXL3-2.9bpwです。最終的に単体・複数人の…</summary>
+  </entry>
+  <entry>
+    <title>人類とAIにuseEffectは早すぎたのでLintで禁止した</title>
+    <id>https://zenn.dev/microcms/articles/b46c5028f73452</id>
+    <link href="https://zenn.dev/microcms/articles/b46c5028f73452" />
+    <updated>2026-12-10T16:27:28+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>弊社が開発しているmicroCMSというプロダクトでは、管理画面にReactを使用しています。 このReactにはuseEffectというAPIがありますが、うまく扱うためには絶妙な判断を要し、Reactの習熟度を測るためにも使えるほど扱いが難しいAPIです。 このAIエージェント全盛の時代に、人間にとってもAIエージェントにとっても扱いが難しいuseEffectを、レビューや心がけで正しく使わせ…</summary>
   </entry>
   <entry>
     <title>なぜ、シゴデキは仕事が早いのか？</title>
@@ -796,13 +804,5 @@
     <updated>2026-12-09T09:23:16+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>SQLだけで機械学習からMLOpsまで体験できるBigQuery MLの入門書です。 ML初心者のデータアナリストの方でも、モデル構築・評価から生成AI連携、Vertex AIを使った本番運用まで、 手を動かしながら学べます。ML女子部メンバーによる共同執筆。 著者：曲沼宏美 杉山阿聖 伊藤清香 葛木美紀</summary>
-  </entry>
-  <entry>
-    <title>AI悪用攻撃インフラの追跡から見えた長期的対処の課題について - JPCERT/CC Eyes</title>
-    <id>https://blogs.jpcert.or.jp/ja/2026/12/midterm_report_aof_attacks.html</id>
-    <link href="https://blogs.jpcert.or.jp/ja/2026/12/midterm_report_aof_attacks.html" />
-    <updated>2026-12-10T11:50:03+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>はじめに 一連の連続不正アクセス事案について、JPCERT/CCでは、引き続き、さまざまな民間のセキュリティ専門組織／アナリストらと連携しながら、AIペンテストツール悪用の攻撃インフラを追跡・対処しています。本記事では、攻撃インフラ追跡から見えてきた、一連の攻撃者の行動パターンなどについて紹介しながら、同様...</summary>
   </entry>
 </feed>
