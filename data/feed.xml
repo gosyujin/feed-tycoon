@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-11T01:00:16.687616+09:00</updated>
+  <updated>2026-12-11T01:30:12.075894+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Microsoft 製品の脆弱性対策について(2026年12月) | 情報セキュリティ | IPA 独立行政法人 情報処理推進機構</title>
+    <id>https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html</id>
+    <link href="https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html" />
+    <updated>2026-12-10T22:35:57+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>概要 2026年12月9日（日本時間）に Microsoft 製品に関するセキュリティ更新プログラムが公表されています。 これらの脆弱性を悪用された場合、アプリケーションプログラムが異常終了する、攻撃者によってパソコンを制御される、といった様々な被害が発生するおそれがあります。 ---2026年12月9日更新--- Microsoft 社で...</summary>
+  </entry>
+  <entry>
+    <title>当社サービスの開発・検証環境への不正アクセスによる情報漏えいに関するお詫びとお知らせ</title>
+    <id>https://corporate.kakaku.com/news/20261210</id>
+    <link href="https://corporate.kakaku.com/news/20261210" />
+    <updated>2026-12-10T17:40:51+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>当社サービスの開発・検証環境への不正アクセスによる 情報漏えいに関するお詫びとお知らせ</summary>
+  </entry>
   <entry>
     <title>ヤマダデンキの個人情報流出、住所・自宅写真・間取り図などとクリティカルな内容…情報流出が相次いだ中でも「ワースト漏洩オブ・ザ・イヤー」に挙がりそう</title>
     <id>https://togetter.com/li/2781265</id>
@@ -231,20 +247,20 @@
     <summary>AI「Claude」の開発元であるAnthropicは、著作権で保護されている楽曲を違法に入手してAIのトレーニングに利用したとして、複数の音楽レーベルから訴えられています。修正訴状の中で、Anthropicのダリオ・アモデイCEOが、共同創設者であるベンジャミン・マン氏とBitTorrentでファイルを入手することについて話し合ってい...</summary>
   </entry>
   <entry>
+    <title>人類とAIにuseEffectは早すぎたのでLintで禁止した</title>
+    <id>https://zenn.dev/microcms/articles/b46c5028f73452</id>
+    <link href="https://zenn.dev/microcms/articles/b46c5028f73452" />
+    <updated>2026-12-10T16:56:32+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめに 弊社が開発しているmicroCMSというプロダクトでは、管理画面にReactを使用しています。 このReactにはuseEffectというAPIがありますが、うまく扱うためには絶妙な判断を要し、Reactの習熟度を測るためにも使えるほど扱いが難しいAPIです。 このAIエージェント全盛の時代に、人間にとってもAIエージェントにとっ...</summary>
+  </entry>
+  <entry>
     <title>DGX Spark2台でDeepSeek-V4.1-Flashを高速化した記録</title>
     <id>https://zenn.dev/bita/articles/504ba1c06f18f3</id>
     <link href="https://zenn.dev/bita/articles/504ba1c06f18f3" />
     <updated>2026-12-10T16:55:53+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>この記事は bitA Advent Calendar 2026 9日目の記事です。 社内向けコーディング支援基盤（bita-code claude）の推論サーバーを9世代（v1〜v9）にわたって高速化しました。対象は2台のNVIDIA DGX Spark（GB10、アーキテクチャSM121）で動かすDeepSeek-V4.1-Flash-1017-EXL3-2.9bpwです。最終的に単体・複数人の…</summary>
-  </entry>
-  <entry>
-    <title>人類とAIにuseEffectは早すぎたのでLintで禁止した</title>
-    <id>https://zenn.dev/microcms/articles/b46c5028f73452</id>
-    <link href="https://zenn.dev/microcms/articles/b46c5028f73452" />
-    <updated>2026-12-10T16:27:28+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>弊社が開発しているmicroCMSというプロダクトでは、管理画面にReactを使用しています。 このReactにはuseEffectというAPIがありますが、うまく扱うためには絶妙な判断を要し、Reactの習熟度を測るためにも使えるほど扱いが難しいAPIです。 このAIエージェント全盛の時代に、人間にとってもAIエージェントにとっても扱いが難しいuseEffectを、レビューや心がけで正しく使わせ…</summary>
   </entry>
   <entry>
     <title>なぜ、シゴデキは仕事が早いのか？</title>
@@ -788,21 +804,5 @@
     <updated>2026-12-10T09:28:24+09:00</updated>
     <category term="はてブ IT" />
     <summary>米Western Digital（WD）は12月8日（現地時間）、対応するデータセンター向けHDDの記録方式を切り替え、同じドライブの記録容量を最大25％増やせる技術「TrackFlex」を発表した。 一般的なCMRと、記録トラックの一部を重ねるUltraSMRの比較イメージ（画像：Western Digital） ※クリックすると拡大画像が見られます 対応H...</summary>
-  </entry>
-  <entry>
-    <title>Kodak、AI時代にマイクロフィルム復活 サイバー攻撃対策の需要受け製造再開へ</title>
-    <id>https://www.itmedia.co.jp/news/article/2612/10/2000003893/</id>
-    <link href="https://www.itmedia.co.jp/news/article/2612/10/2000003893/" />
-    <updated>2026-12-10T10:33:50+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>マイクロフィルムは、文書や図面などを大幅に縮小して写真フィルムに記録するアナログの保存媒体だ。新聞や歴史的資料、土地登記簿などの長期保存に使われてきた。日本でも国立国会図書館などがマイクロフィルムで資料を保存している。 デジタルデータは検索や共有が容易だが、サイバー攻撃による改ざんや消去、ランサム...</summary>
-  </entry>
-  <entry>
-    <title>AIを宇宙に移住させる――研究者が提案する、人類の滅亡リスクを下げる方法【AGI研究者・山川宏】 - レバテックLAB</title>
-    <id>https://levtech.jp/media/detail_986/</id>
-    <link href="https://levtech.jp/media/detail_986/" />
-    <updated>2026-12-10T09:50:05+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>「AIが人類を滅ぼす」。少し前までSF映画の中の話だったこの言葉が、2026年に入って急速に現実味を帯び始めています。 7月には、OpenAIが安全機能を弱めた状態で評価中だったAIモデルが、隔離された環境を抜け出し、AIプラットフォーム・Hugging Faceのシステムに侵入する事案が発生しました（※1）。9月には、Anthropic...</summary>
   </entry>
 </feed>
