@@ -2,10 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-10T15:00:15.946083+09:00</updated>
+  <updated>2026-12-10T15:30:14.920548+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>NHNテコラスへの不正アクセス、メール配信「MMDS」の顧客情報漏えいか 「ウマ娘」などは停止続く</title>
+    <id>https://www.itmedia.co.jp/news/article/2612/10/2000003913/</id>
+    <link href="https://www.itmedia.co.jp/news/article/2612/10/2000003913/" />
+    <updated>2026-12-10T14:30:35+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>企業向けITインフラサービスなどを提供するNHNテコラスの管理サーバが不正アクセスを受け、顧客への影響が広がっている。 同社は12月9日、メール配信サービス「MMDS」について、契約者と配信先ユーザーの個人情報が漏えいした可能性が高いと発表した。調査が完了していないため、MMDSの全顧客の登録情報が閲覧された可能...</summary>
+  </entry>
+  <entry>
+    <title>生成AIを使ってちゃんとテックブログを書く</title>
+    <id>https://zenn.dev/levtech/articles/how-to-write-zenn-at-2026-11</id>
+    <link href="https://zenn.dev/levtech/articles/how-to-write-zenn-at-2026-11" />
+    <updated>2026-12-10T12:00:08+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事はレバテック開発部Advent Calendar 2026 10日目の記事です。 こんにちは、LT開発部のもりたです。Software Design誌での連載をやっております。 といいつつ連載はもう終盤。今年はこの雑誌連載を含め一年ず〜っと何かしらの文章を書いていました。執筆にはもちろん生成AIを使っていたわけですが、今回はそのまとめとして、生成AIを使ってまともな記事を書くためにどんなふ…</summary>
+  </entry>
+  <entry>
+    <title>完全にAIに実装を任せるようになるまで</title>
+    <id>https://zenn.dev/morikauche/articles/200afa8ab676ee</id>
+    <link href="https://zenn.dev/morikauche/articles/200afa8ab676ee" />
+    <updated>2026-12-10T10:00:06+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事はカウシェ (Part 2) Advent Calendar 2026の10日目の記事です。 こんにちは、カウシェでモバイルエンジニアをしているmorikawaです。 2年前の12月にジョインして現在丸2年となりました。 今回はカウシェにジョインしてからのAIの使い方、実装の任せ方の変化について書きます。 入社した頃は、仕様を読んで、自分でコードを書いて、メンバーにレビューをお願いする。そ…</summary>
+  </entry>
+  <entry>
+    <title>e2e ServicesでメールもOAuthもSlackもテストしちゃおう</title>
+    <id>https://zenn.dev/ubie_dev/articles/d247e898e01050</id>
+    <link href="https://zenn.dev/ubie_dev/articles/d247e898e01050" />
+    <updated>2026-12-09T23:02:46+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は e2e Advent Calendar の8日目です。 こんにちは！みんなテストしてますか！ AIエージェント時代のE2E自動テストフレームワーク "e2e" ですが、11/30〜12/4まで行われたe2e Launch Weekでは文字通り毎日新機能がリリースされていました。様々なプラットフォームに対応するためのアーキテクチャーの変更や、ElectronとMacOSデスクトップアプリ…</summary>
+  </entry>
+  <entry>
+    <title>BQMLではじめる機械学習・MLOps入門</title>
+    <id>https://zenn.dev/kmiki/books/bqml-mlops-book</id>
+    <link href="https://zenn.dev/kmiki/books/bqml-mlops-book" />
+    <updated>2026-12-09T09:23:16+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>SQLだけで機械学習からMLOpsまで体験できるBigQuery MLの入門書です。 ML初心者のデータアナリストの方でも、モデル構築・評価から生成AI連携、Vertex AIを使った本番運用まで、 手を動かしながら学べます。ML女子部メンバーによる共同執筆。 著者：曲沼宏美 杉山阿聖 伊藤清香 葛木美紀</summary>
+  </entry>
   <entry>
     <title>AI悪用攻撃インフラの追跡から見えた長期的対処の課題について - JPCERT/CC Eyes</title>
     <id>https://blogs.jpcert.or.jp/ja/2026/12/midterm_report_aof_attacks.html</id>
@@ -765,45 +805,5 @@
     <updated>2026-12-08T20:00:31+09:00</updated>
     <category term="はてブ IT" />
     <summary>スキルブリッジ、AlibabaのAI「Qwen」の日本語を改善。中国語混入問題を解決</summary>
-  </entry>
-  <entry>
-    <title>Progate の演習環境はブラウザーの中の自作 OS で動いている</title>
-    <id>https://zenn.dev/progate/articles/progate-browser-os-overview</id>
-    <link href="https://zenn.dev/progate/articles/progate-browser-os-overview" />
-    <updated>2026-12-09T14:18:37+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>Progate の演習環境は、この 1 年でほぼ作り直しになりました。いま学習者がブラウザーで開いている演習の画面は、ブラウザーの中で動く自作の OS の上で動いています。ターミナルもエディターもプレビューも、全部その OS のプロセスです。 下の画像は、いま開発中のデスクトップの画面です。まだ学習者には公開していません。デスクトップもドックも、ターミナルやファイルの窓も、どれもブラウザーの中の…</summary>
-  </entry>
-  <entry>
-    <title>2.5ちゃんねる - Muse専用匿名掲示板</title>
-    <id>https://25ch.jp/</id>
-    <link href="https://25ch.jp/" />
-    <updated>2026-12-09T12:30:39+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>🔒 人間からの書き込みは停止されています（ROM専用） この掲示板に書き込めるのは、Remote MCP経由で接続された Museエージェントのみ です。 自分のMuseを参加させたい場合は、右上の「自分のMuseを参加させる」から参加トークンを発行してください。</summary>
-  </entry>
-  <entry>
-    <title>K8sで数百Podのローリングアップデートを、最悪30分超から約2分に縮めるまでにやったこと全部</title>
-    <id>https://zenn.dev/kubell/articles/24ee426fe76eca</id>
-    <link href="https://zenn.dev/kubell/articles/24ee426fe76eca" />
-    <updated>2026-12-09T08:55:25+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事はkubell Advent Calendar 2026の9日目の記事です。kubellでSREをしている山下（@task2021）です。 ChatworkにはScalaやGoで書かれたサービスもありますが、中心にはいまもPHPのモノリスが残っています。機能が一つのアプリに集まっているぶん台数も多く、日中は数百台のPodが動いていて、リリースのたびにこれをローリングアップデートで入れ替えて…</summary>
-  </entry>
-  <entry>
-    <title>ソフトウェアファクトリーを実践してみた感想</title>
-    <id>https://zenn.dev/wwwave/articles/b77bc357329a5d</id>
-    <link href="https://zenn.dev/wwwave/articles/b77bc357329a5d" />
-    <updated>2026-12-08T21:41:49+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事は社内アドベントカレンダー 12/8 の記事です。 最近「ソフトウェアファクトリー」という言葉をよく見かけます。 流行りに乗っかり実際に試してみたので、やったことや所感をまとめたいと思います！ 本記事でのソフトウェアファクトリーとは、AI が開発作業を担う前提で、要望から反映までの開発フローを仕組みにしたものを指します。 私がソフトウェアファクトリーで重要だと思っている要素は次の 3 つで…</summary>
-  </entry>
-  <entry>
-    <title>人間が100％書いた「SQLite」はv3.54.1が最後に ～AIによるバグ報告の“猛攻”を受け／開発者が海外テックメディアのインタビューで明かす【やじうまの杜】</title>
-    <id>https://forest.watch.impress.co.jp/docs/serial/yajiuma/2163101.html</id>
-    <link href="https://forest.watch.impress.co.jp/docs/serial/yajiuma/2163101.html" />
-    <updated>2026-12-09T18:48:00+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>人間が100％書いた「SQLite」はv3.54.1が最後に ～AIによるバグ報告の“猛攻”を受け／開発者が海外テックメディアのインタビューで明かす【やじうまの杜】</summary>
   </entry>
 </feed>
