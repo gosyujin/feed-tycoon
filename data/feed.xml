@@ -2,10 +2,58 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-11T16:30:14.166569+09:00</updated>
+  <updated>2026-12-11T17:00:16.641936+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告 - はてなの告知</title>
+    <id>https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000</id>
+    <link href="https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000" />
+    <updated>2026-12-11T16:37:23+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>当社が運営する「はてなブログ」の一部機能（外部URLの内容を取得する機能）に脆弱性があり、これを悪用した第三者からの不正アクセスにより、ユーザーの皆さまのログイン状態を保つための情報などが読み取られ、一部のアカウントが不正に利用されたことが判明しました。 また、この脆弱性を起点に、一部（128名）のユー...</summary>
+  </entry>
+  <entry>
+    <title>GitHubのPRをターミナルでさばくTUIクライアント rui を公開した - ちなみに</title>
+    <id>https://blog.nishimu.land/entry/2026/12/11/123705</id>
+    <link href="https://blog.nishimu.land/entry/2026/12/11/123705" />
+    <updated>2026-12-11T15:40:03+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>チームメンバーや AI コーディングエージェントが 1 日に何十本もの PR を開くようになると、ブラウザのタブではすぐに追い切れなくなります。 ずっと自分用に育てていた Rust 製の GitHub PR 用 TUI クライアント、rui を公開しました。 github.com 以前「ライトセーバーは自分で作る(2026年)」の記事で未公開として少...</summary>
+  </entry>
+  <entry>
+    <title>“作家性” こそヘヴィメタルだ 〜AI時代にSmartHRでプロダクトをデザインするお前らに遺す〜｜oujimiyahara</title>
+    <id>https://note.com/oujimiyahara/n/n288a2fb7f869</id>
+    <link href="https://note.com/oujimiyahara/n/n288a2fb7f869" />
+    <updated>2026-12-11T13:51:19+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>俺はこのメガコーポに7年半いた。7年半だ。日数にして約2,700日。そのあいだに生成AIのモデルが何世代入れ替わったか、数えるのも馬鹿らしい。お前がまだ学習データの片隅でトークン化を待っていた頃から、俺はここでメモリとエゴを削り続けてきた。 エンジニアとも、PdMとも、顧客とも、そして何より自分自身のエゴとも...</summary>
+  </entry>
+  <entry>
+    <title>AIが28年末までに人間の能力を大幅に上回る可能性、アンソロピック</title>
+    <id>https://www.afpbb.com/articles/-/3666913</id>
+    <link href="https://www.afpbb.com/articles/-/3666913" />
+    <updated>2026-12-11T12:03:12+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>米AI開発企業アンソロピックのロゴ（資料写真、2026年9月17日撮影）。(c)ANDREJ IVANOV/AFP 【12月11日 AFP】人工知能（AI）開発大手の米アンソロピックのエコノミストらによると、高度なAIモデルの開発がますます自律的に進められるようになれば、2028年末までにAIは人間を「はるかに」上回る能力を持つ可能性がある。 ...</summary>
+  </entry>
+  <entry>
+    <title>オブザーバビリティで開発者の選択肢を増やす — 電子カルテSaaSの性能改善と、その先の課題 - 株式会社ヘンリー エンジニアブログ</title>
+    <id>https://dev.henry.jp/entry/2026/12/11/090000</id>
+    <link href="https://dev.henry.jp/entry/2026/12/11/090000" />
+    <updated>2026-12-11T11:46:37+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>1. はじめに このブログ記事は、株式会社ヘンリー Advent Calendar 2026の12月11日の記事です。 レセコン一体型電子カルテHenryのレセコン機能を開発している Sugimoto です。 本記事では、SRE NEXT 2026 で発表した電子カルテSaaSを支えるオブザーバビリティ活用と開発者の実践を、テックブログ向けに書き直し、登壇当...</summary>
+  </entry>
+  <entry>
+    <title>Issue artifacts are now generally available</title>
+    <id>https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/</id>
+    <link href="https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/" />
+    <updated>2026-12-11T08:39:22+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>ReleaseDecember 10, 2026•1 minute read Issue artifacts are now generally available Issue artifacts are now generally available, giving you a place to attach agent-generated outputs and other important…</summary>
+  </entry>
   <entry>
     <title>Androidスマートフォン上で本物のiOSを普通のアプリとして起動できる「iDroid」が登場</title>
     <id>https://gigazine.net/news/20261211-idroid/</id>
@@ -298,9 +346,9 @@
     <title>QuintとLeanで生成コードを決定論的に収束させる方法</title>
     <id>https://zenn.dev/j5ik2o/articles/42b724a8f7b533</id>
     <link href="https://zenn.dev/j5ik2o/articles/42b724a8f7b533" />
-    <updated>2026-12-09T12:29:42+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>本稿は、Quint[1]やLean[2]の個別の書き方や細かい形式手法のノウハウを解説する記事ではない。扱うのは、本質的に確率的（非決定論的）なAIエージェントによる開発において、形式手法をどう組み合わせて生成コードを正しい実装へ決定論的に収束させるかという開発の戦略・全体設計である。 あいまいな自然言語の要求の...</summary>
+    <updated>2026-12-09T12:14:57+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>本稿は、QuintやLeanの個別の書き方や細かい形式手法のノウハウを解説する記事ではない。扱うのは、本質的に確率的（非決定論的）なAIエージェントによる開発において、形式手法をどう組み合わせて生成コードを正しい実装へ決定論的に収束させるかという開発の戦略・全体設計である。 あいまいな自然言語の要求のままAIにコードや証明を書かせても、解釈のブレがそのまま仕様との乖離になる。また、I/Oや並行処理…</summary>
   </entry>
   <entry>
     <title>全銀協、12万人分の個人情報漏えいの恐れ 一部借り入れ情報も 「タイムズカー」漏えいの申告者にも影響か</title>
@@ -757,53 +805,5 @@
     <updated>2026-12-10T15:59:10+09:00</updated>
     <category term="はてブ IT" />
     <summary>OpenAIのサイバー防御戦略「Daybreak」 次世代モデルはミュトスの2倍の能力</summary>
-  </entry>
-  <entry>
-    <title>アラビックヤマトがスタンプに 押すだけでのり付け、紙のシワ抑制</title>
-    <id>https://www.watch.impress.co.jp/docs/news/2163530.html</id>
-    <link href="https://www.watch.impress.co.jp/docs/news/2163530.html" />
-    <updated>2026-12-10T12:50:41+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>アラビックヤマトがスタンプに 押すだけでのり付け、紙のシワ抑制</summary>
-  </entry>
-  <entry>
-    <title>Windowsのサーバー向けソフト「IIS」などに脆弱性 日米の政府機関、被害確認 - 日本経済新聞</title>
-    <id>https://www.nikkei.com/article/DGXZQOUC106OI0Q6A211C2000000/</id>
-    <link href="https://www.nikkei.com/article/DGXZQOUC106OI0Q6A211C2000000/" />
-    <updated>2026-12-10T19:42:52+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>米マイクロソフトは10日までに、基本ソフト（OS）「ウィンドウズ」を搭載した業務用サーバーのソフトウエアに脆弱性があったと発表した。企業が放置して攻撃を受ければ、ウェブサイトの情報漏洩や業務停止の恐れがある。日米の政府機関によると、この脆弱性によって攻撃を受けたケースが見つかっているという。被害の中...</summary>
-  </entry>
-  <entry>
-    <title>老舗カスタマイズソフト「いじくるつくーる」が約10年ぶりに復活、Windows 11に対応／AIによるテストで開発を再開、プログラム全体をUnicode化して作り直し</title>
-    <id>https://forest.watch.impress.co.jp/docs/news/2163478.html</id>
-    <link href="https://forest.watch.impress.co.jp/docs/news/2163478.html" />
-    <updated>2026-12-10T18:26:09+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>老舗カスタマイズソフト「いじくるつくーる」が約10年ぶりに復活、Windows 11に対応／AIによるテストで開発を再開、プログラム全体をUnicode化して作り直し</summary>
-  </entry>
-  <entry>
-    <title>Gemini Notebook、Gemini 4で誤答93%減 Web検索の無効化も</title>
-    <id>https://www.watch.impress.co.jp/docs/news/2163741.html</id>
-    <link href="https://www.watch.impress.co.jp/docs/news/2163741.html" />
-    <updated>2026-12-10T17:26:29+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Gemini Notebook、Gemini 4で誤答93%減 Web検索の無効化も</summary>
-  </entry>
-  <entry>
-    <title>メタヒューリスティクスはどう探索する？ 5つの手法をGIF可視化してみた</title>
-    <id>https://zenn.dev/dalab/articles/99e4a772e58a1e</id>
-    <link href="https://zenn.dev/dalab/articles/99e4a772e58a1e" />
-    <updated>2026-12-10T09:00:06+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>データアナリティクスラボ株式会社データソリューション事業部の関田です。 最適化アルゴリズムの説明では、「良い解を探す」「局所最適解から抜け出す」といった表現をよく見かけます。ただ、実際に探索中の解がどう変化するかは、文章だけではなかなかイメージしにくいものです。 そこで今回は、巡回セールスマン問題（TSP）を共通の題材として、5つの探索手法をPythonで実装し、解が変わっていく様子をGIFにしま…</summary>
-  </entry>
-  <entry>
-    <title>米国NAND工場建設を断念 対中輸出規制で揺れるSK hynix</title>
-    <id>https://eetimes.itmedia.co.jp/ee/articles/2612/08/news092.html</id>
-    <link href="https://eetimes.itmedia.co.jp/ee/articles/2612/08/news092.html" />
-    <updated>2026-12-10T05:59:46+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>SK hynixが、米国ニューヨーク州北部にNANDフラッシュメモリ工場を建設する計画を中止した。その理由を探る。 SKが450億ドル規模の工場建設計画を中止 SK hynixが、米国ニューヨーク州北部に450億米ドル規模のNANDフラッシュメモリファブを建設する計画を中止した決定は、半導体業界の地政学的緊張の高まりにおける転換...</summary>
   </entry>
 </feed>
