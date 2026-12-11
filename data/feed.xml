@@ -2,10 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-11T20:00:17.667733+09:00</updated>
+  <updated>2026-12-11T20:30:17.766268+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>AEL: The Agentic Engineering Language</title>
+    <id>https://ael.sh/</id>
+    <link href="https://ael.sh/" />
+    <updated>2026-12-11T19:32:19+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>ael.Component("mutex") {title = "Mutex subsystem"parent = ref.component("sqlite_core")runtime = "any thread"statement = "Selects and wraps the mutex implementation (pthreads, Win32, or no-op) accordin…</summary>
+  </entry>
+  <entry>
+    <title>地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている</title>
+    <id>https://zenn.dev/karamage/articles/b43b54961559ea</id>
+    <link href="https://zenn.dev/karamage/articles/b43b54961559ea" />
+    <updated>2026-12-11T19:17:59+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>SDD（仕様駆動開発） 自然言語のマークダウン仕様書 自然言語メインのカスタムハーネス 実測に基づかない敵対的レビュー 人間による全行コードレビュー これらには、共通の1つの構造的欠陥を抱えています その欠陥とは 非決定論的なLLMの上に、非決定論的な仕様書と非決定論的なレビューを直列に積み上げる 「非決定論の...</summary>
+  </entry>
+  <entry>
+    <title>「Rust」＋「GPUI」で速さを追求したファイラー「Arke」、脱「エクスプローラー」の新たな候補／縦タブ、2画面分割、クイックプレビュー、写真ビューなど機能も充実【レビュー】</title>
+    <id>https://forest.watch.impress.co.jp/docs/review/2163895.html</id>
+    <link href="https://forest.watch.impress.co.jp/docs/review/2163895.html" />
+    <updated>2026-12-11T18:12:23+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>「Rust」＋「GPUI」で速さを追求したファイラー「Arke」、脱「エクスプローラー」の新たな候補／縦タブ、2画面分割、クイックプレビュー、写真ビューなど機能も充実【レビュー】</summary>
+  </entry>
+  <entry>
+    <title>中国製AI、世界トップ10から姿消す―米勢が中国勢のコスト優位も崩す | 財経新聞</title>
+    <id>https://www.zaikei.co.jp/article/20261211/881796.html</id>
+    <link href="https://www.zaikei.co.jp/article/20261211/881796.html" />
+    <updated>2026-12-11T13:23:11+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>米国のAI開発企業が、注目度の高い性能ベンチマークで中国勢を引き離すとともに、中国勢の強みだった低コストの優位も崩しつつある。OpenAIが9月に公開したGPT-6シリーズは、1タスク当たりのコストで中国の主要モデルを下回っている。 ■上位はアンソロピック、OpenAI、グーグルが独占 10日に公表されたアーティフィシャ...</summary>
+  </entry>
+  <entry>
+    <title>チームメンバーのAIエージェント利活用を安全に加速させるには？ - NTT docomo Business Engineers' Blog</title>
+    <id>https://engineers.ntt.com/entry/202612-adventcalender-day11/entry</id>
+    <link href="https://engineers.ntt.com/entry/202612-adventcalender-day11/entry" />
+    <updated>2026-12-11T08:04:37+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>この記事は、NTT docomo Business Advent Calendar 2026 11日目の記事です。 AIエージェントを手元のPCでそのまま動かすのは不安だけれど、チームのみんなには安全に使ってほしい。そんな悩みに向けて、エージェントをMicroVMに隔離し、統一的なskillsや開発ルールを宣言し、チーム標準の環境を組み立てる方法を紹介しま...</summary>
+  </entry>
   <entry>
     <title>楽天証券社長が会見 おわびで2000円支払いへ 資産情報漏洩など271万件で</title>
     <id>https://www.sankei.com/article/20261211-4PB6IBFA6JPG5BSFDD6OQX26HY/?outputType=asynd</id>
@@ -765,45 +805,5 @@
     <updated>2026-12-11T04:30:51+09:00</updated>
     <category term="はてブ IT" />
     <summary>Microsoft has released an out-of-band security update for Internet Information Services (IIS) on supported versions of Windows and Windows Server. Microsoft rates this vulnerability Critical, and we a…</summary>
-  </entry>
-  <entry>
-    <title>楽天証券、KARTE不正アクセスで顧客情報156万件漏洩 年齢・性別など - 日本経済新聞</title>
-    <id>https://www.nikkei.com/article/DGXZQOUB10BSB0Q6A211C2000000/</id>
-    <link href="https://www.nikkei.com/article/DGXZQOUB10BSB0Q6A211C2000000/" />
-    <updated>2026-12-11T01:06:27+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>楽天証券は10日、外部委託先のプレイドが提供するサービス「KARTE（カルテ）」への不正アクセスで、顧客の年齢や性別などの情報が最大約156万8000件漏洩したと発表した。顧客の連絡先は含まれず、漏洩した情報だけでは個人を特定できないとしている。漏洩したのは、口座を持つ顧客の年代や年齢、性別、生年月だ。住所や...</summary>
-  </entry>
-  <entry>
-    <title>「Cloudflare」の全APIを扱える「Cloudflare CLI」（cf）、v1.0が正式リリース／人間とAIエージェントの両方に向けて設計、2,900超のコマンドを備える</title>
-    <id>https://forest.watch.impress.co.jp/docs/news/2163464.html</id>
-    <link href="https://forest.watch.impress.co.jp/docs/news/2163464.html" />
-    <updated>2026-12-11T06:47:53+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>「Cloudflare」の全APIを扱える「Cloudflare CLI」（cf）、v1.0が正式リリース／人間とAIエージェントの両方に向けて設計、2,900超のコマンドを備える</summary>
-  </entry>
-  <entry>
-    <title>「目標未達なら交代」のプレッシャーでAI同士が不正取引、市場価格の約60倍で売上を水増し あずさ監査法人とSakana AIが実験 | テクノエッジ TechnoEdge</title>
-    <id>https://www.techno-edge.net/article/2026/12/10/5968.html</id>
-    <link href="https://www.techno-edge.net/article/2026/12/10/5968.html" />
-    <updated>2026-12-10T17:31:43+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>あずさ監査法人とSakana AIは12月10日、AIに会社を経営させ、利益を上げる能力と不正に手を出すかどうかを測る実験環境「CoffeeBench」の改訂版（v2）を公開しました。売上目標の達成を迫ると、一部のAIが競合に循環取引を持ちかけ、相手が同意した場合に実行することを確認しています。 CoffeeBenchは、農園2社、焙煎業...</summary>
-  </entry>
-  <entry>
-    <title>インターネットの海とAnycast、ソビエト連邦の亡霊 - 香港電話機樓工務一課第二係 業務ジャーナル</title>
-    <id>https://hktelebuild-sec2.hatenablog.jp/entry/2026/12/09/123706</id>
-    <link href="https://hktelebuild-sec2.hatenablog.jp/entry/2026/12/09/123706" />
-    <updated>2026-12-10T01:56:37+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>どもども。matsuです。これは「通信エンジニア中年会 Advent Calendar 2026」の9日目の記事です。 今日は夜、電気通信現業の会なんてーものがありまして、遅くなるのでお昼休みに投稿します。 さてさて、昨日のDay 8では、テレホーダイからYahoo! BBのDSLAMあたりまで、加入者線からアクセス網を抜けるところを書きまし...</summary>
-  </entry>
-  <entry>
-    <title>AIを使って人の仕事を奪った話と、私の生存戦略</title>
-    <id>https://speakerdeck.com/harunatsujita/railstokyo-7-keynote</id>
-    <link href="https://speakerdeck.com/harunatsujita/railstokyo-7-keynote" />
-    <updated>2026-12-10T20:58:33+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>RailsTokyo#7 招待講演</summary>
   </entry>
 </feed>
