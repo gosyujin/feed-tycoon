@@ -2,10 +2,42 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-11T23:00:16.825318+09:00</updated>
+  <updated>2026-12-11T23:30:17.632419+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Geminiに対人関係の悩みを相談するとリスクを回避したような回答ばかりするので問い詰めてみたところ、面白い回答を出してきた</title>
+    <id>https://togetter.com/li/2781743</id>
+    <link href="https://togetter.com/li/2781743" />
+    <updated>2026-12-11T22:21:05+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>烏賀陽（うがや）弘道 @ugaya １）企業の免責を最優先する非対称な報酬設計: AIが「気にせず親しく接してよい」と助言してトラブルやハラスメントに発展した場合、開発企業は訴訟やレピュテーション低下という莫大なコストを負います。一方、「リスクがあるから距離を置け」と保守的に助言してユーザーの人間関係が味気...</summary>
+  </entry>
+  <entry>
+    <title>第4回しろおびセキュリティ 振り返り - 2LoD.sec</title>
+    <id>https://nikinusu.hatenablog.com/entry/2026/12/11/183336</id>
+    <link href="https://nikinusu.hatenablog.com/entry/2026/12/11/183336" />
+    <updated>2026-12-11T20:48:14+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>12月9日（水）に第4回しろおびセキュリティを開催しました。振り返りの記録です。 振り返り 開催概要 内容・資料 申込者・参加者数 アンケート結果 今回変えてみたこと 次回のご案内 振り返り 開催概要 今回は「セキュリティフレームワーク編」として、セキュリティベンダー・コンサル・事業会社の3人の立場からフレーム...</summary>
+  </entry>
+  <entry>
+    <title>富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術</title>
+    <id>https://zenn.dev/turing_motors/articles/60be102bac7cb4</id>
+    <link href="https://zenn.dev/turing_motors/articles/60be102bac7cb4" />
+    <updated>2026-12-11T17:00:06+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>近年のAIの進歩を振り返ると、アルゴリズムやモデル構造の工夫と並んで、学習に投入できる計算量とデータ量が性能を大きく左右してきました。画像認識から自然言語処理、そして動画やロボティクスを扱う分野へと主戦場が広がるにつれて、必要とされる計算資源の桁は数年ごとに塗り替わっています。 我々チューリング株式会社は、カメラ映像のみからステアリングやアクセル、ブレーキといった運転操作を直接予測するE2E（En…</summary>
+  </entry>
+  <entry>
+    <title>GitHub - Koimsurai/Arke: A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.</title>
+    <id>https://github.com/Koimsurai/Arke</id>
+    <link href="https://github.com/Koimsurai/Arke" />
+    <updated>2026-11-30T08:36:58+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>It stays responsive. Listing, sorting, thumbnails, folder sizes, search and file operations all run off the UI thread. An unreachable network share or a folder with 100,000 files doesn't stop you from…</summary>
+  </entry>
   <entry>
     <title>Muse 30本ノック 〜MetaのパーソナルAIエージェントに私生活を丸投げしてみた〜 | SIOS Tech Lab</title>
     <id>https://tech-lab.sios.jp/archives/57104</id>
@@ -143,14 +175,6 @@
     <summary>ael.Component("mutex") {title = "Mutex subsystem"parent = ref.component("sqlite_core")runtime = "any thread"statement = "Selects and wraps the mutex implementation (pthreads, Win32, or no-op) accordin…</summary>
   </entry>
   <entry>
-    <title>地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている</title>
-    <id>https://zenn.dev/karamage/articles/b43b54961559ea</id>
-    <link href="https://zenn.dev/karamage/articles/b43b54961559ea" />
-    <updated>2026-12-11T19:17:59+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>SDD（仕様駆動開発） 自然言語のマークダウン仕様書 自然言語メインのカスタムハーネス 実測に基づかない敵対的レビュー 人間による全行コードレビュー これらには、共通の1つの構造的欠陥を抱えています その欠陥とは 非決定論的なLLMの上に、非決定論的な仕様書と非決定論的なレビューを直列に積み上げる 「非決定論の...</summary>
-  </entry>
-  <entry>
     <title>「Rust」＋「GPUI」で速さを追求したファイラー「Arke」、脱「エクスプローラー」の新たな候補／縦タブ、2画面分割、クイックプレビュー、写真ビューなど機能も充実【レビュー】</title>
     <id>https://forest.watch.impress.co.jp/docs/review/2163895.html</id>
     <link href="https://forest.watch.impress.co.jp/docs/review/2163895.html" />
@@ -165,6 +189,14 @@
     <updated>2026-12-11T13:23:11+09:00</updated>
     <category term="はてブ IT" />
     <summary>米国のAI開発企業が、注目度の高い性能ベンチマークで中国勢を引き離すとともに、中国勢の強みだった低コストの優位も崩しつつある。OpenAIが9月に公開したGPT-6シリーズは、1タスク当たりのコストで中国の主要モデルを下回っている。 ■上位はアンソロピック、OpenAI、グーグルが独占 10日に公表されたアーティフィシャ...</summary>
+  </entry>
+  <entry>
+    <title>地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている</title>
+    <id>https://zenn.dev/karamage/articles/b43b54961559ea</id>
+    <link href="https://zenn.dev/karamage/articles/b43b54961559ea" />
+    <updated>2026-12-11T11:41:16+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>SDD（仕様駆動開発） 自然言語のマークダウン仕様書 自然言語メインのカスタムハーネス 実測に基づかない敵対的レビュー 人間による全行コードレビュー これらには、共通の1つの構造的欠陥を抱えています その欠陥とは 非決定論的なLLMの上に、非決定論的な仕様書と非決定論的なレビューを直列に積み上げる 「非決定論の掛け算」をしていることです。 みんな良かれと思って安全のために工程やルールを足したつもり…</summary>
   </entry>
   <entry>
     <title>チームメンバーのAIエージェント利活用を安全に加速させるには？ - NTT docomo Business Engineers' Blog</title>
@@ -773,37 +805,5 @@
     <updated>2026-12-10T12:00:06+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>この記事は、KNOWLEDGE WORK Advent Calendar 2026 の8日目の記事です。 AIに「完璧です」と言われて、ほんまかいな、と思ったことはないだろうか。 僕は、何度もある。「そういうのはやめろ」と言っても、うまくいかなかった。 とはいえ、「完璧です」を真に受けて、そうなんだ、と考えるのをやめるのも違う。 じゃあ、どうすればいいのか。この記事は、それを探してきた話だ。 その…</summary>
-  </entry>
-  <entry>
-    <title>Cloudflare Workersを悪用したWAF迂回攻撃が増加、共有IPアドレスによる制限だけでは防げず AIによるCloudflare侵害の情報も拡散|セキュリティニュースのセキュリティ対策Lab</title>
-    <id>https://rocket-boys.co.jp/security-measures-lab/cloudflare-workers-waf-bypass-origin-protection-20261210/</id>
-    <link href="https://rocket-boys.co.jp/security-measures-lab/cloudflare-workers-waf-bypass-origin-protection-20261210/" />
-    <updated>2026-12-10T10:15:05+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Cloudflare Workersを悪用したWAF迂回攻撃が増加、共有IPアドレスによる制限だけでは防げず AIによるCloudflare侵害の情報も拡散 セキュリティ企業ProferoのCEO兼共同創業者であるOmri Segev Moyal氏は、2026年12月、Cloudflare Workersを悪用して企業のWeb Application Firewall（WAF）を迂回する攻撃への対…</summary>
-  </entry>
-  <entry>
-    <title>QuintとLeanで生成コードを決定論的に収束させる方法</title>
-    <id>https://zenn.dev/j5ik2o/articles/42b724a8f7b533</id>
-    <link href="https://zenn.dev/j5ik2o/articles/42b724a8f7b533" />
-    <updated>2026-12-09T12:14:57+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>本稿は、QuintやLeanの個別の書き方や細かい形式手法のノウハウを解説する記事ではない。扱うのは、本質的に確率的（非決定論的）なAIエージェントによる開発において、形式手法をどう組み合わせて生成コードを正しい実装へ決定論的に収束させるかという開発の戦略・全体設計である。 あいまいな自然言語の要求のままAIにコードや証明を書かせても、解釈のブレがそのまま仕様との乖離になる。また、I/Oや並行処理…</summary>
-  </entry>
-  <entry>
-    <title>全銀協、12万人分の個人情報漏えいの恐れ 一部借り入れ情報も 「タイムズカー」漏えいの申告者にも影響か</title>
-    <id>https://www.itmedia.co.jp/news/article/2612/11/2000003937/</id>
-    <link href="https://www.itmedia.co.jp/news/article/2612/11/2000003937/" />
-    <updated>2026-12-11T08:07:49+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>全国銀行協会（全銀協）は12月10日、個人信用情報機関「全国銀行個人信用情報センター」（個信センター／KSC）のインターネット本人申告・本人開示システムが不正アクセスを受け、約12万4000人の個人情報が外部に流出した可能性があると発表した。 このうち約8000人は、借り入れ情報も漏えいした可能性がある。また一部...</summary>
-  </entry>
-  <entry>
-    <title>GitHubで受け取るはずの寄付金が全額手数料として徴収されていたことが判明</title>
-    <id>https://gigazine.net/news/20261211-github-sponsors-donation-fee/</id>
-    <link href="https://gigazine.net/news/20261211-github-sponsors-donation-fee/" />
-    <updated>2026-12-11T10:00:18+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>オープンソースソフトウェアの開発者を金銭的に支援できるGitHubの寄付機能「GitHub Sponsors」で、寄付金と手数料が入れ替わるバグが発生していたことが判明しました。無料の地図サービス「OpenFreeMap」の開発者が約2年間にわたって1回限りの寄付金がGitHubの手数料として処理されていたことを報告しています。 GitHub...</summary>
   </entry>
 </feed>
