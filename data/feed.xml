@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-11T14:00:15.770417+09:00</updated>
+  <updated>2026-12-11T14:30:15.615008+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>JTCでAIミートプロキシやってるが、そろそろ限界が近づいてきた</title>
+    <id>https://anond.hatelabo.jp/20261211094822</id>
+    <link href="https://anond.hatelabo.jp/20261211094822" />
+    <updated>2026-12-11T10:00:17+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>新卒3年目、JTC勤務。 主な仕事は書類作成、メール転送、データ入力、社内向けの説明資料の作成。たまに会議に出て議事録を取ったり、関係部署に照会をかけたりする。典型的な大企業の若手事務系社員である。 最近、仕事があまりにも楽になってしまった。 会社で利用できる生成AIに資料を突っ込み、指示を出し、エンター...</summary>
+  </entry>
+  <entry>
+    <title>Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了 日本でも有料プランで利用可能に</title>
+    <id>https://www.itmedia.co.jp/news/article/2612/11/2000003939/</id>
+    <link href="https://www.itmedia.co.jp/news/article/2612/11/2000003939/" />
+    <updated>2026-12-11T08:31:05+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>米Anthropicは12月10日（現地時間）、AIエージェント「Claude Duet」（以下「Duet」）が研究プレビューを終了し、待機リストも撤廃したと発表した。Pro、Max、Ultra、Teamの全加入者が、iOS、Android、Macのアプリと、Web版（claude.ai/duet）で利用できる。発表はWindowsに触れていないが、筆者のWindows版Claudeアプリ...</summary>
+  </entry>
+  <entry>
+    <title>Rexで複数のエージェントを見守りながら、自分の作業も止めない - じゃあ、おうちで学べる</title>
+    <id>https://syu-m-5151.hatenablog.com/entry/2026/12/10/220134</id>
+    <link href="https://syu-m-5151.hatenablog.com/entry/2026/12/10/220134" />
+    <updated>2026-12-11T06:23:11+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめに Ghostty + Herdr TUIからRexへ移る前、いちばん心配だったのは、使い慣れた端末から遠ざかることでした。 複数の端末をタブや分割画面にまとめ、アプリを閉じてもサーバー上で作業が続く。そう聞くだけなら「それならHerdrでいいじゃないか」と言いたくなります。 www.superlogical.com ところが、いまはすっか...</summary>
+  </entry>
   <entry>
     <title>細かい手順を捨てたらAIは大胆になった ISUCON2026優勝エージェントの生ログが見せた設計判断</title>
     <id>https://codezine.jp/article/detail/30600</id>
@@ -781,29 +805,5 @@
     <updated>2026-12-10T11:03:34+09:00</updated>
     <category term="はてブ IT" />
     <summary>はじめに 仕事が早い人と遅い人の違いについて、情報処理能力や仕事の進め方、優先順位の付け方などがよく取り上げられます。しかし、仕事が極めて早い人の行動を観察すると、そもそも仕事を終えるまでに必要としている情報処理の量が異なることに気づきます。同じ仕事を与えられても、ある人は大量の情報を処理しなけれ...</summary>
-  </entry>
-  <entry>
-    <title>ふつうのプロダクト</title>
-    <id>https://zenn.dev/orihorih/articles/72b73dbf446c1b</id>
-    <link href="https://zenn.dev/orihorih/articles/72b73dbf446c1b" />
-    <updated>2026-12-10T07:30:44+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>本記事はREADYFOR Advent Calendar 2026 10日目の記事です。 こんにちは。株式会社READYFORでエンジニアをしているorihorihです。 タイムラインなどで目にする記事やリリース報告の量が、少し前に比べて大変に増えました。 言うまでもなくAIによる影響でしょうが、そのなかに「ふつう」の見た目をしたプロダクトの記憶はありましたか。 今の「ふつう」ってそもそも何でしょ…</summary>
-  </entry>
-  <entry>
-    <title>Find Pekora | Guess-Free Logic Puzzle</title>
-    <id>https://pekopuzzle.conao3.com/</id>
-    <link href="https://pekopuzzle.conao3.com/" />
-    <updated>2026-12-09T18:44:25+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>RulesPlace exactly 1 Pekora in every row, column, and color region. Pekoras cannot touch, even diagonally. ×Tap to mark × where Pekora cannot be. Drag across cells to mark or clear multiple at once. P…</summary>
-  </entry>
-  <entry>
-    <title>企業向けの「Gemini エージェント」がGoogle Workspaceに直接統合される、特定の用途に特化したエージェントの「minis」も登場</title>
-    <id>https://gigazine.net/news/20261210-gemini-agent-minis/</id>
-    <link href="https://gigazine.net/news/20261210-gemini-agent-minis/" />
-    <updated>2026-12-10T14:35:53+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>仕事のためのAIエージェントとして作られたGoogleの「Geminiエージェント」がGoogle Workspaceに直接統合されました。多くのアプリをまたいだ動作を一括で実行してくれるようになります。また同製品のグローバル展開が始まり、加えてGemini 4 Neon向けに最適化されたAIエージェントの「minis」も登場しています。 Gemini...</summary>
   </entry>
 </feed>
