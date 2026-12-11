@@ -2,10 +2,66 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-11T11:30:20.429918+09:00</updated>
+  <updated>2026-12-11T12:00:17.975627+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>フロントエンドカンファレンス東京で登壇した / フロントエンドの拡大と、願望について - マルシテイア</title>
+    <id>https://blog.amagi.dev/entry/fec2026</id>
+    <link href="https://blog.amagi.dev/entry/fec2026" />
+    <updated>2026-12-11T10:14:45+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>2026/12/05, フロントエンドカンファレンス東京で『拡大するフロントエンド』という発表をした。 資料: 今回の発表では、動画編集アプリの開発で我々が行なってきたグラフィックス、動画、テキスト処理、色の管理について早足で紹介しつつ、本格的なWebアプリの開発を可能にしたブラウザ機能の拡大、AIによる開発スタイ...</summary>
+  </entry>
+  <entry>
+    <title>「依頼される」から「湧き上がる」技術広報へ</title>
+    <id>https://speakerdeck.com/pauli/from-requested-to-organic-tech-pr</id>
+    <link href="https://speakerdeck.com/pauli/from-requested-to-organic-tech-pr" />
+    <updated>2026-12-10T20:35:22+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>「【招待制】ファインディ感謝祭2026 〜今年がんばっていること発表会〜」にて登壇 https://findy.connpass.com/event/412829/</summary>
+  </entry>
+  <entry>
+    <title>CPUで軽快に動く日本語音声認識モデル「Kanaria v1.0」を公開しました</title>
+    <id>https://zenn.dev/parakeet_tech/articles/7f823ba46b11a0</id>
+    <link href="https://zenn.dev/parakeet_tech/articles/7f823ba46b11a0" />
+    <updated>2026-12-10T16:59:32+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>Parakeet株式会社でResearcherをしている金子（nadare）です。 CPUのみで動くリアルタイムAIボイスチェンジャーのParavoの研究開発をしております。 このたび、CPUで軽快に動く日本語音声認識（ASR）モデル「Kanaria v1.0」を、オープンウェイトで公開しました。オープンウェイトのフロンティアモデルと比較して優れた推論効率を実現し、特に話し言葉の書き起こしにおいて…</summary>
+  </entry>
+  <entry>
+    <title>Databricks のワークスペース設計のミスを、挽回した話</title>
+    <id>https://zenn.dev/ivry/articles/ivry-dbx-workspace-mistake-recovery-20261210</id>
+    <link href="https://zenn.dev/ivry/articles/ivry-dbx-workspace-mistake-recovery-20261210" />
+    <updated>2026-12-10T12:00:07+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>IVRy のアナリティクスエンジニアの 和田 です。IVRy では 2025 年 7 月に社内データ基盤を BigQuery から Databricks に移行しました（移行の背景は こちらの資料 などをご覧ください！）。本記事では、1 年半前の意思決定の負債を返すために直近で行った、環境（ワークスペース）の分離について紹介します。 Databricks 導入当初は 1 つのワークスペースで社員が…</summary>
+  </entry>
+  <entry>
+    <title>AIの前で「時よ止まれ、汝は如何にも美しい」と言わないために</title>
+    <id>https://zenn.dev/knowledgework/articles/ea5bc1dad30c2a</id>
+    <link href="https://zenn.dev/knowledgework/articles/ea5bc1dad30c2a" />
+    <updated>2026-12-10T12:00:06+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は、KNOWLEDGE WORK Advent Calendar 2026 の8日目の記事です。 AIに「完璧です」と言われて、ほんまかいな、と思ったことはないだろうか。 僕は、何度もある。「そういうのはやめろ」と言っても、うまくいかなかった。 とはいえ、「完璧です」を真に受けて、そうなんだ、と考えるのをやめるのも違う。 じゃあ、どうすればいいのか。この記事は、それを探してきた話だ。 その…</summary>
+  </entry>
+  <entry>
+    <title>Cloudflare Workersを悪用したWAF迂回攻撃が増加、共有IPアドレスによる制限だけでは防げず AIによるCloudflare侵害の情報も拡散|セキュリティニュースのセキュリティ対策Lab</title>
+    <id>https://rocket-boys.co.jp/security-measures-lab/cloudflare-workers-waf-bypass-origin-protection-20261210/</id>
+    <link href="https://rocket-boys.co.jp/security-measures-lab/cloudflare-workers-waf-bypass-origin-protection-20261210/" />
+    <updated>2026-12-10T10:15:05+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Cloudflare Workersを悪用したWAF迂回攻撃が増加、共有IPアドレスによる制限だけでは防げず AIによるCloudflare侵害の情報も拡散 セキュリティ企業ProferoのCEO兼共同創業者であるOmri Segev Moyal氏は、2026年12月、Cloudflare Workersを悪用して企業のWeb Application Firewall（WAF）を迂回する攻撃への対…</summary>
+  </entry>
+  <entry>
+    <title>QuintとLeanで生成コードを決定論的に収束させる方法</title>
+    <id>https://zenn.dev/j5ik2o/articles/42b724a8f7b533</id>
+    <link href="https://zenn.dev/j5ik2o/articles/42b724a8f7b533" />
+    <updated>2026-12-09T12:14:57+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>本稿は、QuintやLeanの個別の書き方や細かい形式手法のノウハウを解説する記事ではない。扱うのは、本質的に確率的（非決定論的）なAIエージェントによる開発において、形式手法をどう組み合わせて生成コードを正しい実装へ決定論的に収束させるかという開発の戦略・全体設計である。 あいまいな自然言語の要求のままAIにコードや証明を書かせても、解釈のブレがそのまま仕様との乖離になる。また、I/Oや並行処理…</summary>
+  </entry>
   <entry>
     <title>全銀協、12万人分の個人情報漏えいの恐れ 一部借り入れ情報も 「タイムズカー」漏えいの申告者も影響か</title>
     <id>https://www.itmedia.co.jp/news/article/2612/11/2000003937/</id>
@@ -130,9 +186,9 @@
     <title>ローカルLLMに「システム障害の一次対応」を任せられるか？</title>
     <id>https://zenn.dev/nttdata_tech/articles/9744e5e2b1a540</id>
     <link href="https://zenn.dev/nttdata_tech/articles/9744e5e2b1a540" />
-    <updated>2026-12-10T10:26:33+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>本記事は、個人環境でシステム内部にオープンウェイトモデルを配置する仕組みと、そのエージェントの判断力を検証したものであり、実稼働しているシステム内部での検証ではありません。 1. はじめに この記事はAIハッカソン・もぐもぐ勉強会 X Tokenomics Advent Calendar 2026 の9日目です。 AIエージェントの台頭で、S...</summary>
+    <updated>2026-12-09T13:21:58+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>本記事は、個人環境でシステム内部にオープンウェイトモデルを配置する仕組みと、そのエージェントの判断力を検証したものであり、実稼働しているシステム内部での検証ではありません。 この記事はAIハッカソン・もぐもぐ勉強会 X Tokenomics Advent Calendar 2026 の9日目です。 AIエージェントの台頭で、SRE（Site Reliability Engineering）のSがA…</summary>
   </entry>
   <entry>
     <title>Obsidian just got a major upgrade, and you barely need to touch the app anymore</title>
@@ -749,61 +805,5 @@
     <updated>2026-12-10T11:00:07+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>※この記事は「COUNTER WORKS Advent Calendar 2026」の10日目の記事です。 こんにちは。株式会社カウンターワークスでインターンをしています、たかきです。 この記事では、ソフトウェアエンジニアとしての土台がないうちは、成長の機会を自分から作る必要がある、という考えについて書きます。 これは、経験の浅いわたしが、AIに頼るのを我慢して自力をつけたら、よりAIを使いこなせ…</summary>
-  </entry>
-  <entry>
-    <title>What’s a “software factory” anyway?</title>
-    <id>https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory</id>
-    <link href="https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory" />
-    <updated>2026-12-09T20:26:49+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Before we start: The Pragmatic Summit is back for the second year! Save the date: Wednesday, 10 February 2027, in San Francisco, at Convene 100 Stockton. This year’s lineup is already shaping up to be…</summary>
-  </entry>
-  <entry>
-    <title>「ウマ娘」「グラブル」などAWSに移行へ 再開は21日以降 Cygames、一部データの漏えい確認</title>
-    <id>https://www.itmedia.co.jp/news/article/2612/10/2000003921/</id>
-    <link href="https://www.itmedia.co.jp/news/article/2612/10/2000003921/" />
-    <updated>2026-12-10T15:57:20+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Cygamesは12月10日、サーバ管理会社のNHNテコラスへの不正アクセスにより、「ウマ娘 プリティーダービー」「グランブルーファンタジー」「プリンセスコネクト！Re:Dive」など5タイトルを7日から停止している問題で、それぞれAWSに移行してサービスを再開すると発表した。 ゲームの公式Xなどによると、グラブルは12月21日...</summary>
-  </entry>
-  <entry>
-    <title>Out-of-Order実行のありがたみを観測したい</title>
-    <id>https://qiita.com/Latte72R/items/547a48b47df6944e43b1?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/Latte72R/items/547a48b47df6944e43b1?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-10T10:36:28+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>この記事は Keio Computer Society Advent Calendar 2026 の9日目の記事です． 8日目 ↑ この記事 ↓ 10日目 はじめに こんにちは，Latte72 です． このKCS Advent Calendar の12/3 の記事では，コ...</summary>
-  </entry>
-  <entry>
-    <title>ウェブサイト閉鎖のお知らせ| 関西大学デジタルアーカイブ</title>
-    <id>https://www.iiif.ku-orcas.kansai-u.ac.jp/news/20261207</id>
-    <link href="https://www.iiif.ku-orcas.kansai-u.ac.jp/news/20261207" />
-    <updated>2026-12-10T09:29:27+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>関西大学アジア・オープン・リサーチセンター（KU-ORCAS）は、2026年度末をもって活動を終了することとなりました。 これに伴い、これまで同センターの活動や研究成果、関西大学デジタルアーカイブを発信してまいりましたウェブサイトについても、2027年3月末をもって公開を終了いたします。 これまで同センターの活動に...</summary>
-  </entry>
-  <entry>
-    <title>暗号のコードを頼むと、Claude に断られるようになったのか</title>
-    <id>https://qiita.com/suwa_nobu/items/e91b3df453fe1aa031cd?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/suwa_nobu/items/e91b3df453fe1aa031cd?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-10T08:51:32+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>最近、セキュリティの問題が続いています。それも、AI を使ってセキュリティを突破していると聞きます。なので、2026年12月8日に Anthropic が暗号を破る使い方への対策を発表したのを見て、私が最初に思ったのは「やっと対策をしたのか」でした。 一方で、Hacker ...</summary>
-  </entry>
-  <entry>
-    <title>なぜ会議で「沈黙」が生まれるのか？ 4つの思考タイプから見る対話の仕組み</title>
-    <id>https://qiita.com/hime_devlog/items/f8629f6052b57f413eaa?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/hime_devlog/items/f8629f6052b57f413eaa?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-10T07:10:51+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>この記事はWHI Advent Calendar 2026の10日目の記事です。 みなさんは、人の何気ない一言から、どれくらい考えごとをしますか？ 例えば、誰かがこんなことを言ったとします。 「人はなぜ、わかってほしいと思うんだろう？」 この一言に対する反応は、大きく4つの...</summary>
-  </entry>
-  <entry>
-    <title>PromptからHarnessへ：AIの性能はPromptだけでは決まらない</title>
-    <id>https://qiita.com/Ian_C/items/de17c3e31f18b4a9a6ab?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/Ian_C/items/de17c3e31f18b4a9a6ab?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-10T07:08:29+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに AIを使って開発していると、こんな経験はないでしょうか。 同じことを何度もAIに指摘している。 新しいセッションを開くたびに、プロジェクトの背景を説明している。 実装はできているのに、既存の設計方針に沿っていない。 テストを実行していないのに、実装が完了したと...</summary>
   </entry>
 </feed>
