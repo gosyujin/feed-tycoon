@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-12T10:00:25.329016+09:00</updated>
+  <updated>2026-12-12T10:30:18.747697+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>OpenAIが「GPT-6.3 Astra」発表--「我々は復活した」とアルトマンCEOが宣言</title>
+    <id>https://japan.cnet.com/article/35256246/</id>
+    <link href="https://japan.cnet.com/article/35256246/" />
+    <updated>2026-12-12T06:19:51+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>動画を「動画のまま」理解可能に 従来のOpenAIのモデルは、録音や動画を分析する際、音声を文字起こししたり、動画から静止画を抜き出したりする必要があった。新モデルは映像の動きや音そのものを直接処理できる。文字起こしでは分からない話し手の声の調子や周囲の物音、静止画では捉えにくい細かな動きも理解し、音と...</summary>
+  </entry>
+  <entry>
+    <title>タイムズカー情報流出被害者、全国銀行協会のシステムで再被害か | 毎日新聞</title>
+    <id>https://mainichi.jp/articles/20261211/k00/00m/020/360000c</id>
+    <link href="https://mainichi.jp/articles/20261211/k00/00m/020/360000c" />
+    <updated>2026-12-11T23:51:12+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>記者会見で謝罪する全国銀行協会の松本康幸専務理事（右から2人目）ら＝東京都千代田区で2026年12月11日午後4時2分、中川祐一撮影 全国銀行協会（全銀協）は11日、不正アクセスで個人情報が流出した恐れがあり、その中に個人情報漏えい対策のためサービスを利用した人が多数含まれている可能性を明らかにした。今回流出...</summary>
+  </entry>
+  <entry>
+    <title>社内で毎週30分のAIキャッチアップ会を16回やって、やめた話</title>
+    <id>https://zenn.dev/port_inc/articles/8dd023387b5d0a</id>
+    <link href="https://zenn.dev/port_inc/articles/8dd023387b5d0a" />
+    <updated>2026-12-11T15:09:51+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>本記事は個人の見解であり、所属するポート株式会社の公式見解ではありません。 2026年4月から8月まで、社内で「AIキャッチアップ会」という勉強会を毎週開いていました。火曜の夕方に30分、最新のAI情報を自分がひたすら話す会です。全16回やって、8月末で終わりにしました。 この記事では、会の形、16回で話したこと、そしてやめた理由を書きます。 もともと一部のチームで、自分が最新のAI情報をひたすら…</summary>
+  </entry>
   <entry>
     <title>米AIデータセンターに選別の波 巨大集積地、7割が「顧客決まらず」 - 日本経済新聞</title>
     <id>https://www.nikkei.com/article/DGXZQOGN11CO80R11C26A2000000/</id>
@@ -250,9 +274,9 @@
     <title>富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術</title>
     <id>https://zenn.dev/turing_motors/articles/60be102bac7cb4</id>
     <link href="https://zenn.dev/turing_motors/articles/60be102bac7cb4" />
-    <updated>2026-12-11T20:26:48+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>1. はじめに 近年のAIの進歩を振り返ると、アルゴリズムやモデル構造の工夫と並んで、学習に投入できる計算量とデータ量が性能を大きく左右してきました。画像認識から自然言語処理、そして動画やロボティクスを扱う分野へと主戦場が広がるにつれて、必要とされる計算資源の桁は数年ごとに塗り替わっています。 我々チュ...</summary>
+    <updated>2026-12-11T17:00:06+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>近年のAIの進歩を振り返ると、アルゴリズムやモデル構造の工夫と並んで、学習に投入できる計算量とデータ量が性能を大きく左右してきました。画像認識から自然言語処理、そして動画やロボティクスを扱う分野へと主戦場が広がるにつれて、必要とされる計算資源の桁は数年ごとに塗り替わっています。 我々チューリング株式会社は、カメラ映像のみからステアリングやアクセル、ブレーキといった運転操作を直接予測するE2E（En…</summary>
   </entry>
   <entry>
     <title>GitHub - Koimsurai/Arke: A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.</title>
@@ -399,14 +423,6 @@
     <summary>ael.Component("mutex") {title = "Mutex subsystem"parent = ref.component("sqlite_core")runtime = "any thread"statement = "Selects and wraps the mutex implementation (pthreads, Win32, or no-op) accordin…</summary>
   </entry>
   <entry>
-    <title>地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている</title>
-    <id>https://zenn.dev/karamage/articles/b43b54961559ea</id>
-    <link href="https://zenn.dev/karamage/articles/b43b54961559ea" />
-    <updated>2026-12-11T19:17:59+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>SDD（仕様駆動開発） 自然言語のマークダウン仕様書 自然言語メインのカスタムハーネス 実測に基づかない敵対的レビュー 人間による全行コードレビュー これらには、共通の1つの構造的欠陥を抱えています その欠陥とは 非決定論的なLLMの上に、非決定論的な仕様書と非決定論的なレビューを直列に積み上げる 「非決定論の...</summary>
-  </entry>
-  <entry>
     <title>「Rust」＋「GPUI」で速さを追求したファイラー「Arke」、脱「エクスプローラー」の新たな候補／縦タブ、2画面分割、クイックプレビュー、写真ビューなど機能も充実【レビュー】</title>
     <id>https://forest.watch.impress.co.jp/docs/review/2163895.html</id>
     <link href="https://forest.watch.impress.co.jp/docs/review/2163895.html" />
@@ -421,6 +437,14 @@
     <updated>2026-12-11T13:23:11+09:00</updated>
     <category term="はてブ IT" />
     <summary>米国のAI開発企業が、注目度の高い性能ベンチマークで中国勢を引き離すとともに、中国勢の強みだった低コストの優位も崩しつつある。OpenAIが9月に公開したGPT-6シリーズは、1タスク当たりのコストで中国の主要モデルを下回っている。 ■上位はアンソロピック、OpenAI、グーグルが独占 10日に公表されたアーティフィシャ...</summary>
+  </entry>
+  <entry>
+    <title>地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている</title>
+    <id>https://zenn.dev/karamage/articles/b43b54961559ea</id>
+    <link href="https://zenn.dev/karamage/articles/b43b54961559ea" />
+    <updated>2026-12-11T11:41:16+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>SDD（仕様駆動開発） 自然言語のマークダウン仕様書 自然言語メインのカスタムハーネス 実測に基づかない敵対的レビュー 人間による全行コードレビュー これらには、共通の1つの構造的欠陥を抱えています その欠陥とは 非決定論的なLLMの上に、非決定論的な仕様書と非決定論的なレビューを直列に積み上げる 「非決定論の掛け算」をしていることです。 みんな良かれと思って安全のために工程やルールを足したつもり…</summary>
   </entry>
   <entry>
     <title>チームメンバーのAIエージェント利活用を安全に加速させるには？ - NTT docomo Business Engineers' Blog</title>
@@ -781,29 +805,5 @@
     <updated>2026-12-11T13:08:24+09:00</updated>
     <category term="はてブ IT" />
     <summary>素材サイト「イラストAC」「動画AC」などを運営するACワークスは12月10日、一部サイトが不正アクセスを受け、一部のイラストレーターと、「動画AC」クリエイターの個人情報などが漏えいしたか、その可能性があると発表した。 対象には、イラストレーター100人のメールアドレスや、「動画AC」クリエイターの本人確認書類...</summary>
-  </entry>
-  <entry>
-    <title>Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に</title>
-    <id>https://www.itmedia.co.jp/news/article/2612/11/2000003953/</id>
-    <link href="https://www.itmedia.co.jp/news/article/2612/11/2000003953/" />
-    <updated>2026-12-11T12:38:15+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>米Googleは12月10日（現地時間）、音声をテキストに変換するAIモデル「Gemini Transcribe 1」と「Gemini Transcribe Live 1」を発表した。従来の「Gemini 3.5 Transcribe」シリーズの後継で、認識精度を向上させるとともに、APIの利用料金を引き下げた。開発者や企業向けに提供する他、一般ユーザー向けのGoogleのサービ...</summary>
-  </entry>
-  <entry>
-    <title>SRE/PfE目線でre:Invent 2026を振り返る - Nealle Developer's Blog</title>
-    <id>https://nealle-dev.hatenablog.com/entry/2026/12/11/121243</id>
-    <link href="https://nealle-dev.hatenablog.com/entry/2026/12/11/121243" />
-    <updated>2026-12-11T12:24:08+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>ニーリーで SRE をしている久保本です。 この記事は「ニーリー Advent Calendar 2026 シリーズ 2」 の 11 日目の記事になります。 私は今回 2026 年 11 月 30 日から 12 月 4 日まで、ラスベガスで開かれた AWS re:Invent 2026 に初めて参加してきました！！ 昨年の大木さんの参加（re:Inventに参加してきました！参加に...</summary>
-  </entry>
-  <entry>
-    <title>サントリー、サイバー攻撃で11日出荷停止 代替システムで12日再開へ - 日本経済新聞</title>
-    <id>https://www.nikkei.com/article/DGXZQOUC1117Y0R11C26A2000000/</id>
-    <link href="https://www.nikkei.com/article/DGXZQOUC1117Y0R11C26A2000000/" />
-    <updated>2026-12-11T11:03:46+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>サントリーホールディングス（HD）は11日、グループ商品の出荷管理システムで10日から発生している障害についてサイバー攻撃が原因だと明らかにした。この影響で11日は酒類や清涼飲料の出荷業務を停止する。代替のシステムを構築して、12日に出荷を再開するとしている。10日にシ</summary>
   </entry>
 </feed>
