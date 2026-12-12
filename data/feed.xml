@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-12T15:00:16.315817+09:00</updated>
+  <updated>2026-12-12T15:30:13.655236+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>コンテキストスイッチとの戦い</title>
+    <id>https://zenn.dev/s_yoshida/articles/context-switch-battle</id>
+    <link href="https://zenn.dev/s_yoshida/articles/context-switch-battle" />
+    <updated>2026-12-12T06:10:15+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事はGENDA Advent Calendar 2026の12日目の記事です。5分ほどで読めます。 今年新卒でGENDAに入社したエンジニアの吉田です。アドカレ前夜に夏休みの宿題を思い出しながらセコセコ書いてます。 普段の開発では、Claude Codeのセッションを複数並列で動かしています。しかし、私は三角食べができないほどの直列人間なので、並列数が増えるにつれ、画面や作業を切り替えること…</summary>
+  </entry>
+  <entry>
+    <title>AI が書いたコードを人間はどこまで把握すべきか？ Lean 4 と PBT から考える「仕様と実装の分離」</title>
+    <id>https://zenn.dev/lambda_funtaro/articles/lean4-spec-and-impl-separation</id>
+    <link href="https://zenn.dev/lambda_funtaro/articles/lean4-spec-and-impl-separation" />
+    <updated>2026-12-11T16:26:26+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>AI が一瞬で何万行ものコードを生成する今、「そのコードのどこまでを人間が把握し、どこから先は読まなくていいのか」 を、経験的な祈りではなく論理的に切り分けられていますか？ 2026 年末、数学者のレヴェント・アルポゲ氏が Claude との協働で公開した リーマン予想の約 1,700 万行におよぶ Lean 4 証明（や直後の ABC 予想の命題定義 statements_only の公開）にお…</summary>
+  </entry>
   <entry>
     <title>今日から始める AI×bot - Qiita</title>
     <id>https://qiita.com/chanta/items/81ac24a75d4ce0ee8d62</id>
@@ -789,21 +805,5 @@
     <updated>2026-12-11T07:05:35+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>これはHubble Advent Calendar 2026の11日目の記事です。 はじめに 株式会社Hubbleでバックエンドエンジニアをしている天野です。 Hubbleは、企業向けに契約書の作成、審査、締結後の管理を行うサービスを提供しています。 また、電子契約...</summary>
-  </entry>
-  <entry>
-    <title>Rust 1.100 の中を紹介する</title>
-    <id>https://qiita.com/Gingnose/items/2f976f190b59d295d21e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/Gingnose/items/2f976f190b59d295d21e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-11T01:45:56+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに Rust 1.100 は 2026年11月12日に出たバージョンです。1ヶ月ほどの話題にはなってしまいますが、Rust の何が変わったのかを調べてみました。 この記事では、公式アナウンスをもとに主な変更点を7つ紹介します。 手元のバージョンを上げる rustu...</summary>
-  </entry>
-  <entry>
-    <title>AIの正論に流されて、自分の問いを見失った話</title>
-    <id>https://qiita.com/takumu-takahashi/items/ebd521a3faa0a569f076?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/takumu-takahashi/items/ebd521a3faa0a569f076?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-10T23:42:00+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに みなさん、AIにレビューしてもらったとき、その指摘をどこまで信じていますか？ 私は最近、AIの指摘に納得し、それに沿ってissueを書き直しました。 ところが最後は、そのissue自体を取り下げることになりました。 AIの言っていたことは、間違っていなかったのに...</summary>
   </entry>
 </feed>
