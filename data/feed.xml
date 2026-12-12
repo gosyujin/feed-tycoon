@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-12T20:30:16.954256+09:00</updated>
+  <updated>2026-12-12T21:00:19.354370+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>【重要】証明書の失効と再発行のお願い（シリアル番号生成の不備について） | UPKI電子証明書発行サービス</title>
+    <id>https://certs.nii.ac.jp/news/20261212</id>
+    <link href="https://certs.nii.ac.jp/news/20261212" />
+    <updated>2026-12-12T12:14:31+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>UPKI電子証明書発行サービスの発行元CAを運用するセコムトラストシステムズ株式会社において、証明書のシリアル番号を生成する仕組みに不備があることが判明しました。 これにより、対象の証明書は失効されることになりました。 利用機関の皆様には、年末のお忙しい時期に多大なご負担をおかけし、誠に申し訳ございませ...</summary>
+  </entry>
   <entry>
     <title>「食べログ」開発環境に不正アクセス 氏名など8.5万件流出の恐れ 開発パートナー向けゲートウェイから侵入</title>
     <id>https://www.itmedia.co.jp/news/article/2612/11/2000003942/</id>
@@ -797,13 +805,5 @@
     <updated>2026-12-11T12:07:24+09:00</updated>
     <category term="はてブ IT" />
     <summary>Web担当者Forum主催「消せない広告オブザイヤー2026」の大賞が発表される。屈指の人気企画に【やじうまWatch】</summary>
-  </entry>
-  <entry>
-    <title>AEL: The Agentic Engineering Language</title>
-    <id>https://ael.sh/</id>
-    <link href="https://ael.sh/" />
-    <updated>2026-12-11T19:32:19+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>ael.Component("mutex") {title = "Mutex subsystem"parent = ref.component("sqlite_core")runtime = "any thread"statement = "Selects and wraps the mutex implementation (pthreads, Win32, or no-op) accordin…</summary>
   </entry>
 </feed>
