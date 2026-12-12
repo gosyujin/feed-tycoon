@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-12T16:30:13.989073+09:00</updated>
+  <updated>2026-12-12T17:00:14.971650+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
@@ -26,9 +26,9 @@
     <title>いま、あえて手でコードを書いてみる</title>
     <id>https://zenn.dev/xtm_blog/articles/e06cda9644182f</id>
     <link href="https://zenn.dev/xtm_blog/articles/e06cda9644182f" />
-    <updated>2026-12-10T09:00:07+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事は「クロステック・マネジメント（京都芸術大学） Advent Calendar 2026」の 10 日目の記事です。 この 1 年、手でコードを書くことがほとんどありませんでした。 9 割はコーディングエージェントが書いたと思います。 そんな中、YouTube でこんな動画を見かけました。 C 言語で tree コマンドのようなディレクトリビューワーを作る内容です。 Vim を使ってコード…</summary>
+    <updated>2026-12-11T09:02:46+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>この記事は「クロステック・マネジメント（京都芸術大学） Advent Calendar 2026」の 10 日目の記事です。 手でコードを書かなくなった この 1 年、手でコードを書くことがほとんどありませんでした。 9 割はコーディングエージェントが書いたと思います。 そんな中、YouTube でこんな動画を見かけました。 C 言語で tre...</summary>
   </entry>
   <entry>
     <title>自分専用のiPhoneウィジェット、Museに頼んだら作れちゃいました | ギズモード・ジャパン</title>
@@ -583,6 +583,14 @@
     <summary>ael.Component("mutex") {title = "Mutex subsystem"parent = ref.component("sqlite_core")runtime = "any thread"statement = "Selects and wraps the mutex implementation (pthreads, Win32, or no-op) accordin…</summary>
   </entry>
   <entry>
+    <title>地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている</title>
+    <id>https://zenn.dev/karamage/articles/b43b54961559ea</id>
+    <link href="https://zenn.dev/karamage/articles/b43b54961559ea" />
+    <updated>2026-12-11T19:17:59+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>SDD（仕様駆動開発） 自然言語のマークダウン仕様書 自然言語メインのカスタムハーネス 実測に基づかない敵対的レビュー 人間による全行コードレビュー これらには、共通の1つの構造的欠陥を抱えています その欠陥とは 非決定論的なLLMの上に、非決定論的な仕様書と非決定論的なレビューを直列に積み上げる 「非決定論の...</summary>
+  </entry>
+  <entry>
     <title>「Rust」＋「GPUI」で速さを追求したファイラー「Arke」、脱「エクスプローラー」の新たな候補／縦タブ、2画面分割、クイックプレビュー、写真ビューなど機能も充実【レビュー】</title>
     <id>https://forest.watch.impress.co.jp/docs/review/2163895.html</id>
     <link href="https://forest.watch.impress.co.jp/docs/review/2163895.html" />
@@ -597,14 +605,6 @@
     <updated>2026-12-11T13:23:11+09:00</updated>
     <category term="はてブ IT" />
     <summary>米国のAI開発企業が、注目度の高い性能ベンチマークで中国勢を引き離すとともに、中国勢の強みだった低コストの優位も崩しつつある。OpenAIが9月に公開したGPT-6シリーズは、1タスク当たりのコストで中国の主要モデルを下回っている。 ■上位はアンソロピック、OpenAI、グーグルが独占 10日に公表されたアーティフィシャ...</summary>
-  </entry>
-  <entry>
-    <title>地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている</title>
-    <id>https://zenn.dev/karamage/articles/b43b54961559ea</id>
-    <link href="https://zenn.dev/karamage/articles/b43b54961559ea" />
-    <updated>2026-12-11T11:41:16+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>SDD（仕様駆動開発） 自然言語のマークダウン仕様書 自然言語メインのカスタムハーネス 実測に基づかない敵対的レビュー 人間による全行コードレビュー これらには、共通の1つの構造的欠陥を抱えています その欠陥とは 非決定論的なLLMの上に、非決定論的な仕様書と非決定論的なレビューを直列に積み上げる 「非決定論の掛け算」をしていることです。 みんな良かれと思って安全のために工程やルールを足したつもり…</summary>
   </entry>
   <entry>
     <title>チームメンバーのAIエージェント利活用を安全に加速させるには？ - NTT docomo Business Engineers' Blog</title>
