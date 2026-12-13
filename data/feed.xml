@@ -2,10 +2,42 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-13T22:30:13.013187+09:00</updated>
+  <updated>2026-12-13T23:00:20.318777+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>リグレッションテストほぼ自動化したやで (^_^)v</title>
+    <id>https://zenn.dev/kauche/articles/8bf74bb1e73085</id>
+    <link href="https://zenn.dev/kauche/articles/8bf74bb1e73085" />
+    <updated>2026-12-13T21:50:32+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>カウシェでQAリードをしている亀井です。前回の記事ではAI時代のQAキャリアについて書きました。今回は「リグレッションテストほぼ自動化したやで (^_^)v」という話です。 結論：リグレッションは、ほぼ自動で回るようになった カウシェのアプリではリグレッションテストが、今ではほぼ自動で回っています。 私がやるの...</summary>
+  </entry>
+  <entry>
+    <title>グーグルが取引停止、企業価値3兆円超のAI学習データ供給元メルコアに打撃──中国事業が影響か | Forbes JAPAN 公式サイト（フォーブス ジャパン）</title>
+    <id>https://forbesjapan.com/articles/detail/109690</id>
+    <link href="https://forbesjapan.com/articles/detail/109690" />
+    <updated>2026-12-13T15:08:51+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>グーグルが、各分野の専門家を起用してAIの学習データを供給する新興企業メルコア（Mercor）との取引を停止した。2026年11月に企業価値が200億ドル（約3兆2240億円）に達したメルコアにとって、大口顧客との取引停止は打撃だ。 グーグルがAI学習データ供給会社メルコアとの取引を停止 グーグルは、AI向けの学習データ作...</summary>
+  </entry>
+  <entry>
+    <title>Antigravityのスウォーム開発環境にLeanの形式検証を導入する</title>
+    <id>https://zenn.dev/google_cloud_jp/articles/antigravity-lean-spec-check</id>
+    <link href="https://zenn.dev/google_cloud_jp/articles/antigravity-lean-spec-check" />
+    <updated>2026-12-13T12:33:01+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>佐藤一憲（Google Cloud, Developer Advocate） この記事は Antigravity Advent Calendar 2026 の 13 日目です。Lean や形式検証に触れたことがない開発者向けに書いています。 この記事で扱う agy-swarm-playbook は個人のプロジェクトであり、Google の公式プロダクトではありません。 Antigravity の…</summary>
+  </entry>
+  <entry>
+    <title>認知すらも増幅される時代の脅威解析を想う（セキュリティ・キャンプ講師登壇記） - NTT docomo Business Engineers' Blog</title>
+    <id>https://engineers.ntt.com/entry/20261213-threat-analysis-in-the-age-of-amplified-cognition/entry</id>
+    <link href="https://engineers.ntt.com/entry/20261213-threat-analysis-in-the-age-of-amplified-cognition/entry" />
+    <updated>2026-12-13T08:04:26+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>この記事は、NTT docomo Business Advent Calendar 2026 13日目の記事です。 今年8月に開催されたセキュリティ・キャンプ2026全国大会にて専門C【脅威解析クラス】の講師を務めました。 この記事では講義の概要とそこに込めた想いについて紹介します。 はじめに 仮説検証に潜む罠 セキュリティ・キャンプとは あえて答え...</summary>
+  </entry>
   <entry>
     <title>もともとは技術者の空気の読めなさなどが苦手だったけど、ちょっとずつ技術の話が分かってくると無責任なことを言う営業のことが無理になってきた</title>
     <id>https://togetter.com/li/2782731</id>
@@ -773,37 +805,5 @@
     <updated>2026-12-11T23:55:18+09:00</updated>
     <category term="はてブ IT" />
     <summary>Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded</summary>
-  </entry>
-  <entry>
-    <title>【重要】証明書の失効と再発行のお願い（シリアル番号生成の不備について） | UPKI電子証明書発行サービス</title>
-    <id>https://certs.nii.ac.jp/news/20261212</id>
-    <link href="https://certs.nii.ac.jp/news/20261212" />
-    <updated>2026-12-12T12:14:31+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>UPKI電子証明書発行サービスの発行元CAを運用するセコムトラストシステムズ株式会社において、証明書のシリアル番号を生成する仕組みに不備があることが判明しました。 これにより、対象の証明書は失効されることになりました。 利用機関の皆様には、年末のお忙しい時期に多大なご負担をおかけし、誠に申し訳ございませ...</summary>
-  </entry>
-  <entry>
-    <title>「食べログ」開発環境に不正アクセス 氏名など8.5万件流出の恐れ 開発パートナー向けゲートウェイから侵入</title>
-    <id>https://www.itmedia.co.jp/news/article/2612/11/2000003942/</id>
-    <link href="https://www.itmedia.co.jp/news/article/2612/11/2000003942/" />
-    <updated>2026-12-11T11:32:31+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>カカクコムは12月10日、「食べログ」の開発環境と検証環境が不正アクセスを受け、ユーザーの氏名など個人情報を含むデータの一部が第三者に取得されたことと、閲覧された可能性があることを発表した。 攻撃者は、外部の開発パートナーが開発環境へ接続するために公開していたゲートウェイで、IPアドレスによるアクセス制...</summary>
-  </entry>
-  <entry>
-    <title>GitHub - ACE-Music/ACE-Music-V1-Flash: ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.</title>
-    <id>https://github.com/ACE-Music/ACE-Music-V1-Flash</id>
-    <link href="https://github.com/ACE-Music/ACE-Music-V1-Flash" />
-    <updated>2026-12-12T12:58:40+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>English · 简体中文 · 日本語 · 한국어 ACE Music v1 Flash is the edition of ACE Music v1 trained specifically for local inference; ACE Music v1 is ranked first on AA. Flash combines fast inference with the highes…</summary>
-  </entry>
-  <entry>
-    <title>Claude Code でプロジェクトの業務知識をためて、探す時間を考える時間に変えている</title>
-    <id>https://zenn.dev/wisevine/articles/637e3bc236fcb5</id>
-    <link href="https://zenn.dev/wisevine/articles/637e3bc236fcb5" />
-    <updated>2026-12-11T09:00:11+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>あれ、それって前の会議で決まってましたっけ？ プロジェクトの打ち合わせで、何度この一言を口にしたか分かりません。自分で聞いておいて、自分でも見つけられない。 WiseVine で自治体向けシステムの導入プロジェクトでリーダー（PL）をしている池本です。ここ数か月で、探す時間が減り、考える時間が増えました。仕事がどう変わったか、そのために記録の残し方をどう変えたかを書きます。例はすべて作り話の会議で…</summary>
   </entry>
 </feed>
