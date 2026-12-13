@@ -2,10 +2,58 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-13T19:00:15.101062+09:00</updated>
+  <updated>2026-12-13T19:30:13.054617+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>AI slopを直すのは、自分がムカつくからか、相手のためか - Qiita</title>
+    <id>https://qiita.com/kskwtnk/items/1ad6d5ee5c7ecac61c64</id>
+    <link href="https://qiita.com/kskwtnk/items/1ad6d5ee5c7ecac61c64" />
+    <updated>2026-12-13T16:12:33+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? 概要 AIによる品質の低いアウトプットはAI slopと呼ばれ蛇蝎の如く嫌われています。 日本語の文章においても、AIっぽさを取り除くための仕…</summary>
+  </entry>
+  <entry>
+    <title>RemotionとClaude Codeで、アプリの機能説明動画を音声付きでいい感じに自動生成するコツ</title>
+    <id>https://blog.craftz.dog/how-i-auto-generate-narrated-feature-videos-for-my-app-with-remotion-and-claude-code/</id>
+    <link href="https://blog.craftz.dog/how-i-auto-generate-narrated-feature-videos-for-my-app-with-remotion-and-claude-code/" />
+    <updated>2026-12-13T10:28:06+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>センス以外は全部自動化せよ！どうも、TAKUYA です。 僕は個人開発で Inkdrop というアプリを作っています。新しいバージョンを出すとき、新機能や改善点、バグ修正を顔出しして説明する動画を撮ることがあります。最近、この動画とユーザーマニュアル用の動画を、Claude Code と Remotion で生成するようになりました。...</summary>
+  </entry>
+  <entry>
+    <title>Android CLIの隠し機能apksimで、エミュレータなしにAPKを動かしてCIでUIテストを回す</title>
+    <id>https://zenn.dev/syarihu/articles/bbfb782fef0ebc</id>
+    <link href="https://zenn.dev/syarihu/articles/bbfb782fef0ebc" />
+    <updated>2026-12-13T07:47:49+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>Android CLI に、エミュレータを使わずに APK を Mac / Linux 上で直接動かす apksim という実験的な機能が入っている。ANDROID_CLI_APKSIM=1 を付けたときだけ使え、コマンドから画面が落ち着くまで約1.6秒、メモリは約0.5GB だった adbd モードにすると本物の adb から端末として見えて、Espresso / Compose UI テストが…</summary>
+  </entry>
+  <entry>
+    <title>還暦が見えてきたエンジニアの現実</title>
+    <id>https://zenn.dev/moshjp/articles/42dab8d7d0a429</id>
+    <link href="https://zenn.dev/moshjp/articles/42dab8d7d0a429" />
+    <updated>2026-12-12T08:00:07+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>MOSHでソフトウェアエンジニアをしている masuyama です。 この記事はMOSHアドベントカレンダー12日目の記事です。 本日はネタ枠なので、気楽に読んでください。 今年、なんとサグラダ・ファミリアの主塔の外観が出来上がり、完成する可能性が見えてきました。生きている間には完成しないだろうと聞いていたのですが、いつかは出来上がるものなんですね。このままAIが順調に進化したら、家庭用の、四次元…</summary>
+  </entry>
+  <entry>
+    <title>年の瀬に振り返るインターネットにおけるいくつかの死 - YAMDAS現更新履歴</title>
+    <id>https://yamdas.hatenablog.com/entry/20261207/some-deaths-in-the-internet</id>
+    <link href="https://yamdas.hatenablog.com/entry/20261207/some-deaths-in-the-internet" />
+    <updated>2026-12-07T13:39:26+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>qianchong.hatenablog.com 「おやすみ、インターネットの時代」を受けて書かれたものだが、ブログでこういう反応をいただけること自体尊いと思ってしまう。 ワタシは「インターネットの死」について書いたが、劇的ではなくても、インターネットの一部は今も死につつある（一方で生まれるものもある？）。今年も終わり近...</summary>
+  </entry>
+  <entry>
+    <title>PQC Beta Program</title>
+    <id>https://www.yubico.com/pqc-beta-program/</id>
+    <link href="https://www.yubico.com/pqc-beta-program/" />
+    <updated>2026-12-03T15:47:36+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>The next-gen YubiKey is in Beta, with post-quantum cryptography built in. A new secure element. NIST-standard post-quantum algorithms. Open to developers and early adopters starting November 3, 2026.…</summary>
+  </entry>
   <entry>
     <title>28卒から始まる、ホワイトカラーの就職氷河期 ― AIが消した「新人の仕事」｜久松剛</title>
     <id>https://comemo.nikkei.com/n/ne8180f317e4a</id>
@@ -186,9 +234,9 @@
     <title>なぜ私はRustを止めてScala(Native)を選んだのか</title>
     <id>https://zenn.dev/sunfaded/articles/why-i-stopped-rust-for-scala-native</id>
     <link href="https://zenn.dev/sunfaded/articles/why-i-stopped-rust-for-scala-native" />
-    <updated>2026-12-12T19:11:14+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>結論 「Scala Native」が「Rust」の9割の役割の代替になり得ると見て、静かに私は「Rust」を止めました。 この記事を読む対象 この記事は、「vibe coding」、つまりAIエージェントと対話しながら実装を進める開発スタイルを日常にしている個人開発者と小規模チームに向けて書きました。 対象外なのは、「AIは補助にすぎ...</summary>
+    <updated>2026-12-11T21:45:19+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>「Scala Native」が「Rust」の9割の役割の代替になり得ると見て、静かに私は「Rust」を止めました。 この記事は、「vibe coding」、つまりAIエージェントと対話しながら実装を進める開発スタイルを日常にしている個人開発者と小規模チームに向けて書きました。 対象外なのは、「AIは補助にすぎず、自分の手で書く」という従来型の開発を続けたい方です。その場合は「Rust」を選び続ける…</summary>
   </entry>
   <entry>
     <title>結婚式の二次会のゲームでiPadが当選、知らない女性が突然近づいてきて「自分の景品と交換してほしい」と依頼、周りからも「交換したれや！」の声…なぜ交換？理解できない</title>
@@ -757,53 +805,5 @@
     <updated>2026-12-12T01:51:30+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>この記事は GENDA Advent Calendar 2026 シリーズ1 人が書きましたカレンダー Advent Calendar 2026 シリーズ7 の12日目の記事です。 「なんつーか 一度人を殺したら、『殺す』って選択肢が俺の生活に入り込むと思うんだ」 呪...</summary>
-  </entry>
-  <entry>
-    <title>【Delphi】RADWinUI の紹介</title>
-    <id>https://qiita.com/ht_deko/items/7eb529473b940756070d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/ht_deko/items/7eb529473b940756070d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-12T00:01:42+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに WinUI 3 は UWP アプリでなくとも、.NET でなくとも使える UI フレームワークです。但しクロスプロットフォーム用ではなく Windows 専用です。 WinUI 3 (Microsoft) WinUI 3 Gallery (Microsoft...</summary>
-  </entry>
-  <entry>
-    <title>「ODN Webメール」がサービス終了、利用者は早めに確認しバックアップを</title>
-    <id>https://internet.watch.impress.co.jp/docs/news/2164272.html</id>
-    <link href="https://internet.watch.impress.co.jp/docs/news/2164272.html" />
-    <updated>2026-12-11T23:25:05+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>「ODN Webメール」がサービス終了、利用者は早めに確認しバックアップを</summary>
-  </entry>
-  <entry>
-    <title>Issue artifacts が GA！Issue に調査メモとモックを残す：エージェント運用の新しい定番</title>
-    <id>https://qiita.com/shahin0809/items/781347b543fa2fb70952?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/shahin0809/items/781347b543fa2fb70952?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-11T22:41:22+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに こんにちは！一人アドカレ１１日目のロホマン シャヒンです！ この記事は、次の Advent Calendar 2026 の11日目です。 VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Ad...</summary>
-  </entry>
-  <entry>
-    <title>個人開発における「鶏が先か、卵が先か」問題への泥臭いアプローチ</title>
-    <id>https://qiita.com/tota_0214/items/d246dd69b2180f26a7e2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/tota_0214/items/d246dd69b2180f26a7e2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-11T21:36:15+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>今年のRUNTEQ Advent Calendaのテーマが「私のつまずきと乗り越え方」ということで、私のつまずきは 開発したアプリにユーザーがつかない ことでした。 せっかくアプリを作ったのに、誰にも使ってもらえない。 個人開発では、ありがちなつまずきではないかなと思い...</summary>
-  </entry>
-  <entry>
-    <title>AI時代の最低限セキュリティ</title>
-    <id>https://qiita.com/okahirocom/items/eb735c141b6e766996ed?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/okahirocom/items/eb735c141b6e766996ed?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-11T21:03:16+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに こんばんは、おかねひろい担当のokahiroです。 界隈ではAIによるbotter大量発生の波が来ているみたいなので、新規勢への参考になればと思い、botサーバーの最低限のセキュリティについて書こうと思います。 先に言っておくと、自分はセキュリティの専門家ではな...</summary>
-  </entry>
-  <entry>
-    <title>自主制作ゲーム How do I punch?! がOfficial Unity Game Jam 2026で入賞しました - Asus4 onD</title>
-    <id>https://asus4.hatenablog.com/entry/2026/12/11/how-do-i-punch</id>
-    <link href="https://asus4.hatenablog.com/entry/2026/12/11/how-do-i-punch" />
-    <updated>2026-12-11T16:39:11+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Unity社が2026年の公式ゲームジャム Official 2026 Unity Game Jam - itch.io に参加し、1週間でゲームを作っていました。 作ったものは↓ itch.io でブラウザで無料で遊べます。PCでもスマホでも遊べます。 30秒の紹介動画も用意したので良かったらみてみてください。 youtu.be 一緒に制作したi_magawaさんの別視点記事...</summary>
   </entry>
 </feed>
