@@ -2,10 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-13T23:00:20.318777+09:00</updated>
+  <updated>2026-12-13T23:30:11.657138+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知を発表。ユーザーは念のため設定や監視の強化を</title>
+    <id>https://www.publickey1.jp/blog/26/hashicorp_1.html</id>
+    <link href="https://www.publickey1.jp/blog/26/hashicorp_1.html" />
+    <updated>2026-12-14T00:16:27+09:00</updated>
+    <category term="Publickey" />
+    <summary>IBM傘下のHashiCorpは、同社内の開発システムとしてソフトウェアのビルドやテスト、署名などに用いている継続的インテグレーションシステム（以下、CIシステム）において悪意ある活動が発見されたこと、そしてTerraformをクラウドサー...</summary>
+  </entry>
+  <entry>
+    <title>Grafana Labs、ローカルAIでインシデント調査支援など実現するオブザーバビリティに特化したオープンウェイトAIモデル公開</title>
+    <id>https://www.publickey1.jp/blog/26/grafana_labsaiai.html</id>
+    <link href="https://www.publickey1.jp/blog/26/grafana_labsaiai.html" />
+    <updated>2026-12-14T00:08:28+09:00</updated>
+    <category term="Publickey" />
+    <summary>オープンソースの監視ツール「Grafana」の開発を主導するGrafana Labsは、オブザーバビリティに特化したオープンウェイトのAIモデル「Grafana O11y-1 Flash」を公開しました。 Introducing Graf...</summary>
+  </entry>
+  <entry>
+    <title>雑に電源と接地の話 - 香港電話機樓工務一課第二係 業務ジャーナル</title>
+    <id>https://hktelebuild-sec2.hatenablog.jp/entry/2026/12/13/115621</id>
+    <link href="https://hktelebuild-sec2.hatenablog.jp/entry/2026/12/13/115621" />
+    <updated>2026-12-13T18:19:49+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>どうも、matsuです。ひとりアドベントカレンダー、通信エンジニア中年会 Advent Calendar 2026、13日目です。今日は日曜日なので家族サービス日、大丈夫。ちゃんと書き溜めてます。 adventar.org 今日は局舎やデータセンターの電気まわりの話を書こうと思います。僕は工業高校の頃に第二種電気工事士の免状を取ったので...</summary>
+  </entry>
+  <entry>
+    <title>「これを買ってから読書生活が変わった」というものを教えてください→フィルム付箋、Kindle Paperwhite、書見台…読書がはかどるグッズあれこれ</title>
+    <id>https://togetter.com/li/2781629</id>
+    <link href="https://togetter.com/li/2781629" />
+    <updated>2026-12-13T13:00:35+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>「これを買ってから読書生活が変わった」というものを教えてください→フィルム付箋、Kindle Paperwhite、書見台…読書がはかどるグッズあれこれ</summary>
+  </entry>
+  <entry>
+    <title>「AIの急速な進展により、ソフトウェア開発ライフサイクル（SDLC）が再構築される。米ガートナーが2026年以後のソフトウェアエンジニアリングの重要トレンドを予想</title>
+    <id>https://www.publickey1.jp/blog/26/aisdlc2026.html</id>
+    <link href="https://www.publickey1.jp/blog/26/aisdlc2026.html" />
+    <updated>2026-12-10T00:50:49+09:00</updated>
+    <category term="Publickey" />
+    <summary>米国の調査会社ガートナーは、2026年以後におけるソフトウェアエンジニアリングの戦略的技術に関する重要なトレンドを予想した「Gartner Identifies the Top Strategic Technology Trends in ...</summary>
+  </entry>
   <entry>
     <title>リグレッションテストほぼ自動化したやで (^_^)v</title>
     <id>https://zenn.dev/kauche/articles/8bf74bb1e73085</id>
@@ -765,45 +805,5 @@
     <updated>2026-12-11T11:35:05+09:00</updated>
     <category term="はてブ IT" />
     <summary>ラーメン山岡家、カメラ映像の確認「4時間→30分」にして生まれた“現場改善の芽” 業務どう変わった？（1/2 ページ） 「ラーメン山岡家」を運営する丸千代山岡家が、店舗カメラ映像の保存コストを従来の約3分の1に削減した。社内のファイルサーバを、クラウドストレージ「Box」に移行することで実現した。 これまで映像1...</summary>
-  </entry>
-  <entry>
-    <title>Macのメンテナンスツールを CleanMyMac から Mole へ乗り換えた</title>
-    <id>https://zenn.dev/t_kitamura/articles/d4c770661c2dc0</id>
-    <link href="https://zenn.dev/t_kitamura/articles/d4c770661c2dc0" />
-    <updated>2026-12-10T14:17:30+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事はミライトデザイン Advent Calendar 2026の 10日目です。 セキュリティ縛りと言いつつ、予定していたネタが思ったより内容薄かったので差し替えました。 今までは Mac のメンテナンスツールとして、CleanMyMac を使っていました。 CleanMyMac のバージョンが上がったときにライセンス更新の時期が来たので、お金払いたくないなーと他に候補ないかなぁとか思ってた…</summary>
-  </entry>
-  <entry>
-    <title>セコムトラストシステムズの電子証明書発行に不備、約14万3,000件が失効対象に 国立情報学研究所（NII）が緊急再発行を要請、大学・病院・企業のシステム停止に警戒|セキュリティニュースのセキュリティ対策Lab</title>
-    <id>https://rocket-boys.co.jp/security-measures-lab/secom-nii-upki-certificate-serial-number-ation-20261212/</id>
-    <link href="https://rocket-boys.co.jp/security-measures-lab/secom-nii-upki-certificate-serial-number-ation-20261212/" />
-    <updated>2026-12-12T19:07:16+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>セコムトラストシステムズの電子証明書発行に不備、約14万3,000件が失効対象に 国立情報学研究所（NII）が緊急再発行を要請、大学・病院・企業のシステム停止に警戒 国立情報学研究所（NII）は2026年12月12日、学術機関向けの「UPKI電子証明書発行サービス」において、対象のTLSサーバー証明書とS/MIME証明書を直ちに再...</summary>
-  </entry>
-  <entry>
-    <title>当社サイトへの不正アクセスによるお客様情報流出のお詫びとお知らせ（最終報）｜ソースネクスト</title>
-    <id>https://www.sourcenext.com/support/i/2026/1211_info/</id>
-    <link href="https://www.sourcenext.com/support/i/2026/1211_info/" />
-    <updated>2026-12-12T19:00:31+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>2026年10月15日および11月13日にお知らせいたしました、当社サイトへの不正アクセスによるお客様情報流出について、外部の専門機関による調査が完了いたしました。このたび、調査により判明した発生原因および影響範囲を踏まえ、再発防止策を取りまとめましたので、最終報告として下記のとおりお知らせいたします。お客...</summary>
-  </entry>
-  <entry>
-    <title>AI時代の最低限セキュリティ - Qiita</title>
-    <id>https://qiita.com/okahirocom/items/eb735c141b6e766996ed</id>
-    <link href="https://qiita.com/okahirocom/items/eb735c141b6e766996ed" />
-    <updated>2026-12-12T00:46:24+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Tailnet Lock も入れておきましょう。これをオンにすると自分が信頼している端末で署名した端末しかネットワークに参加できなくなります。万が一アカウントやTailscale側が乗っ取られても知らない端末を勝手に追加されることはなくなります。 あと地味に大事な点として、Tailscaleはローカルネットワークとして機能する...</summary>
-  </entry>
-  <entry>
-    <title>Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded</title>
-    <id>https://thanosapollo.org/posts/romacs-intro/</id>
-    <link href="https://thanosapollo.org/posts/romacs-intro/" />
-    <updated>2026-12-11T23:55:18+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded</summary>
   </entry>
 </feed>
