@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-15T07:30:13.262944+09:00</updated>
+  <updated>2026-12-15T08:00:18.027722+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>OpenAI、声でMacを自在に操作できる「Skydive」発表 従来のAI操作より最大26倍高速に</title>
+    <id>https://www.itmedia.co.jp/news/article/2612/15/2000004025/</id>
+    <link href="https://www.itmedia.co.jp/news/article/2612/15/2000004025/" />
+    <updated>2026-12-15T06:56:55+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>米OpenAIは12月14日（現地時間）、音声やテキストによる指示でPCをリアルタイムに操作できる新機能「Skydive」を発表した。AIがユーザーのPC画面を見ながらマウスやキーボードを操作し、アプリを横断した作業をこなす。同日からmacOS版ChatGPTアプリで段階的に提供する。 提供対象は、日本を含むChatGPT対応地域の「Chat...</summary>
+  </entry>
+  <entry>
+    <title>UEFIから起動する「LLM専用OS」がRTX 3090を直接制御、35B級モデルを動かす | テクノエッジ TechnoEdge</title>
+    <id>https://www.techno-edge.net/article/2026/12/14/5996.html</id>
+    <link href="https://www.techno-edge.net/article/2026/12/14/5996.html" />
+    <updated>2026-12-14T20:53:40+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>LinuxもNVIDIAのドライバーも使わず、PCの起動直後からGPUでローカルLLMを動かす「llm.asm」が、GeForce RTX 3090に対応しました。開発者はアリババのオープンウェイトモデル「Qwen4-35B-A3B」を1枚のRTX 3090で動かし、毎秒145～150トークンの生成速度を計測したと公表しています。 llm.asmは、x86-64のアセンブリ言語...</summary>
+  </entry>
   <entry>
     <title>GPT-6.3 Astraに「絶対シュトゥーカ」を解説してもらう。｜ミトKeY(MeatKey)</title>
     <id>https://note.com/mi6242/n/n3e2077f09036</id>
@@ -343,14 +359,6 @@
     <summary>送配電網では電力を各所へ適切に振り分けるという作業が行われていますが、この作業には多大なコストがかかります。これを効率化するというAIモデル「CANOS-PST」と「CANOS-Switch」をGoogle DeepMindが発表しました。 Easing Power Grid Congestion with CANOS-PST &amp; CANOS-Switch — Google DeepMind ht…</summary>
   </entry>
   <entry>
-    <title>AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった</title>
-    <id>https://zenn.dev/genda_jp/articles/62d965b8a9fc1c</id>
-    <link href="https://zenn.dev/genda_jp/articles/62d965b8a9fc1c" />
-    <updated>2026-12-14T19:22:07+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>この記事はGENDA Advent Calendar 2026 14日目の記事です。 表題の件についてご説明します。 な…何を言ってるのかわからねーと思うが（ry よくある流れ 例えば、IAM Identity Centerを利用しているOrganizationで hoge-prod (123456789012) というAWSアカウントに対し AWSReadOnlyAccess と AWSAdmi…</summary>
-  </entry>
-  <entry>
     <title>NVIDIAのAIチップがMegaspeed経由で中国に密輸されていると分析した組織が「これは氷山の一角に過ぎない」と語る</title>
     <id>https://gigazine.net/news/20261214-megaspeed-tip-of-iceberg/</id>
     <link href="https://gigazine.net/news/20261214-megaspeed-tip-of-iceberg/" />
@@ -365,6 +373,14 @@
     <updated>2026-12-14T12:46:04+09:00</updated>
     <category term="はてブ IT" />
     <summary>AI企業のFireworksが、「オープンモデルをトレーニングすることで柔軟性の高い脆弱(ぜいじゃく)性修正モデルを開発する」という概念を実証するため、「DeepSeek-V4.1-Flash」追加学習を施したモデル「Forge-cyber-1 preview」を開発したことを明らかにしました。 Forge-cyber-1: a specialized model for vulnerabilit…</summary>
+  </entry>
+  <entry>
+    <title>AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった</title>
+    <id>https://zenn.dev/genda_jp/articles/62d965b8a9fc1c</id>
+    <link href="https://zenn.dev/genda_jp/articles/62d965b8a9fc1c" />
+    <updated>2026-12-14T09:30:05+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事はGENDA Advent Calendar 2026 14日目の記事です。 表題の件についてご説明します。 な…何を言ってるのかわからねーと思うが（ry 例えば、IAM Identity Centerを利用しているOrganizationで hoge-prod (123456789012) というAWSアカウントに対し AWSReadOnlyAccess と AWSAdministrat…</summary>
   </entry>
   <entry>
     <title>『エヴァ』に登場するNERVの発令所のような画面をウェブサイトに組み込める「Evangelion UI」</title>
@@ -789,21 +805,5 @@
     <updated>2026-12-14T12:44:55+09:00</updated>
     <category term="はてブ IT" />
     <summary>両サービスとも13日午後1時20分ごろから全サーバを停止。14日午前8時時点でも両サービスで、Webサイトの表示、SSH・FTPなどWebサーバに関わる機能、Webメール、phpMyAdmin、コントロールパネルでの操作ができない。 メールの送受信は13日午後7時に再開した。現時点で、メールサーバへの不正アクセスの痕跡は確認していな...</summary>
-  </entry>
-  <entry>
-    <title>HashiCorpのセキュリティインシデント（HCSEC-2026-64）を受けて、OSS版Terraformでやっておくこと | DevelopersIO</title>
-    <id>https://dev.classmethod.jp/articles/terraform-hcsec-2026-64-lock-file-version-pinning/</id>
-    <link href="https://dev.classmethod.jp/articles/terraform-hcsec-2026-64-lock-file-version-pinning/" />
-    <updated>2026-12-14T02:37:58+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>はじめに 皆様こんにちは、あかいけです。 2026年12月に、HashiCorpのCIシステムとHCP Terraformで不正な活動が見つかったことが公表されました。 このニュースを見て、「自分が使っているTerraformは大丈夫なのか、何をすればいいのか…」と思った方も多いのではないでしょうか。 今回はOSS版のTerraformを対象に、公式...</summary>
-  </entry>
-  <entry>
-    <title>Seagateの2027年分のHDDが早くも完売、値上げを繰り返しても需要は衰えず</title>
-    <id>https://gigazine.net/news/20261214-seagate-hdd-run-out/</id>
-    <link href="https://gigazine.net/news/20261214-seagate-hdd-run-out/" />
-    <updated>2026-12-14T12:04:36+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>大手ストレージメーカーのSeagateが2027年に生産を予定しているデータセンター向けHDDの供給枠がすでに埋まっていることが明らかになりました。AIの普及に伴うストレージ需要の拡大を背景にHDDの供給不足が長期化しており、Seagateは販売価格を繰り返し引き上げていますが、需要が落ち込む兆候は見られないとのことです...</summary>
   </entry>
 </feed>
