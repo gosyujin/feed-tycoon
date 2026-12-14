@@ -2,10 +2,42 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-14T12:30:16.111634+09:00</updated>
+  <updated>2026-12-14T13:00:16.984248+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>ID管理基盤とパスキー認証の2つの実装パターン ― Restore Credentials対応を考える</title>
+    <id>https://zenn.dev/mixi/articles/fca5c82114039e</id>
+    <link href="https://zenn.dev/mixi/articles/fca5c82114039e" />
+    <updated>2026-12-14T12:07:30+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>アドカレ宣伝 ritouです。 前回の記事はDigital Identity技術勉強会 #iddance Advent Calendar 2026の記事として書きました。 おかげさまで枠が埋まっているので、今回の記事は会社の方のアドカレに参加します。 なんの話か 前回は、Restore CredentialsとパスキーがWebAuthnという共通のプロトコル基盤を持ち、サーバー...</summary>
+  </entry>
+  <entry>
+    <title>いつかポップコーン片手にすべてを任せるために、今はまだAIの質問に答えている - Tabelog Tech Blog</title>
+    <id>https://tech-blog.tabelog.com/entry/advent-calendar-20261212</id>
+    <link href="https://tech-blog.tabelog.com/entry/advent-calendar-20261212" />
+    <updated>2026-12-14T11:58:53+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>この記事は 食べログ Advent Calendar 2026 の12日目の記事です🎅🎄 こんにちは。食べログカンパニー 開発本部 飲食店プロダクト開発部 在庫基盤チームの菅原です。 早くAIにすべてを任せて、人間はポップコーンでも食べながら楽をしたいところですが、そううまくはいきません。 食べログではソフトウェアファクトリーの...</summary>
+  </entry>
+  <entry>
+    <title>OpenAI「GPT-6.3 Astra」がすごすぎる 世界中から衝撃の作例が続々</title>
+    <id>https://ascii.jp/elem/000/004/460/4460479/</id>
+    <link href="https://ascii.jp/elem/000/004/460/4460479/" />
+    <updated>2026-12-14T10:45:38+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>OpenAIの最新AIモデル「GPT-6.3 Astra」の公開を受け、Xでは開発者やクリエイターによる多彩な作例が話題になっている。週末は「これマジで？」「ヤバすぎ」「終わった」といった驚きの声がタイムラインを席巻した。 OpenAIは12月11日、最上位のAIモデルとなるGPT-6.3 Astraを発表した。コーディングやデザイン、エンジ...</summary>
+  </entry>
+  <entry>
+    <title>AIっぽいWebデザイン</title>
+    <id>https://blog.lai.so/llm-ui-smells/</id>
+    <link href="https://blog.lai.so/llm-ui-smells/" />
+    <updated>2026-12-13T15:35:42+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>少し前にHacker NewsでLLM UI Smellsというポストが話題になりました。ソフトウェア開発者のTaylor Finley氏が、AIにウェブサイトのデザインやコーディングをさせた時にありがちなUIのパターンをまとめたGist投稿です。Simon Willison氏が試した記事を書いたことで一気に広まり、筆者もそこで知りました。 文章でよくAI...</summary>
+  </entry>
   <entry>
     <title>AIエージェントの並行作業で増えた「〇〇だっけ？」をAsanaで解消する - Tabelog Tech Blog</title>
     <id>https://tech-blog.tabelog.com/entry/advent-calendar-20261213</id>
@@ -773,37 +805,5 @@
     <updated>2026-12-13T02:07:04+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>注意！ SF 小説『火星の人』のネタバレになる情報が含まれます はじめに 個人的にあまりにも感動が大きかったため、人間特有の熱意とパッションを伝えるべく、すべての文章を AI を使わずに書いています。 読みにくい点やお見苦しい点がありましたら 「それもまた人間の可...</summary>
-  </entry>
-  <entry>
-    <title>プロンプトを毎回書くのをやめて、AIの仕事を「設計」してみた</title>
-    <id>https://qiita.com/himorish/items/36dd54a38e006baea2fc?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/himorish/items/36dd54a38e006baea2fc?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-13T00:00:45+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>この記事は Cisco Systems Japan Advent Calendar 2026 シリーズ2の13日目の記事です。 記事の内容は個人の見解であり、所属する組織の公式な見解ではありません。記事中のイラストとキャラクターの画像は、AI で生成したものです。 影分身...</summary>
-  </entry>
-  <entry>
-    <title>フィジカル人間に残る仕事は、ドサ回りしかないのかもしれない</title>
-    <id>https://qiita.com/masspeaks/items/7c5916e36ed04b2a7e49?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/masspeaks/items/7c5916e36ed04b2a7e49?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-12T23:57:38+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに はじめまして、masspeaks（まっすー）と申します。データサイエンティストとして働きながら、Kaggle などのコンペに参加しています。 今年は、コンペでも仕事でも、AIエージェントをだいぶ使い込んだ1年でした。気づけば自分でコードを書くことはほとんどなくな...</summary>
-  </entry>
-  <entry>
-    <title>「少ない言葉で足りるなら、多い言葉はいらない」— Claudeのトークン節約テクニック集（caveman ほか）</title>
-    <id>https://qiita.com/yamadagenki/items/69575945df3003371c9d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/yamadagenki/items/69575945df3003371c9d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-12T19:05:15+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>Claude Code を毎日使っていると、トークン消費やレート制限が気になってきます。 この記事では、話題のスキル caveman（ケイブマン＝原始人） を中心に、Claude のトークンを節約する方法をまとめます。 1. caveman：Claudeに「原始人っぽく」...</summary>
-  </entry>
-  <entry>
-    <title>AIバックエンドネットワークの世界(MRC*SRv6)をCMLで試してみる</title>
-    <id>https://qiita.com/smorisug/items/e8138404cad40eb71276?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/smorisug/items/e8138404cad40eb71276?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-12T12:56:20+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>免責事項 本サイトおよび対応するコメントにおいて表明される意見は、投稿者本人の個人的意見であり、シスコの意見ではありません。本サイトの内容は、情報の提供のみを目的として掲載されており、シスコや他の関係者による推奨や表明を目的としたものではありません。各利用者は、本We...</summary>
   </entry>
 </feed>
