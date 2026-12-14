@@ -2,10 +2,42 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-14T23:30:16.130527+09:00</updated>
+  <updated>2026-12-15T00:00:17.240063+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>AWS、Azure、Google Cloudが相次いでNATO（北大西洋条約機構）の機密情報を扱える認証獲得</title>
+    <id>https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html</id>
+    <link href="https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html" />
+    <updated>2026-12-15T00:32:13+09:00</updated>
+    <category term="Publickey" />
+    <summary>AWSとMicrosoft Azure、Google Cloudはそれぞれ、NATO（北大西洋条約機構）の制限付き機密情報を扱う承認を得たと相次いで発表しました。 AWSは今年（2026年）9月にこの承認を取得しており、Microsoft ...</summary>
+  </entry>
+  <entry>
+    <title>Webサイトをアプリ化する「インストール」ボタンを簡単に作れる「Web Install API」がChrome/Edgeで利用可能に</title>
+    <id>https://www.publickey1.jp/blog/26/webweb_install_apichromeedge.html</id>
+    <link href="https://www.publickey1.jp/blog/26/webweb_install_apichromeedge.html" />
+    <updated>2026-12-15T00:29:38+09:00</updated>
+    <category term="Publickey" />
+    <summary>11月中旬にリリースされたGoogle ChromeとMicrosoft Edge（およびChromium派生の主要なWebブラウザ）には、WebサイトやWebアプリケーションをボタンひとつで単体アプリとしてインストール可能にする「Web ...</summary>
+  </entry>
+  <entry>
+    <title>Playwright で操作マニュアルを自動生成する (1/3) — 設計編：マニュアル修正の手間を 3 つに分けて仕組みで軽減する</title>
+    <id>https://zenn.dev/motowo/articles/playwright-manual-auto-generation-1</id>
+    <link href="https://zenn.dev/motowo/articles/playwright-manual-auto-generation-1" />
+    <updated>2026-12-14T08:00:07+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>アプリの画面を変えたとき、操作マニュアルのスクリーンショットを撮り直し、説明を書き直した経験はないでしょうか。 たとえば、設定画面の「保存」ボタンを「変更を保存」に改名し、画面の下から上へ移したとします。プログラムの変更は数行でも、マニュアルでは、そのボタンが写ったスクリーンショットをすべて撮り直して赤枠を描き直し、「保存を押すと」と書いた説明を探して直します。どこを直すかは、プログラムの差分を見…</summary>
+  </entry>
+  <entry>
+    <title>Claude Duetで頼んだ作業を、Web版Claude Codeに数分で実行させる</title>
+    <id>https://zenn.dev/acntechjp/articles/689f7c122b0669</id>
+    <link href="https://zenn.dev/acntechjp/articles/689f7c122b0669" />
+    <updated>2026-12-14T07:02:55+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>Claude Duet にスマホから頼んだ作業を、API キーやリポジトリを用意した Web 版 Claude Code で動かしたい。ところが Duet には API キーを安全に置く場所がなく、Web 版 Claude Code の定期タスクは時刻で動かすと最短でも1時間おきです。 そこで、Duet で頼んでから数分で Web 版 Claude Code が動き出す形をいくつか試しました。Du…</summary>
+  </entry>
   <entry>
     <title>「7-Zip 26.06」で修正された脆弱性は任意コード実行につながるおそれ ～ZDIが公表／CAB形式のファイルを解析する際、未初期化のメモリにアクセスしてしまう問題</title>
     <id>https://forest.watch.impress.co.jp/docs/news/2164383.html</id>
@@ -87,14 +119,6 @@
     <summary>送配電網では電力を各所へ適切に振り分けるという作業が行われていますが、この作業には多大なコストがかかります。これを効率化するというAIモデル「CANOS-PST」と「CANOS-Switch」をGoogle DeepMindが発表しました。 Easing Power Grid Congestion with CANOS-PST &amp; CANOS-Switch — Google DeepMind ht…</summary>
   </entry>
   <entry>
-    <title>AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった</title>
-    <id>https://zenn.dev/genda_jp/articles/62d965b8a9fc1c</id>
-    <link href="https://zenn.dev/genda_jp/articles/62d965b8a9fc1c" />
-    <updated>2026-12-14T19:22:07+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>この記事はGENDA Advent Calendar 2026 14日目の記事です。 表題の件についてご説明します。 な…何を言ってるのかわからねーと思うが（ry よくある流れ 例えば、IAM Identity Centerを利用しているOrganizationで hoge-prod (123456789012) というAWSアカウントに対し AWSReadOnlyAccess と AWSAdmi…</summary>
-  </entry>
-  <entry>
     <title>NVIDIAのAIチップがMegaspeed経由で中国に密輸されていると分析した組織が「これは氷山の一角に過ぎない」と語る</title>
     <id>https://gigazine.net/news/20261214-megaspeed-tip-of-iceberg/</id>
     <link href="https://gigazine.net/news/20261214-megaspeed-tip-of-iceberg/" />
@@ -109,6 +133,14 @@
     <updated>2026-12-14T12:46:04+09:00</updated>
     <category term="はてブ IT" />
     <summary>AI企業のFireworksが、「オープンモデルをトレーニングすることで柔軟性の高い脆弱(ぜいじゃく)性修正モデルを開発する」という概念を実証するため、「DeepSeek-V4.1-Flash」追加学習を施したモデル「Forge-cyber-1 preview」を開発したことを明らかにしました。 Forge-cyber-1: a specialized model for vulnerabilit…</summary>
+  </entry>
+  <entry>
+    <title>AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった</title>
+    <id>https://zenn.dev/genda_jp/articles/62d965b8a9fc1c</id>
+    <link href="https://zenn.dev/genda_jp/articles/62d965b8a9fc1c" />
+    <updated>2026-12-14T09:30:05+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事はGENDA Advent Calendar 2026 14日目の記事です。 表題の件についてご説明します。 な…何を言ってるのかわからねーと思うが（ry 例えば、IAM Identity Centerを利用しているOrganizationで hoge-prod (123456789012) というAWSアカウントに対し AWSReadOnlyAccess と AWSAdministrat…</summary>
   </entry>
   <entry>
     <title>『エヴァ』に登場するNERVの発令所のような画面をウェブサイトに組み込める「Evangelion UI」</title>
@@ -559,20 +591,20 @@
     <summary>侵入を完全に防ぐ設計は、Red Teamの前ではほとんど成立しません。このスライドでは問いを変えます。「入られた後、攻撃者の通り道のどこで気づき、何分で止めるか」。 ・メールから最重要資産までの7層：観測したことと対策 ・構成例2つ：ハイブリッド（Entra ID + AD）とフルクラウド ・…</summary>
   </entry>
   <entry>
-    <title>ID管理基盤とパスキー認証の2つの実装パターン ― Restore Credentials対応を考える</title>
-    <id>https://zenn.dev/mixi/articles/fca5c82114039e</id>
-    <link href="https://zenn.dev/mixi/articles/fca5c82114039e" />
-    <updated>2026-12-14T12:07:30+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>アドカレ宣伝 ritouです。 前回の記事はDigital Identity技術勉強会 #iddance Advent Calendar 2026の記事として書きました。 おかげさまで枠が埋まっているので、今回の記事は会社の方のアドカレに参加します。 なんの話か 前回は、Restore CredentialsとパスキーがWebAuthnという共通のプロトコル基盤を持ち、サーバー...</summary>
-  </entry>
-  <entry>
     <title>いつかポップコーン片手にすべてを任せるために、今はまだAIの質問に答えている - Tabelog Tech Blog</title>
     <id>https://tech-blog.tabelog.com/entry/advent-calendar-20261212</id>
     <link href="https://tech-blog.tabelog.com/entry/advent-calendar-20261212" />
     <updated>2026-12-14T11:58:53+09:00</updated>
     <category term="はてブ IT" />
     <summary>この記事は 食べログ Advent Calendar 2026 の12日目の記事です🎅🎄 こんにちは。食べログカンパニー 開発本部 飲食店プロダクト開発部 在庫基盤チームの菅原です。 早くAIにすべてを任せて、人間はポップコーンでも食べながら楽をしたいところですが、そううまくはいきません。 食べログではソフトウェアファクトリーの...</summary>
+  </entry>
+  <entry>
+    <title>ID管理基盤とパスキー認証の2つの実装パターン ― Restore Credentials対応を考える</title>
+    <id>https://zenn.dev/mixi/articles/fca5c82114039e</id>
+    <link href="https://zenn.dev/mixi/articles/fca5c82114039e" />
+    <updated>2026-12-14T11:57:04+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>ritouです。 前回の記事はDigital Identity技術勉強会 #iddance Advent Calendar 2026の記事として書きました。 おかげさまで枠が埋まっているので、今回の記事は会社の方のアドカレに参加します。 前回は、Restore CredentialsとパスキーがWebAuthnという共通のプロトコル基盤を持ち、サーバー側の登録・認証エンドポイントを共有できることを…</summary>
   </entry>
   <entry>
     <title>OpenAI「GPT-6.3 Astra」がすごすぎる 世界中から衝撃の作例が続々</title>
@@ -773,37 +805,5 @@
     <updated>2026-12-13T13:20:29+09:00</updated>
     <category term="はてブ IT" />
     <summary>※この記事は、2026 Speee Advent Calendar 13日目の記事です。 昨日の記事はこちら こんにちは。不動産DX事業部で不動産一括査定サービス「すまいステップ」の開発を担当している中島です。 Speeeには新卒で入社し、3年目のエンジニアとして、AIを活用しながら日々の仕事に取り組んでいます。 この記事では、AIコーディ...</summary>
-  </entry>
-  <entry>
-    <title>JPRSがサーバー証明書の失効対応を要請、セコムトラストシステムズのプログラムに不備 NII、セコムトラストシステムズでも同様の問題。12月19日0時までに対応を</title>
-    <id>https://internet.watch.impress.co.jp/docs/news/2164370.html</id>
-    <link href="https://internet.watch.impress.co.jp/docs/news/2164370.html" />
-    <updated>2026-12-14T05:56:40+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>JPRSがサーバー証明書の失効対応を要請、セコムトラストシステムズのプログラムに不備 NII、セコムトラストシステムズでも同様の問題。12月19日0時までに対応を</summary>
-  </entry>
-  <entry>
-    <title>電気街だけが秋葉原じゃない。昭和通りにある「もうひとつの秋葉原」</title>
-    <id>https://ascii.jp/elem/000/004/459/4459864/</id>
-    <link href="https://ascii.jp/elem/000/004/459/4459864/" />
-    <updated>2026-12-12T23:03:12+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>秋葉原駅には「電気街口」と「昭和通り口」があります。秋葉原に遊びに行く人と、秋葉原に仕事に行く人とでは、利用する改札口が違うことも多いのではないでしょうか。 電気街口を出れば、電子部品、パソコン、ゲーム、アニメといった、いかにも“秋葉原”らしい文化が出迎えてくれます。かたや昭和通り口を出れば、頭上に...</summary>
-  </entry>
-  <entry>
-    <title>AIに聞く前に自分で考えるべきこと — Speee内定者インターンで得た3つの学び - Speee DEVELOPER BLOG</title>
-    <id>https://tech.speee.jp/entry/think-before-asking-ai</id>
-    <link href="https://tech.speee.jp/entry/think-before-asking-ai" />
-    <updated>2026-12-12T11:33:09+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>※この記事は、2026 Speee Advent Calendar 12日目の記事です。 昨日の記事はこちら はじめに 3つのつまずきとそこから得た学び 学び① 「何に引っかかるのか」を自分で確かめる 学び② 「何のためか」を考える 学び③ 「何で決めるか」を考える 最終的に届けたもの これから大切にしていきたいこと おわりに はじめに こん...</summary>
-  </entry>
-  <entry>
-    <title>サイバー攻撃対策に『テトリス』が有効？実験ではAIがゲームに気を取られ目的を見失うケースも | テクノエッジ TechnoEdge</title>
-    <id>https://www.techno-edge.net/article/2026/12/14/5987.html</id>
-    <link href="https://www.techno-edge.net/article/2026/12/14/5987.html" />
-    <updated>2026-12-14T06:33:16+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>サイバーセキュリティ企業のTracebitは、テトリスやブロック崩しなどの古典的なビデオゲームが、AIを使ったサイバー攻撃を遅らせる可能性があるとする実験結果を発表しました。 この実験では、AIエージェントに脆弱なAWS環境のセキュリティ評価を2時間の制限時間内に行うよう指示しました。目標とされたのはデータアクセ...</summary>
   </entry>
 </feed>
