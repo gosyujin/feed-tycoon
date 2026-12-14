@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-15T00:00:17.240063+09:00</updated>
+  <updated>2026-12-15T00:30:20.932573+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>【重要】「さくらのSSL」JPRS社SSLサーバー証明書の失効に伴う再発行・更新のお願い | さくらインターネット</title>
+    <id>https://www.sakura.ad.jp/corporate/information/announcements/2026/12/14/1968226526/</id>
+    <link href="https://www.sakura.ad.jp/corporate/information/announcements/2026/12/14/1968226526/" />
+    <updated>2026-12-14T22:19:54+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>お客さま各位 平素よりさくらインターネットをご利用いただき、誠にありがとうございます。 「さくらのSSL」にて提供している、株式会社日本レジストリサービス（以下JPRS社）が発行したSSLサーバー証明書の一部において、証明書の発行に関する技術的な問題が確認されました。 これに伴い、弊社で販売しているJPRS社のSS...</summary>
+  </entry>
+  <entry>
+    <title>楽天証券の情報漏洩、集団訴訟へ 法人と楠雄治社長らの責任追及 - 日本経済新聞</title>
+    <id>https://www.nikkei.com/article/DGXZQOUD121WJ0S6A211C2000000/</id>
+    <link href="https://www.nikkei.com/article/DGXZQOUD121WJ0S6A211C2000000/" />
+    <updated>2026-12-14T16:04:06+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>楽天証券への不正アクセスによる情報漏洩問題で、集団訴訟を呼びかけている弁護士が14日、楽天証券側に損害賠償を求めて東京地裁に提訴する方針を固めたと明らかにした。法人としての楽天証券や同社の楠雄治社長らに対し、顧客情報の安全管理義務に違反したなどとして慰謝料を求める集団訴訟を2027年2月にも東京地裁に起...</summary>
+  </entry>
   <entry>
     <title>AWS、Azure、Google Cloudが相次いでNATO（北大西洋条約機構）の機密情報を扱える認証獲得</title>
     <id>https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html</id>
@@ -119,6 +135,14 @@
     <summary>送配電網では電力を各所へ適切に振り分けるという作業が行われていますが、この作業には多大なコストがかかります。これを効率化するというAIモデル「CANOS-PST」と「CANOS-Switch」をGoogle DeepMindが発表しました。 Easing Power Grid Congestion with CANOS-PST &amp; CANOS-Switch — Google DeepMind ht…</summary>
   </entry>
   <entry>
+    <title>AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった</title>
+    <id>https://zenn.dev/genda_jp/articles/62d965b8a9fc1c</id>
+    <link href="https://zenn.dev/genda_jp/articles/62d965b8a9fc1c" />
+    <updated>2026-12-14T19:22:07+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>この記事はGENDA Advent Calendar 2026 14日目の記事です。 表題の件についてご説明します。 な…何を言ってるのかわからねーと思うが（ry よくある流れ 例えば、IAM Identity Centerを利用しているOrganizationで hoge-prod (123456789012) というAWSアカウントに対し AWSReadOnlyAccess と AWSAdmi…</summary>
+  </entry>
+  <entry>
     <title>NVIDIAのAIチップがMegaspeed経由で中国に密輸されていると分析した組織が「これは氷山の一角に過ぎない」と語る</title>
     <id>https://gigazine.net/news/20261214-megaspeed-tip-of-iceberg/</id>
     <link href="https://gigazine.net/news/20261214-megaspeed-tip-of-iceberg/" />
@@ -133,14 +157,6 @@
     <updated>2026-12-14T12:46:04+09:00</updated>
     <category term="はてブ IT" />
     <summary>AI企業のFireworksが、「オープンモデルをトレーニングすることで柔軟性の高い脆弱(ぜいじゃく)性修正モデルを開発する」という概念を実証するため、「DeepSeek-V4.1-Flash」追加学習を施したモデル「Forge-cyber-1 preview」を開発したことを明らかにしました。 Forge-cyber-1: a specialized model for vulnerabilit…</summary>
-  </entry>
-  <entry>
-    <title>AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった</title>
-    <id>https://zenn.dev/genda_jp/articles/62d965b8a9fc1c</id>
-    <link href="https://zenn.dev/genda_jp/articles/62d965b8a9fc1c" />
-    <updated>2026-12-14T09:30:05+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事はGENDA Advent Calendar 2026 14日目の記事です。 表題の件についてご説明します。 な…何を言ってるのかわからねーと思うが（ry 例えば、IAM Identity Centerを利用しているOrganizationで hoge-prod (123456789012) というAWSアカウントに対し AWSReadOnlyAccess と AWSAdministrat…</summary>
   </entry>
   <entry>
     <title>『エヴァ』に登場するNERVの発令所のような画面をウェブサイトに組み込める「Evangelion UI」</title>
@@ -789,21 +805,5 @@
     <updated>2026-12-14T06:47:58+09:00</updated>
     <category term="はてブ IT" />
     <summary>※本サイトは、アフィリエイト広告および広告による収益を得て運営しています。購入により売上の一部が本サイトに還元されることがあります。 著名サイエンスジャーナリストのCleo Abram氏によるMetaの最高AI責任者Alexandr Wang氏へのインタビュー「The Biggest Launch Since ChatGPT」が公開されています。 多くの人は...</summary>
-  </entry>
-  <entry>
-    <title>会社をつくりました！！</title>
-    <id>https://nyosegawa.com/posts/simulacra/</id>
-    <link href="https://nyosegawa.com/posts/simulacra/" />
-    <updated>2026-12-13T22:32:57+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>こんにちは！逆瀬川ちゃん (@gyakuse) です！ 今日はひとつ発表があります。タイトルのとおり、会社をつくりました！！ ひととAIがずっと仲良くしていける、そんな世界を作っていこうと思うので、ぜひ応援してもらえれば嬉しいです。 株式会社Simulacra (simulacra.jp) ※2023年創業の会社ですが、さいきん再始動しました...</summary>
-  </entry>
-  <entry>
-    <title>AIで速くなった実装をリリースにつなげるため、「書き方」のレビューを仕組みに任せ始めた話 - Speee DEVELOPER BLOG</title>
-    <id>https://tech.speee.jp/entry/review-bottleneck-ai-coding</id>
-    <link href="https://tech.speee.jp/entry/review-bottleneck-ai-coding" />
-    <updated>2026-12-13T13:20:29+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>※この記事は、2026 Speee Advent Calendar 13日目の記事です。 昨日の記事はこちら こんにちは。不動産DX事業部で不動産一括査定サービス「すまいステップ」の開発を担当している中島です。 Speeeには新卒で入社し、3年目のエンジニアとして、AIを活用しながら日々の仕事に取り組んでいます。 この記事では、AIコーディ...</summary>
   </entry>
 </feed>
