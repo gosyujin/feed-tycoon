@@ -2,10 +2,58 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-15T02:00:16.666790+09:00</updated>
+  <updated>2026-12-15T02:30:14.526626+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>KagglerのためのSRE入門</title>
+    <id>https://zenn.dev/pomcho555/articles/dda506eb3b45e6</id>
+    <link href="https://zenn.dev/pomcho555/articles/dda506eb3b45e6" />
+    <updated>2026-12-14T21:41:45+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>Kaggleにいるデータサイエンティストやアナリスト、AIエンジニアの方と話していると、そもそもSREやDevOpsという職種を知らないというケースによく出会います。どちらもコンピュータサイエンスに近い領域ですが、実際にデータを分析してモデルを作る人たちと、その基盤を作って動かし続ける人たちのあいだには、意外と接点がないものだと気づきました。 ソフトウェアエンジニアとAIエンジニアのあいだでは人材…</summary>
+  </entry>
+  <entry>
+    <title>Anthropic、秘書エージェント「Claude Duet」を正式提供 ～日本を含む150以上の国・地域で - 窓の杜</title>
+    <id>https://forest.watch.impress.co.jp/docs/news/2164391.html</id>
+    <link href="https://forest.watch.impress.co.jp/docs/news/2164391.html" />
+    <updated>2026-12-14T12:12:44+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Anthropic、秘書エージェント「Claude Duet」を正式提供 ～日本を含む150以上の国・地域で - 窓の杜</summary>
+  </entry>
+  <entry>
+    <title>GitHubの設定画面をポチポチする生活から卒業する</title>
+    <id>https://zenn.dev/tmknom/articles/repository-configurator</id>
+    <link href="https://zenn.dev/tmknom/articles/repository-configurator" />
+    <updated>2026-12-14T11:52:59+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>リポジトリ設定を宣言的に管理する「reco」というCLIツールを作ったので紹介します。 GitHubでリポジトリを作ると、最初にいろいろ設定します。たとえばマージ後のブランチ自動削除や、実行可能なアクションの制限などです。設定画面を開いてポチポチするだけですが、リポジトリを作るたびに同じことをしています。メンドクサイです。 さらにゲンナリするのが、GitHubの機能拡張への追従です。昨今はサプライ…</summary>
+  </entry>
+  <entry>
+    <title>60超の事業・約6,500テーブルを支えるDMMのデータ基盤、OKFとモノレポでメタデータ管理を始めました</title>
+    <id>https://zenn.dev/dmmdata/articles/dmm-metadata-management</id>
+    <link href="https://zenn.dev/dmmdata/articles/dmm-metadata-management" />
+    <updated>2026-12-14T11:42:05+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事はDMM Data Blog Advent Calendar 2026 の14日目の記事です。 こんにちは、合同会社DMM.comでデータエンジニアをしている青木です！ 1年後にこの構成のまま運用しているかは正直わかりません。 ただ、大規模なデータ基盤にAIエージェントを繋ごうとしたとき、今まさにぶつかっている設計と悩みの現在地をそのまま書き残しておこうと思います。 60を超える事業のデー…</summary>
+  </entry>
+  <entry>
+    <title>AEL（Agentic Engineering Language）を 個人開発のリポジトリに導入してみた。</title>
+    <id>https://zenn.dev/makadam1a/articles/ael-typescript-monorepo-design</id>
+    <link href="https://zenn.dev/makadam1a/articles/ael-typescript-monorepo-design" />
+    <updated>2026-12-14T09:44:39+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>コーディングエージェント（Claude Code や Codex、Antigravity など）を使って開発していると、設計上の約束が意図せず破られる場面があります。 ARCHITECTURE.md や CLAUDE.md に「ドメイン層から DB を直接触らない」と書いてもコンテキストの中で見落とされたり、過去に却下した設計案を数週間後に再提案されたり、テストが落ちたときに実装ではなくテスト側の…</summary>
+  </entry>
+  <entry>
+    <title>RustとJavaScriptで学ぶWASI 0.3のstream入門</title>
+    <id>https://zenn.dev/chikoski/articles/wasi-0-3-stream-intro</id>
+    <link href="https://zenn.dev/chikoski/articles/wasi-0-3-stream-intro" />
+    <updated>2026-12-14T09:40:06+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>WASI 0.3ではComponent Modelの第一級の型としてstreamが導入されました。この記事ではRustで実装したゲストコンポーネントとJavaScriptのホストを連携させるベンチマークサンプルを使い、単方向ストリームの基本的な扱い方を解説します。 サンプルコードの全体はGitHubのwasm-streamディレクトリに配置しています。このサンプルが扱う要素は次の4点です。 ゲスト…</summary>
+  </entry>
   <entry>
     <title>OpenAIがAIで数学の難問「ABC予想」「シャヌエル予想」「拡張リーマン予想」を証明したとする論文を公開、e＋πはやはり超越数なのか</title>
     <id>https://gigazine.net/news/20261214-openai-math-papers-abc-hypothesis/</id>
@@ -159,14 +207,6 @@
     <summary>送配電網では電力を各所へ適切に振り分けるという作業が行われていますが、この作業には多大なコストがかかります。これを効率化するというAIモデル「CANOS-PST」と「CANOS-Switch」をGoogle DeepMindが発表しました。 Easing Power Grid Congestion with CANOS-PST &amp; CANOS-Switch — Google DeepMind ht…</summary>
   </entry>
   <entry>
-    <title>AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった</title>
-    <id>https://zenn.dev/genda_jp/articles/62d965b8a9fc1c</id>
-    <link href="https://zenn.dev/genda_jp/articles/62d965b8a9fc1c" />
-    <updated>2026-12-14T19:22:07+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>この記事はGENDA Advent Calendar 2026 14日目の記事です。 表題の件についてご説明します。 な…何を言ってるのかわからねーと思うが（ry よくある流れ 例えば、IAM Identity Centerを利用しているOrganizationで hoge-prod (123456789012) というAWSアカウントに対し AWSReadOnlyAccess と AWSAdmi…</summary>
-  </entry>
-  <entry>
     <title>NVIDIAのAIチップがMegaspeed経由で中国に密輸されていると分析した組織が「これは氷山の一角に過ぎない」と語る</title>
     <id>https://gigazine.net/news/20261214-megaspeed-tip-of-iceberg/</id>
     <link href="https://gigazine.net/news/20261214-megaspeed-tip-of-iceberg/" />
@@ -181,6 +221,14 @@
     <updated>2026-12-14T12:46:04+09:00</updated>
     <category term="はてブ IT" />
     <summary>AI企業のFireworksが、「オープンモデルをトレーニングすることで柔軟性の高い脆弱(ぜいじゃく)性修正モデルを開発する」という概念を実証するため、「DeepSeek-V4.1-Flash」追加学習を施したモデル「Forge-cyber-1 preview」を開発したことを明らかにしました。 Forge-cyber-1: a specialized model for vulnerabilit…</summary>
+  </entry>
+  <entry>
+    <title>AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった</title>
+    <id>https://zenn.dev/genda_jp/articles/62d965b8a9fc1c</id>
+    <link href="https://zenn.dev/genda_jp/articles/62d965b8a9fc1c" />
+    <updated>2026-12-14T09:30:05+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事はGENDA Advent Calendar 2026 14日目の記事です。 表題の件についてご説明します。 な…何を言ってるのかわからねーと思うが（ry 例えば、IAM Identity Centerを利用しているOrganizationで hoge-prod (123456789012) というAWSアカウントに対し AWSReadOnlyAccess と AWSAdministrat…</summary>
   </entry>
   <entry>
     <title>『エヴァ』に登場するNERVの発令所のような画面をウェブサイトに組み込める「Evangelion UI」</title>
@@ -757,53 +805,5 @@
     <updated>2026-12-14T00:00:36+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>昨今、AIによるコーディングが浸透するにしたがい、ソフトウェア開発プロセスにおけるレビューが議論される機会が増えてきました。 AIが実施したコーディングは人間がレビューすべきである レビューがボトルネックになっているのでレビューもAIですべきである もはや人間がコードを理解するのは無駄なので、コーディングもレビューもAIに任せるべきである レビュープロセスをどう改善すべきか など、など... 私と…</summary>
-  </entry>
-  <entry>
-    <title>画像版Jev試してみた【imajev】</title>
-    <id>https://zenn.dev/safie_inc/articles/e5c62da0b92006</id>
-    <link href="https://zenn.dev/safie_inc/articles/e5c62da0b92006" />
-    <updated>2026-12-14T00:00:06+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事はセーフィー Advent Calendar 14日目の記事です。 こんにちは。セーフィーの AI開発部 AI Vision第2グループ のグループリーダーの柏木です。 本日は、一時期巷で流行っていたJevについてのお話です。 セーフィーの主要プロダクトはやはりカメラということで、AI開発部では画像認識を中心とした技術開発をしています。そこで、Jevの画像版をお試ししました！ 現在は公式の…</summary>
-  </entry>
-  <entry>
-    <title>週明けに出勤したら、CI の LLM 料金が 15 万円になっていた</title>
-    <id>https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop</id>
-    <link href="https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop" />
-    <updated>2026-12-14T00:00:06+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事は TimeTree Advent Calendar 2026 の 14 日目の記事です 🎅 🌲 TimeTree に入社してもうすぐ 1 年になるバックエンドエンジニアの Merino（yana-gi）です。TimeTree はニックネーム文化があり、社内では Merino という名前で呼ばれています。 今回は誰もいない週末に CI が LLM を呼び続け、月曜の朝には 15 万円が溶け…</summary>
-  </entry>
-  <entry>
-    <title>セコム系サーバ証明書が19日に一斉失効、緊急対応が必要に 大学や公的機関に広く影響 NII・JPRS発行分も</title>
-    <id>https://www.itmedia.co.jp/news/article/2612/14/2000003987/</id>
-    <link href="https://www.itmedia.co.jp/news/article/2612/14/2000003987/" />
-    <updated>2026-12-14T09:36:21+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>失効の告知からわずか5営業日での失効となり、利用機関は再発行と入れ替えの緊急対応に追われることになりそうだ。NIIは、利用機関が切り替えに必要な期間を確保できるようセコムトラストと協議しているが、協議の結果にかかわらず19日の日程で失効する可能性があるとしている。 セコムトラストシステムズの証明書は、国...</summary>
-  </entry>
-  <entry>
-    <title>20261212_脆弱性が倍増する時代のセキュリティ</title>
-    <id>https://speakerdeck.com/seiud/20261212-zeijakusei-ga-baizou-suru-jidai-no-sekyuriti-v1</id>
-    <link href="https://speakerdeck.com/seiud/20261212-zeijakusei-ga-baizou-suru-jidai-no-sekyuriti-v1" />
-    <updated>2026-12-13T23:58:36+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>自己紹介 Seishiro Uda（@seiUD7） 広島地場 SIer でインフラ・開発後、2022年 株式会社Skillnote に一人目の SRE として入社 現在：開発 EM。主にマネジメントと組織作りを担当 推しAI：grokbot 脆弱性が倍増する時代のセキュリティ #広島sre #jawsughiroshima 2 2026、サイバー攻撃は対策の速度を超え情報漏洩が飛躍的...</summary>
-  </entry>
-  <entry>
-    <title>はじめに - ポケモンではじめるゲーム理論</title>
-    <id>https://pokemon-game-theory-book.void.app/</id>
-    <link href="https://pokemon-game-theory-book.void.app/" />
-    <updated>2026-12-13T13:31:39+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>本書は基礎編(Part I〜III)と応用編(Part IV〜VI)の2部構成です。 基礎編は、前提知識ゼロから最短の順序で「対戦の局面をゲームとして書き、均衡を計算し、 その意味を説明できる」状態に到達することを目指します。 Part I(対戦をゲームとして書く): 1ターンの読み合いを利得行列に書くところから始めて、 最良応答と...</summary>
-  </entry>
-  <entry>
-    <title>Microsoft Azureで大規模障害、日本にも影響 ソフトウェア更新に起因する可能性</title>
-    <id>https://www.itmedia.co.jp/news/article/2612/14/2000003989/</id>
-    <link href="https://www.itmedia.co.jp/news/article/2612/14/2000003989/" />
-    <updated>2026-12-14T09:36:48+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>米Microsoftのクラウドサービス「Microsoft Azure」で、日本時間の12月14日午前2時半ごろから世界の広い地域でシステム障害が発生している。ストレージサービス「Azure Storage」の基盤の一部で問題が発生し、これに依存する複数のサービスにも影響が及んでいる。同社は復旧作業を進めているが、同日午前9時7分時点で完...</summary>
   </entry>
 </feed>
