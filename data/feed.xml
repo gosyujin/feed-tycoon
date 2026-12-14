@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-14T21:00:18.321759+09:00</updated>
+  <updated>2026-12-14T21:30:14.858055+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった</title>
+    <id>https://zenn.dev/genda_jp/articles/62d965b8a9fc1c</id>
+    <link href="https://zenn.dev/genda_jp/articles/62d965b8a9fc1c" />
+    <updated>2026-12-14T19:22:07+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>この記事はGENDA Advent Calendar 2026 14日目の記事です。 表題の件についてご説明します。 な…何を言ってるのかわからねーと思うが（ry よくある流れ 例えば、IAM Identity Centerを利用しているOrganizationで hoge-prod (123456789012) というAWSアカウントに対し AWSReadOnlyAccess と AWSAdmi…</summary>
+  </entry>
+  <entry>
+    <title>NVIDIAのAIチップがMegaspeed経由で中国に密輸されていると分析した組織が「これは氷山の一角に過ぎない」と語る</title>
+    <id>https://gigazine.net/news/20261214-megaspeed-tip-of-iceberg/</id>
+    <link href="https://gigazine.net/news/20261214-megaspeed-tip-of-iceberg/" />
+    <updated>2026-12-14T13:24:57+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>アメリカは最先端のAIチップが中国に渡ることを規制することでAI開発競争を優位に進めようとしていますが、中国はさまざまな手でNVIDIAの最新AIチップを密輸しており、この疑惑の中心にいるのがシンガポールの企業であるMegaspeedです。そんなMegaspeedによるAIチップの中国への密輸疑惑を調査した非営利団体の幹部が、...</summary>
+  </entry>
+  <entry>
+    <title>DeepSeek-V4.1-Flashをサイバー防御向けに強化学習したモデル「Forge-cyber-1」が登場、OpenAIやGoogleの最先端モデルに並ぶ性能</title>
+    <id>https://gigazine.net/news/20261214-forge-cyber-1/</id>
+    <link href="https://gigazine.net/news/20261214-forge-cyber-1/" />
+    <updated>2026-12-14T12:46:04+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>AI企業のFireworksが、「オープンモデルをトレーニングすることで柔軟性の高い脆弱(ぜいじゃく)性修正モデルを開発する」という概念を実証するため、「DeepSeek-V4.1-Flash」追加学習を施したモデル「Forge-cyber-1 preview」を開発したことを明らかにしました。 Forge-cyber-1: a specialized model for vulnerabilit…</summary>
+  </entry>
   <entry>
     <title>『エヴァ』に登場するNERVの発令所のような画面をウェブサイトに組み込める「Evangelion UI」</title>
     <id>https://gigazine.net/news/20261214-evangelion-ui/</id>
@@ -781,29 +805,5 @@
     <updated>2026-12-13T07:07:29+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>はじめに エンジニアとして働き始めて、今年で6年目になります。 普段はフルスタックエンジニアとして開発に携わり、現在のプロジェクトではリーダーとして活動しています。 そんな私ですが、今年は新たな挑戦として、FDE（Forward Deployed Engineer）という...</summary>
-  </entry>
-  <entry>
-    <title>非エンジニアPdMの生存戦略：Claude Codeを相棒に、仕様把握・モック作成・ゴール策定に挑んでみた話</title>
-    <id>https://qiita.com/nishiyama_sapeet/items/947721364c95d4951290?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/nishiyama_sapeet/items/947721364c95d4951290?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-13T07:07:12+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>1. はじめに はじめまして。今年の1月に株式会社Sapeetに入社し、プロダクトマネージャー（PdM）を担当している西山です。 私のこれまでのキャリアは、Web制作会社でのディレクターを15年、その後、薬局向けの業務管理システムを提供する事業会社で開発PMを3年経験して...</summary>
-  </entry>
-  <entry>
-    <title>テストケースの実施も、自動テストの作成もAIに ― ブラウザでの実測から自動テストのPR作成までをつなげる仕組み</title>
-    <id>https://qiita.com/yuya_sk/items/1500f25d1c00a9c70fac?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/yuya_sk/items/1500f25d1c00a9c70fac?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-13T07:03:37+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>この記事はHubble Advent Calendar 2026 シリーズ1の13日目の記事です。 はじめに こんにちは！HubbleでQAをしている@yuya_skです。主にQAの自動化まわりの仕組みづくりを担当しています。 今回は、AIにテストケースをブラウザで...</summary>
-  </entry>
-  <entry>
-    <title>AI slopを直すのは、自分がムカつくからか、相手のためか</title>
-    <id>https://qiita.com/kskwtnk/items/1ad6d5ee5c7ecac61c64?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/kskwtnk/items/1ad6d5ee5c7ecac61c64?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-12T16:38:05+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>概要 AIによる品質の低いアウトプットはAI slopと呼ばれ蛇蝎の如く嫌われています。 日本語の文章においても、AIっぽさを取り除くための仕組みがたくさん公開されています。 slopをなくそうとするのは自然な反応だと思うのですが、自分としては目くじらを立てるほどのものな...</summary>
   </entry>
 </feed>
