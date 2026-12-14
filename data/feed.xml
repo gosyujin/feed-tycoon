@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-14T13:30:15.276768+09:00</updated>
+  <updated>2026-12-14T14:00:22.271862+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>ヨドバシ、顧客のメアド1043万件流出 外部サービス連携システムに不正アクセス</title>
+    <id>https://www.itmedia.co.jp/news/article/2612/14/2000003999/</id>
+    <link href="https://www.itmedia.co.jp/news/article/2612/14/2000003999/" />
+    <updated>2026-12-14T13:37:06+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>12月10日に不正アクセスが判明。対象のシステムを停止して遮断した。その後の調査・分析で、11月18日から12月6日にかけて不正アクセスを受け、一部の顧客のメールアドレスが外部に流出したことを確認した。 対象の顧客には、12月14日から該当のメールアドレス宛てに個別に連絡する。対象のシステム以外の接続経路も総点...</summary>
+  </entry>
+  <entry>
+    <title>GMO系「お名前.com レンタルサーバー」全サーバ停止 サイト表示できず……不正アクセスの可能性</title>
+    <id>https://www.itmedia.co.jp/news/article/2612/14/2000003995/</id>
+    <link href="https://www.itmedia.co.jp/news/article/2612/14/2000003995/" />
+    <updated>2026-12-14T12:44:55+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>両サービスとも13日午後1時20分ごろから全サーバを停止。14日午前8時時点でも両サービスで、Webサイトの表示、SSH・FTPなどWebサーバに関わる機能、Webメール、phpMyAdmin、コントロールパネルでの操作ができない。 メールの送受信は13日午後7時に再開した。現時点で、メールサーバへの不正アクセスの痕跡は確認していな...</summary>
+  </entry>
+  <entry>
+    <title>HashiCorpのセキュリティインシデント（HCSEC-2026-64）を受けて、OSS版Terraformでやっておくこと | DevelopersIO</title>
+    <id>https://dev.classmethod.jp/articles/terraform-hcsec-2026-64-lock-file-version-pinning/</id>
+    <link href="https://dev.classmethod.jp/articles/terraform-hcsec-2026-64-lock-file-version-pinning/" />
+    <updated>2026-12-14T02:37:58+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめに 皆様こんにちは、あかいけです。 2026年12月に、HashiCorpのCIシステムとHCP Terraformで不正な活動が見つかったことが公表されました。 このニュースを見て、「自分が使っているTerraformは大丈夫なのか、何をすればいいのか…」と思った方も多いのではないでしょうか。 今回はOSS版のTerraformを対象に、公式...</summary>
+  </entry>
   <entry>
     <title>Seagateの2027年分のHDDが早くも完売、値上げを繰り返しても需要は衰えず</title>
     <id>https://gigazine.net/news/20261214-seagate-hdd-run-out/</id>
@@ -781,29 +805,5 @@
     <updated>2026-12-13T07:09:26+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>はじめに 公共システム Advent Calendar 2026、13日目の記事です。 ・テストケース、テスト内容を保証するものではありません。 ・あくまでもテスト観点の参考としてお読みください。 ・最低限のテストパターンです。 ・合字については省略しています。 ...</summary>
-  </entry>
-  <entry>
-    <title>競馬の『なんとなくそう思ってた』をAIに確かめてもらった話</title>
-    <id>https://qiita.com/ikeda_takato/items/0412658c0080e606a3a7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/ikeda_takato/items/0412658c0080e606a3a7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-13T07:07:22+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>競馬の『なんとなくそう思ってた』をAIに確かめてもらった話 この記事は SEIYU&amp;TRIAL Advent Calendar 2026 の13日目の記事です。 昨日は @10long さんのそこらへんの市井エンジニアが今に思うところでした。 私が生成AIを最初に触ったの...</summary>
-  </entry>
-  <entry>
-    <title>古いノートPCに、Proxmox VEを入れて学習用サーバにしてみた</title>
-    <id>https://qiita.com/k2-uchiyama/items/419b8a42a4c2c81816e0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/k2-uchiyama/items/419b8a42a4c2c81816e0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-13T07:04:32+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>本記事の想定読者 サーバ基盤エンジニアになりたてで、学習環境が欲しい人 クラウドにお金を使いたくない人 家に使っていないPCが転がってる人 はじめに 最近、家でサーバ関連の検証をやりたくなることが増えたので、学習用のサーバを作ることにしました。ただ、クラウドはお金が...</summary>
-  </entry>
-  <entry>
-    <title>Werner Vogelsの「Tech Predictions for 2027 and beyond」を数学サイドから深掘りする</title>
-    <id>https://qiita.com/whitebird_sp/items/1e458a8069b3da865a95?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/whitebird_sp/items/1e458a8069b3da865a95?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-13T07:03:43+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに 2026年11月、AmazonのCTOであるWerner Vogels氏が、毎年恒例の技術予測「Tech predictions for 2027 and beyond」を公開しました。 今年の予測は5つです。 コンピューティングが生物学に回帰する あら...</summary>
   </entry>
 </feed>
