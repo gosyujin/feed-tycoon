@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-15T04:00:17.580214+09:00</updated>
+  <updated>2026-12-15T04:30:15.143073+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Googleドライブ、保存したHTMLファイルを「Webサイト」として公開可能に</title>
+    <id>https://japan.cnet.com/article/35256329/</id>
+    <link href="https://japan.cnet.com/article/35256329/" />
+    <updated>2026-12-14T21:03:07+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>米Googleは12月10日、Googleドライブに保存したHTMLファイルを、Webサイト作成サービス「Googleサイト」の新規下書きに直接取り込める機能を発表した。例えば、生成AIで作った集計画面をHTMLのまま取り込み、内容を追加してWebサイトとして公開できる。</summary>
+  </entry>
   <entry>
     <title>ヨドバシカメラ 客のメールアドレス約1000万件流出 | NHKニュース</title>
     <id>https://news.web.nhk/newsweb/na/nd-20261214de91274</id>
@@ -223,6 +231,14 @@
     <summary>送配電網では電力を各所へ適切に振り分けるという作業が行われていますが、この作業には多大なコストがかかります。これを効率化するというAIモデル「CANOS-PST」と「CANOS-Switch」をGoogle DeepMindが発表しました。 Easing Power Grid Congestion with CANOS-PST &amp; CANOS-Switch — Google DeepMind ht…</summary>
   </entry>
   <entry>
+    <title>AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった</title>
+    <id>https://zenn.dev/genda_jp/articles/62d965b8a9fc1c</id>
+    <link href="https://zenn.dev/genda_jp/articles/62d965b8a9fc1c" />
+    <updated>2026-12-14T19:22:07+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>この記事はGENDA Advent Calendar 2026 14日目の記事です。 表題の件についてご説明します。 な…何を言ってるのかわからねーと思うが（ry よくある流れ 例えば、IAM Identity Centerを利用しているOrganizationで hoge-prod (123456789012) というAWSアカウントに対し AWSReadOnlyAccess と AWSAdmi…</summary>
+  </entry>
+  <entry>
     <title>NVIDIAのAIチップがMegaspeed経由で中国に密輸されていると分析した組織が「これは氷山の一角に過ぎない」と語る</title>
     <id>https://gigazine.net/news/20261214-megaspeed-tip-of-iceberg/</id>
     <link href="https://gigazine.net/news/20261214-megaspeed-tip-of-iceberg/" />
@@ -237,14 +253,6 @@
     <updated>2026-12-14T12:46:04+09:00</updated>
     <category term="はてブ IT" />
     <summary>AI企業のFireworksが、「オープンモデルをトレーニングすることで柔軟性の高い脆弱(ぜいじゃく)性修正モデルを開発する」という概念を実証するため、「DeepSeek-V4.1-Flash」追加学習を施したモデル「Forge-cyber-1 preview」を開発したことを明らかにしました。 Forge-cyber-1: a specialized model for vulnerabilit…</summary>
-  </entry>
-  <entry>
-    <title>AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった</title>
-    <id>https://zenn.dev/genda_jp/articles/62d965b8a9fc1c</id>
-    <link href="https://zenn.dev/genda_jp/articles/62d965b8a9fc1c" />
-    <updated>2026-12-14T09:30:05+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事はGENDA Advent Calendar 2026 14日目の記事です。 表題の件についてご説明します。 な…何を言ってるのかわからねーと思うが（ry 例えば、IAM Identity Centerを利用しているOrganizationで hoge-prod (123456789012) というAWSアカウントに対し AWSReadOnlyAccess と AWSAdministrat…</summary>
   </entry>
   <entry>
     <title>『エヴァ』に登場するNERVの発令所のような画面をウェブサイトに組み込める「Evangelion UI」</title>
@@ -797,13 +805,5 @@
     <updated>2026-12-14T08:44:02+09:00</updated>
     <category term="はてブ IT" />
     <summary>優良中古ドメイン 優良中古ドメインのオークション/予約サービス 集客効率向上が見込める中古ドメイン。「検索エンジン評価」や「文字列の分かりやすさ」に優れたドメインが見つかります。</summary>
-  </entry>
-  <entry>
-    <title>改めて、AI時代はシャカリキに働かされる時代だなと思った</title>
-    <id>https://blog.tinect.jp/?p=91668</id>
-    <link href="https://blog.tinect.jp/?p=91668" />
-    <updated>2026-12-14T08:23:49+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>今年の夏頃からだと思うのだが、AIが恐ろしいレベルで優秀になったのを肌で実感するようになった。 それ以前から一部のオタクは「凄い」と言っていたが、僕のような一般人ですらもう小難しい指示出しなんてする必要が無いようになってきた。 例えば少し前なら、ある領域の医学論文を検索すると、ハブとなるような中心論...</summary>
   </entry>
 </feed>
