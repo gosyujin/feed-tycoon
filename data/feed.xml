@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-14T16:30:19.825599+09:00</updated>
+  <updated>2026-12-14T17:00:19.840746+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>プルリクエストの影響度判定を Decisions API に置き換えて費用を約 600 分の 1 にした - kickflow Tech Blog</title>
+    <id>https://tech.kickflow.co.jp/entry/2026/12/14/140141</id>
+    <link href="https://tech.kickflow.co.jp/entry/2026/12/14/140141" />
+    <updated>2026-12-14T16:33:42+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>こんにちは、プロダクト開発本部でエンジニアをしている秋山です。 kickflow では、プルリクエストに AI が「影響度ラベル」を付け、影響の小さいものは人のレビューを待たずに自動でマージする仕組みを運用しています。 仕組みの全体像は、EM の森本が以前登壇で紹介しました。 speakerdeck.com この記事は、その中の「...</summary>
+  </entry>
+  <entry>
+    <title>はてなブログへの不正アクセスについてまとめてみた - piyolog</title>
+    <id>https://piyolog.hatenadiary.jp/entry/2026/12/14/144323</id>
+    <link href="https://piyolog.hatenadiary.jp/entry/2026/12/14/144323" />
+    <updated>2026-12-14T15:51:33+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>2026年12月11日、はてなは「はてなブログ」の脆弱性を悪用した第三者による不正アクセスで、利用者の情報の漏えいとアカウントの不正利用があったと公表しました。ここでは関連する情報をまとめます。 外部URL取得機能から内部サーバーへ到達 2026年12月6日23時33分ごろ、はてなの記録で確認できる最初の不正アクセスが...</summary>
+  </entry>
+  <entry>
+    <title>Googleドライブ、HTMLファイルのWeb公開に対応 Googleサイトで編集</title>
+    <id>https://www.watch.impress.co.jp/docs/news/2164497.html</id>
+    <link href="https://www.watch.impress.co.jp/docs/news/2164497.html" />
+    <updated>2026-12-14T13:08:17+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Googleドライブ、HTMLファイルのWeb公開に対応 Googleサイトで編集</summary>
+  </entry>
   <entry>
     <title>AI で前提が変わったので、プロダクトエンジニア指針を作った - READYFOR Tech Blog</title>
     <id>https://tech.readyfor.jp/entry/readyfor-product-engineer-guideline-202607</id>
@@ -506,9 +530,9 @@
     <title>情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた</title>
     <id>https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws</id>
     <link href="https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws" />
-    <updated>2026-12-13T11:19:27+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>アドベントカレンダーで、気になる記事を見つけました。📰 年末年始のバイブコーディングの記事です（この後は「元の記事」と書きます）。AI に年賀状の住所録アプリを 1 人用で作ってもらい、後から複数人で使えるようにログイン機能を載せたら、ログインした人が URL の番号を書き換えるだけで、他人の宛先が見えてしまうアプリになっていた、という話です。 他人の住所が見えるので、これは情報漏洩にあたります。…</summary>
+    <updated>2026-12-13T22:20:11+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>🎍 はじめに：この記事を見て、思ったこと アドベントカレンダーで、気になる記事を見つけました。📰 年末年始のバイブコーディングの記事です（この後は「元の記事」と書きます）。AI に年賀状の住所録アプリを 1 人用で作ってもらい、後から複数人で使えるようにログイン機能を載せたら、ログインした人が URL の番号...</summary>
   </entry>
   <entry>
     <title>Snowflake App Runtimeでアプリを作る時のつまずきポイント</title>
@@ -778,32 +802,8 @@
     <title>還暦が見えてきたエンジニアの現実</title>
     <id>https://zenn.dev/moshjp/articles/42dab8d7d0a429</id>
     <link href="https://zenn.dev/moshjp/articles/42dab8d7d0a429" />
-    <updated>2026-12-12T08:00:07+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>MOSHでソフトウェアエンジニアをしている masuyama です。 この記事はMOSHアドベントカレンダー12日目の記事です。 本日はネタ枠なので、気楽に読んでください。 今年、なんとサグラダ・ファミリアの主塔の外観が出来上がり、完成する可能性が見えてきました。生きている間には完成しないだろうと聞いていたのですが、いつかは出来上がるものなんですね。このままAIが順調に進化したら、家庭用の、四次元…</summary>
-  </entry>
-  <entry>
-    <title>年の瀬に振り返るインターネットにおけるいくつかの死 - YAMDAS現更新履歴</title>
-    <id>https://yamdas.hatenablog.com/entry/20261207/some-deaths-in-the-internet</id>
-    <link href="https://yamdas.hatenablog.com/entry/20261207/some-deaths-in-the-internet" />
-    <updated>2026-12-07T13:39:26+09:00</updated>
+    <updated>2026-12-12T08:41:54+09:00</updated>
     <category term="はてブ IT" />
-    <summary>qianchong.hatenablog.com 「おやすみ、インターネットの時代」を受けて書かれたものだが、ブログでこういう反応をいただけること自体尊いと思ってしまう。 ワタシは「インターネットの死」について書いたが、劇的ではなくても、インターネットの一部は今も死につつある（一方で生まれるものもある？）。今年も終わり近...</summary>
-  </entry>
-  <entry>
-    <title>PQC Beta Program</title>
-    <id>https://www.yubico.com/pqc-beta-program/</id>
-    <link href="https://www.yubico.com/pqc-beta-program/" />
-    <updated>2026-12-03T15:47:36+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>The next-gen YubiKey is in Beta, with post-quantum cryptography built in. A new secure element. NIST-standard post-quantum algorithms. Open to developers and early adopters starting November 3, 2026.…</summary>
-  </entry>
-  <entry>
-    <title>28卒から始まる、ホワイトカラーの就職氷河期 ― AIが消した「新人の仕事」｜久松剛</title>
-    <id>https://comemo.nikkei.com/n/ne8180f317e4a</id>
-    <link href="https://comemo.nikkei.com/n/ne8180f317e4a" />
-    <updated>2026-12-13T14:58:56+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>就活の早期化が、また問題になっています。内定出しのタイミングは年々早まっていて、採用に関わる立場からすると、毎年のキャッチアップが大変だというのが正直なところです。 従来は、サマーインターンで母集団を形成し、その後に本選考が始まる流れでした。28卒では、それより早く動いている会社があります。形骸化し...</summary>
+    <summary>MOSHでソフトウェアエンジニアをしている masuyama です。 この記事はMOSHアドベントカレンダー12日目の記事です。 本日はネタ枠なので、気楽に読んでください。 前置き 今年、なんとサグラダ・ファミリアの主塔の外観が出来上がり[1]、完成する可能性が見えてきました。生きている間には完成しないだろうと聞いていたの...</summary>
   </entry>
 </feed>
