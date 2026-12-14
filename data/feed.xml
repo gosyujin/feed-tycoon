@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-14T23:00:16.129617+09:00</updated>
+  <updated>2026-12-14T23:30:16.130527+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>「7-Zip 26.06」で修正された脆弱性は任意コード実行につながるおそれ ～ZDIが公表／CAB形式のファイルを解析する際、未初期化のメモリにアクセスしてしまう問題</title>
+    <id>https://forest.watch.impress.co.jp/docs/news/2164383.html</id>
+    <link href="https://forest.watch.impress.co.jp/docs/news/2164383.html" />
+    <updated>2026-12-14T17:34:14+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>「7-Zip 26.06」で修正された脆弱性は任意コード実行につながるおそれ ～ZDIが公表／CAB形式のファイルを解析する際、未初期化のメモリにアクセスしてしまう問題</summary>
+  </entry>
+  <entry>
+    <title>2026年のMisskey開発ハイライト | gihyo.jp</title>
+    <id>https://gihyo.jp/article/2026/12/misskey-26</id>
+    <link href="https://gihyo.jp/article/2026/12/misskey-26" />
+    <updated>2026-12-14T10:36:04+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>本連載は分散型マイクロブログ用オープンソースソフトウェアMisskeyの開発に関する紹介と、関連するWeb技術について解説を行っています。 今年も開発を応援いただき、また本連載をご愛読いただきありがとうございました！ 今年の取り組みについて、技術的な視点で紹介します。 AIとセキュリティ 今年最も大きかったトピ...</summary>
+  </entry>
   <entry>
     <title>「速く正しく作る」から「速く届ける」へ ─ AI 駆動開発の組織が直面した、2 つの問題と打ち手 ─</title>
     <id>https://speakerdeck.com/starfish719/hayaku-tadashiku-tsukuru-kara-hayaku-todokeru-he</id>
@@ -789,21 +805,5 @@
     <updated>2026-12-14T06:33:16+09:00</updated>
     <category term="はてブ IT" />
     <summary>サイバーセキュリティ企業のTracebitは、テトリスやブロック崩しなどの古典的なビデオゲームが、AIを使ったサイバー攻撃を遅らせる可能性があるとする実験結果を発表しました。 この実験では、AIエージェントに脆弱なAWS環境のセキュリティ評価を2時間の制限時間内に行うよう指示しました。目標とされたのはデータアクセ...</summary>
-  </entry>
-  <entry>
-    <title>EUのケージ飼い・雄ひよこ殺処分禁止案をめぐり、卵の価格高騰の影響を懸念する意見が相次ぐが、孵化前判別技術の普及や病気の感染防止の観点からはむしろコストは安くなる？</title>
-    <id>https://togetter.com/li/2782791</id>
-    <link href="https://togetter.com/li/2782791" />
-    <updated>2026-12-13T18:02:46+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>ひきこうもり @Hikikomori_ 欧州での雄ひよこの殺処分禁止。 決定した人たちは自分のやさしさに満足してるかもしれないけど、今後それ以外のみんなは卵をものすごく高価な値段で買わないといけないわけで、 「地獄への道は善意で舗装されている」という言葉を思い出してしまう 2026-12-12 18:01:50 EU、鶏のケージ飼いと...</summary>
-  </entry>
-  <entry>
-    <title>marmot: a Go compiler built on MLIR and LLVM</title>
-    <id>https://marmot.gaurav.zip/</id>
-    <link href="https://marmot.gaurav.zip/" />
-    <updated>2026-12-13T14:33:08+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Same Go, smaller and faster binariesmarmot is a Go compiler built on MLIR and LLVM. It builds your existing code and modules with Go’s own standard library, and its binaries are smaller and faster tha…</summary>
   </entry>
 </feed>
