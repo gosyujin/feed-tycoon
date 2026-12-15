@@ -2,10 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-15T11:00:14.964663+09:00</updated>
+  <updated>2026-12-15T11:30:17.572643+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>AIと証明の時代にこそGoでプロパティベーステストを書こう - YAMAGUCHI::weblog</title>
+    <id>https://ymotongpoo.hatenablog.com/entry/2026/12/15/090000</id>
+    <link href="https://ymotongpoo.hatenablog.com/entry/2026/12/15/090000" />
+    <updated>2026-12-15T09:20:09+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめに こんにちは、Grafana Labsでデベロッパーアドボケイトをしているものです。この記事はGo Advent Calendar 2026の15日目の記事です。 私は2023年に、Fred Hebert1の『Property-Based Testing with PropEr, Erlang, and Elixir』を『実践プロパティベーステスト ― PropErとErlang/Elix…</summary>
+  </entry>
+  <entry>
+    <title>【福田昭のセミコン業界最前線】 SSDが足りないからHDDが売れる、2026年はPC向け3.5インチも14.5%増</title>
+    <id>https://pc.watch.impress.co.jp/docs/column/semicon/2164522.html</id>
+    <link href="https://pc.watch.impress.co.jp/docs/column/semicon/2164522.html" />
+    <updated>2026-12-15T06:18:06+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>【福田昭のセミコン業界最前線】 SSDが足りないからHDDが売れる、2026年はPC向け3.5インチも14.5%増</summary>
+  </entry>
+  <entry>
+    <title>Unity 6.6 Content Directories でアセット基盤を組んで分かった、うまくハマった点と課題に感じた点</title>
+    <id>https://zenn.dev/watabe_h/articles/unity-content-directories-asset</id>
+    <link href="https://zenn.dev/watabe_h/articles/unity-content-directories-asset" />
+    <updated>2026-12-15T00:04:42+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>Applibot Advent Calendar 2026 の15日目の記事です。 こんにちは。株式会社アプリボットの新卒クライアントエンジニアの渡部です。 この記事では、Unity 6.6 で正式導入された Content Directories を用いて、ミニマムなアセット基盤を組み込んだ事例を基に、実装を通して感じたうまくハマった点と課題に感じた点をまとめます。 Unity 6.6 で正式導…</summary>
+  </entry>
+  <entry>
+    <title>画像モデルのバックボーンを選ぶときに考えていること</title>
+    <id>https://zenn.dev/ca_kagglers/articles/image-backbone-selection</id>
+    <link href="https://zenn.dev/ca_kagglers/articles/image-backbone-selection" />
+    <updated>2026-12-15T00:00:07+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は Kaggle Advent Calendar 2026 の 15 日目の記事です。 実務にも通じる話をしていますが、主に Kaggle のコンペティションを例に話をしています 画像バックボーン選びでは、まず「何を目的にモデルを選ぶのか」を明確にすることが大切 ベースライン作成やアイデア検証の段階では、初めから最強モデルを狙うより軽量で実験サイクルを速く回せるモデルを優先する モデル候補…</summary>
+  </entry>
+  <entry>
+    <title>AIは自分の推測に合う情報ばかりを検索する傾向があり推論レベルを高めると悪化するという調査結果</title>
+    <id>https://gigazine.net/news/20261214-ai-search-smuggling/</id>
+    <link href="https://gigazine.net/news/20261214-ai-search-smuggling/" />
+    <updated>2026-12-14T20:04:32+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>生成AIにはウェブ検索を実行して回答の正確性を高める機能が備わっています。しかし、AIが調査する前に答えを推測し、自らの推測に合致する情報を優先的に集めてしまうことをペンシルベニア大学ウォートン校の研究員であるダン・シャピロ氏が報告しています。 Search Smuggling: How Your AI Rigs Its Research to Prove...</summary>
+  </entry>
   <entry>
     <title>AI時代のコードレビューで大切にしたいこと - iimon TECH BLOG</title>
     <id>https://tech.iimon.co.jp/entry/2026/12/15</id>
@@ -765,45 +805,5 @@
     <updated>2026-12-14T04:18:25+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>はじめに Google Cloud の Gemini platform の Computer use を使うと、モデルが画面のスクリーンショットを見て、クリックや入力などの操作を返してくれます（Computer use）。 今回は、記事用に作った管理画面の試験9項目を G...</summary>
-  </entry>
-  <entry>
-    <title>【Gemini Deferred tier】料金ページで「非対応」の Hydrogen が通った</title>
-    <id>https://qiita.com/TaichiYamasaki/items/5d554139bfd2526c1f93?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/TaichiYamasaki/items/5d554139bfd2526c1f93?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-14T04:07:33+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに Google Cloud の Gemini platform で、Deferred tier が2026年11月16日に GA になりました（Deferred tier のドキュメント）。Deferred tier は、標準の従量課金（Standard PayG...</summary>
-  </entry>
-  <entry>
-    <title>技術コミュニティに参加~登壇~運営してきたけど、エンジニアとして何が変わった？</title>
-    <id>https://qiita.com/kuracchi_enj/items/66e74a7d5261fd2c13be?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/kuracchi_enj/items/66e74a7d5261fd2c13be?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-14T00:03:05+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>どうもこんにちは。 この記事は、「人が書きましたカレンダー Advent Calendar 2026」のシリーズ3の10日目の記事として執筆しています。 はじめに こんな思いでこの記事を書いています。 技術コミュニティというものがあることを知ってほしい コミュニテ...</summary>
-  </entry>
-  <entry>
-    <title>AIが精査した検証観点に対しての課題と対応</title>
-    <id>https://qiita.com/yamanao/items/8ee551b18b1d507bc83f?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/yamanao/items/8ee551b18b1d507bc83f?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-13T07:08:29+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>◆はじめに 記事を開いていただきありがとうございます！ アドベントカレンダーは4回目の参加となります。 今回、私がQAとして関わっているプロジェクトにて、AIによる検証観点の精査を導入した際に発生した問題と対応に関してのまとめを記事に起こしました。 今後、似たような形でA...</summary>
-  </entry>
-  <entry>
-    <title>AIより怖いのは「仕組みを知らずにコードを書く人間」かもしれない話</title>
-    <id>https://qiita.com/sapi_kawahara/items/b42527a34e6bbad0036e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/sapi_kawahara/items/b42527a34e6bbad0036e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-13T07:05:49+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに 先日の記事、2026年12月、まだAIに仕事は奪われないと思う理由と、車に轢かれた5分間の話 に対しての人間はどうなのか？というポエム記事です。 「人間は100兆のシナプスを持っていて、AIにはまだ遠い」「人間はしぶとい」という話には、大きく頷く部分があります。...</summary>
-  </entry>
-  <entry>
-    <title>AWS試験で習ったIAM、ユーザーの登録はIdentity Centerを使うべき理由</title>
-    <id>https://qiita.com/namatya/items/82c095a549cdcd99fdea?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/namatya/items/82c095a549cdcd99fdea?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-13T01:07:50+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>AWSの試験でIAMは勉強したけど、「IAM Identity Center」ってさらっと流されて終わっちゃいませんでしたか？ IAMと何が違うの？ 一緒に使っていいものなの？ 私自身、ずっとモヤモヤしていました。 今回は、IAMとIAM Identity Centerの違...</summary>
   </entry>
 </feed>
