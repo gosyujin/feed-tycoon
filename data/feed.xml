@@ -2,10 +2,42 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-15T16:00:14.599946+09:00</updated>
+  <updated>2026-12-15T16:30:14.079346+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Distrolessは侵入後の攻撃をどこまで防げるか ― AWS Fargateでの検証 - NTT WEST Engineers' Blog</title>
+    <id>https://engineers.ntt-west.co.jp/entry/2026/12/15/093000</id>
+    <link href="https://engineers.ntt-west.co.jp/entry/2026/12/15/093000" />
+    <updated>2026-12-15T13:55:49+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>この記事はNTTWEST Engineer's Blogアドベントカレンダー2026、15日目の記事です。 免責事項 本記事は学習目的で執筆されています。 本記事をもとに実環境へ悪用することは決して行わないでください。 NTT西日本 セキュリティ＆トラスト部所属の片野田です。 コンテナイメージから不要なプログラムやファイルを除き、攻...</summary>
+  </entry>
+  <entry>
+    <title>プログラミングを勉強してみて思ったこと</title>
+    <id>https://anond.hatelabo.jp/20261215101609</id>
+    <link href="https://anond.hatelabo.jp/20261215101609" />
+    <updated>2026-12-15T10:16:49+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>ごく簡単なコードを書いたらそれが画面上に反映される ↑楽しい ググりながらかなり頑張って多少複雑なものを書いてうまく動く ↑まだ楽しい 中身は理解しきれないもののフレームワークやライブラリを導入して便利な機能を活用し、作りたい車輪を再発明 ↑まあ……充実感はあるか Docker、Github、vite、AWS... ↑なんかさ、こ...</summary>
+  </entry>
+  <entry>
+    <title>Siri AIで試すべき10のこと</title>
+    <id>https://www.apple.com/jp/newsroom/2026/12/things-to-try-with-siri-ai/</id>
+    <link href="https://www.apple.com/jp/newsroom/2026/12/things-to-try-with-siri-ai/" />
+    <updated>2026-12-15T07:45:45+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Siri AIがさらに便利になり、Apple製品でかつてないほど簡単にタスクをこなせるようになります。 本日提供されるソフトウェアアップデートにより、Siri AIがさらに便利になり、Apple製品でかつてないほど簡単にタスクをこなせるようになります。 Apple Intelligenceを基盤とし、プライバシーを中核に据えて作られたSiri ...</summary>
+  </entry>
+  <entry>
+    <title>SAEnguine: Wifi Auth Bypass (and more) on Mediatek Routers</title>
+    <id>https://subjective.work/blog/saenguine/en.html</id>
+    <link href="https://subjective.work/blog/saenguine/en.html" />
+    <updated>2026-12-12T21:27:46+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>God, grant me the serenity to accept the things I cannot change, courage to change the things I can, and wisdom to know the difference. Attributed to Reinhold Niebuhr Mediatek's proprietary Wifi drive…</summary>
+  </entry>
   <entry>
     <title>AnthropicのAI倫理研究でClaudeが生成した独自言語「Gaberil」を言語専門家が解読</title>
     <id>https://gigazine.net/news/20261215-claude-mystery-language/</id>
@@ -773,37 +805,5 @@
     <updated>2026-12-14T13:12:07+09:00</updated>
     <category term="はてブ IT" />
     <summary>AIの性能向上によってソフトウェアなどの脆弱性の報告数が劇的に増加しています。こうした状況は攻撃者に悪用されかねないと危惧するところですが、Anthropicは「長期的には防衛側有利に働く」と主張しています。 Giving defenders the advantage in the AI transition | Claude by Anthropic https://claude.com/ja…</summary>
-  </entry>
-  <entry>
-    <title>AppleはiPhone20周年を迎える2027年に過去最大の製品発表を計画している</title>
-    <id>https://gigazine.net/news/20261214-apple-2027-product-roadmap-iphone-20th/</id>
-    <link href="https://gigazine.net/news/20261214-apple-2027-product-roadmap-iphone-20th/" />
-    <updated>2026-12-14T11:33:13+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>AppleはiPhone発売20周年を記念して、2027年に過去最大規模の新製品発表を計画していると、Appleの内部情報に精通したBloombergのマーク・ガーマン記者が報じています。 Apple 2027 Product Roadmap: iPhone 20, Glasses, Robot, M7; iOS 28 Multitasking - Bloomberg https://www.bl…</summary>
-  </entry>
-  <entry>
-    <title>GoogleのAI生成コンテンツ検出ツール「SynthID Detector」がC2PAに対応、画像や動画の作成元・編集履歴も確認可能に</title>
-    <id>https://gigazine.net/news/20261214-contents-credentials-google-synthid-detector/</id>
-    <link href="https://gigazine.net/news/20261214-contents-credentials-google-synthid-detector/" />
-    <updated>2026-12-14T10:58:05+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Googleが2026年12月10日、AIで生成されたコンテンツを検出するツール「SynthID Detector」をアップデートしました。従来の電子透かしによるAI生成コンテンツの検出に加え、画像・動画・音声の作成元や編集履歴などを記録する国際規格「C2PA」に対応し、コンテンツがどのように作られたのかをより詳しく調べられるように...</summary>
-  </entry>
-  <entry>
-    <title>NVIDIA製AIサーバー「B300」の価格が中国の闇市場で高騰し4億円台に、アメリカによる規制の影響を受け</title>
-    <id>https://gigazine.net/news/20261214-nvidia-chip-prices-in-china-black-market/</id>
-    <link href="https://gigazine.net/news/20261214-nvidia-chip-prices-in-china-black-market/" />
-    <updated>2026-12-14T10:19:22+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>中国への輸出が制限されているNVIDIA製のAI用途向けサーバー・B300が、アメリカによる規制の影響を受けて入手が難しくなり、闇市場で270万ドル(約4億3500万円)もの高値に達していると報じられています。 Nvidia Chip Prices Jump in China Black Market After US Curbs - Bloomberg https://www.bloomberg…</summary>
-  </entry>
-  <entry>
-    <title>フォントの向こう側にある仕事。 ウェブデザイナー後藤健人×タイプディレクター松尾大樹 | AXIS Web | デザインの視点で、人間の可能性や創造性を伝えるメディア</title>
-    <id>https://www.axismag.jp/posts/2026/12/730910.html</id>
-    <link href="https://www.axismag.jp/posts/2026/12/730910.html" />
-    <updated>2026-12-09T15:05:30+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>デザイナーにとって、日々の仕事に欠かせないフォント。その選定にはどのような視点が求められ、完成した書体が使い手の手元に届くまでには、どのような試行錯誤や工夫があるのだろう。使い手とつくり手、それぞれの視点から、デザインと書体の関係をひも解いていく。 後藤健人（左）と松尾大樹。Photos by Kentaro Hatt...</summary>
   </entry>
 </feed>
