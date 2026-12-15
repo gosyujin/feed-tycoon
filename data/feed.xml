@@ -2,10 +2,42 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-15T18:30:15.571369+09:00</updated>
+  <updated>2026-12-15T19:00:15.186521+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>人間には普通に読めるのにAIが読み取ると意味不明な文字列になるフォント「Sans AI」が登場</title>
+    <id>https://gigazine.net/news/20261215-sans-ai/</id>
+    <link href="https://gigazine.net/news/20261215-sans-ai/" />
+    <updated>2026-12-15T16:27:29+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>オーストラリアのRMIT大学が、人間には普通の文章として読める一方でAIによるテキストの自動収集を妨げるフォント「Sans AI」を公開しました。著作物が無断でAIの学習に利用されるのを防ぐことを目的として開発されたもので、ウェブサイトやPDFに適用できます。 Sans AI - RMIT University https://www.rmit.edu.au/abou...</summary>
+  </entry>
+  <entry>
+    <title>チャームの出現でAIとデバイスの環境はどうかわるか？｜深津 貴之 (fladdict)</title>
+    <id>https://note.com/fladdict/n/n5022f1fbfe3c</id>
+    <link href="https://note.com/fladdict/n/n5022f1fbfe3c" />
+    <updated>2026-12-15T14:19:45+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>MetaがMuse Charmというデバイスを出した。 これがスマホ以来のデバイス革命になるのではないかと、結構気になっている。 正確にはCharmそのものというより、Charm的なデバイスが成功することで、AIとデバイスをめぐるゲームのルールが変わるのではないか。 Muse Charmとは？ Muse Charmは、MetaのパーソナルAIであるMus...</summary>
+  </entry>
+  <entry>
+    <title>OpenAIが音声でPCをリアルタイムに操作できるAI機能「Skydive」を発表、従来より最大26倍の応答速度を実現</title>
+    <id>https://gigazine.net/news/20261215-openai-skydive/</id>
+    <link href="https://gigazine.net/news/20261215-openai-skydive/" />
+    <updated>2026-12-15T11:47:34+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>OpenAIは2026年12月14日、音声やテキストで指示するだけでPCをリアルタイムに操作できるChatGPTの新機能「Skydive」を発表しました。従来のコンピューター操作機能と比較して最大26倍の応答速度を実現しており、ユーザーはAIと同じ画面を見ながら共同で作業を進めることができます。一方で、ChatGPTやCodexの利用枠を大...</summary>
+  </entry>
+  <entry>
+    <title>自宅ネットワークの構成を整理した</title>
+    <id>https://shuymn.me/posts/2026-12-14-homelab-network</id>
+    <link href="https://shuymn.me/posts/2026-12-14-homelab-network" />
+    <updated>2026-12-15T01:29:19+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>自宅ネットワークの機器と構成を一新した。以前はYamaha RTX1210・SWX2210-8G・Raspberry Pi 5を中心に動かしていたが、設定の手作業や機器ごとの状態管理が負担になってきたため、NixOS・OpenTofu・OpenWrtで全体を宣言的に管理できる形へ切り替えた。 項目 旧構成 新構成 ルーター Yamaha RTX1210 ThinkCentre M720q (...</summary>
+  </entry>
   <entry>
     <title>【重要】お客さま情報の漏洩に関するお知らせ | トレンドマイクロ</title>
     <id>https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html</id>
@@ -773,37 +805,5 @@
     <updated>2026-12-14T11:52:59+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>リポジトリ設定を宣言的に管理する「reco」というCLIツールを作ったので紹介します。 GitHubでリポジトリを作ると、最初にいろいろ設定します。たとえばマージ後のブランチ自動削除や、実行可能なアクションの制限などです。設定画面を開いてポチポチするだけですが、リポジトリを作るたびに同じことをしています。メンドクサイです。 さらにゲンナリするのが、GitHubの機能拡張への追従です。昨今はサプライ…</summary>
-  </entry>
-  <entry>
-    <title>60超の事業・約6,500テーブルを支えるDMMのデータ基盤、OKFとモノレポでメタデータ管理を始めました</title>
-    <id>https://zenn.dev/dmmdata/articles/dmm-metadata-management</id>
-    <link href="https://zenn.dev/dmmdata/articles/dmm-metadata-management" />
-    <updated>2026-12-14T11:42:05+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事はDMM Data Blog Advent Calendar 2026 の14日目の記事です。 こんにちは、合同会社DMM.comでデータエンジニアをしている青木です！ 1年後にこの構成のまま運用しているかは正直わかりません。 ただ、大規模なデータ基盤にAIエージェントを繋ごうとしたとき、今まさにぶつかっている設計と悩みの現在地をそのまま書き残しておこうと思います。 60を超える事業のデー…</summary>
-  </entry>
-  <entry>
-    <title>AEL（Agentic Engineering Language）を 個人開発のリポジトリに導入してみた。</title>
-    <id>https://zenn.dev/makadam1a/articles/ael-typescript-monorepo-design</id>
-    <link href="https://zenn.dev/makadam1a/articles/ael-typescript-monorepo-design" />
-    <updated>2026-12-14T09:44:39+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>コーディングエージェント（Claude Code や Codex、Antigravity など）を使って開発していると、設計上の約束が意図せず破られる場面があります。 ARCHITECTURE.md や CLAUDE.md に「ドメイン層から DB を直接触らない」と書いてもコンテキストの中で見落とされたり、過去に却下した設計案を数週間後に再提案されたり、テストが落ちたときに実装ではなくテスト側の…</summary>
-  </entry>
-  <entry>
-    <title>RustとJavaScriptで学ぶWASI 0.3のstream入門</title>
-    <id>https://zenn.dev/chikoski/articles/wasi-0-3-stream-intro</id>
-    <link href="https://zenn.dev/chikoski/articles/wasi-0-3-stream-intro" />
-    <updated>2026-12-14T09:40:06+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>WASI 0.3ではComponent Modelの第一級の型としてstreamが導入されました。この記事ではRustで実装したゲストコンポーネントとJavaScriptのホストを連携させるベンチマークサンプルを使い、単方向ストリームの基本的な扱い方を解説します。 サンプルコードの全体はGitHubのwasm-streamディレクトリに配置しています。このサンプルが扱う要素は次の4点です。 ゲスト…</summary>
-  </entry>
-  <entry>
-    <title>OpenAIがAIで数学の難問「ABC予想」「シャヌエル予想」「拡張リーマン予想」を証明したとする論文を公開、e＋πはやはり超越数なのか</title>
-    <id>https://gigazine.net/news/20261214-openai-math-papers-abc-hypothesis/</id>
-    <link href="https://gigazine.net/news/20261214-openai-math-papers-abc-hypothesis/" />
-    <updated>2026-12-14T13:46:23+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>OpenAIが2026年12月12日、社内のAIモデルを使って数学の難問として知られる「ABC予想」や「拡張リーマン予想」などを証明したとする論文を公開しました。今回の研究には、OpenAIが2026年11月に行列乗算の計算量に関する難問を解決したと発表した際に用いられた数学的理論が応用されています。 math/history.md at main ·...</summary>
   </entry>
 </feed>
