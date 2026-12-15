@@ -2,10 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-15T22:30:17.403588+09:00</updated>
+  <updated>2026-12-15T23:00:17.119341+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>useEffect は経験則に頼らず「外部システムとのやり取りのパターン」に応じて使おう</title>
+    <id>https://zenn.dev/calloc134/articles/react-side-effect-patterns</id>
+    <link href="https://zenn.dev/calloc134/articles/react-side-effect-patterns" />
+    <updated>2026-12-15T19:41:22+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>皆さんこんにちは、かろっくです。 React を使っていて、useEffect の使いどころがいまいちわからないと思ったことはありませんか？ もしくは、「雰囲気で使ってるけど、どういうときに使うべきかを上手く解説できない」という人はいませんか？ それもそのはず、useEffect はそれ単体で覚えるよりも、react では 外部システムとのやり取りをどう書くかという観点で理解する方が、使いどころを…</summary>
+  </entry>
+  <entry>
+    <title>Sakana AI、エージェントハーネス「Sakana Code」 オープンソースで公開、先着でクレジット10ドル分も無料提供</title>
+    <id>https://www.itmedia.co.jp/aiplus/article/2612/15/2000004039/</id>
+    <link href="https://www.itmedia.co.jp/aiplus/article/2612/15/2000004039/" />
+    <updated>2026-12-15T18:21:53+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Sakana AIは12月15日、オープンソースのコーディングエージェント「Sakana Code」を発表した。同社のAIモデル「Sakana Fugu」に最適化しており、コアエンジンとCLIは「Apache 2.0」の下、GitHubで公開する。まずはmacOS向けアプリとmacOS／Linux向けCLIとして展開する。 コーディングの支援に加え、資料やスプレッドシー...</summary>
+  </entry>
+  <entry>
+    <title>「中高生 Ruby プログラミングコンテスト 2026」受賞者が決定！ - Qiita Zine</title>
+    <id>https://qiita.com/official-columns/event/202612-ruby-procon-2026/</id>
+    <link href="https://qiita.com/official-columns/event/202612-ruby-procon-2026/" />
+    <updated>2026-12-15T14:59:45+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>「中高生 Ruby プログラミングコンテスト 2026」受賞者が決定！ こんにちは！Qiita Zine編集部です。 2026年11月28日（土）に、「中高生Rubyプログラミングコンテスト2026」最終審査発表会が開催されました。数多くの方に最終審査会会場にご来場いただき、リアル開催ならではの和やかな空気の中、熱のこもった審査が行わ...</summary>
+  </entry>
+  <entry>
+    <title>ソフトバンク、iPhoneの画面左上に「イベント名」を表示 第1弾はSpotifyのライブ</title>
+    <id>https://japan.cnet.com/article/35256371/</id>
+    <link href="https://japan.cnet.com/article/35256371/" />
+    <updated>2026-12-15T14:51:51+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>ソフトバンクは12月15日、iPhoneやiPadの画面左上にイベント名や会場名を表示する取り組みを始めると発表した。対象のイベント会場で同社の「5G SA」に接続すると、ロック画面などの通信事業者名が表示される部分に、イベント名などが加わる。 「SoftBank」の隣にイベント名などが入る。ソフトバンクがChatGPTで作成した...</summary>
+  </entry>
+  <entry>
+    <title>Playwright で操作マニュアルを自動生成する (2/3) — 実装編：1 つの内容定義からヘルプ・Markdown・画像を作る</title>
+    <id>https://zenn.dev/motowo/articles/playwright-manual-auto-generation-2</id>
+    <link href="https://zenn.dev/motowo/articles/playwright-manual-auto-generation-2" />
+    <updated>2026-12-15T08:05:50+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>画面の文言を 1 か所変えると、アプリ内ヘルプと手順書と画像の 3 か所が古くなります。この回では、TypeScript の内容定義を 1 つだけ書き、そこからアプリ内ヘルプ・Markdown の手順書・赤枠と番号の付いたスクリーンショットの 3 つを作ります。撮影したい画面の状態は URL で再現し、Playwright で撮って注釈（赤枠と番号）を重ねます。公式の toHaveScreensh…</summary>
+  </entry>
   <entry>
     <title>Google、Gmailなどへの他社AIのアクセスを規制 指定の接続方法を義務化</title>
     <id>https://japan.cnet.com/article/35256400/</id>
@@ -765,45 +805,5 @@
     <updated>2026-12-14T20:53:40+09:00</updated>
     <category term="はてブ IT" />
     <summary>LinuxもNVIDIAのドライバーも使わず、PCの起動直後からGPUでローカルLLMを動かす「llm.asm」が、GeForce RTX 3090に対応しました。開発者はアリババのオープンウェイトモデル「Qwen4-35B-A3B」を1枚のRTX 3090で動かし、毎秒145～150トークンの生成速度を計測したと公表しています。 llm.asmは、x86-64のアセンブリ言語...</summary>
-  </entry>
-  <entry>
-    <title>GPT-6.3 Astraに「絶対シュトゥーカ」を解説してもらう。｜ミトKeY(MeatKey)</title>
-    <id>https://note.com/mi6242/n/n3e2077f09036</id>
-    <link href="https://note.com/mi6242/n/n3e2077f09036" />
-    <updated>2026-12-14T23:57:31+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>2026年12月11日(現地時間)、OpenAIからGPT-6.3 Astraが出た。GPT-6.2 Astraの不評を巻き戻すのと、GoogleのGemini Neonがあまりにも好評であり、安定のOpus5.5/Fable5.2に対する、最強カードを創立11周年を記念してリリース。 その実力を、数学分野でみてみる。お題は、ABC問題に関わる、「絶対シュトゥーカ」について、...</summary>
-  </entry>
-  <entry>
-    <title>デンマーク発オープンソースSNS「Theta」、わずか3日間で9万8000人が登録</title>
-    <id>https://japan.zdnet.com/article/35256298/</id>
-    <link href="https://japan.zdnet.com/article/35256298/" />
-    <updated>2026-12-14T11:32:53+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>デンマークの非営利オープンソースSNS「Theta」は、ベータ版の公開からわずか3日間でアカウント登録数が9万8000件に達した。2028年末までに5万件の登録を目指していた。悪くない滑り出しだ。 Thetaが支持を集めた理由 Thetaは、Facebookよりも優れたものを作ろうとしているわけではない。クラブや地域コミュニティー、学...</summary>
-  </entry>
-  <entry>
-    <title>Paco: コピペがもっと楽になるMacのクリップボード管理アプリ</title>
-    <id>https://paco.tools/ja</id>
-    <link href="https://paco.tools/ja" />
-    <updated>2026-12-14T23:08:12+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>ダウンロードPacoはmacOSでのみ利用できますダウンロードリンクをコピーコピーしましたmacOS 26〜 · Apple silicon</summary>
-  </entry>
-  <entry>
-    <title>ソフトバンク、「真の5G」でドコモを引き離す 「なんちゃって5G」が奏功か (1/5)</title>
-    <id>https://ascii.jp/elem/000/004/460/4460154/</id>
-    <link href="https://ascii.jp/elem/000/004/460/4460154/" />
-    <updated>2026-12-14T10:44:50+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>最近、ソフトバンクのiPhoneやiPadではアンテナ表示の部分に「SoftBank 5G SA」と表示される時がある。 文字通り、「5G SA」につながっていることを知らせるものだ。 同じ「5G」でもパフォーマンスに差 この5G SA、「5G Standalone（スタンドアローン）」スマホ業界の一部では「真の5G」と呼ばれている。5G専用の設備だ...</summary>
-  </entry>
-  <entry>
-    <title>GitHub - rokartur/rscode: Visual Studio Code, rebuilt in Rust</title>
-    <id>https://github.com/rokartur/rscode</id>
-    <link href="https://github.com/rokartur/rscode" />
-    <updated>2026-12-13T21:00:10+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Visual Studio Code, rebuilt in Rust Download · Benchmark · Coverage · Translation · Build VS Code 1.150.0 rebuilt as a native app in Rust on GPUI. The workbench, editor and services are Rust; extensio…</summary>
   </entry>
 </feed>
