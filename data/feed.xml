@@ -2,10 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-16T01:00:15.509206+09:00</updated>
+  <updated>2026-12-16T01:30:16.916788+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Claude Projects が便利すぎて Claude Code+Agent View から乗り換えた話</title>
+    <id>https://speakerdeck.com/diggymo/claude-projects-ga-benri-sugi-te-claude-code-agent-view-kara-norikaeta-hanashi</id>
+    <link href="https://speakerdeck.com/diggymo/claude-projects-ga-benri-sugi-te-claude-code-agent-view-kara-norikaeta-hanashi" />
+    <updated>2026-12-15T23:57:38+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Claude Code開発ノウハウ大公開スペシャル#2 by クラスメソッド で発表した内容です。 https://classmethod.connpass.com/event/414341/</summary>
+  </entry>
+  <entry>
+    <title>「脆弱性対策は凡事徹底」を PHPer ウィンター Meetup! で発表しました - Shin x Blog</title>
+    <id>https://blog.shin1x1.com/entry/vulnerability-phperwintermeetup2026</id>
+    <link href="https://blog.shin1x1.com/entry/vulnerability-phperwintermeetup2026" />
+    <updated>2026-12-15T23:33:13+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>2026/12/11 にオンラインで開催された PHPer ウィンター Meetup! 〜ぺちこん関西 応援リレーセッション〜 にて、「脆弱性対策は凡事徹底」を発表してきました。 発表資料 アプリケーション自体の脆弱性ではなく、依存パッケージやサーバ、インフラといった実行基盤に関する脆弱性対策についてお話ししました。 ご紹介し...</summary>
+  </entry>
+  <entry>
+    <title>半年前からCrashlyticsをほぼ開かなくなった話</title>
+    <id>https://zenn.dev/kauche/articles/abd42586d7eff0</id>
+    <link href="https://zenn.dev/kauche/articles/abd42586d7eff0" />
+    <updated>2026-12-15T12:55:18+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事はカウシェAdvent Calendar 2026 2枚目の15日目の記事です。 こんにちはカウシェでエンジニアをしている自動化大好きなやましゅんです。 Crashlyticsでメトリクスチェックする作業は、開発経験やプロジェクト理解度にかなり依存する作業だと感じています。 そこでこの判断をAIで仕組み化し半年ほど運用してきたので、その仕組みと運用しながら変えてきたことをまとめます。 判定…</summary>
+  </entry>
+  <entry>
+    <title>Snowflakeデータ分析基盤にdbtでデータコントラクトを実装する#1</title>
+    <id>https://zenn.dev/dataheroes/articles/8499a9eb0b1179</id>
+    <link href="https://zenn.dev/dataheroes/articles/8499a9eb0b1179" />
+    <updated>2026-12-15T11:19:18+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事はSnowflakeアドベントカレンダー(シリーズ2)の15日目の投稿です。 早速ですが、イベントログなどのようにプロダクトの成長とともに進化するデータを データ分析基盤（Snowflake）に取り込んで分析に使っていると、データソース側の変更にどうキャッチアップすればよいか、悩みます... データソース側がプロパティの形を変えると、取り込みや下流のモデルが静かに壊れる モバイルアプリは古…</summary>
+  </entry>
+  <entry>
+    <title>エンジニアに信頼されるPdMになるために、私はシステム構成図を書いた</title>
+    <id>https://zenn.dev/softbank/articles/1ad6f9bea41ecc</id>
+    <link href="https://zenn.dev/softbank/articles/1ad6f9bea41ecc" />
+    <updated>2026-12-14T11:16:39+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>こんにちは。ソフトバンク株式会社でプロダクトマネージャー（PdM）をしている中村友哉です。 現在、主に以下の2つのプロダクトの開発に携わっています。 TASUKI Annotation RAGデータ作成ツール：企業が保有するデータを生成AIで活用しやすい形式に変換し、回答精度の評価・改善を支援するプロダクト 全社RAG基盤：ソフトバンクの社内ナレッジを生成AIから活用できるようにし、社員が業務に必…</summary>
+  </entry>
   <entry>
     <title>Amazonで林士平プロデュースの新連載マンガ11作品配信</title>
     <id>https://av.watch.impress.co.jp/docs/news/2164886.html</id>
@@ -765,45 +805,5 @@
     <updated>2026-12-14T23:36:03+09:00</updated>
     <category term="はてブ IT" />
     <summary>はじめに こんにちは。事業会社でSREをしている oimo です。 この記事は、私がSREとして入社して2か月ほどの頃に、一度見送られていた NAT Gateway の導入をもう一度提案して、なんとか通した話です。 右も左も分からないなかで、しんどかった話です。 背景：送信元のIPを固定したい 私のチームでは、EC2で動いていたバ...</summary>
-  </entry>
-  <entry>
-    <title>ChatGPT 以前と以降で NLP ライブラリはどう変わったのか</title>
-    <id>https://zenn.dev/taishii/articles/b04b20d61347d3</id>
-    <link href="https://zenn.dev/taishii/articles/b04b20d61347d3" />
-    <updated>2026-12-14T12:14:05+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事は CyberAgent AI Lab Advent Calendar 2026 の 14 日目の記事です。 サイバーエージェント AI Lab の池田です！ いきなりですが、ChatGPT が公開されてから 4 年が経ちました。形態素解析のような昔ながらの NLP ライブラリは、もう利用されていないのでは？LLM を使う機会が増加し、要約も翻訳も簡単にできてしまう今、そう思ったことはあり…</summary>
-  </entry>
-  <entry>
-    <title>セコムトラストシステムズのサーバー証明書の失効についてまとめてみた - piyolog</title>
-    <id>https://piyolog.hatenadiary.jp/entry/2026/12/15/074637</id>
-    <link href="https://piyolog.hatenadiary.jp/entry/2026/12/15/074637" />
-    <updated>2026-12-15T07:57:57+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>2026年12月12日、セコムトラストシステムズは同社が発行するSSL/TLSサーバー証明書の一部についてシリアル番号の生成に不備があったとして、12月19日に失効させると公表しました。ここでは関連する情報をまとめます。 起動時刻由来のシードで再現可能なシリアル番号 セコムトラストシステムズ(STS)の証明書発行環境のア...</summary>
-  </entry>
-  <entry>
-    <title>ジャストシステム直販サイトに不正アクセス 最大148万件の会員情報が閲覧可能な状態に</title>
-    <id>https://www.itmedia.co.jp/news/article/2612/15/2000004024/</id>
-    <link href="https://www.itmedia.co.jp/news/article/2612/15/2000004024/" />
-    <updated>2026-12-15T06:43:24+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>ジャストシステムは12月14日、同社直営の通販サイト「Just MyShop」に外部から不正なアクセスがあり、氏名や住所などの会員情報最大148万5216件が閲覧可能な状態にあったと発表した。不正アクセスの原因など詳細は明らかにしていない。 閲覧可能だった情報は、氏名、生年月日、住所、電話番号、メールアドレス、会員種別...</summary>
-  </entry>
-  <entry>
-    <title>【特集】 ソニー時代のVAIOもゴミ袋2枚で捨てられた。窓口は今もソニーだった</title>
-    <id>https://pc.watch.impress.co.jp/docs/topic/feature/2164450.html</id>
-    <link href="https://pc.watch.impress.co.jp/docs/topic/feature/2164450.html" />
-    <updated>2026-12-15T06:42:56+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>【特集】 ソニー時代のVAIOもゴミ袋2枚で捨てられた。窓口は今もソニーだった</summary>
-  </entry>
-  <entry>
-    <title>GMOアリーナさいたま 社会的信用失墜なら「契約解除」と埼玉知事：朝日新聞</title>
-    <id>https://www.asahi.com/articles/ASVDG25R3VDGUTNB00JM.html</id>
-    <link href="https://www.asahi.com/articles/ASVDG25R3VDGUTNB00JM.html" />
-    <updated>2026-12-14T22:40:46+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>さいたまスーパーアリーナ（さいたま市中央区）の命名権契約を結んでいるGMOインターネットグループが不正アクセスを受けた問題で、大野元裕知事は14日の埼玉県議会で「同社の違法行為や責めに帰すべき事由に…</summary>
   </entry>
 </feed>
