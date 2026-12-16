@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-16T10:30:16.936490+09:00</updated>
+  <updated>2026-12-16T11:00:16.290705+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>AIでも間違える？？SELECTとUPDATEの実行計画の違い - iimon TECH BLOG</title>
+    <id>https://tech.iimon.co.jp/entry/2026/12/16</id>
+    <link href="https://tech.iimon.co.jp/entry/2026/12/16" />
+    <updated>2026-12-16T10:27:49+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>1. はじめに 2. SELECT と UPDATE で実行計画が違う range_optimizer_max_mem_sizeとは 3. 同じ現象を手元で再現する 3.1 検証に使うテーブル 3.2 準備 3.3 下調べのメモリが上限（range_optimizer_max_mem_size）に収まる場合 3.4 下調べのメモリが上限（range_optimizer_max_mem_size）を…</summary>
+  </entry>
+  <entry>
+    <title>「正しく作る」から「速く届ける」へ ─ アウトプットが増えたあとのリードタイム改善と、チームごとのAI活用｜AI Engineering Summit Tokyo 2026 Winter 登壇レポート - Findy Tech Blog</title>
+    <id>https://tech.findy.co.jp/entry/2026/12/16/070000</id>
+    <link href="https://tech.findy.co.jp/entry/2026/12/16/070000" />
+    <updated>2026-12-16T09:46:31+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>こんにちは。ファインディ株式会社でプリンシパルエンジニアをしている戸田です。普段は開発組織のAI推進を専任で担当しています。 AIエージェントを開発フローに組み込み、Pull requestの数が増えてきた組織も多いと思います。ファインディでも、1人あたりのPull request作成数は前年比で2倍を超えました。 一方で、作...</summary>
+  </entry>
+  <entry>
+    <title>情シスと振り返る、今年の“ヤバかった”セキュリティ事件ビッグ5 1位は現場が大騒ぎだったあの騒動 (1/3)</title>
+    <id>https://ascii.jp/elem/000/004/460/4460460/</id>
+    <link href="https://ascii.jp/elem/000/004/460/4460460/" />
+    <updated>2026-12-15T16:12:39+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>間もなく2026年が終わりますが、情シスの皆さんにとってはどんな1年だったでしょうか。TECH.ASCIIが情シスやエンジニアに向けてお届けする交流イベント「ゆるっとナイト」の第9回（2026年12月3日開催）は、“情シス大忘年会”と題して、今年の「セキュリティのヤバかった話ビッグ5」を語り合いました。 2026年は、サイバー...</summary>
+  </entry>
   <entry>
     <title>SaaS管理「ジョーシス」不正アクセス、コロプラで二次被害 認証情報悪用され社内ファイル名流出</title>
     <id>https://www.itmedia.co.jp/news/article/2612/16/2000004065/</id>
@@ -780,29 +804,5 @@
     <updated>2026-12-15T13:00:06+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>この記事は「ウェルスナビ アドベントカレンダー2026」の記事です こんにちは！！今年、2026年にウェルスナビに新卒で入社したQAエンジニアの高良です！ 配属されてから10月頭までは、ウェルスナビのコアサービスや、おつりで資産運用を行う「マメタス」といった既存サービスのテスト実施やテスト設計を担当してきました。 そして、現在は新規プロダクトのQAリードをしています。 本記事ではそんな私が、この半…</summary>
-  </entry>
-  <entry>
-    <title>SuicaとPASMO、27年3月13日に「新しい改札システム」に移行 サーバー型</title>
-    <id>https://www.watch.impress.co.jp/docs/news/2164934.html</id>
-    <link href="https://www.watch.impress.co.jp/docs/news/2164934.html" />
-    <updated>2026-12-15T16:20:08+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>SuicaとPASMO、27年3月13日に「新しい改札システム」に移行 サーバー型</summary>
-  </entry>
-  <entry>
-    <title>次期Windows 11/ServerはレガシーBIOSで起動不能 ～UEFIが必須に／2027年1月上旬のWindows Insiderビルドから、第1世代「Hyper-V」仮想マシンにも影響</title>
-    <id>https://forest.watch.impress.co.jp/docs/news/2164852.html</id>
-    <link href="https://forest.watch.impress.co.jp/docs/news/2164852.html" />
-    <updated>2026-12-15T14:54:53+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>次期Windows 11/ServerはレガシーBIOSで起動不能 ～UEFIが必須に／2027年1月上旬のWindows Insiderビルドから、第1世代「Hyper-V」仮想マシンにも影響</summary>
-  </entry>
-  <entry>
-    <title>プレゼンテーションの自己紹介に意図を持たせる</title>
-    <id>https://zenn.dev/knowledgework/articles/cdca056bf193c0</id>
-    <link href="https://zenn.dev/knowledgework/articles/cdca056bf193c0" />
-    <updated>2026-12-15T12:00:09+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>こんにちは。ナレッジワークの munetoshi です。 この記事は KNOWLEDGE WORK Advent Calendar 2026 の 12/15 の記事です。 この記事では、技術カンファレンスのプレゼンテーションにおける「自己紹介スライド」の作り方について、私なりの考えを述べていきます。 自己紹介のスライドは、タイトルページの次、つまり 2 ページ目に置くのが典型的です。しかし、典型に…</summary>
   </entry>
 </feed>
