@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-17T06:00:16.142227+09:00</updated>
+  <updated>2026-12-17T06:30:17.125224+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>一人で1,000PRの大型リリースでも、スピードと質を両立させる開発プロセス</title>
+    <id>https://zenn.dev/kauche/articles/kauche-launch-speed-and-quality</id>
+    <link href="https://zenn.dev/kauche/articles/kauche-launch-speed-and-quality" />
+    <updated>2026-12-16T12:00:05+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事はカウシェ Advent Calendar 2026 2枚目の16日目の記事です。 今年の5月からカウシェにDeNAより出向社員としてジョインしている passion です。 ジョインして最初の仕事が3ヶ月以上にわたる大型リリースの立ち上げだったため、PdE（プロダクトエンジニア）として企画からリリースまでどのようなプロセスを通って、それぞれにおいて質とスピードを両立させるどんな工夫をした…</summary>
+  </entry>
   <entry>
     <title>【TAC】ARTEXでPaloaltoのCVEの再現検証をしてみた - APC 技術ブログ</title>
     <id>https://techblog.ap-com.co.jp/entry/2026/12/16/214832</id>
@@ -797,13 +805,5 @@
     <updated>2026-12-16T10:56:00+09:00</updated>
     <category term="はてブ IT" />
     <summary>実行ファイルやcoreファイルも、ソースコードと並んで、プログラムの不具合を追う手掛かりです。また、公開された脆弱性情報をもとに、手元のバイナリが影響を受けるか調べることもできます。今回は高機能なバイナリ解析ツールである「radare2」を用いて、情報・文字列・関数・実行時の状態を確認する基本的な方法を紹介...</summary>
-  </entry>
-  <entry>
-    <title>ジョーシスへの不正アクセスとコロプラへの波及についてまとめてみた - piyolog</title>
-    <id>https://piyolog.hatenadiary.jp/entry/2026/12/16/091043</id>
-    <link href="https://piyolog.hatenadiary.jp/entry/2026/12/16/091043" />
-    <updated>2026-12-16T09:24:34+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>2026年12月4日、ジョーシスは「Josys」への第三者による不正アクセスで利用企業が登録した外部アプリケーション連携用のアクセスキーが窃取された可能性があると公表し、12月15日にはコロプラが、この不正アクセスで窃取された認証情報が自社の一部の業務用端末で用いられたと公表しました。ここでは関連する情報をまと...</summary>
   </entry>
 </feed>
