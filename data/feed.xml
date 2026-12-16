@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-16T14:00:16.253495+09:00</updated>
+  <updated>2026-12-16T14:30:15.665354+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>GitHub Actions workflow lockfile を全リポジトリへ一括導入し、Require lockfile ポリシーの適用を進めて見えたこと - ANDPAD Tech Blog</title>
+    <id>https://tech.andpad.co.jp/entry/2026/12/16/100000</id>
+    <link href="https://tech.andpad.co.jp/entry/2026/12/16/100000" />
+    <updated>2026-12-16T11:20:15+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>こんにちは。セキュリティグループの小野寺です。 GitHub Actions workflow lockfile が2026年10月28日に GA となりました。GitHub Actions のセキュリティロードマップ が公開されたときから期待して待っていた方も多いのではないでしょうか。 blog.github.com アンドパッドでは GA から数日後には GitHub Organization…</summary>
+  </entry>
+  <entry>
+    <title>システム障害で一時的に「アナログ回帰」、影響を受けた企業の4割超が電話、3割近くがFAXで対応～帝国データバンク調査</title>
+    <id>https://internet.watch.impress.co.jp/docs/news/2165056.html</id>
+    <link href="https://internet.watch.impress.co.jp/docs/news/2165056.html" />
+    <updated>2026-12-16T07:56:44+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>システム障害で一時的に「アナログ回帰」、影響を受けた企業の4割超が電話、3割近くがFAXで対応～帝国データバンク調査</summary>
+  </entry>
+  <entry>
+    <title>『一人スクラム開発』のすゝめ�──要件定義からテストまでAIとソロで完走した実践記</title>
+    <id>https://speakerdeck.com/harukasakihara/261215-aiengineeringsummittokyowinter2026</id>
+    <link href="https://speakerdeck.com/harukasakihara/261215-aiengineeringsummittokyowinter2026" />
+    <updated>2026-12-15T14:12:17+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>26/12/15 AI Engineering Summit Tokyo 2026 Winterにて登壇 https://ai-engineering-summit-tokyo.findy-tools.io/2026-winter/jp</summary>
+  </entry>
   <entry>
     <title>第939回 Ubuntuで始める高機能バイナリ解析ツール「radare2」入門 | gihyo.jp</title>
     <id>https://gihyo.jp/admin/serial/01/ubuntu-recipe/0939</id>
@@ -726,6 +750,14 @@
     <summary>2026/12/11 にオンラインで開催された PHPer ウィンター Meetup! 〜ぺちこん関西 応援リレーセッション〜 にて、「脆弱性対策は凡事徹底」を発表してきました。 発表資料 アプリケーション自体の脆弱性ではなく、依存パッケージやサーバ、インフラといった実行基盤に関する脆弱性対策についてお話ししました。 ご紹介し...</summary>
   </entry>
   <entry>
+    <title>エンジニアに信頼されるPdMになるために、私はシステム構成図を書いた</title>
+    <id>https://zenn.dev/softbank/articles/1ad6f9bea41ecc</id>
+    <link href="https://zenn.dev/softbank/articles/1ad6f9bea41ecc" />
+    <updated>2026-12-15T14:33:00+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめに こんにちは。ソフトバンク株式会社でプロダクトマネージャー（PdM）をしている中村友哉です。 現在、主に以下の2つのプロダクトの開発に携わっています。 TASUKI Annotation RAGデータ作成ツール：企業が保有するデータを生成AIで活用しやすい形式に変換し、回答精度の評価・改善を支援するプロダクト 全社RAG...</summary>
+  </entry>
+  <entry>
     <title>半年前からCrashlyticsをほぼ開かなくなった話</title>
     <id>https://zenn.dev/kauche/articles/abd42586d7eff0</id>
     <link href="https://zenn.dev/kauche/articles/abd42586d7eff0" />
@@ -740,14 +772,6 @@
     <updated>2026-12-15T11:19:18+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>この記事はSnowflakeアドベントカレンダー(シリーズ2)の15日目の投稿です。 早速ですが、イベントログなどのようにプロダクトの成長とともに進化するデータを データ分析基盤（Snowflake）に取り込んで分析に使っていると、データソース側の変更にどうキャッチアップすればよいか、悩みます... データソース側がプロパティの形を変えると、取り込みや下流のモデルが静かに壊れる モバイルアプリは古…</summary>
-  </entry>
-  <entry>
-    <title>エンジニアに信頼されるPdMになるために、私はシステム構成図を書いた</title>
-    <id>https://zenn.dev/softbank/articles/1ad6f9bea41ecc</id>
-    <link href="https://zenn.dev/softbank/articles/1ad6f9bea41ecc" />
-    <updated>2026-12-14T11:16:39+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>こんにちは。ソフトバンク株式会社でプロダクトマネージャー（PdM）をしている中村友哉です。 現在、主に以下の2つのプロダクトの開発に携わっています。 TASUKI Annotation RAGデータ作成ツール：企業が保有するデータを生成AIで活用しやすい形式に変換し、回答精度の評価・改善を支援するプロダクト 全社RAG基盤：ソフトバンクの社内ナレッジを生成AIから活用できるようにし、社員が業務に必…</summary>
   </entry>
   <entry>
     <title>Amazonで林士平プロデュースの新連載マンガ11作品配信</title>
@@ -780,29 +804,5 @@
     <updated>2026-12-16T00:08:15+09:00</updated>
     <category term="Publickey" />
     <summary>調査会社のアイ・ティ・アールは、日本国内のソフトウェアおよびクラウドサービス市場に関する予測を発表しました。 発表によると、日本国内のソフトウェアおよびクラウドサービスの市場規模は2024年時点で3兆6868億円。2026年が約4兆7700...</summary>
-  </entry>
-  <entry>
-    <title>RISC-Vの命令セットアーキテクチャ、ISO/IEC国際標準として正式承認される</title>
-    <id>https://www.publickey1.jp/blog/26/risc-visoiec.html</id>
-    <link href="https://www.publickey1.jp/blog/26/risc-visoiec.html" />
-    <updated>2026-12-15T23:48:06+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>オープンなCPUアーキテクチャ「RISC-V」（リスクファイブ）の仕様策定と普及推進のための団体「RISC-V International」は、RISC-Vの命令セットアーキテクチャがISO/IEC国際標準として正式に承認されたことを明らかにしました。 オープンな命令セットから国際標準の命令セットへ RISC-Vはオープンかつ無料で使えるプロセ...</summary>
-  </entry>
-  <entry>
-    <title>ターミナルを Rex に移管したら最高すぎた！ | ashunar0</title>
-    <id>https://ashunar0.dev/posts/rex-terminal/</id>
-    <link href="https://ashunar0.dev/posts/rex-terminal/" />
-    <updated>2026-12-15T23:03:45+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Rex. The magical, modern terminal. A terminal that makes every machine feel local, built by the makers of Ghostty. Free, on Mac, iPhone and iPad, and Windows. www.superlogical.com Rex は、Ghostty の開発チーム…</summary>
-  </entry>
-  <entry>
-    <title>トレンドマイクロ、「.NET Framework」の脆弱性「NemesIIS」を悪用した攻撃でパートナーポータルの情報一部漏えいを発表</title>
-    <id>https://internet.watch.impress.co.jp/docs/news/2165089.html</id>
-    <link href="https://internet.watch.impress.co.jp/docs/news/2165089.html" />
-    <updated>2026-12-15T21:55:21+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>トレンドマイクロ、「.NET Framework」の脆弱性「NemesIIS」を悪用した攻撃でパートナーポータルの情報一部漏えいを発表</summary>
   </entry>
 </feed>
