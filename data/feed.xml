@@ -2,10 +2,66 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-16T13:30:15.424326+09:00</updated>
+  <updated>2026-12-16T14:00:16.253495+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>第939回 Ubuntuで始める高機能バイナリ解析ツール「radare2」入門 | gihyo.jp</title>
+    <id>https://gihyo.jp/admin/serial/01/ubuntu-recipe/0939</id>
+    <link href="https://gihyo.jp/admin/serial/01/ubuntu-recipe/0939" />
+    <updated>2026-12-16T10:56:00+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>実行ファイルやcoreファイルも、ソースコードと並んで、プログラムの不具合を追う手掛かりです。また、公開された脆弱性情報をもとに、手元のバイナリが影響を受けるか調べることもできます。今回は高機能なバイナリ解析ツールである「radare2」を用いて、情報・文字列・関数・実行時の状態を確認する基本的な方法を紹介...</summary>
+  </entry>
+  <entry>
+    <title>ジョーシスへの不正アクセスとコロプラへの波及についてまとめてみた - piyolog</title>
+    <id>https://piyolog.hatenadiary.jp/entry/2026/12/16/091043</id>
+    <link href="https://piyolog.hatenadiary.jp/entry/2026/12/16/091043" />
+    <updated>2026-12-16T09:24:34+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>2026年12月4日、ジョーシスは「Josys」への第三者による不正アクセスで利用企業が登録した外部アプリケーション連携用のアクセスキーが窃取された可能性があると公表し、12月15日にはコロプラが、この不正アクセスで窃取された認証情報が自社の一部の業務用端末で用いられたと公表しました。ここでは関連する情報をまと...</summary>
+  </entry>
+  <entry>
+    <title>Go1.28以降は構造体を渡すのが短く書けそう</title>
+    <id>https://zenn.dev/aqyuki/articles/go-type-inferred-composite-literal</id>
+    <link href="https://zenn.dev/aqyuki/articles/go-type-inferred-composite-literal" />
+    <updated>2026-12-16T08:06:30+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>12月ということで、そろそろGo1.28のRC版がリリースされる時期です。Go1.28では言語仕様への変更が2箇所加えられており、今回はその中でも特に恩恵が大きそうなtype inferred composite literalsについて書いていこうと思います。 type inferred composite literalsとは#12854で提案された機能です。このProposalは、文脈から型…</summary>
+  </entry>
+  <entry>
+    <title>トレンドマイクロ、パートナー向けサイトのパスワード漏洩 .NET Framework脆弱性「NemesIIS」悪用され</title>
+    <id>https://www.itmedia.co.jp/news/article/2612/16/2000004061/</id>
+    <link href="https://www.itmedia.co.jp/news/article/2612/16/2000004061/" />
+    <updated>2026-12-16T07:01:38+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>トレンドマイクロは15日、パートナー企業向けWebサイト「パートナーポータル」の利用者の氏名やログイン用パスワードなどが漏洩したと発表した。件数など詳細は非公表。 Microsoftの「.NET Framework」の脆弱性「NemesIIS」（CVE-2026-142748）を悪用した攻撃を受け、WindowsのWebサーバソフト「IIS」を搭載したサーバの...</summary>
+  </entry>
+  <entry>
+    <title>Unity 7 の ECS for All とその裏側</title>
+    <id>https://zenn.dev/ruccho/articles/unity-7-ecs-status</id>
+    <link href="https://zenn.dev/ruccho/articles/unity-7-ecs-status" />
+    <updated>2026-12-16T00:00:06+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事の内容は Unity 7000.0.0b1 で確認しています。正式リリースまでに変更が加わる可能性があります。 この記事では Unity 7.0 (beta) 時点の ECS for All 機能の概観と、その裏側でどのような変更が加えられたのかを説明します。 ECS の基本的な部分は以前書いた記事で説明してますので、あわせてどうぞ👉 ECS for All 自体の概要は Unite To…</summary>
+  </entry>
+  <entry>
+    <title>Snowflake Semantic Viewで識別子をどう守る？Projection Policyとハッシュ化を比較してみた</title>
+    <id>https://zenn.dev/nttdata_tech/articles/39d038be4de685</id>
+    <link href="https://zenn.dev/nttdata_tech/articles/39d038be4de685" />
+    <updated>2026-12-15T15:21:26+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事はSnowflake公式仕様の解説ではありません。 Snowflake公式ドキュメントの記載に加え、実際にSemantic Viewを用いて検証した結果をもとに整理しています。 また、セキュリティ要件は利用環境によって異なるため、本記事で紹介する方法のみで十分な保護を保証するものではありません。 SnowflakeのSemantic Viewを利用した分析を検証する中で、ひとつの課題に直面…</summary>
+  </entry>
+  <entry>
+    <title>アップル、iOS 27.3など配信開始 Siri AI強化、Safariに垂直タブ</title>
+    <id>https://www.watch.impress.co.jp/docs/news/2164855.html</id>
+    <link href="https://www.watch.impress.co.jp/docs/news/2164855.html" />
+    <updated>2026-12-15T13:13:46+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>アップル、iOS 27.3など配信開始 Siri AI強化、Safariに垂直タブ</summary>
+  </entry>
   <entry>
     <title>Googleが意思決定モデル「Gemini Decision 2」をリリース、テキスト・画像・音声・動画・PDFを入力可能でベンチマークテストでは世界最高性能</title>
     <id>https://gigazine.net/news/20261216-google-gemini-decision-2/</id>
@@ -670,14 +726,6 @@
     <summary>2026/12/11 にオンラインで開催された PHPer ウィンター Meetup! 〜ぺちこん関西 応援リレーセッション〜 にて、「脆弱性対策は凡事徹底」を発表してきました。 発表資料 アプリケーション自体の脆弱性ではなく、依存パッケージやサーバ、インフラといった実行基盤に関する脆弱性対策についてお話ししました。 ご紹介し...</summary>
   </entry>
   <entry>
-    <title>エンジニアに信頼されるPdMになるために、私はシステム構成図を書いた</title>
-    <id>https://zenn.dev/softbank/articles/1ad6f9bea41ecc</id>
-    <link href="https://zenn.dev/softbank/articles/1ad6f9bea41ecc" />
-    <updated>2026-12-15T14:33:00+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>はじめに こんにちは。ソフトバンク株式会社でプロダクトマネージャー（PdM）をしている中村友哉です。 現在、主に以下の2つのプロダクトの開発に携わっています。 TASUKI Annotation RAGデータ作成ツール：企業が保有するデータを生成AIで活用しやすい形式に変換し、回答精度の評価・改善を支援するプロダクト 全社RAG...</summary>
-  </entry>
-  <entry>
     <title>半年前からCrashlyticsをほぼ開かなくなった話</title>
     <id>https://zenn.dev/kauche/articles/abd42586d7eff0</id>
     <link href="https://zenn.dev/kauche/articles/abd42586d7eff0" />
@@ -692,6 +740,14 @@
     <updated>2026-12-15T11:19:18+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>この記事はSnowflakeアドベントカレンダー(シリーズ2)の15日目の投稿です。 早速ですが、イベントログなどのようにプロダクトの成長とともに進化するデータを データ分析基盤（Snowflake）に取り込んで分析に使っていると、データソース側の変更にどうキャッチアップすればよいか、悩みます... データソース側がプロパティの形を変えると、取り込みや下流のモデルが静かに壊れる モバイルアプリは古…</summary>
+  </entry>
+  <entry>
+    <title>エンジニアに信頼されるPdMになるために、私はシステム構成図を書いた</title>
+    <id>https://zenn.dev/softbank/articles/1ad6f9bea41ecc</id>
+    <link href="https://zenn.dev/softbank/articles/1ad6f9bea41ecc" />
+    <updated>2026-12-14T11:16:39+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>こんにちは。ソフトバンク株式会社でプロダクトマネージャー（PdM）をしている中村友哉です。 現在、主に以下の2つのプロダクトの開発に携わっています。 TASUKI Annotation RAGデータ作成ツール：企業が保有するデータを生成AIで活用しやすい形式に変換し、回答精度の評価・改善を支援するプロダクト 全社RAG基盤：ソフトバンクの社内ナレッジを生成AIから活用できるようにし、社員が業務に必…</summary>
   </entry>
   <entry>
     <title>Amazonで林士平プロデュースの新連載マンガ11作品配信</title>
@@ -748,61 +804,5 @@
     <updated>2026-12-15T21:55:21+09:00</updated>
     <category term="はてブ IT" />
     <summary>トレンドマイクロ、「.NET Framework」の脆弱性「NemesIIS」を悪用した攻撃でパートナーポータルの情報一部漏えいを発表</summary>
-  </entry>
-  <entry>
-    <title>Issue から PR まで任せている Claude Code のスキルを棚卸ししてみた | DevelopersIO</title>
-    <id>https://dev.classmethod.jp/articles/claude-code-skill-inventory-issue-to-pr/</id>
-    <link href="https://dev.classmethod.jp/articles/claude-code-skill-inventory-issue-to-pr/" />
-    <updated>2026-12-15T12:04:17+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>1. はじめに こんにちは。リテールアプリ共創部の中村です。 普段は、Issue から PR 作成までを一気通貫で進めてくれるスキル（Skills）を自作し、それを使って開発業務をしています。日々スキルを改善していく中で、自分でも把握しきれていない部分が出てきました。そこで、このタイミングでスキルの中身を整理・棚卸し...</summary>
-  </entry>
-  <entry>
-    <title>タブレットに駆逐されなかったノートPC、今度こそ“AI”に役割を奪われるのか？――「慣れ」と「互換性」から解くPCの未来</title>
-    <id>https://www.itmedia.co.jp/pcuser/articles/2612/15/news059.html</id>
-    <link href="https://www.itmedia.co.jp/pcuser/articles/2612/15/news059.html" />
-    <updated>2026-12-15T12:04:02+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>「ノートPCを持ち歩くのは恥ずかしい、Netbookは隠さなければならない、極論だが、そんな時代が来る」――これは、ソフトバンクの孫正義社長（当時）が2010年の決算会見で語った言葉だ。 それから16年がたったが、ノートPCを持ち歩くのが恥ずかしい時代は来ていない。多くのユーザーは、何の抵抗もなくノートPCを持ち歩い...</summary>
-  </entry>
-  <entry>
-    <title>useEffect は経験則に頼らず「外部システムとのやり取りのパターン」に応じて使おう</title>
-    <id>https://zenn.dev/calloc134/articles/react-side-effect-patterns</id>
-    <link href="https://zenn.dev/calloc134/articles/react-side-effect-patterns" />
-    <updated>2026-12-15T19:41:22+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>皆さんこんにちは、かろっくです。 React を使っていて、useEffect の使いどころがいまいちわからないと思ったことはありませんか？ もしくは、「雰囲気で使ってるけど、どういうときに使うべきかを上手く解説できない」という人はいませんか？ それもそのはず、useEffect はそれ単体で覚えるよりも、react では 外部システムとのやり取りをどう書くかという観点で理解する方が、使いどころを…</summary>
-  </entry>
-  <entry>
-    <title>Sakana AI、エージェントハーネス「Sakana Code」 オープンソースで公開、先着でクレジット10ドル分も無料提供</title>
-    <id>https://www.itmedia.co.jp/aiplus/article/2612/15/2000004039/</id>
-    <link href="https://www.itmedia.co.jp/aiplus/article/2612/15/2000004039/" />
-    <updated>2026-12-15T18:21:53+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Sakana AIは12月15日、オープンソースのコーディングエージェント「Sakana Code」を発表した。同社のAIモデル「Sakana Fugu」に最適化しており、コアエンジンとCLIは「Apache 2.0」の下、GitHubで公開する。まずはmacOS向けアプリとmacOS／Linux向けCLIとして展開する。 コーディングの支援に加え、資料やスプレッドシー...</summary>
-  </entry>
-  <entry>
-    <title>「中高生 Ruby プログラミングコンテスト 2026」受賞者が決定！ - Qiita Zine</title>
-    <id>https://qiita.com/official-columns/event/202612-ruby-procon-2026/</id>
-    <link href="https://qiita.com/official-columns/event/202612-ruby-procon-2026/" />
-    <updated>2026-12-15T14:59:45+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>「中高生 Ruby プログラミングコンテスト 2026」受賞者が決定！ こんにちは！Qiita Zine編集部です。 2026年11月28日（土）に、「中高生Rubyプログラミングコンテスト2026」最終審査発表会が開催されました。数多くの方に最終審査会会場にご来場いただき、リアル開催ならではの和やかな空気の中、熱のこもった審査が行わ...</summary>
-  </entry>
-  <entry>
-    <title>ソフトバンク、iPhoneの画面左上に「イベント名」を表示 第1弾はSpotifyのライブ</title>
-    <id>https://japan.cnet.com/article/35256371/</id>
-    <link href="https://japan.cnet.com/article/35256371/" />
-    <updated>2026-12-15T14:51:51+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>ソフトバンクは12月15日、iPhoneやiPadの画面左上にイベント名や会場名を表示する取り組みを始めると発表した。対象のイベント会場で同社の「5G SA」に接続すると、ロック画面などの通信事業者名が表示される部分に、イベント名などが加わる。 「SoftBank」の隣にイベント名などが入る。ソフトバンクがChatGPTで作成した...</summary>
-  </entry>
-  <entry>
-    <title>Playwright で操作マニュアルを自動生成する (2/3) — 実装編：1 つの内容定義からヘルプ・Markdown・画像を作る</title>
-    <id>https://zenn.dev/motowo/articles/playwright-manual-auto-generation-2</id>
-    <link href="https://zenn.dev/motowo/articles/playwright-manual-auto-generation-2" />
-    <updated>2026-12-15T08:05:50+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>画面の文言を 1 か所変えると、アプリ内ヘルプと手順書と画像の 3 か所が古くなります。この回では、TypeScript の内容定義を 1 つだけ書き、そこからアプリ内ヘルプ・Markdown の手順書・赤枠と番号の付いたスクリーンショットの 3 つを作ります。撮影したい画面の状態は URL で再現し、Playwright で撮って注釈（赤枠と番号）を重ねます。公式の toHaveScreensh…</summary>
   </entry>
 </feed>
