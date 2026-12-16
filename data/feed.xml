@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-16T22:00:11.936918+09:00</updated>
+  <updated>2026-12-16T22:30:18.343647+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>HashiCorpの「HCP Terraform」、サービス停止からようやく回復。提供ソフトウェアについても問題ないと</title>
+    <id>https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html</id>
+    <link href="https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html" />
+    <updated>2026-12-17T00:26:27+09:00</updated>
+    <category term="Publickey" />
+    <summary>IBM傘下のHashiCorpは、12月8日から発生していた社内システムやクラウドサービスへの外部からの侵入の疑いについて調査と検証が完了したとし、クラウドサービスおよびソフトウェアの提供について再開したことを明らかにしました。 Hashi...</summary>
+  </entry>
+  <entry>
+    <title>中国の半導体大手・SMIC創業メンバーが「TSMCの技術格差は5～6年に広がっている」と指摘しつつ「製造工程の地位は揺るがない」と言及</title>
+    <id>https://gigazine.net/news/20261215-smic-xie-zhifeng-talk-the-signal/</id>
+    <link href="https://gigazine.net/news/20261215-smic-xie-zhifeng-talk-the-signal/" />
+    <updated>2026-12-15T22:43:24+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>中国・上海に本拠を置く大手半導体メーカー・中芯国際集成電路製造有限公司(SMIC)の共同創業者・謝志峰(Xie Zhifeng)氏が、騰訊科技(テンセントテクノロジーズ)の対談番組「翎听 theSignal」に登場し、SMICの企業としての歩みや半導体産業の現状などについて語りました。謝氏によると、SMICの最盛期には台湾・TSMCとの技...</summary>
+  </entry>
+  <entry>
+    <title>3月にもSuicaとPASMOが新方式に--運賃計算を改札機→サーバーへ移管 通信障害時はどうなる？</title>
+    <id>https://japan.cnet.com/article/35256380/</id>
+    <link href="https://japan.cnet.com/article/35256380/" />
+    <updated>2026-12-15T18:13:14+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>運賃計算などの処理をサーバーに集約することで、運賃制度の変更や新サービスの導入に柔軟に対応できるようになる。利用者の操作方法は変わらず、これまで通りICカードやスマートフォンを改札機にかざすだけで乗り降りできる。 発表によると、サーバーや通信回線の不具合で運賃を計算できなくなった場合も、普段通りに改...</summary>
+  </entry>
   <entry>
     <title>KDDIの5G“普及期”戦略 屋内・低遅延・AI</title>
     <id>https://www.watch.impress.co.jp/docs/news/2165395.html</id>
@@ -781,29 +805,5 @@
     <updated>2026-12-15T16:12:01+09:00</updated>
     <category term="はてブ IT" />
     <summary>グーグル、個人向けの「Geminiエージェント」 タスクを先回り作業</summary>
-  </entry>
-  <entry>
-    <title>AI駆動開発をチームで適用しきると、仕事の進め方ごと変わった。開発プロセスを再設計するチームハーネス</title>
-    <id>https://zenn.dev/nttdata_tech/articles/6b2aa425b54d10</id>
-    <link href="https://zenn.dev/nttdata_tech/articles/6b2aa425b54d10" />
-    <updated>2026-12-15T15:35:50+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>AIで開発は速くなると言われますが、個人の作業が速くなることと、プロジェクトが速くなることは別だと感じていました。 コードや文書を書く時間は減っても、会議、伝達、レビュー、進捗の管理、決定の記録はそのまま残ります。プロジェクト全体の工数や期間は、あまり変わりません。 品質を担保したまま、プロジェクトの運営そのものをAI駆動にして、生産性の向上、工数の削減、期間の短縮までやり切りたい。 AI駆動開発…</summary>
-  </entry>
-  <entry>
-    <title>Rustで電卓を作った</title>
-    <id>https://zenn.dev/matcha_445/articles/b3fef2bbde1086</id>
-    <link href="https://zenn.dev/matcha_445/articles/b3fef2bbde1086" />
-    <updated>2026-12-15T12:14:26+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事は技研アドベントカレンダー Advent Calendar 2026の15日目の記事です。 こんにちは！まっちゃと申します。 競プロでRustを書いてはいたのですが、それだけだと基礎がちゃんと身につかないなと思っていました。 何か作りたいな......というわけで電卓を作りました！ 作ってみると、授業で習った二分探索木の帰りがけ順とかが出てきて、伏線回収みたいで面白かったです。 コードはこ…</summary>
-  </entry>
-  <entry>
-    <title>人のコードレビューを必須にしない運用を 2 か月試してみた</title>
-    <id>https://zenn.dev/aishift/articles/9e56800d48ccc4</id>
-    <link href="https://zenn.dev/aishift/articles/9e56800d48ccc4" />
-    <updated>2026-12-15T12:00:07+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>こんにちは、株式会社AI Shift の yoshi です。 この記事は AI Shift Advent Calendar 2026 の 15 日目の記事になります。 企業向けの AI エージェントプラットフォーム「AI Worker Platform」を開発しています。 プロダクト開発における人のレビュー必要/不要議論が少し過ぎた気配 (?) もありますが、 AI Worker Platform…</summary>
   </entry>
 </feed>
