@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-17T07:00:21.223875+09:00</updated>
+  <updated>2026-12-17T07:30:09.690342+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>グーグル、AIにパソコン操作をまかせる機能を無料開放 日本も対象に</title>
+    <id>https://ascii.jp/elem/000/004/455/4455142/</id>
+    <link href="https://ascii.jp/elem/000/004/455/4455142/" />
+    <updated>2026-12-16T17:14:33+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>AIにパソコンの操作を任せられるGeminiの機能が、日本でも無料で使えるようになる。グーグルは12月15日（米国時間）、MacおよびWindows向けのGeminiアプリのアップデートを発表した。Mac版ではApple純正アプリとの連携にも対応するなど、大幅な機能強化が図られている。 11月登場時には有料プラン向けに提供されていたMa...</summary>
+  </entry>
+  <entry>
+    <title>Event Replay: OpenAIのForward Deployed Engineerが語る: 日本でのAI導入・展開の最前線 - Video | OpenAI Forum</title>
+    <id>https://forum.openai.com/public/videos/event-replay-openainoforward-deployed-engineergaru-denoaino-2026-12-10</id>
+    <link href="https://forum.openai.com/public/videos/event-replay-openainoforward-deployed-engineergaru-denoaino-2026-12-10" />
+    <updated>2026-12-16T12:28:56+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>OpenAIの日本チームのFDE（Forward Deployed Engineer）が、顧客とともに課題を定義し、AIアプリケーションを構築する仕事について話します。OpenAIの研究チームと取り組んだスライド生成エージェントなど、顧客プロジェクトでの経験を紹介し、この役割に必要なスキルや、AIプロジェクトを実証実験にとどめず本番導入に...</summary>
+  </entry>
   <entry>
     <title>一人で1,000PRの大型リリースでも、スピードと質を両立させる開発プロセス</title>
     <id>https://zenn.dev/kauche/articles/kauche-launch-speed-and-quality</id>
@@ -615,14 +631,6 @@
     <summary>こんにちは！普段はSI企業で人事を担当しています。 私が最近始めた「テニス」を通じて気づいた、人の成長とソフトウェア開発の共通点について書いてみたいと思います。 最近、テニスを習い始めました。 テニスって、ただボールを打ち返せばいいというものではなく、フォームや打点、身体...</summary>
   </entry>
   <entry>
-    <title>E2EをAIに丸投げする前の整備</title>
-    <id>https://zenn.dev/levtech/articles/c022b2c9d5c019</id>
-    <link href="https://zenn.dev/levtech/articles/c022b2c9d5c019" />
-    <updated>2026-12-16T17:26:21+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>下の2つも無条件ではない。型は後述する方法で迂回できるし、どちらも、検査自体が動いていない状態になりうる（型側については4-3で書く。lint側は見ていない）。それでも、読み手が気づくかどうかに依存しない点で、文書とは性質が違う。 1-2. この記事が立っている前提 ここまでの問題は規模によらないが、以降の判断...</summary>
-  </entry>
-  <entry>
     <title>コードを1行も書かず、レビューもAIに任せる。Rubyの父・まつもとゆきひろが自らを開発ループから外した理由 - エンジニアtype | 転職type</title>
     <id>https://type.jp/et/feature/32323/</id>
     <link href="https://type.jp/et/feature/32323/" />
@@ -637,6 +645,14 @@
     <updated>2026-12-16T12:35:27+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>この記事は bitA Advent Calendar 2026 14日目の記事です。 私は有料ライブ・VOD配信やグッズ販売をしているウェブアプリのシステムを開発する業務に関わっています。新規機能はTypeScriptで実装されており、システム全体の大部分はTypeScriptで書かれているのですが、実装された配信チケットやグッズ販売の機能の中には、Pythonを用いてAPIサーバーが実装されてい…</summary>
+  </entry>
+  <entry>
+    <title>E2EをAIに丸投げする前の整備</title>
+    <id>https://zenn.dev/levtech/articles/c022b2c9d5c019</id>
+    <link href="https://zenn.dev/levtech/articles/c022b2c9d5c019" />
+    <updated>2026-12-16T12:00:06+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は レバテック開発部 Advent Calendar 2026 16日目の記事です。 E2Eテストを書く量は増やしたい。AIに丸投げすれば増える。ただし、書かせたものを人が確かめ、テストが失敗したら人が直すのでは、丸投げしたことにならない。作り方の取り決めを、文書に書いて読んでもらうものから、守られていなければエラーとして出るものに移すしかない。 E2Eテストには規約がある。「テストケース…</summary>
   </entry>
   <entry>
     <title>『エンジニアのための自己管理入門』はいつか燃え尽きてしまうあなたのための一冊</title>
@@ -789,21 +805,5 @@
     <updated>2026-12-16T07:56:44+09:00</updated>
     <category term="はてブ IT" />
     <summary>システム障害で一時的に「アナログ回帰」、影響を受けた企業の4割超が電話、3割近くがFAXで対応～帝国データバンク調査</summary>
-  </entry>
-  <entry>
-    <title>『一人スクラム開発』のすゝめ�──要件定義からテストまでAIとソロで完走した実践記</title>
-    <id>https://speakerdeck.com/harukasakihara/261215-aiengineeringsummittokyowinter2026</id>
-    <link href="https://speakerdeck.com/harukasakihara/261215-aiengineeringsummittokyowinter2026" />
-    <updated>2026-12-15T14:12:17+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>26/12/15 AI Engineering Summit Tokyo 2026 Winterにて登壇 https://ai-engineering-summit-tokyo.findy-tools.io/2026-winter/jp</summary>
-  </entry>
-  <entry>
-    <title>第939回 Ubuntuで始める高機能バイナリ解析ツール「radare2」入門 | gihyo.jp</title>
-    <id>https://gihyo.jp/admin/serial/01/ubuntu-recipe/0939</id>
-    <link href="https://gihyo.jp/admin/serial/01/ubuntu-recipe/0939" />
-    <updated>2026-12-16T10:56:00+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>実行ファイルやcoreファイルも、ソースコードと並んで、プログラムの不具合を追う手掛かりです。また、公開された脆弱性情報をもとに、手元のバイナリが影響を受けるか調べることもできます。今回は高機能なバイナリ解析ツールである「radare2」を用いて、情報・文字列・関数・実行時の状態を確認する基本的な方法を紹介...</summary>
   </entry>
 </feed>
