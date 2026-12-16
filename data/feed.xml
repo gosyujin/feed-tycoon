@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-17T08:00:16.260374+09:00</updated>
+  <updated>2026-12-17T08:30:15.184867+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Redis 関連 GitHub リポジトリ群へのサプライチェーン攻撃の概要と対応指針 - GMO Flatt Security Blog</title>
+    <id>https://blog.flatt.tech/entry/redis_cicd_attacked</id>
+    <link href="https://blog.flatt.tech/entry/redis_cicd_attacked" />
+    <updated>2026-12-17T07:49:42+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>2026 年 12 月 14 日（UTC）、Redis の開発者 2 人の GitHub アカウントが何者かに悪用され、同社の CI/CD（GitHub Actions）に対する攻撃が発生しました。 12 月 16 日には Redis 社からも公式のインシデント報告が公開され、社内リポジトリにおいても悪性ワークフローの実行が確認され、一部のクレデンシャルが露出し...</summary>
+  </entry>
+  <entry>
+    <title>[みんなのケータイ]なぜライターは自分用のテキストエディタを作るのか。それは茨の道だというのに</title>
+    <id>https://k-tai.watch.impress.co.jp/docs/column/minna/2164566.html</id>
+    <link href="https://k-tai.watch.impress.co.jp/docs/column/minna/2164566.html" />
+    <updated>2026-12-17T00:47:36+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>[みんなのケータイ]なぜライターは自分用のテキストエディタを作るのか。それは茨の道だというのに</summary>
+  </entry>
+  <entry>
+    <title>AI4Sの盲点 専門性と評価権限の非対称性からくる専門性の軽視への問題提起｜akane kino</title>
+    <id>https://note.com/0ctahedral/n/n5a278bf57ce2</id>
+    <link href="https://note.com/0ctahedral/n/n5a278bf57ce2" />
+    <updated>2026-12-16T22:54:18+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>異分野の専門性を必要とすることと、その専門性を評価できることは、別の問題です。 この記事では、AI for Science（略記：AI4S）における専門性と評価権限の非対称性を題材に、異分野の専門性を持つ人間を迎え入れる研究組織には、どのような制度設計が求められるのかを考えます。 こんにちは、木下茜と申します。研究...</summary>
+  </entry>
   <entry>
     <title>子供の頃から水銀が憧れの物質だったので中学生の時に温度計や傾斜スイッチを割ってかき集めていた話…今は家に1900グラムの水銀があるが保存が面倒で処分も面倒</title>
     <id>https://togetter.com/li/2784857</id>
@@ -242,9 +266,9 @@
     <title>GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開</title>
     <id>https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html</id>
     <link href="https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html" />
-    <updated>2026-12-17T00:28:18+09:00</updated>
-    <category term="Publickey" />
-    <summary>GitHubは、プルリクエストの理解を助けるために画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビューとして公開しました。 Pull requests now include an A...</summary>
+    <updated>2026-12-17T00:45:27+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開 GitHubは、プルリクエストの理解を助けるために画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビューとして公開しました。 Pull requests now include an Ar...</summary>
   </entry>
   <entry>
     <title>GitHub - Zeta-walker/math-notes: Lecture notes (PDF) published with GitHub Pages</title>
@@ -679,6 +703,14 @@
     <summary>こんにちは！普段はSI企業で人事を担当しています。 私が最近始めた「テニス」を通じて気づいた、人の成長とソフトウェア開発の共通点について書いてみたいと思います。 最近、テニスを習い始めました。 テニスって、ただボールを打ち返せばいいというものではなく、フォームや打点、身体...</summary>
   </entry>
   <entry>
+    <title>E2EをAIに丸投げする前の整備</title>
+    <id>https://zenn.dev/levtech/articles/c022b2c9d5c019</id>
+    <link href="https://zenn.dev/levtech/articles/c022b2c9d5c019" />
+    <updated>2026-12-16T17:26:21+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>下の2つも無条件ではない。型は後述する方法で迂回できるし、どちらも、検査自体が動いていない状態になりうる（型側については4-3で書く。lint側は見ていない）。それでも、読み手が気づくかどうかに依存しない点で、文書とは性質が違う。 1-2. この記事が立っている前提 ここまでの問題は規模によらないが、以降の判断...</summary>
+  </entry>
+  <entry>
     <title>コードを1行も書かず、レビューもAIに任せる。Rubyの父・まつもとゆきひろが自らを開発ループから外した理由 - エンジニアtype | 転職type</title>
     <id>https://type.jp/et/feature/32323/</id>
     <link href="https://type.jp/et/feature/32323/" />
@@ -693,14 +725,6 @@
     <updated>2026-12-16T12:35:27+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>この記事は bitA Advent Calendar 2026 14日目の記事です。 私は有料ライブ・VOD配信やグッズ販売をしているウェブアプリのシステムを開発する業務に関わっています。新規機能はTypeScriptで実装されており、システム全体の大部分はTypeScriptで書かれているのですが、実装された配信チケットやグッズ販売の機能の中には、Pythonを用いてAPIサーバーが実装されてい…</summary>
-  </entry>
-  <entry>
-    <title>E2EをAIに丸投げする前の整備</title>
-    <id>https://zenn.dev/levtech/articles/c022b2c9d5c019</id>
-    <link href="https://zenn.dev/levtech/articles/c022b2c9d5c019" />
-    <updated>2026-12-16T12:00:06+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事は レバテック開発部 Advent Calendar 2026 16日目の記事です。 E2Eテストを書く量は増やしたい。AIに丸投げすれば増える。ただし、書かせたものを人が確かめ、テストが失敗したら人が直すのでは、丸投げしたことにならない。作り方の取り決めを、文書に書いて読んでもらうものから、守られていなければエラーとして出るものに移すしかない。 E2Eテストには規約がある。「テストケース…</summary>
   </entry>
   <entry>
     <title>『エンジニアのための自己管理入門』はいつか燃え尽きてしまうあなたのための一冊</title>
@@ -781,29 +805,5 @@
     <updated>2026-12-16T07:26:09+09:00</updated>
     <category term="はてブ IT" />
     <summary>&lt;</summary>
-  </entry>
-  <entry>
-    <title>「まだゴミ出せる?」 品川区がごみ収集状況のリアルタイム確認サービス</title>
-    <id>https://www.watch.impress.co.jp/docs/news/2165233.html</id>
-    <link href="https://www.watch.impress.co.jp/docs/news/2165233.html" />
-    <updated>2026-12-16T12:54:09+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>「まだゴミ出せる?」 品川区がごみ収集状況のリアルタイム確認サービス</summary>
-  </entry>
-  <entry>
-    <title>セキュリティ対策で通販サイト閉店→全面刷新へ ホームセンターのDCM「現行システムは老朽化」</title>
-    <id>https://www.itmedia.co.jp/news/article/2612/16/2000004071/</id>
-    <link href="https://www.itmedia.co.jp/news/article/2612/16/2000004071/" />
-    <updated>2026-12-16T11:34:28+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>全国でホームセンターを運営するDCMは12月15日、他社で個人情報漏えいが相次いだことなどを受け、11月5日から「予防的措置」として停止していた通販サイト「DCMオンライン」をこのまま閉店し、セキュリティを強化した新たなオンラインショップへ全面刷新すると発表した。 「現行システムの老朽化および将来的なセキュリ...</summary>
-  </entry>
-  <entry>
-    <title>2026年12月現在の Muse の活用状況 - Qiita</title>
-    <id>https://qiita.com/legokichi/items/75bfff15b3b8e565f17a</id>
-    <link href="https://qiita.com/legokichi/items/75bfff15b3b8e565f17a" />
-    <updated>2026-12-16T10:17:37+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? ※この記事は100%人間の手によるオーガニックな書き下ろし記事です ※この記事は muse ヘビーユーザ向けです 2026年12月現在の Mu…</summary>
   </entry>
 </feed>
