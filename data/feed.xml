@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-16T21:30:15.979561+09:00</updated>
+  <updated>2026-12-16T22:00:11.936918+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>KDDIの5G“普及期”戦略 屋内・低遅延・AI</title>
+    <id>https://www.watch.impress.co.jp/docs/news/2165395.html</id>
+    <link href="https://www.watch.impress.co.jp/docs/news/2165395.html" />
+    <updated>2026-12-16T20:00:21+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>KDDIの5G“普及期”戦略 屋内・低遅延・AI</summary>
+  </entry>
+  <entry>
+    <title>MetaのパーソナルAIエージェント「Muse」のWindowsネイティブアプリがついに登場、PC上のファイル編集やアプリの操作も可能</title>
+    <id>https://gigazine.net/news/20261216-meta-muse-for-windows/</id>
+    <link href="https://gigazine.net/news/20261216-meta-muse-for-windows/" />
+    <updated>2026-12-16T12:02:06+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>MetaがパーソナルAIエージェント「Muse」のWindows向けネイティブアプリの提供を開始しました。Microsoft Storeから無料でダウンロード可能で、ユーザーの許可を得た上でPC内のファイルを読み取ったり編集したりできるほか、PC上のアプリを直接操作することも可能です。 Muse from Meta - Windows に無料でダウンロード...</summary>
+  </entry>
   <entry>
     <title>iPhoneやiPadのアプリが他のアプリのデータを読み書き・改変できるiOSのゼロデイ脆弱性「hotd0g」が公開される</title>
     <id>https://gigazine.net/news/20261216-hotd0g-ios/</id>
@@ -367,6 +383,14 @@
     <summary>こんにちは！普段はSI企業で人事を担当しています。 私が最近始めた「テニス」を通じて気づいた、人の成長とソフトウェア開発の共通点について書いてみたいと思います。 最近、テニスを習い始めました。 テニスって、ただボールを打ち返せばいいというものではなく、フォームや打点、身体...</summary>
   </entry>
   <entry>
+    <title>E2EをAIに丸投げする前の整備</title>
+    <id>https://zenn.dev/levtech/articles/c022b2c9d5c019</id>
+    <link href="https://zenn.dev/levtech/articles/c022b2c9d5c019" />
+    <updated>2026-12-16T17:26:21+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>下の2つも無条件ではない。型は後述する方法で迂回できるし、どちらも、検査自体が動いていない状態になりうる（型側については4-3で書く。lint側は見ていない）。それでも、読み手が気づくかどうかに依存しない点で、文書とは性質が違う。 1-2. この記事が立っている前提 ここまでの問題は規模によらないが、以降の判断...</summary>
+  </entry>
+  <entry>
     <title>コードを1行も書かず、レビューもAIに任せる。Rubyの父・まつもとゆきひろが自らを開発ループから外した理由 - エンジニアtype | 転職type</title>
     <id>https://type.jp/et/feature/32323/</id>
     <link href="https://type.jp/et/feature/32323/" />
@@ -381,14 +405,6 @@
     <updated>2026-12-16T12:35:27+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>この記事は bitA Advent Calendar 2026 14日目の記事です。 私は有料ライブ・VOD配信やグッズ販売をしているウェブアプリのシステムを開発する業務に関わっています。新規機能はTypeScriptで実装されており、システム全体の大部分はTypeScriptで書かれているのですが、実装された配信チケットやグッズ販売の機能の中には、Pythonを用いてAPIサーバーが実装されてい…</summary>
-  </entry>
-  <entry>
-    <title>E2EをAIに丸投げする前の整備</title>
-    <id>https://zenn.dev/levtech/articles/c022b2c9d5c019</id>
-    <link href="https://zenn.dev/levtech/articles/c022b2c9d5c019" />
-    <updated>2026-12-16T12:00:06+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事は レバテック開発部 Advent Calendar 2026 16日目の記事です。 E2Eテストを書く量は増やしたい。AIに丸投げすれば増える。ただし、書かせたものを人が確かめ、テストが失敗したら人が直すのでは、丸投げしたことにならない。作り方の取り決めを、文書に書いて読んでもらうものから、守られていなければエラーとして出るものに移すしかない。 E2Eテストには規約がある。「テストケース…</summary>
   </entry>
   <entry>
     <title>『エンジニアのための自己管理入門』はいつか燃え尽きてしまうあなたのための一冊</title>
@@ -789,21 +805,5 @@
     <updated>2026-12-15T12:00:07+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>こんにちは、株式会社AI Shift の yoshi です。 この記事は AI Shift Advent Calendar 2026 の 15 日目の記事になります。 企業向けの AI エージェントプラットフォーム「AI Worker Platform」を開発しています。 プロダクト開発における人のレビュー必要/不要議論が少し過ぎた気配 (?) もありますが、 AI Worker Platform…</summary>
-  </entry>
-  <entry>
-    <title>AIでも間違える？？SELECTとUPDATEの実行計画の違い - iimon TECH BLOG</title>
-    <id>https://tech.iimon.co.jp/entry/2026/12/16</id>
-    <link href="https://tech.iimon.co.jp/entry/2026/12/16" />
-    <updated>2026-12-16T10:27:49+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>1. はじめに 2. SELECT と UPDATE で実行計画が違う range_optimizer_max_mem_sizeとは 3. 同じ現象を手元で再現する 3.1 検証に使うテーブル 3.2 準備 3.3 下調べのメモリが上限（range_optimizer_max_mem_size）に収まる場合 3.4 下調べのメモリが上限（range_optimizer_max_mem_size）を…</summary>
-  </entry>
-  <entry>
-    <title>「正しく作る」から「速く届ける」へ ─ アウトプットが増えたあとのリードタイム改善と、チームごとのAI活用｜AI Engineering Summit Tokyo 2026 Winter 登壇レポート - Findy Tech Blog</title>
-    <id>https://tech.findy.co.jp/entry/2026/12/16/070000</id>
-    <link href="https://tech.findy.co.jp/entry/2026/12/16/070000" />
-    <updated>2026-12-16T09:46:31+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>こんにちは。ファインディ株式会社でプリンシパルエンジニアをしている戸田です。普段は開発組織のAI推進を専任で担当しています。 AIエージェントを開発フローに組み込み、Pull requestの数が増えてきた組織も多いと思います。ファインディでも、1人あたりのPull request作成数は前年比で2倍を超えました。 一方で、作...</summary>
   </entry>
 </feed>
