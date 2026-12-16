@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-16T10:00:15.974862+09:00</updated>
+  <updated>2026-12-16T10:30:16.936490+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>SaaS管理「ジョーシス」不正アクセス、コロプラで二次被害 認証情報悪用され社内ファイル名流出</title>
+    <id>https://www.itmedia.co.jp/news/article/2612/16/2000004065/</id>
+    <link href="https://www.itmedia.co.jp/news/article/2612/16/2000004065/" />
+    <updated>2026-12-16T09:10:33+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>ゲーム会社のコロプラは12月15日、SaaS統合管理サービス「ジョーシス」（Josys）への不正アクセスで窃取された認証情報が悪用され、同社の一部の業務用端末で、特定の情報を取得する不正なプログラムが実行されたと発表した。社内で利用していたファイルの名称の一部が社外に流出したという。 流出したファイル名には、...</summary>
+  </entry>
+  <entry>
+    <title>ロシアの組織、AI悪用の偽求人でウクライナの戦場へ勧誘 Anthropic、OpenAI、Metaが対処</title>
+    <id>https://www.itmedia.co.jp/news/article/2612/16/2000004062/</id>
+    <link href="https://www.itmedia.co.jp/news/article/2612/16/2000004062/" />
+    <updated>2026-12-16T07:42:21+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>米Anthropicは12月15日（現地時間）、ロシアの組織が「Claude」を悪用し、外国人を偽の求人でロシア軍に勧誘していたと発表した。米OpenAIと米Metaも、それぞれのサービスで関連する活動に対処した。OpenAIは同社の調査結果を独自の報告書として公開している。 発覚のきっかけは、Anthropicの自動検知システムが9月に、...</summary>
+  </entry>
   <entry>
     <title>Sonnetで成果を出す設計と実践</title>
     <id>https://speakerdeck.com/kintotechdev/sonnet-de-seika-o-dasu-sekkei-to-jissen</id>
@@ -788,21 +804,5 @@
     <updated>2026-12-15T12:00:09+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>こんにちは。ナレッジワークの munetoshi です。 この記事は KNOWLEDGE WORK Advent Calendar 2026 の 12/15 の記事です。 この記事では、技術カンファレンスのプレゼンテーションにおける「自己紹介スライド」の作り方について、私なりの考えを述べていきます。 自己紹介のスライドは、タイトルページの次、つまり 2 ページ目に置くのが典型的です。しかし、典型に…</summary>
-  </entry>
-  <entry>
-    <title>Reinventing the SDLC around superintelligence</title>
-    <id>https://grok.com/news/reinvent-the-sdlc-around-superintelligence</id>
-    <link href="https://grok.com/news/reinvent-the-sdlc-around-superintelligence" />
-    <updated>2026-12-15T07:58:31+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Many teams have agents writing most of their code, yet still review changes one by one. This limits the productive returns teams are actually able to realize. To get more of the full potential of agen…</summary>
-  </entry>
-  <entry>
-    <title>Go1.28で実験的に導入予定のCツールチェーン不要なcgoとは?</title>
-    <id>https://zenn.dev/foxtail88/articles/what-is-new-cgo</id>
-    <link href="https://zenn.dev/foxtail88/articles/what-is-new-cgo" />
-    <updated>2026-12-15T00:07:49+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>本記事はGo Advent Calendar 2026に参加しています。様々な記事があるのでぜひご覧ください。 Goでプログラミングをする中で cgo に出会うことがあります。 cgo はCとGoのコードを相互に利用し合うためのツールです。 Goで再実装することなく、Cで書かれた様々な処理を活用できるのが嬉しいですね。 最近、GoのProposalやIssueを追いかけている中で、次のIssueが…</summary>
   </entry>
 </feed>
