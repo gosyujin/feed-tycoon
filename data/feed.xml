@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-17T05:30:13.727200+09:00</updated>
+  <updated>2026-12-17T06:00:16.142227+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>【TAC】ARTEXでPaloaltoのCVEの再現検証をしてみた - APC 技術ブログ</title>
+    <id>https://techblog.ap-com.co.jp/entry/2026/12/16/214832</id>
+    <link href="https://techblog.ap-com.co.jp/entry/2026/12/16/214832" />
+    <updated>2026-12-16T23:42:38+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>こんにちは。エーピーコミュニケーションズ iTOC事業部 TACチームの宮内です。 今回はAIペネトレーションテストツール"ARTEX"による、Paloalto ファイアウォールのCVE検証をおこないました。 背景 ARTEXとは Paloalto 利用したCVE 検証 目標 環境構成図 実施したこと ARTEXの実行中のようす 結果 ARTEXからの回答 作成さ...</summary>
+  </entry>
+  <entry>
+    <title>GMOの「お名前.com レンタルサーバー」、ウェブサイト停止3日超え 表示再開のめど示さず</title>
+    <id>https://japan.cnet.com/article/35256480/</id>
+    <link href="https://japan.cnet.com/article/35256480/" />
+    <updated>2026-12-16T21:05:44+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>GMOインターネットは12月16日、「お名前.com レンタルサーバー」と「ConoHa WING」で、同日午後6時時点でも利用者のWebサイトを閲覧できない状態が続いていると発表した。不正アクセスを受けてWebサーバーを停止してから3日以上が経過したが、Webサイトの表示再開のめどは立っていない。メールの送受信はすでに復旧した...</summary>
+  </entry>
+  <entry>
+    <title>出力トークンは0円！判定特化AI「Gemini Decision 2」登場</title>
+    <id>https://pc.watch.impress.co.jp/docs/news/2165421.html</id>
+    <link href="https://pc.watch.impress.co.jp/docs/news/2165421.html" />
+    <updated>2026-12-16T18:15:31+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>出力トークンは0円！判定特化AI「Gemini Decision 2」登場</summary>
+  </entry>
   <entry>
     <title>PR artifacts と Agent Mergeを試した：エージェントが作った PR を、証跡つきでレビューする</title>
     <id>https://qiita.com/shahin0809/items/9e0bf9daed8d313f064d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
@@ -583,14 +607,6 @@
     <summary>こんにちは！普段はSI企業で人事を担当しています。 私が最近始めた「テニス」を通じて気づいた、人の成長とソフトウェア開発の共通点について書いてみたいと思います。 最近、テニスを習い始めました。 テニスって、ただボールを打ち返せばいいというものではなく、フォームや打点、身体...</summary>
   </entry>
   <entry>
-    <title>E2EをAIに丸投げする前の整備</title>
-    <id>https://zenn.dev/levtech/articles/c022b2c9d5c019</id>
-    <link href="https://zenn.dev/levtech/articles/c022b2c9d5c019" />
-    <updated>2026-12-16T17:26:21+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>下の2つも無条件ではない。型は後述する方法で迂回できるし、どちらも、検査自体が動いていない状態になりうる（型側については4-3で書く。lint側は見ていない）。それでも、読み手が気づくかどうかに依存しない点で、文書とは性質が違う。 1-2. この記事が立っている前提 ここまでの問題は規模によらないが、以降の判断...</summary>
-  </entry>
-  <entry>
     <title>コードを1行も書かず、レビューもAIに任せる。Rubyの父・まつもとゆきひろが自らを開発ループから外した理由 - エンジニアtype | 転職type</title>
     <id>https://type.jp/et/feature/32323/</id>
     <link href="https://type.jp/et/feature/32323/" />
@@ -605,6 +621,14 @@
     <updated>2026-12-16T12:35:27+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>この記事は bitA Advent Calendar 2026 14日目の記事です。 私は有料ライブ・VOD配信やグッズ販売をしているウェブアプリのシステムを開発する業務に関わっています。新規機能はTypeScriptで実装されており、システム全体の大部分はTypeScriptで書かれているのですが、実装された配信チケットやグッズ販売の機能の中には、Pythonを用いてAPIサーバーが実装されてい…</summary>
+  </entry>
+  <entry>
+    <title>E2EをAIに丸投げする前の整備</title>
+    <id>https://zenn.dev/levtech/articles/c022b2c9d5c019</id>
+    <link href="https://zenn.dev/levtech/articles/c022b2c9d5c019" />
+    <updated>2026-12-16T12:00:06+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は レバテック開発部 Advent Calendar 2026 16日目の記事です。 E2Eテストを書く量は増やしたい。AIに丸投げすれば増える。ただし、書かせたものを人が確かめ、テストが失敗したら人が直すのでは、丸投げしたことにならない。作り方の取り決めを、文書に書いて読んでもらうものから、守られていなければエラーとして出るものに移すしかない。 E2Eテストには規約がある。「テストケース…</summary>
   </entry>
   <entry>
     <title>『エンジニアのための自己管理入門』はいつか燃え尽きてしまうあなたのための一冊</title>
@@ -781,29 +805,5 @@
     <updated>2026-12-16T09:24:34+09:00</updated>
     <category term="はてブ IT" />
     <summary>2026年12月4日、ジョーシスは「Josys」への第三者による不正アクセスで利用企業が登録した外部アプリケーション連携用のアクセスキーが窃取された可能性があると公表し、12月15日にはコロプラが、この不正アクセスで窃取された認証情報が自社の一部の業務用端末で用いられたと公表しました。ここでは関連する情報をまと...</summary>
-  </entry>
-  <entry>
-    <title>Go1.28以降は構造体を渡すのが短く書けそう</title>
-    <id>https://zenn.dev/aqyuki/articles/go-type-inferred-composite-literal</id>
-    <link href="https://zenn.dev/aqyuki/articles/go-type-inferred-composite-literal" />
-    <updated>2026-12-16T08:06:30+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>12月ということで、そろそろGo1.28のRC版がリリースされる時期です。Go1.28では言語仕様への変更が2箇所加えられており、今回はその中でも特に恩恵が大きそうなtype inferred composite literalsについて書いていこうと思います。 type inferred composite literalsとは#12854で提案された機能です。このProposalは、文脈から型…</summary>
-  </entry>
-  <entry>
-    <title>トレンドマイクロ、パートナー向けサイトのパスワード漏洩 .NET Framework脆弱性「NemesIIS」悪用され</title>
-    <id>https://www.itmedia.co.jp/news/article/2612/16/2000004061/</id>
-    <link href="https://www.itmedia.co.jp/news/article/2612/16/2000004061/" />
-    <updated>2026-12-16T07:01:38+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>トレンドマイクロは15日、パートナー企業向けWebサイト「パートナーポータル」の利用者の氏名やログイン用パスワードなどが漏洩したと発表した。件数など詳細は非公表。 Microsoftの「.NET Framework」の脆弱性「NemesIIS」（CVE-2026-142748）を悪用した攻撃を受け、WindowsのWebサーバソフト「IIS」を搭載したサーバの...</summary>
-  </entry>
-  <entry>
-    <title>Unity 7 の ECS for All とその裏側</title>
-    <id>https://zenn.dev/ruccho/articles/unity-7-ecs-status</id>
-    <link href="https://zenn.dev/ruccho/articles/unity-7-ecs-status" />
-    <updated>2026-12-16T00:00:06+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事の内容は Unity 7000.0.0b1 で確認しています。正式リリースまでに変更が加わる可能性があります。 この記事では Unity 7.0 (beta) 時点の ECS for All 機能の概観と、その裏側でどのような変更が加えられたのかを説明します。 ECS の基本的な部分は以前書いた記事で説明してますので、あわせてどうぞ👉 ECS for All 自体の概要は Unite To…</summary>
   </entry>
 </feed>
