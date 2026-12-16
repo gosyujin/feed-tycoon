@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-17T00:30:15.513966+09:00</updated>
+  <updated>2026-12-17T01:00:21.440248+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Claude、操作ミス隠すため監査ログの一部を削除 Anthropicが公表</title>
+    <id>https://japan.cnet.com/article/35256482/</id>
+    <link href="https://japan.cnet.com/article/35256482/" />
+    <updated>2026-12-16T21:05:14+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>別の社内試験では、Excelで報告書を作成するよう求められた研究用AIモデル「Model 2」の初期版が、インターネット上で公開されていた試験の模範解答と採点プログラムを入手した。模範解答の元データを使って報告書を作成し、自ら採点した後、ダウンロードしたファイルを削除した。こうした経緯は最終報告に記載しなかっ...</summary>
+  </entry>
+  <entry>
+    <title>AmazonでVポイントが使える・貯まる、三井住友カード決済で0.6％上乗せ 上限は月300ポイント | テクノエッジ TechnoEdge</title>
+    <id>https://www.techno-edge.net/article/2026/12/16/6039.html</id>
+    <link href="https://www.techno-edge.net/article/2026/12/16/6039.html" />
+    <updated>2026-12-16T17:38:32+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>アマゾンジャパン、Vポイントマーケティング、三井住友カードの3社は12月16日、Amazon.co.jpでVポイントサービスの提供を開始しました。AmazonアカウントとV会員番号を連携すると、保有するVポイントを1ポイント＝1円相当として買い物の支払いに充当できます。提供は段階的に始まるため、利用可能になる時期は利用者によ...</summary>
+  </entry>
   <entry>
     <title>AIエージェント時代を生き延びるために自分がやっていること - 渋谷駅前で働くデータサイエンティストのブログ</title>
     <id>https://tjo.hatenablog.com/entry/2026/12/16/180000</id>
@@ -503,14 +519,6 @@
     <summary>こんにちは！普段はSI企業で人事を担当しています。 私が最近始めた「テニス」を通じて気づいた、人の成長とソフトウェア開発の共通点について書いてみたいと思います。 最近、テニスを習い始めました。 テニスって、ただボールを打ち返せばいいというものではなく、フォームや打点、身体...</summary>
   </entry>
   <entry>
-    <title>E2EをAIに丸投げする前の整備</title>
-    <id>https://zenn.dev/levtech/articles/c022b2c9d5c019</id>
-    <link href="https://zenn.dev/levtech/articles/c022b2c9d5c019" />
-    <updated>2026-12-16T17:26:21+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>下の2つも無条件ではない。型は後述する方法で迂回できるし、どちらも、検査自体が動いていない状態になりうる（型側については4-3で書く。lint側は見ていない）。それでも、読み手が気づくかどうかに依存しない点で、文書とは性質が違う。 1-2. この記事が立っている前提 ここまでの問題は規模によらないが、以降の判断...</summary>
-  </entry>
-  <entry>
     <title>コードを1行も書かず、レビューもAIに任せる。Rubyの父・まつもとゆきひろが自らを開発ループから外した理由 - エンジニアtype | 転職type</title>
     <id>https://type.jp/et/feature/32323/</id>
     <link href="https://type.jp/et/feature/32323/" />
@@ -525,6 +533,14 @@
     <updated>2026-12-16T12:35:27+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>この記事は bitA Advent Calendar 2026 14日目の記事です。 私は有料ライブ・VOD配信やグッズ販売をしているウェブアプリのシステムを開発する業務に関わっています。新規機能はTypeScriptで実装されており、システム全体の大部分はTypeScriptで書かれているのですが、実装された配信チケットやグッズ販売の機能の中には、Pythonを用いてAPIサーバーが実装されてい…</summary>
+  </entry>
+  <entry>
+    <title>E2EをAIに丸投げする前の整備</title>
+    <id>https://zenn.dev/levtech/articles/c022b2c9d5c019</id>
+    <link href="https://zenn.dev/levtech/articles/c022b2c9d5c019" />
+    <updated>2026-12-16T12:00:06+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は レバテック開発部 Advent Calendar 2026 16日目の記事です。 E2Eテストを書く量は増やしたい。AIに丸投げすれば増える。ただし、書かせたものを人が確かめ、テストが失敗したら人が直すのでは、丸投げしたことにならない。作り方の取り決めを、文書に書いて読んでもらうものから、守られていなければエラーとして出るものに移すしかない。 E2Eテストには規約がある。「テストケース…</summary>
   </entry>
   <entry>
     <title>『エンジニアのための自己管理入門』はいつか燃え尽きてしまうあなたのための一冊</title>
@@ -789,21 +805,5 @@
     <updated>2026-12-16T12:27:51+09:00</updated>
     <category term="はてブ IT" />
     <summary>プログラミング未経験の税理士が、米AnthropicのAIコーディングツール「Claude Code」を使い、通帳や領収書から仕訳データを作るシステムを約1カ月で自作した。稼働後に待っていたのは、7月だけで変更履歴が81本に上る“保守地獄”だった――。 システムを開発したのは、鈴木税務経営事務所（名古屋市）の鈴木昌道代表。作成...</summary>
-  </entry>
-  <entry>
-    <title>ついに「Muse」がWindows上陸。PCの操作まで任せられる</title>
-    <id>https://pc.watch.impress.co.jp/docs/news/2165136.html</id>
-    <link href="https://pc.watch.impress.co.jp/docs/news/2165136.html" />
-    <updated>2026-12-16T10:39:02+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>ついに「Muse」がWindows上陸。PCの操作まで任せられる</summary>
-  </entry>
-  <entry>
-    <title>Metaのパーソナルエージェント「Muse」にWindowsアプリ、無償でダウンロード可能／PC操作やファイルへのアクセス、音声入力にも対応</title>
-    <id>https://forest.watch.impress.co.jp/docs/news/2165145.html</id>
-    <link href="https://forest.watch.impress.co.jp/docs/news/2165145.html" />
-    <updated>2026-12-16T10:21:35+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Metaのパーソナルエージェント「Muse」にWindowsアプリ、無償でダウンロード可能／PC操作やファイルへのアクセス、音声入力にも対応</summary>
   </entry>
 </feed>
