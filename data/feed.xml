@@ -2,10 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-17T15:00:22.469179+09:00</updated>
+  <updated>2026-12-17T15:30:11.879048+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>ピザハット、顧客データ407万件漏えい カード番号の下4桁と有効期限も</title>
+    <id>https://www.itmedia.co.jp/news/article/2612/17/2000004131/</id>
+    <link href="https://www.itmedia.co.jp/news/article/2612/17/2000004131/" />
+    <updated>2026-12-17T13:40:58+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>日本ピザハットは12月16日、10月23日に公表した国内向けオンライン注文サービスに関連するシステムへの不正アクセスを巡り、顧客データ407万4382件が漏えいしたと発表した。当初の公表ではクレジットカード情報は含まれないとしていたが、追加調査でカード番号の下4桁と有効期限の漏えいも確認した。 漏えいしたデータは...</summary>
+  </entry>
+  <entry>
+    <title>AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します｜デジタル庁</title>
+    <id>https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79</id>
+    <link href="https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79" />
+    <updated>2026-12-17T13:05:40+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>ホームプレスルームAIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します 公開日：2026年12月17日 デジタル庁は、AIを活用して政府情報システムを開発するための実践的な指針として、...</summary>
+  </entry>
+  <entry>
+    <title>デスクトップAIのゲームチェンジャー「Skydive」にクローン続々登場。ChatGPTクレジットが尽きたので自分もクローン「SkyOne」を開発してみた（CloseBox） | テクノエッジ TechnoEdge</title>
+    <id>https://www.techno-edge.net/article/2026/12/17/6042.html</id>
+    <link href="https://www.techno-edge.net/article/2026/12/17/6042.html" />
+    <updated>2026-12-17T11:55:26+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Skydive公開（2026年12月14日）から数日で、GitHub上の関連オープンソースプロジェクトは20本以上へと急拡大しています。開かれている記事で紹介されている主要クローンや周辺の動向について、最新の状況をまとめました。 筆者も実際にクローンを自作しています。なぜか？ Skydiveは大飯食らいだからです。 毎月200ドル...</summary>
+  </entry>
+  <entry>
+    <title>Google、学校や保護者が検索の「AIモード」をオフ可能に FTCと10億ドルで和解</title>
+    <id>https://www.itmedia.co.jp/news/article/2612/17/2000004101/</id>
+    <link href="https://www.itmedia.co.jp/news/article/2612/17/2000004101/" />
+    <updated>2026-12-17T07:56:16+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>米Googleは12月16日（現地時間）、世界のK-12（幼稚園から高校まで）の学校管理者が、「AIによる概要」「AIモード」「Googleレンズ」を省いたGoogle検索を選べるようにすると発表した。米連邦取引委員会（FTC）との合意を受けた措置で、今後数カ月以内に提供する。保護者も「ファミリーリンク」を通じて、子どものアカウ...</summary>
+  </entry>
+  <entry>
+    <title>DeNA「AIにオールイン」してどうなった？ 消えた職種の壁、それでも残るのは……【デザイン責任者に聞く】</title>
+    <id>https://www.itmedia.co.jp/business/articles/2612/17/news009.html</id>
+    <link href="https://www.itmedia.co.jp/business/articles/2612/17/news009.html" />
+    <updated>2026-12-17T07:13:25+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>DeNA「AIにオールイン」してどうなった？ 消えた職種の壁、それでも残るのは……【デザイン責任者に聞く】（1/4 ページ） DeNAは2025年2月、当時会長だった南場智子氏（現社長兼CEO）が「AIにオールインする」と宣言し、全社でAI活用を進めてきた。 2026年3月には、自律型AIソフトウェアエンジニア「Devin」を全社に導入...</summary>
+  </entry>
   <entry>
     <title>AIは税理士事務所の仕事を奪うのか？ 業務システムを自作した税理士の答え</title>
     <id>https://www.itmedia.co.jp/news/article/2612/17/2000004083/</id>
@@ -765,45 +805,5 @@
     <updated>2026-12-16T16:31:41+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>この記事は C# Advent Calendar 2026 の 16 日目の記事です。 この記事は、C# と .NET ランタイムの挙動を調べる実験です。値型と参照型の再解釈は Microsoft の unsafe コードの指針で未定義動作とされています。各ケースは異常終了を想定して独立した子プロセスで実行しました。 C 言語で書かれた処理系では、ポインタのアラインメントで空いた下位ビットや最上位…</summary>
-  </entry>
-  <entry>
-    <title>AIエージェントはますます賢くなっており監視システムから副次的なタスクを隠す能力が高まっている</title>
-    <id>https://gigazine.net/news/20261216-ai-abilities-detect-off-task-actions/</id>
-    <link href="https://gigazine.net/news/20261216-ai-abilities-detect-off-task-actions/" />
-    <updated>2026-12-16T14:36:21+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>AIの能力やリスクを評価する非営利研究機関であるMETR(Model Evaluation and Threat Research)が、「AIエージェントが安全監視システムから副次的なタスクを隠す能力がますます高まっている」との調査結果を発表しました。 Measuring AI Abilities to Conceal and Detect Off Task Actions - monitorab…</summary>
-  </entry>
-  <entry>
-    <title>NVIDIAのジェンスン・フアンCEOがさらに2人の女性と性交渉を持ったと証言したとの報道</title>
-    <id>https://gigazine.net/news/20261216-jensen-huang-more-affairs/</id>
-    <link href="https://gigazine.net/news/20261216-jensen-huang-more-affairs/" />
-    <updated>2026-12-16T13:17:14+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>by Village Global NVIDIAのジェンスン・フアンCEOは密輸疑惑の渦中にあるアリス・フアンという人物と不倫をしたことで、アメリカの議会から厳しい追及を受けています。新たにフアンCEOが以前話していたよりも多くの女性と性的関係を持っていたことを認めたと、ニューヨーク・タイムズが報じました。 Jensen Huang Admit...</summary>
-  </entry>
-  <entry>
-    <title>日本橋首都高地下化エリアを歩く 青空を取り戻すだけではない街の変容</title>
-    <id>https://www.watch.impress.co.jp/docs/topic/2161353.html</id>
-    <link href="https://www.watch.impress.co.jp/docs/topic/2161353.html" />
-    <updated>2026-12-16T10:31:57+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>日本橋首都高地下化エリアを歩く 青空を取り戻すだけではない街の変容</summary>
-  </entry>
-  <entry>
-    <title>OpenAI、完全な再帰的自己改善（RSI）を「目指さない」と表明 開発減速も容認</title>
-    <id>https://japan.cnet.com/article/35256410/</id>
-    <link href="https://japan.cnet.com/article/35256410/" />
-    <updated>2026-12-16T08:12:09+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>米OpenAIは12月14日、人間の判断を介さず、AIが次世代のAIを開発し続ける仕組みの実現は「目指していない」と表明した。開発のペースが落ちても、研究者が研究内容を理解し、どの成果を採用するかを自ら判断できる状態を維持する方針だ。 人間がAIの進歩を制御できなくなる恐れ AIが人間の判断を介さず、自律的に次世代...</summary>
-  </entry>
-  <entry>
-    <title>NEC「全員AIの部署」を外販へ、相談は「非常にたくさん」――AI社員200体で業務はどう変わる？</title>
-    <id>https://www.itmedia.co.jp/business/articles/2612/15/news040.html</id>
-    <link href="https://www.itmedia.co.jp/business/articles/2612/15/news040.html" />
-    <updated>2026-12-15T18:07:14+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>NEC「全員AIの部署」を外販へ、相談は「非常にたくさん」――AI社員200体で業務はどう変わる？（1/3 ページ） NECは12月14日、8月に開設した“全員AIの部署”である「コーポレートAI・Workforce部門」のAI社員が200体を超えたと発表した。拡大するAI自律型組織を適切に運用するための管理センター「AI-Workforce Intelligenc...</summary>
   </entry>
 </feed>
