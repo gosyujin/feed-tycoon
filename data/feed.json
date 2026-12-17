@@ -1,5 +1,294 @@
 [
   {
+    "title": "Google Docs API のコメント機能で表記ゆれの指摘を自動化！Apps Script で該当箇所にコメントを付けて、直ったら自動で解決【Google Cloud で業務効率化】",
+    "url": "https://qiita.com/harunatotsuka/items/760b07f35c651071b52f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "domain": "qiita.com",
+    "description": "はじめに 手順書や設計書のレビューで、「サーバ → サーバー」「出来る → できる」のような表記の指摘を、毎回コメントに手で書いていませんか。 私はよく書いています。 しかも、直ったかどうかをあとで見に行って、コメントを「解決」にするところまで人の仕事です。 2026年9...",
+    "publishedAt": "2026-12-17T11:59:04+09:00",
+    "source": "Qiita トレンド",
+    "sourceId": "qiita",
+    "tags": [
+      "tech",
+      "article"
+    ],
+    "firstSeenAt": "2026-12-18T05:30:18.032850+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
+    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/harunatotsuka/items/760b07f35c651071b52f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "bookmarkCount": 0
+  },
+  {
+    "title": "OAuthとOIDCの違いを正しく理解することで見えてくるGoogle Cloudのトークンの使い分け",
+    "url": "https://qiita.com/k-nakatani/items/9757ad8bc2519d90913b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "domain": "qiita.com",
+    "description": "Cloud SchedulerからCloud Run Jobsを呼び出す設計をしていた際に、認証周りで詰まったことがありました。以前Cloud SchedulerからCloud Runのserviceを呼び出す設計を構築したことがあり、その時と同じ流れでSchedulerを...",
+    "publishedAt": "2026-12-17T08:46:34+09:00",
+    "source": "Qiita トレンド",
+    "sourceId": "qiita",
+    "tags": [
+      "tech",
+      "article"
+    ],
+    "firstSeenAt": "2026-12-18T05:30:18.032850+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
+    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/k-nakatani/items/9757ad8bc2519d90913b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "bookmarkCount": 0
+  },
+  {
+    "title": "Muse（Meta）に1日エンジニアの秘書をさせてみた",
+    "url": "https://qiita.com/katy0421/items/8ac5bcdc50b322ea58f0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "domain": "qiita.com",
+    "description": "はじめに Metaから新しく出たAIエージェント「Muse」、皆さんは使ってみましたか？ チャットで質問に答えるだけでなく、ほかのサービスと連携して作業まで代わりにしてくれるそうです！ 今回はそんなMuseにエンジニアの秘書をしてもらい、1日の予定やメールの管理をどこまで...",
+    "publishedAt": "2026-12-17T07:12:49+09:00",
+    "source": "Qiita トレンド",
+    "sourceId": "qiita",
+    "tags": [
+      "tech",
+      "article"
+    ],
+    "firstSeenAt": "2026-12-18T05:30:18.032850+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
+    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/katy0421/items/8ac5bcdc50b322ea58f0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "bookmarkCount": 0
+  },
+  {
+    "title": "ADK で、ツールを自分で選ぶ AI エージェントを作る",
+    "url": "https://qiita.com/tkjaui/items/19084b14eaf5eb15dc2e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "domain": "qiita.com",
+    "description": "はじめに 「AI エージェント」という言葉はよく聞くものの、実際に何がどう動いているのかは、自分で作ってみないとなかなかイメージできません。 そこで、Google の Agent Development Kit（ADK） を使い、手元の Mac だけで小さなエージェントを...",
+    "publishedAt": "2026-12-17T07:11:15+09:00",
+    "source": "Qiita トレンド",
+    "sourceId": "qiita",
+    "tags": [
+      "tech",
+      "article"
+    ],
+    "firstSeenAt": "2026-12-18T05:30:18.032850+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
+    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/tkjaui/items/19084b14eaf5eb15dc2e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "bookmarkCount": 0
+  },
+  {
+    "title": "【PAA学習メモ】ADKのマルチエージェントとコールバック",
+    "url": "https://qiita.com/personal_linyang/items/948f39097c6b6310af07?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "domain": "qiita.com",
+    "description": "皆様、こんにちは！ KDDIアイレット株式会社 DX開発事業部の楊林と申します。 前回の投稿では、ADK の主要な概念とエージェントの定義方法、操作方法について整理しました。 今回はその続きとして、ADK でマルチエージェントシステムを構築する方法と、エージェントの処理に割...",
+    "publishedAt": "2026-12-17T07:10:22+09:00",
+    "source": "Qiita トレンド",
+    "sourceId": "qiita",
+    "tags": [
+      "tech",
+      "article"
+    ],
+    "firstSeenAt": "2026-12-18T05:30:18.032850+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
+    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/personal_linyang/items/948f39097c6b6310af07?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "bookmarkCount": 0
+  },
+  {
+    "title": "【実機検証】Cloud Run sandboxesの隔離性を試す｜AI生成コードを安全に実行",
+    "url": "https://qiita.com/s-kato-iret/items/87e702a135bb5250bd2d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "domain": "qiita.com",
+    "description": "はじめに 生成 AI にコードを書かせて、そのまま実行させる。データ分析エージェントやコーディングエージェントでは当たり前になってきた使い方ですが、「そのコードをどこで動かすか」は悩ましい問題です。アプリと同じコンテナでそのまま動かすと、環境変数の秘密情報やサービスアカウ...",
+    "publishedAt": "2026-12-17T07:08:53+09:00",
+    "source": "Qiita トレンド",
+    "sourceId": "qiita",
+    "tags": [
+      "tech",
+      "article"
+    ],
+    "firstSeenAt": "2026-12-18T05:30:18.032850+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
+    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/s-kato-iret/items/87e702a135bb5250bd2d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "bookmarkCount": 0
+  },
+  {
+    "title": "【本気で学ぶOCI】無料のBasicか有料のEnhancedか OKEのクラスタの選び方を試してみた",
+    "url": "https://qiita.com/na-tamura/items/2221d68de6bbc396cd6c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "domain": "qiita.com",
+    "description": "はじめに こんにちは！ 本記事は「本気で学ぶOCI」シリーズの第17回です。 【本気で学ぶOCI】OCIはOracle Databaseのためのクラウドなのか？国内の事例から整理してみた 前回は手書きの構成図から OCI の見積もりと清書した構成図を出すアプリを作ってみま...",
+    "publishedAt": "2026-12-17T07:08:24+09:00",
+    "source": "Qiita トレンド",
+    "sourceId": "qiita",
+    "tags": [
+      "tech",
+      "article"
+    ],
+    "firstSeenAt": "2026-12-18T05:30:18.032850+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
+    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/na-tamura/items/2221d68de6bbc396cd6c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "bookmarkCount": 0
+  },
+  {
+    "title": "ヘルシープログラマで振り返るエンジニアの健康習慣",
+    "url": "https://qiita.com/evesquare/items/b534b0b4707f65b3ffdf?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "domain": "qiita.com",
+    "description": "エンジニアの仕事は、1日の大半を座って画面を見て過ごします。最近はAIにコードを書かせる場面も増えました。手は楽になった一方で、生成された差分を読み続けたり、エージェントの出力を待ちながら座り続けたりする時間はむしろ長くなっています。体に負担がかかる仕事だと分かっていても、...",
+    "publishedAt": "2026-12-17T07:05:23+09:00",
+    "source": "Qiita トレンド",
+    "sourceId": "qiita",
+    "tags": [
+      "tech",
+      "article"
+    ],
+    "firstSeenAt": "2026-12-18T05:30:18.032850+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
+    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/evesquare/items/b534b0b4707f65b3ffdf?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "bookmarkCount": 0
+  },
+  {
+    "title": "Knowledge Studio で「列の中の値」を表す用語を紐付けてみた！自動で紐付くのは列までだったので Related terms でつなぐ【Google Cloud で業務効率化】",
+    "url": "https://qiita.com/harunatotsuka/items/e3e47035d17102f35458?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "domain": "qiita.com",
+    "description": "はじめに ビジネス用語集を整備していると、用語には2種類あることに気づきます。 1つは「優先度」「担当者」のように、テーブルの列そのものを表す用語です。 もう1つは「高優先のタスク」「完了したタスク」のように、列の中に入っている値を表す用語です。 業務で使う言葉は、むしろ...",
+    "publishedAt": "2026-12-17T00:14:05+09:00",
+    "source": "Qiita トレンド",
+    "sourceId": "qiita",
+    "tags": [
+      "tech",
+      "article"
+    ],
+    "firstSeenAt": "2026-12-18T05:30:18.032850+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
+    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/harunatotsuka/items/e3e47035d17102f35458?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "bookmarkCount": 0
+  },
+  {
+    "title": "BigQuery の AI 関数で失敗したクエリを仕分け！エラー文の分類からつまずきメモまで SQL だけで【Google Cloud で業務効率化】",
+    "url": "https://qiita.com/harunatotsuka/items/0642875271021c3a400c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "domain": "qiita.com",
+    "description": "はじめに チームで BigQuery を使っていると、「列名を間違えた」「関数の引数が合わない」「権限が無くて止まった」のような失敗が毎週たまっていきます。 失敗の中身を見返して、「今週はこういうつまずきが多かったので気をつけよう」とチームに共有するのは地味に大事な仕事な...",
+    "publishedAt": "2026-12-16T23:54:51+09:00",
+    "source": "Qiita トレンド",
+    "sourceId": "qiita",
+    "tags": [
+      "tech",
+      "article"
+    ],
+    "firstSeenAt": "2026-12-18T05:30:18.032850+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
+    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/harunatotsuka/items/0642875271021c3a400c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "bookmarkCount": 0
+  },
+  {
+    "title": "【AWS Emulator】本番の上限を13個ぶつけたら、優秀すぎて逆に1個だけ気になった",
+    "url": "https://qiita.com/k-matsu516/items/a5c1637c7183697b99d9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "domain": "qiita.com",
+    "description": "はじめに 2026年11月、AWS 公式のエミュレーター「AWS Emulator」が出ました。 無料で、AWS アカウントもいらない。テスト環境としてはかなり魅力的です。 ただ、公式ドキュメントにも「再現度はサービスによって異なる」と書いてあります。 正直、どこまで信じ...",
+    "publishedAt": "2026-12-16T18:43:40+09:00",
+    "source": "Qiita トレンド",
+    "sourceId": "qiita",
+    "tags": [
+      "tech",
+      "article"
+    ],
+    "firstSeenAt": "2026-12-18T05:30:18.032850+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
+    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/k-matsu516/items/a5c1637c7183697b99d9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "bookmarkCount": 0
+  },
+  {
+    "title": "BigQuery の AI 関数 後半！意味検索・売上予測・要因分析まで SQL だけで【Google Cloud で業務効率化】",
+    "url": "https://qiita.com/harunatotsuka/items/4f497c1df4499afa66ae?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "domain": "qiita.com",
+    "description": "はじめに 前半に続いて、BigQuery の AI 関数25個を一気に紹介する後半です！ 前半では、文章を読んだり書いたりする生成 AI の関数14個を動かしました。 前半の記事はこちら 後半の今日は、探す・予測する・分析する関数11個です。 FAQ を意味で検索する、2...",
+    "publishedAt": "2026-12-16T16:33:40+09:00",
+    "source": "Qiita トレンド",
+    "sourceId": "qiita",
+    "tags": [
+      "tech",
+      "article"
+    ],
+    "firstSeenAt": "2026-12-18T05:30:18.032850+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
+    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/harunatotsuka/items/4f497c1df4499afa66ae?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "bookmarkCount": 0
+  },
+  {
+    "title": "BigQuery の AI 関数を GA 版もプレビュー版も含めて一気に紹介！前半【Google Cloud で業務効率化】",
+    "url": "https://qiita.com/harunatotsuka/items/7abae91a860267a8ec0e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "domain": "qiita.com",
+    "description": "はじめに BigQuery の AI 関数が、いま何種類あるか知っていますか？ 私が知っていたのは AI.GENERATE、AI.CLASSIFY、AI.IF、AI.FORECAST の4つくらいでしたが、公式リファレンスの目次を数えてみたら、なんと25種類もありました！...",
+    "publishedAt": "2026-12-16T16:13:48+09:00",
+    "source": "Qiita トレンド",
+    "sourceId": "qiita",
+    "tags": [
+      "tech",
+      "article"
+    ],
+    "firstSeenAt": "2026-12-18T05:30:18.032850+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
+    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/harunatotsuka/items/7abae91a860267a8ec0e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "bookmarkCount": 0
+  },
+  {
+    "title": "Google Maps MCPを Gemini CLI で試す！LLM 単体・Web 検索との精度比較",
+    "url": "https://qiita.com/m-ieiri/items/07cbd20a082c2ec1cbf9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "domain": "qiita.com",
+    "description": "はじめに AI エージェントに「近くで今開いているお店」を聞くと、それらしい答えが返ってきます。では、その評価や営業時間はどれくらい正しいのでしょうか。 Google が提供する Google Maps の MCP サーバー、Maps Experience agent t...",
+    "publishedAt": "2026-12-16T12:04:48+09:00",
+    "source": "Qiita トレンド",
+    "sourceId": "qiita",
+    "tags": [
+      "tech",
+      "article"
+    ],
+    "firstSeenAt": "2026-12-18T05:30:18.032850+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
+    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/m-ieiri/items/07cbd20a082c2ec1cbf9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "bookmarkCount": 0
+  },
+  {
+    "title": "【マルチクラウド連携】APIキー無しでGoogle Cloud から AWS BedrockのAIモデルを呼び出してみた",
+    "url": "https://qiita.com/yosuke47/items/773948ed3d2072116a4e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "domain": "qiita.com",
+    "description": "【マルチクラウド連携】APIキーなしでGoogle CloudからAWS BedrockのAIモデルを呼び出してみた 「Google Cloud（Cloud Run）上で動かしている環境から、AWS（Amazon Bedrock）で提供されている最新のモデルを呼び出したい...",
+    "publishedAt": "2026-12-16T07:06:22+09:00",
+    "source": "Qiita トレンド",
+    "sourceId": "qiita",
+    "tags": [
+      "tech",
+      "article"
+    ],
+    "firstSeenAt": "2026-12-18T05:30:18.032850+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
+    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/yosuke47/items/773948ed3d2072116a4e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "bookmarkCount": 0
+  },
+  {
+    "title": "【本気で学ぶOCI】DBのパスワードはVaultに置いただけでは終わらない",
+    "url": "https://qiita.com/na-tamura/items/04bccee01224cb97b98b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "domain": "qiita.com",
+    "description": "はじめに こんにちは！ 本記事は「本気で学ぶOCI」シリーズの第15回です。 【本気で学ぶOCI】OCIはOracle Databaseのためのクラウドなのか？国内の事例から整理してみた 今回はパスワードを Vault に置いてコンテナから読み、最後はパスワードそのものを...",
+    "publishedAt": "2026-12-15T07:09:10+09:00",
+    "source": "Qiita トレンド",
+    "sourceId": "qiita",
+    "tags": [
+      "tech",
+      "article"
+    ],
+    "firstSeenAt": "2026-12-18T05:30:18.032850+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
+    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/na-tamura/items/04bccee01224cb97b98b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "bookmarkCount": 0
+  },
+  {
+    "title": "AIエージェントの危ないツール呼び出しを、Gemini Decisions APIで止めてみた",
+    "url": "https://qiita.com/YuzukiShinohara/items/2e1a2c30492f00371622?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "domain": "qiita.com",
+    "description": "はじめに AIエージェントにツールを持たせると、便利になるぶん、消してほしくないデータまで消されないかが気になります。危ない操作はエージェントに任せきりにしない、というのが自分の中の前提でした。 ADK（Agent Development Kit）のv2.16.0のCHA...",
+    "publishedAt": "2026-12-15T07:07:22+09:00",
+    "source": "Qiita トレンド",
+    "sourceId": "qiita",
+    "tags": [
+      "tech",
+      "article"
+    ],
+    "firstSeenAt": "2026-12-18T05:30:18.032850+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
+    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/YuzukiShinohara/items/2e1a2c30492f00371622?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "bookmarkCount": 0
+  },
+  {
     "title": "ソニー銀行に不正アクセス、121人分の口座番号が漏えい 氏名や住所も",
     "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004153/",
     "domain": "www.itmedia.co.jp",
@@ -12,9 +301,9 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-18T04:30:16.235364+09:00",
-    "lastSeenAt": "2026-12-18T05:00:17.098111+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/17/2000004153/",
-    "bookmarkCount": 5
+    "bookmarkCount": 6
   },
   {
     "title": "ヘビメタバンド、死亡率高いパートは「ボーカル」 ギターの1.25倍 - 日本経済新聞",
@@ -29,9 +318,9 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-18T04:30:16.235364+09:00",
-    "lastSeenAt": "2026-12-18T05:00:17.098111+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/www.nikkei.com/article/DGXZQOSG163XL0W6A211C2000000/",
-    "bookmarkCount": 6
+    "bookmarkCount": 10
   },
   {
     "title": "同じ5Gでも「低遅延」に大差--KDDIが「au・ソフトバンク・ドコモ・楽天」の比較地図を公開",
@@ -46,7 +335,7 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-18T04:30:16.235364+09:00",
-    "lastSeenAt": "2026-12-18T05:00:17.098111+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35256502/",
     "bookmarkCount": 4
   },
@@ -63,9 +352,9 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-18T02:30:18.841055+09:00",
-    "lastSeenAt": "2026-12-18T05:00:17.098111+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/katohiro_fi/items/10c6b735f86e9659b9a0?utm_campaign=popular_items&utm_medium=twitter&utm_source=buffer",
-    "bookmarkCount": 4
+    "bookmarkCount": 5
   },
   {
     "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
@@ -97,9 +386,9 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-18T01:00:22.978885+09:00",
-    "lastSeenAt": "2026-12-18T05:00:17.098111+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/forest.watch.impress.co.jp/docs/news/2165732.html",
-    "bookmarkCount": 5
+    "bookmarkCount": 6
   },
   {
     "title": "iPhone Duoで、いつでもどこでも使える開発環境を作ってみた - Mobile Factory Tech Blog",
@@ -114,7 +403,7 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-18T01:00:22.978885+09:00",
-    "lastSeenAt": "2026-12-18T05:00:17.098111+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/tech.mobilefactory.jp/entry/2026/12/17/150000",
     "bookmarkCount": 9
   },
@@ -131,9 +420,9 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-18T00:30:14.507502+09:00",
-    "lastSeenAt": "2026-12-18T05:00:17.098111+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261217-cve-2026-86990-camera-permission-bypass-ios/",
-    "bookmarkCount": 14
+    "bookmarkCount": 15
   },
   {
     "title": "AIが人間を超える「シンギュラリティー」は到来している 米アンソロピック共同創業者が発言 - BBCニュース",
@@ -165,9 +454,9 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-18T00:00:14.549918+09:00",
-    "lastSeenAt": "2026-12-18T05:00:17.098111+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/ics.media/entry/261217/",
-    "bookmarkCount": 9
+    "bookmarkCount": 10
   },
   {
     "title": "バッファロー、外付けSSD最大6割値下げ 半導体バブルの最中になぜ？",
@@ -182,7 +471,7 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-18T00:00:14.549918+09:00",
-    "lastSeenAt": "2026-12-18T05:00:17.098111+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/17/2000004155/",
     "bookmarkCount": 14
   },
@@ -199,9 +488,9 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-18T00:00:14.549918+09:00",
-    "lastSeenAt": "2026-12-18T05:00:17.098111+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261217-pwned-rewind/",
-    "bookmarkCount": 11
+    "bookmarkCount": 12
   },
   {
     "title": "ゲームみたいに動ける世界を作れるAI「HappyOyster 1.5」が登場",
@@ -267,9 +556,9 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-17T23:30:21.032387+09:00",
-    "lastSeenAt": "2026-12-18T05:00:17.098111+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/developers.freee.co.jp/entry/freee-qa-adventcalendar-2026-day17",
-    "bookmarkCount": 21
+    "bookmarkCount": 22
   },
   {
     "title": "35歳、Museで株を買う：NISA編①「何も知らない俺を投資で儲けさせてくれ」 | ギズモード・ジャパン",
@@ -286,7 +575,7 @@
     "firstSeenAt": "2026-12-17T23:30:21.032387+09:00",
     "lastSeenAt": "2026-12-17T23:30:21.032387+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/www.gizmodo.jp/article/35-years-old-starts-invest-with-meta-muse-1/",
-    "bookmarkCount": 7
+    "bookmarkCount": 8
   },
   {
     "title": "DeNA、日本語TTS「Irodori-TTS」の蒸留モデルを公開。最大7.4倍高速化",
@@ -301,7 +590,7 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-17T23:00:16.183890+09:00",
-    "lastSeenAt": "2026-12-18T05:00:17.098111+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/pc.watch.impress.co.jp/docs/news/2165629.html",
     "bookmarkCount": 30
   },
@@ -352,9 +641,9 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-17T22:30:14.405064+09:00",
-    "lastSeenAt": "2026-12-18T05:00:17.098111+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/tellme.tokyo/post/2026/12/16/rex/",
-    "bookmarkCount": 84
+    "bookmarkCount": 88
   },
   {
     "title": "AI利用？海外視察の写真“改ざん”消えた人物…議会事務局が認める 職員「自分の判断で画像を修正した」福岡県議会（KBC九州朝日放送） - Yahoo!ニュース",
@@ -369,9 +658,9 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-17T22:30:14.405064+09:00",
-    "lastSeenAt": "2026-12-18T05:00:17.098111+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/news.yahoo.co.jp/articles/a2c6f73ba9b1f231ed3b13b0c4043327851c5c8f",
-    "bookmarkCount": 29
+    "bookmarkCount": 30
   },
   {
     "title": "タイムズカー運営元、行政指導に異論 「そのまま受け入れることは困難」",
@@ -386,7 +675,7 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-17T22:30:14.405064+09:00",
-    "lastSeenAt": "2026-12-18T05:00:17.098111+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35256520/",
     "bookmarkCount": 38
   },
@@ -454,7 +743,7 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-17T22:00:18.452553+09:00",
-    "lastSeenAt": "2026-12-18T05:00:17.098111+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2785168",
     "bookmarkCount": 22
   },
@@ -488,9 +777,9 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-17T21:30:15.790832+09:00",
-    "lastSeenAt": "2026-12-18T05:00:17.098111+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/aktsmm/items/3e3ae684c67fb701a778",
-    "bookmarkCount": 78
+    "bookmarkCount": 82
   },
   {
     "title": "[AI-Driven Modernization] 仕様書とアプリの動きからAIエージェントがE2Eテストを作る「E2E Testing Skill」を公開しました | Amazon Web Services",
@@ -505,9 +794,9 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-17T21:00:16.151598+09:00",
-    "lastSeenAt": "2026-12-18T05:00:17.098111+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/aws.amazon.com/jp/blogs/news/announce-aidm-ets/",
-    "bookmarkCount": 53
+    "bookmarkCount": 54
   },
   {
     "title": "クラシック版「Outlook」のサポートが“少なくとも2035年”に、6年間延長／旧版を開いたまま新版を起動できるボタンも2027年1月に導入",
@@ -556,9 +845,9 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-17T21:00:16.151598+09:00",
-    "lastSeenAt": "2026-12-18T05:00:17.098111+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/claude.dev/blog/rethinking-claude-code-best-practices/",
-    "bookmarkCount": 67
+    "bookmarkCount": 69
   },
   {
     "title": "当社が金融機関向けに提供しているシステムへの不正アクセスによるお客さま情報の漏えいについて｜SBIネオバンキングシステム株式会社",
@@ -575,7 +864,7 @@
     "firstSeenAt": "2026-12-17T20:30:11.310904+09:00",
     "lastSeenAt": "2026-12-18T00:09:05.988329+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/www.sbineobanking.co.jp/news/20261217",
-    "bookmarkCount": 17
+    "bookmarkCount": 18
   },
   {
     "title": "盗難トレーラーから2億ドル超のエヌビディア半導体発見 | NHKニュース",
@@ -590,9 +879,9 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-17T20:00:21.901885+09:00",
-    "lastSeenAt": "2026-12-18T05:00:17.098111+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/news.web.nhk/newsweb/na/nd-20261217de93195",
-    "bookmarkCount": 80
+    "bookmarkCount": 81
   },
   {
     "title": "AI駆動開発実践ガイドブック",
@@ -607,9 +896,9 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-17T20:00:21.901885+09:00",
-    "lastSeenAt": "2026-12-18T05:00:17.098111+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf",
-    "bookmarkCount": 166
+    "bookmarkCount": 172
   },
   {
     "title": "大企業を襲う「AI疲れ」 生成AIで時短したはずが約4割は「逆に負担増」の泥臭い実態",
@@ -626,7 +915,7 @@
     "firstSeenAt": "2026-12-17T20:00:21.901885+09:00",
     "lastSeenAt": "2026-12-17T22:00:18.452553+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/atmarkit.itmedia.co.jp/ait/articles/2612/17/news024.html",
-    "bookmarkCount": 14
+    "bookmarkCount": 15
   },
   {
     "title": "AIに指の動きからスマホのパスコードを推測させたところGPT-6.3 Astraが5回中4回成功、Claude Opus 5.5はタスクを拒否",
@@ -694,7 +983,7 @@
     "firstSeenAt": "2026-12-17T19:30:10.491306+09:00",
     "lastSeenAt": "2026-12-17T20:30:11.310904+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/",
-    "bookmarkCount": 15
+    "bookmarkCount": 16
   },
   {
     "title": "Go vs Rust: What happens under the hood — PlanetScale",
@@ -728,7 +1017,7 @@
     "firstSeenAt": "2026-12-17T19:00:13.810645+09:00",
     "lastSeenAt": "2026-12-17T23:30:21.032387+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35256545/",
-    "bookmarkCount": 24
+    "bookmarkCount": 25
   },
   {
     "title": "SEOは死んだ",
@@ -760,9 +1049,9 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-17T18:30:11.258588+09:00",
-    "lastSeenAt": "2026-12-18T05:00:17.098111+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/17/2000004148/",
-    "bookmarkCount": 31
+    "bookmarkCount": 33
   },
   {
     "title": "Gmailで外部のメールアドレスを差出人とする機能の終了が撤回",
@@ -777,9 +1066,9 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-17T18:30:11.258588+09:00",
-    "lastSeenAt": "2026-12-18T05:00:17.098111+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/k-tai.watch.impress.co.jp/docs/news/2165702.html",
-    "bookmarkCount": 123
+    "bookmarkCount": 125
   },
   {
     "title": "ComfyUI開発企業が初の独自開発モデル「Comfy Tatami」を公開、3DCGやゲーム制作に役立つPBRマテリアルをローカルで生成可能",
@@ -896,9 +1185,9 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-17T17:30:12.443690+09:00",
-    "lastSeenAt": "2026-12-18T05:00:17.098111+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/aishift/articles/4cca1dab7c3ee6",
-    "bookmarkCount": 7
+    "bookmarkCount": 9
   },
   {
     "title": "Fly.io の Free plan で Nostr リレーを 24 時間 365 日動かし続ける",
@@ -981,7 +1270,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-17T17:30:12.443690+09:00",
-    "lastSeenAt": "2026-12-17T17:30:12.443690+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/cw_kaneoka/items/060834779001abed408c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -1015,7 +1304,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-17T17:30:12.443690+09:00",
-    "lastSeenAt": "2026-12-17T17:30:12.443690+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/ussy_k/items/084dbaf07d4429e5b24c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -1032,7 +1321,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-17T17:30:12.443690+09:00",
-    "lastSeenAt": "2026-12-17T17:30:12.443690+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/ryoTSS/items/54ad322e83fc90ba12d5?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -1049,7 +1338,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-17T17:30:12.443690+09:00",
-    "lastSeenAt": "2026-12-17T17:30:12.443690+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/Sekimendy/items/90e90bd0482c2e95f06e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -1066,7 +1355,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-17T17:30:12.443690+09:00",
-    "lastSeenAt": "2026-12-17T17:30:12.443690+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/KyoyaNishida/items/50e272692d795cac4fce?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -1083,7 +1372,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-17T17:30:12.443690+09:00",
-    "lastSeenAt": "2026-12-17T17:30:12.443690+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/shin_otsuka/items/bd5f25eec227ba6a4516?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -1151,7 +1440,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-17T17:30:12.443690+09:00",
-    "lastSeenAt": "2026-12-17T17:30:12.443690+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/katohiro_fi/items/10c6b735f86e9659b9a0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -1236,7 +1525,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-17T17:30:12.443690+09:00",
-    "lastSeenAt": "2026-12-17T17:30:12.443690+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/Exastro-community/items/8c8974966d4660691e0e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -1304,9 +1593,9 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-17T17:00:15.913252+09:00",
-    "lastSeenAt": "2026-12-18T05:00:17.098111+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/www.mechanica-inc.com/slides/20261216-ai-era-vulnerability-causes/",
-    "bookmarkCount": 96
+    "bookmarkCount": 99
   },
   {
     "title": "朝起きたら、Claude Code が改善 PR を作っている生活を半年続けてみた - kickflow Tech Blog",
@@ -1321,9 +1610,9 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-17T16:48:36.133225+09:00",
-    "lastSeenAt": "2026-12-18T05:00:17.098111+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/tech.kickflow.co.jp/entry/2026/12/17/150256",
-    "bookmarkCount": 74
+    "bookmarkCount": 77
   },
   {
     "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起 (公開)",
@@ -1369,9 +1658,9 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-17T16:30:20.703548+09:00",
-    "lastSeenAt": "2026-12-18T05:00:17.098111+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/tech.andpad.co.jp/entry/2026/12/17/100000",
-    "bookmarkCount": 92
+    "bookmarkCount": 94
   },
   {
     "title": "Software Factoryも形式検証も必要ありません",
@@ -1388,7 +1677,7 @@
     "firstSeenAt": "2026-12-17T16:30:20.703548+09:00",
     "lastSeenAt": "2026-12-18T04:00:12.293004+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/shuymn.me/posts/2026-12-17-rethinking-software-factory",
-    "bookmarkCount": 52
+    "bookmarkCount": 53
   },
   {
     "title": "“真のARグラス”の実力は？ アプリ操作から原稿執筆まで「XREAL AURA」を仕事で使ってみた",
@@ -1422,7 +1711,7 @@
     "firstSeenAt": "2026-12-17T15:30:11.879048+09:00",
     "lastSeenAt": "2026-12-17T21:30:15.790832+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/17/2000004131/",
-    "bookmarkCount": 24
+    "bookmarkCount": 25
   },
   {
     "title": "AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します｜デジタル庁",
@@ -1437,9 +1726,9 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-17T15:30:11.879048+09:00",
-    "lastSeenAt": "2026-12-18T05:00:17.098111+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
-    "bookmarkCount": 297
+    "bookmarkCount": 299
   },
   {
     "title": "デスクトップAIのゲームチェンジャー「Skydive」にクローン続々登場。ChatGPTクレジットが尽きたので自分もクローン「SkyOne」を開発してみた（CloseBox） | テクノエッジ TechnoEdge",
@@ -1556,7 +1845,7 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-17T14:30:12.245457+09:00",
-    "lastSeenAt": "2026-12-18T05:00:17.098111+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/pc.watch.impress.co.jp/docs/news/2165608.html",
     "bookmarkCount": 142
   },
@@ -2017,7 +2306,7 @@
     "firstSeenAt": "2026-12-17T11:30:13.558022+09:00",
     "lastSeenAt": "2026-12-18T04:00:12.293004+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/forest.watch.impress.co.jp/docs/news/2165505.html",
-    "bookmarkCount": 171
+    "bookmarkCount": 172
   },
   {
     "title": "タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置 診断「中」「Low」で後回し 個情委が指導",
@@ -2576,7 +2865,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-16T17:30:16.143456+09:00",
-    "lastSeenAt": "2026-12-17T17:30:12.443690+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/grandchildrice/items/d68fe6425f285f78b738?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -2644,7 +2933,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-16T17:30:16.143456+09:00",
-    "lastSeenAt": "2026-12-17T05:30:13.727200+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/y-miyake/items/9f51d2dd1eb037b28863?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -2763,7 +3052,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-16T17:30:16.143456+09:00",
-    "lastSeenAt": "2026-12-17T05:30:13.727200+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/KyoyaNishida/items/aa29ee95459f42a14f63?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -3572,7 +3861,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-16T05:30:14.256961+09:00",
-    "lastSeenAt": "2026-12-17T17:30:12.443690+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/stella44/items/e477bcd2042477273b66?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 1
   },
@@ -3878,7 +4167,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-15T17:30:14.494029+09:00",
-    "lastSeenAt": "2026-12-17T17:30:12.443690+09:00",
+    "lastSeenAt": "2026-12-18T05:30:18.032850+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/john-Q/items/819c3c343439caf19cc0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -4682,142 +4971,6 @@
     "bookmarkCount": 0
   },
   {
-    "title": "AIより怖いのは「仕組みを知らずにコードを書く人間」かもしれない話",
-    "url": "https://qiita.com/sapi_kawahara/items/b42527a34e6bbad0036e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "domain": "qiita.com",
-    "description": "はじめに 先日の記事、2026年12月、まだAIに仕事は奪われないと思う理由と、車に轢かれた5分間の話 に対しての人間はどうなのか？というポエム記事です。 「人間は100兆のシナプスを持っていて、AIにはまだ遠い」「人間はしぶとい」という話には、大きく頷く部分があります。...",
-    "publishedAt": "2026-12-13T07:05:49+09:00",
-    "source": "Qiita トレンド",
-    "sourceId": "qiita",
-    "tags": [
-      "tech",
-      "article"
-    ],
-    "firstSeenAt": "2026-12-14T17:30:12.730210+09:00",
-    "lastSeenAt": "2026-12-16T05:30:14.256961+09:00",
-    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/sapi_kawahara/items/b42527a34e6bbad0036e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "bookmarkCount": 0
-  },
-  {
-    "title": "AWS試験で習ったIAM、ユーザーの登録はIdentity Centerを使うべき理由",
-    "url": "https://qiita.com/namatya/items/82c095a549cdcd99fdea?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "domain": "qiita.com",
-    "description": "AWSの試験でIAMは勉強したけど、「IAM Identity Center」ってさらっと流されて終わっちゃいませんでしたか？ IAMと何が違うの？ 一緒に使っていいものなの？ 私自身、ずっとモヤモヤしていました。 今回は、IAMとIAM Identity Centerの違...",
-    "publishedAt": "2026-12-13T01:07:50+09:00",
-    "source": "Qiita トレンド",
-    "sourceId": "qiita",
-    "tags": [
-      "tech",
-      "article"
-    ],
-    "firstSeenAt": "2026-12-14T17:30:12.730210+09:00",
-    "lastSeenAt": "2026-12-15T17:00:16.451545+09:00",
-    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/namatya/items/82c095a549cdcd99fdea?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "bookmarkCount": 0
-  },
-  {
-    "title": "宇宙でペンギンがIT用語を教えてくれるおみくじ、作りました",
-    "url": "https://qiita.com/yuika_take/items/2128715bb16d99eaa710?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "domain": "qiita.com",
-    "description": "はじめに プログラミング全く触ったことがない＆非エンジニアです。 年末気分になってきました(^^♪ （その前にクリスマスでした） 今回は勉強も兼ねて、IT用語が出てくるおみくじを作ってみました。 早速ですがこちらです ↓ ↓ ↓ ▶ Scratch で遊んでみる シュ...",
-    "publishedAt": "2026-12-13T00:27:33+09:00",
-    "source": "Qiita トレンド",
-    "sourceId": "qiita",
-    "tags": [
-      "tech",
-      "article"
-    ],
-    "firstSeenAt": "2026-12-14T17:30:12.730210+09:00",
-    "lastSeenAt": "2026-12-15T20:30:21.855228+09:00",
-    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/yuika_take/items/2128715bb16d99eaa710?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "bookmarkCount": 0
-  },
-  {
-    "title": "入社２か月半の元アパレル店長が今の精一杯のIT用語を使った記事",
-    "url": "https://qiita.com/yuika_take/items/363a71c0669afb94997c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "domain": "qiita.com",
-    "description": "10月にシステムアイの営業部へ入社した、＠yuika_takeです。 私は以前レディースのアパレルブランドで働いていました。 前職はアナログな文化が根強い会社だったのですが、1年ほど前にようやく在庫管理や商品検索がiPad1台でできるようになりました。 実際に現場で働いて...",
-    "publishedAt": "2026-12-13T00:20:49+09:00",
-    "source": "Qiita トレンド",
-    "sourceId": "qiita",
-    "tags": [
-      "tech",
-      "article"
-    ],
-    "firstSeenAt": "2026-12-14T17:30:12.730210+09:00",
-    "lastSeenAt": "2026-12-15T17:00:16.451545+09:00",
-    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/yuika_take/items/363a71c0669afb94997c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "bookmarkCount": 0
-  },
-  {
-    "title": "手厚いCSは正義？４業態のCS経験で見える正解の違い",
-    "url": "https://qiita.com/okazaemonn/items/c3e51369ca8e6fd72d40?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "domain": "qiita.com",
-    "description": "はじめに 今年もやってきましたアドベントカレンダー！昨年も参加させていただいて、その時はゲーム業界のCSに転職したばかりだったので、「過酷なCSの転職」について書かせていただきました。 （昨年の記事） https://qiita.com/okazaemonn/items/...",
-    "publishedAt": "2026-12-12T07:09:40+09:00",
-    "source": "Qiita トレンド",
-    "sourceId": "qiita",
-    "tags": [
-      "tech",
-      "article"
-    ],
-    "firstSeenAt": "2026-12-14T17:30:12.730210+09:00",
-    "lastSeenAt": "2026-12-15T17:00:16.451545+09:00",
-    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/okazaemonn/items/c3e51369ca8e6fd72d40?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "bookmarkCount": 0
-  },
-  {
-    "title": "クラウドが選ばれる10の理由と、それでもオンプレを選ぶ理由",
-    "url": "https://qiita.com/namatya/items/0c8ffa3c2ac3a1f4774f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "domain": "qiita.com",
-    "description": "はじめに どうも、nama茶と申します。この記事は、システムアイアドベントカレンダー12日目の記事です。 AWSやGoogle Cloud（GCP）などのクラウドが当たり前になった今、「なぜクラウドを選ぶのか」を言葉で説明できますか？ 自社でも、「なんで普通のサーバーを利...",
-    "publishedAt": "2026-12-12T07:09:38+09:00",
-    "source": "Qiita トレンド",
-    "sourceId": "qiita",
-    "tags": [
-      "tech",
-      "article"
-    ],
-    "firstSeenAt": "2026-12-14T17:30:12.730210+09:00",
-    "lastSeenAt": "2026-12-15T17:00:16.451545+09:00",
-    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/namatya/items/0c8ffa3c2ac3a1f4774f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "bookmarkCount": 0
-  },
-  {
-    "title": "【Riverpod】AsyncValueは.when()よりDart 3のswitch式で書くべき理由とパターン解説",
-    "url": "https://qiita.com/a-sasaoka/items/0733a202f54b1c1fc1f3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "domain": "qiita.com",
-    "description": "Flutter + Riverpodで非同期データを画面にバインドする際、長年デファクトスタンダードとして使われてきたのが AsyncValue.when() です。 // 従来の書き方 (.when) return asyncValue.when( data: (it...",
-    "publishedAt": "2026-12-12T07:08:39+09:00",
-    "source": "Qiita トレンド",
-    "sourceId": "qiita",
-    "tags": [
-      "tech",
-      "article"
-    ],
-    "firstSeenAt": "2026-12-14T17:30:12.730210+09:00",
-    "lastSeenAt": "2026-12-15T17:00:16.451545+09:00",
-    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/a-sasaoka/items/0733a202f54b1c1fc1f3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "bookmarkCount": 0
-  },
-  {
-    "title": "まだ愛が足りないプログラム言語",
-    "url": "https://qiita.com/smasuda0624/items/2f4995b919c91382ae62?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "domain": "qiita.com",
-    "description": "1. はじめに アドベントカレンダーのネタ探しに頭を悩ませて、改めて「Stack Overflow Developer Survey」のデータを眺めていました。 「開発者から高く評価されている言語」といえば、毎年Rustが上位にランクインすることで有名です。Rustの強さ...",
-    "publishedAt": "2026-12-11T19:32:29+09:00",
-    "source": "Qiita トレンド",
-    "sourceId": "qiita",
-    "tags": [
-      "tech",
-      "article"
-    ],
-    "firstSeenAt": "2026-12-14T17:30:12.730210+09:00",
-    "lastSeenAt": "2026-12-14T17:30:12.730210+09:00",
-    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/smasuda0624/items/2f4995b919c91382ae62?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "bookmarkCount": 0
-  },
-  {
     "title": "ID管理基盤とパスキー認証の2つの実装パターン ― Restore Credentials対応を考える",
     "url": "https://zenn.dev/mixi/articles/fca5c82114039e",
     "domain": "zenn.dev",
@@ -4884,159 +5037,6 @@
     "lastSeenAt": "2026-12-18T04:00:12.293004+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/timetree/articles/ci-llm-cost-weekend-loop",
     "bookmarkCount": 19
-  },
-  {
-    "title": "GH-300（GitHub Copilot）合格体験記",
-    "url": "https://qiita.com/shahin0809/items/d9e25f8342ecf3c2817d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "domain": "qiita.com",
-    "description": "はじめに この記事は、次の2つの Advent Calendar 2026 に参加しています。 13日目: VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Advent Calendar 2026 ...",
-    "publishedAt": "2026-12-13T23:16:27+09:00",
-    "source": "Qiita トレンド",
-    "sourceId": "qiita",
-    "tags": [
-      "tech",
-      "article"
-    ],
-    "firstSeenAt": "2026-12-14T05:30:14.717359+09:00",
-    "lastSeenAt": "2026-12-14T17:30:12.730210+09:00",
-    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/shahin0809/items/d9e25f8342ecf3c2817d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "bookmarkCount": 0
-  },
-  {
-    "title": "Entra ID は1テナントが基本 ー テナント設計のベストプラクティス（One Entra ID）",
-    "url": "https://qiita.com/katohiro_fi/items/30fd5a300aa1e9e2d3d0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "domain": "qiita.com",
-    "description": "はじめに 「グループ会社と同期したいんです」 Microsoft Entra ID（以下、Entra ID）の設計の相談でよく言われます。 相手の会社の人とも社内と同じように仕事がしたい、というUXの観点からよく相談されます。 グループ会社がそれぞれ別のEntra IDを...",
-    "publishedAt": "2026-12-13T19:27:12+09:00",
-    "source": "Qiita トレンド",
-    "sourceId": "qiita",
-    "tags": [
-      "tech",
-      "article"
-    ],
-    "firstSeenAt": "2026-12-14T05:30:14.717359+09:00",
-    "lastSeenAt": "2026-12-14T17:30:12.730210+09:00",
-    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/katohiro_fi/items/30fd5a300aa1e9e2d3d0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "bookmarkCount": 0
-  },
-  {
-    "title": "Elixir / Phoenix でパスキー実装してみる",
-    "url": "https://qiita.com/koyo-miyamura/items/460ba816236e84330c18?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "domain": "qiita.com",
-    "description": "この記事は Elixir Advent Calendar 2026 シリーズ1の13日目です。昨日は（昨日も？ｗ） @torifukukaiou さんでした！ 最近 Rails でパスキー実装について調査しました。以下のデモを流用するのがいいなぁという所感。 こ...",
-    "publishedAt": "2026-12-13T19:07:01+09:00",
-    "source": "Qiita トレンド",
-    "sourceId": "qiita",
-    "tags": [
-      "tech",
-      "article"
-    ],
-    "firstSeenAt": "2026-12-14T05:30:14.717359+09:00",
-    "lastSeenAt": "2026-12-14T15:00:15.594152+09:00",
-    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/koyo-miyamura/items/460ba816236e84330c18?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "bookmarkCount": 0
-  },
-  {
-    "title": "ネットワークエンジニア向けの無料ツール集「確認さん」を作った",
-    "url": "https://qiita.com/kakunin_san/items/a720865a5255105cf4ca?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "domain": "qiita.com",
-    "description": "はじめに ネットワークやサーバーの運用をしていると、「いま自分が見えているIPアドレスは？」「このドメインのDNS、伝播した？」「この機器、いつ保守切れだっけ？」みたいな、ちょっとした確認作業が毎日発生します。 既存のツールサイトには長年お世話になってきましたが、スマホで...",
-    "publishedAt": "2026-12-13T17:08:22+09:00",
-    "source": "Qiita トレンド",
-    "sourceId": "qiita",
-    "tags": [
-      "tech",
-      "article"
-    ],
-    "firstSeenAt": "2026-12-14T05:30:14.717359+09:00",
-    "lastSeenAt": "2026-12-17T01:00:21.440248+09:00",
-    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/kakunin_san/items/a720865a5255105cf4ca?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "bookmarkCount": 0
-  },
-  {
-    "title": "半導体業界未経験の人間が、AIとグラボを作ろうと思ってしまった件について",
-    "url": "https://qiita.com/TomCat_PanTapioka/items/54bb30e17833ecf37f43?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "domain": "qiita.com",
-    "description": "本記事は2026年12月11日時点での研究開発記録です。 大変長い記事になってしまっております。 掲載している描画結果や性能評価は、主に動作モデル、RTLシミュレーション、論理合成および配置配線ツールによるものです。 現時点ではFPGA実機での動作確認および半導体の試作...",
-    "publishedAt": "2026-12-13T07:12:04+09:00",
-    "source": "Qiita トレンド",
-    "sourceId": "qiita",
-    "tags": [
-      "tech",
-      "article"
-    ],
-    "firstSeenAt": "2026-12-14T05:30:14.717359+09:00",
-    "lastSeenAt": "2026-12-15T17:00:16.451545+09:00",
-    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/TomCat_PanTapioka/items/54bb30e17833ecf37f43?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "bookmarkCount": 0
-  },
-  {
-    "title": "FDE1年生が送るAI-OCRの夢と現実 〜AIで業務を自動化する前に、やるべきことがあった〜",
-    "url": "https://qiita.com/Genta_works/items/97cdaf727c9824dd060f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "domain": "qiita.com",
-    "description": "はじめに エンジニアとして働き始めて、今年で6年目になります。 普段はフルスタックエンジニアとして開発に携わり、現在のプロジェクトではリーダーとして活動しています。 そんな私ですが、今年は新たな挑戦として、FDE（Forward Deployed Engineer）という...",
-    "publishedAt": "2026-12-13T07:07:29+09:00",
-    "source": "Qiita トレンド",
-    "sourceId": "qiita",
-    "tags": [
-      "tech",
-      "article"
-    ],
-    "firstSeenAt": "2026-12-14T05:30:14.717359+09:00",
-    "lastSeenAt": "2026-12-14T15:00:15.594152+09:00",
-    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/Genta_works/items/97cdaf727c9824dd060f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "bookmarkCount": 0
-  },
-  {
-    "title": "非エンジニアPdMの生存戦略：Claude Codeを相棒に、仕様把握・モック作成・ゴール策定に挑んでみた話",
-    "url": "https://qiita.com/nishiyama_sapeet/items/947721364c95d4951290?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "domain": "qiita.com",
-    "description": "1. はじめに はじめまして。今年の1月に株式会社Sapeetに入社し、プロダクトマネージャー（PdM）を担当している西山です。 私のこれまでのキャリアは、Web制作会社でのディレクターを15年、その後、薬局向けの業務管理システムを提供する事業会社で開発PMを3年経験して...",
-    "publishedAt": "2026-12-13T07:07:12+09:00",
-    "source": "Qiita トレンド",
-    "sourceId": "qiita",
-    "tags": [
-      "tech",
-      "article"
-    ],
-    "firstSeenAt": "2026-12-14T05:30:14.717359+09:00",
-    "lastSeenAt": "2026-12-15T20:30:21.855228+09:00",
-    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/nishiyama_sapeet/items/947721364c95d4951290?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "bookmarkCount": 0
-  },
-  {
-    "title": "テストケースの実施も、自動テストの作成もAIに ― ブラウザでの実測から自動テストのPR作成までをつなげる仕組み",
-    "url": "https://qiita.com/yuya_sk/items/1500f25d1c00a9c70fac?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "domain": "qiita.com",
-    "description": "この記事はHubble Advent Calendar 2026 シリーズ1の13日目の記事です。 はじめに こんにちは！HubbleでQAをしている@yuya_skです。主にQAの自動化まわりの仕組みづくりを担当しています。 今回は、AIにテストケースをブラウザで...",
-    "publishedAt": "2026-12-13T07:03:37+09:00",
-    "source": "Qiita トレンド",
-    "sourceId": "qiita",
-    "tags": [
-      "tech",
-      "article"
-    ],
-    "firstSeenAt": "2026-12-14T05:30:14.717359+09:00",
-    "lastSeenAt": "2026-12-14T15:00:15.594152+09:00",
-    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/yuya_sk/items/1500f25d1c00a9c70fac?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "bookmarkCount": 0
-  },
-  {
-    "title": "AI slopを直すのは、自分がムカつくからか、相手のためか",
-    "url": "https://qiita.com/kskwtnk/items/1ad6d5ee5c7ecac61c64?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "domain": "qiita.com",
-    "description": "概要 AIによる品質の低いアウトプットはAI slopと呼ばれ蛇蝎の如く嫌われています。 日本語の文章においても、AIっぽさを取り除くための仕組みがたくさん公開されています。 slopをなくそうとするのは自然な反応だと思うのですが、自分としては目くじらを立てるほどのものな...",
-    "publishedAt": "2026-12-12T16:38:05+09:00",
-    "source": "Qiita トレンド",
-    "sourceId": "qiita",
-    "tags": [
-      "tech",
-      "article"
-    ],
-    "firstSeenAt": "2026-12-14T05:30:14.717359+09:00",
-    "lastSeenAt": "2026-12-15T17:00:16.451545+09:00",
-    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/kskwtnk/items/1ad6d5ee5c7ecac61c64?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "bookmarkCount": 0
   },
   {
     "title": "情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた",
