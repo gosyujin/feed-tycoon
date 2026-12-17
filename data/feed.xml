@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-17T19:00:13.810645+09:00</updated>
+  <updated>2026-12-17T19:30:10.491306+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>GitHub CLI: Expiring tokens by default for new sign-ins</title>
+    <id>https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/</id>
+    <link href="https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/" />
+    <updated>2026-12-17T08:39:27+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>ImprovementDecember 16, 2026•1 minute read GitHub CLI: Expiring tokens by default for new sign-ins Starting with GitHub CLI 2.108, when you sign in with gh auth login through the OAuth device flow in…</summary>
+  </entry>
+  <entry>
+    <title>Go vs Rust: What happens under the hood — PlanetScale</title>
+    <id>https://planetscale.com/blog/go-vs-rust</id>
+    <link href="https://planetscale.com/blog/go-vs-rust" />
+    <updated>2026-12-17T04:11:53+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>PlanetScale, the fastest cloud Postgres, from $5/month. Start now Not so long ago, abstraction in the software world was revered. Developers everywhere would look for ways to simplify their codebases.…</summary>
+  </entry>
   <entry>
     <title>ソニー銀行に不正アクセス、顧客121人の口座番号や氏名、住所が漏えい</title>
     <id>https://japan.cnet.com/article/35256545/</id>
@@ -788,21 +804,5 @@
     <updated>2026-12-17T05:09:38+09:00</updated>
     <category term="はてブ IT" />
     <summary>ゑざおろいど⌬薬化学ハッカー @Ohmagatoxin3301 小学生の頃は水銀が憧れの物質で中学生の頃は温度計とか傾斜スイッチを割りまくって掻き集めて大学生でやっと試薬として買えるようになったけど、別にヤフオクに無限に落ちてる旧式血圧計をポチれば1個あたり50g程度の水銀が入手できるんよな。もっと早く知りたかった。 2...</summary>
-  </entry>
-  <entry>
-    <title>同じ IAM ロールを使うエージェントを、IAM のエージェント ID で見分ける</title>
-    <id>https://zenn.dev/exwzd/articles/20261217-iam-agent-identity-runtime</id>
-    <link href="https://zenn.dev/exwzd/articles/20261217-iam-agent-identity-runtime" />
-    <updated>2026-12-17T04:38:54+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>CTO 室の伊賀です。 この記事は生成 AI と一緒に作成しています。記事全体の構成と書き方の方針は筆者が決め、検証環境の構築、検証の実行、文章の下書きと推敲に生成 AI を使いました。検証結果と本文の内容は筆者が確認し、加筆や修正も筆者の判断で行っています。 この記事は Japan AWS Top Engineers Advent Calendar 2026 の 17 日目の記事です。 Amaz…</summary>
-  </entry>
-  <entry>
-    <title>You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers</title>
-    <id>https://blog.cloudflare.com/oidc-workers-bindings/</id>
-    <link href="https://blog.cloudflare.com/oidc-workers-bindings/" />
-    <updated>2026-12-17T04:25:30+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>December 16, 2026You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers Static API tokens are a liability: if one leaks, it stays valid until you notice and revoke it. OpenID C…</summary>
   </entry>
 </feed>
