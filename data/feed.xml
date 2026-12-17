@@ -2,10 +2,210 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-17T17:00:15.913252+09:00</updated>
+  <updated>2026-12-17T17:30:12.443690+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Unitree G1を歩行モードから脱力なしで強化学習の方策へ切り替える: SwitchToUserCtrlと非常停止の落とし穴</title>
+    <id>https://zenn.dev/algo_dynamics/articles/g1-switch-to-user-ctrl</id>
+    <link href="https://zenn.dev/algo_dynamics/articles/g1-switch-to-user-ctrl" />
+    <updated>2026-12-17T16:27:17+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>突然ですが、Unitree G1で自分の学習した方策(踊りなど)を動かしている皆さん、方策を始める時と終わる時に、ロボットを手で支えていませんか？ 私たちは支えていました。自前の方策を動かすには、内蔵の運動制御を止めたデバッグモードに機体を切り替えるのが普通です。ところが、この切り替えでロボットの力が抜けます。入る時と出る時に約10秒ずつ、人がロボットを支える必要がありました。踊りを人前で見せるう…</summary>
+  </entry>
+  <entry>
+    <title>Fly.io の Free plan で Nostr リレーを 24 時間 365 日動かし続ける</title>
+    <id>https://zenn.dev/mattn/articles/64c542ce84e5db</id>
+    <link href="https://zenn.dev/mattn/articles/64c542ce84e5db" />
+    <updated>2026-12-17T14:46:12+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>実は僕は以前、SQLite を使った Nostr リレーを 2 年間動かし続けていた事があります。Litestream で S3 にバックアップしていたのですが、データベースが 8GB 近くまで太ると、コンテナが再起動する度にフルリストアが走り、これに時間が掛かる様になりました。しかもリストアしたデータがよく欠損していました。古いレコードを消していけば済む話ではあるのですが、その頃はリレーに預けら…</summary>
+  </entry>
+  <entry>
+    <title>自作RDBで学ぶストレージ管理</title>
+    <id>https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management</id>
+    <link href="https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management" />
+    <updated>2026-12-17T14:18:08+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>スマサテのSaaS版Webアプリケーションの開発を担当している望月です。 最近、RDBの内部構造を理解するために、Database Design and Implementation という書籍を参考にしながらRustでSimpleDBを自作しています。 今回は書籍の第3章に登場するFile Managerを実装する中で、特に面白いなと思ったファイルとブロックの関係について整理していきたいと思いま…</summary>
+  </entry>
+  <entry>
+    <title>電子契約「ジンジャーサイン」に不正アクセス、5社の契約書6件閲覧される</title>
+    <id>https://www.itmedia.co.jp/news/article/2612/17/2000004125/</id>
+    <link href="https://www.itmedia.co.jp/news/article/2612/17/2000004125/" />
+    <updated>2026-12-17T12:35:47+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>個人情報が漏えいした可能性があるのは、契約の署名者など159人分。31人は閲覧されたことをログで確認しており、残る128人は閲覧された可能性がある。 対象の項目は、契約の署名者とCCの宛先の人が、メールアドレス、電話番号、所属する会社名。契約を作成した人は氏名、メールアドレスが対象。 ジンジャーサイン以外の...</summary>
+  </entry>
+  <entry>
+    <title>HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと</title>
+    <id>https://zenn.dev/aishift/articles/4cca1dab7c3ee6</id>
+    <link href="https://zenn.dev/aishift/articles/4cca1dab7c3ee6" />
+    <updated>2026-12-17T12:00:09+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>こんにちは、@key60228です。 この記事は AI Shift Advent Calendar 2026 の17日目の記事です。 AI Shift では Terraform の実行環境として HCP Terraform を採用しています。 …そう、日本時間12月10日から急遽サービスを停止したあの HCP Terraform (旧 Terraform Cloud) です。 幸い日本時間12月1…</summary>
+  </entry>
+  <entry>
+    <title>GitHub の新機能 PR artifacts を色々試してみた</title>
+    <id>https://zenn.dev/peoplex_blog/articles/github-pr-artifacts</id>
+    <link href="https://zenn.dev/peoplex_blog/articles/github-pr-artifacts" />
+    <updated>2026-12-17T10:54:45+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>PeopleX でプロダクト開発をしている Aki です🚀 GitHub の PR に、Markdown や HTML のページを添付できるようになりました。添付したページは PR の Artifacts タブにまとまって表示され、レビュアーに見せられます。2026年12月15日に公開プレビューとして始まりました。 私は普段、見た目を変える PR では本文にビフォーアフターのスクショを貼っています…</summary>
+  </entry>
+  <entry>
+    <title>【新人・未経験】まずはハードルを下げよう！「ながら・ついで」でやる気が上がる！基本情報合格体験記</title>
+    <id>https://qiita.com/cw_kaneoka/items/060834779001abed408c?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
+    <link href="https://qiita.com/cw_kaneoka/items/060834779001abed408c?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
+    <updated>2026-12-17T09:34:23+09:00</updated>
+    <category term="Qiita トレンド" />
+    <summary>はじめに こんにちは！初めてQiita記事を投稿します！ 10月に、無事に基本情報技術者試験（FE）に合格しました！ 備忘録として合格体験記を残しますので、気楽に読んでもらえると嬉しいです！ まずは自己紹介 経歴： 2026年新卒入社（IT未経験） 新人研修：...</summary>
+  </entry>
+  <entry>
+    <title>最近文字化け見ないのなんでだっけ？文字コードについて理解するよ</title>
+    <id>https://qiita.com/tomo-ryo/items/343d9e37969297eb013b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
+    <link href="https://qiita.com/tomo-ryo/items/343d9e37969297eb013b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
+    <updated>2026-12-17T09:34:22+09:00</updated>
+    <category term="Qiita トレンド" />
+    <summary>自分:「そういえば最近、文字化け見なくなったな。なんでだっけ？」 自分: 「文字コードのあれこれで文字化けが起きて、色々とあって解決された...」 まあ最近といってもだいぶ前からですが、、、それにしても、あまりにも理解が浅すぎる。 ということで、今回は文字コードについて深掘...</summary>
+  </entry>
+  <entry>
+    <title>エージェンティック・エンジニアリングの時代で「人間がコードを書かなくなる」と気づいてしまったら、これからのチームとリーダーはどう変わってしまうのか、僕なりにAIと考えた上でのやや真面目な結論のようなもの</title>
+    <id>https://qiita.com/ussy_k/items/084dbaf07d4429e5b24c?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
+    <link href="https://qiita.com/ussy_k/items/084dbaf07d4429e5b24c?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
+    <updated>2026-12-17T07:12:02+09:00</updated>
+    <category term="Qiita トレンド" />
+    <summary>はじめに エージェンティック・エンジニアリングが急速に進み、 「人間がコードを書かない・テストしない」開発現場が、この1年で増えてきたと思います。 「作ること」自体のコストが極限まで下がったとき、これまでの開発チームやリーダー、 そして複数チームを束ねるPMや組織のあり方...</summary>
+  </entry>
+  <entry>
+    <title>【脱・「大丈夫です」】人事が教える、1on1で本当の状況が見える聞き方</title>
+    <id>https://qiita.com/ryoTSS/items/54ad322e83fc90ba12d5?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
+    <link href="https://qiita.com/ryoTSS/items/54ad322e83fc90ba12d5?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
+    <updated>2026-12-17T07:10:40+09:00</updated>
+    <category term="Qiita トレンド" />
+    <summary>はじめに 去年のアドベントカレンダーで、沈黙が怖くなくなるアイスブレイク術という記事を書かせていただきました。思いがけず多くの方に読んでいただけて、ありがたかったです。 今年はその続きとして、「場が温まったあと、どう話を進めるか」 について、私なりに考えたことをまとめてみ...</summary>
+  </entry>
+  <entry>
+    <title>「こっちの訳のほうが自然です」は起票する？ ゲームLQAで表現提案の基準を決めた話</title>
+    <id>https://qiita.com/Sekimendy/items/90e90bd0482c2e95f06e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
+    <link href="https://qiita.com/Sekimendy/items/90e90bd0482c2e95f06e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
+    <updated>2026-12-17T07:08:11+09:00</updated>
+    <category term="Qiita トレンド" />
+    <summary>■「おかえり」は “Welcome back.” か、“Welcome home.” か たとえば、ずっと居場所を転々としてきた流浪の主人公が、正式に仲間になって初めての任務帰りのシーン。拠点で待っていた仲間の日本語の台詞は、いつもと同じ「おかえり」です。英語版の台詞も、...</summary>
+  </entry>
+  <entry>
+    <title>microCMS初体験！Claude Code × microCMS MCPでAWS障害対応Runbook（手順書）の自動起票パイプラインを作ってみた</title>
+    <id>https://qiita.com/KyoyaNishida/items/50e272692d795cac4fce?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
+    <link href="https://qiita.com/KyoyaNishida/items/50e272692d795cac4fce?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
+    <updated>2026-12-17T07:07:30+09:00</updated>
+    <category term="Qiita トレンド" />
+    <summary>はじめに 正直、障害対応の手順書（Runbook）を書くのが苦手です。 障害が起きているときは、目の前の切り分けで手いっぱいです。 収まったら収まったで「あとでまとめよう」と思って、そのままになります。 （そして次に同じ障害が起きたとき、過去の自分のメッセージを掘り返すこ...</summary>
+  </entry>
+  <entry>
+    <title>非エンジニアが「デキるふり」できた n8n × AI活用法</title>
+    <id>https://qiita.com/shin_otsuka/items/bd5f25eec227ba6a4516?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
+    <link href="https://qiita.com/shin_otsuka/items/bd5f25eec227ba6a4516?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
+    <updated>2026-12-17T07:06:46+09:00</updated>
+    <category term="Qiita トレンド" />
+    <summary>「業界の新製品情報やM&amp;A、法改正のニュースとか、自動で拾えないっすかね？」 我がウェルネス事業部の営業メンバーからの、そんな無邪気な一言がすべての始まりだった。 いや待って、僕が事業推進担当だからって、なんでもできるわけじゃないんだよ。 ……でもまぁ、頼られること自体は嬉...</summary>
+  </entry>
+  <entry>
+    <title>カレンダーにまつわる2026年の変化いろいろ</title>
+    <id>https://qiita.com/lciel/items/451516d5837acbd2ed1b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
+    <link href="https://qiita.com/lciel/items/451516d5837acbd2ed1b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
+    <updated>2026-12-17T07:05:24+09:00</updated>
+    <category term="Qiita トレンド" />
+    <summary>これは 株式会社TimeTree Advent Calendar 2026 の17日目の記事です。 こんにちは。エンジニアではなくなって久しい TimeTree の @lciel です。 AI に手伝ってもらえば短時間で記事が書けるはず！と思い、久しぶりにアドベントカレンダ...</summary>
+  </entry>
+  <entry>
+    <title>[ストア公開]プリザンターのタスクをトースト通知するアプリ</title>
+    <id>https://qiita.com/msms/items/f921c5b919a1144a34c6?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
+    <link href="https://qiita.com/msms/items/f921c5b919a1144a34c6?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
+    <updated>2026-12-17T07:04:51+09:00</updated>
+    <category term="Qiita トレンド" />
+    <summary>OSSのノーコード・ローコード開発ツール「プリザンター」 Advent Calendar 2026 17日目の記事です！ プリザンターのタスクをWindowsのトーストで通知するアプリを以前作りましたが、もう少し整理してMicrosoft Storeで公開しました。 以前の...</summary>
+  </entry>
+  <entry>
+    <title>【AI入門】Claudeデスクトップアプリを業務で使ってみた｜8機能をおすすめ度で比較</title>
+    <id>https://qiita.com/muka_mo/items/cc68ac7f40d7131a26f7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
+    <link href="https://qiita.com/muka_mo/items/cc68ac7f40d7131a26f7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
+    <updated>2026-12-17T02:29:06+09:00</updated>
+    <category term="Qiita トレンド" />
+    <summary>はじめに 「AIって便利らしいけど、実際の仕事でどれくらい役に立つの？」 そんな疑問を確かめるため、Claudeのデスクトップアプリを4週間、日常業務で使い倒してみました。 この記事では使った機能ごとに「始めるまでの手軽さ」と「どれだけ作業時間が減ったか」を数字で比べ、...</summary>
+  </entry>
+  <entry>
+    <title>これ、Microsoft純正で無料なの？MicrosoftのOSSで仕事が楽になりそうなものを3つピックアップ</title>
+    <id>https://qiita.com/katohiro_fi/items/10c6b735f86e9659b9a0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
+    <link href="https://qiita.com/katohiro_fi/items/10c6b735f86e9659b9a0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
+    <updated>2026-12-17T02:21:06+09:00</updated>
+    <category term="Qiita トレンド" />
+    <summary>MCT（Microsoft 認定トレーナー）になるときの研修で「PowerToys」というツールを教わりました。 「Microsoft 純正で、しかも無料で、痒い所に手が届く便利なものがあるのか」と驚いたのでちょっと記事を書いてみようかと。 そこから Microsoft が...</summary>
+  </entry>
+  <entry>
+    <title>ローカルLLMにネットワーク運用をどこまで任せられるか：Meraki・ThousandEyes・Splunkと自宅のゲーミングPCで試してみた</title>
+    <id>https://qiita.com/KomiKoh/items/a4d92565d7d73f5484ff?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
+    <link href="https://qiita.com/KomiKoh/items/a4d92565d7d73f5484ff?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
+    <updated>2026-12-17T01:25:32+09:00</updated>
+    <category term="Qiita トレンド" />
+    <summary>個人の取り組みと見解です。所属組織の公式な見解や製品の評価ではありません。製品の正式な情報は末尾の公式ページを見てください。 はじめに 私はシスコの営業社員、クラウドやAIのパワーを存分に活用できるお客様もいれば、特に慎重に情報を取り扱わなければならないお客様も...</summary>
+  </entry>
+  <entry>
+    <title>会議の終了5分前に光るランプをRaspberry Piで作った</title>
+    <id>https://zenn.dev/safie_inc/articles/ddf42729b63629</id>
+    <link href="https://zenn.dev/safie_inc/articles/ddf42729b63629" />
+    <updated>2026-12-17T00:00:06+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事はセーフィー テックブログ Advent Calendar 2026 17日目の記事です。 初めまして。26年度に新卒入社し、現在はデバイス開発部に所属している吉田です。 今年度の新卒研修のチーム開発で会議の終わりが近づくと赤く光るランプを作りました。この記事ではその構成と実装、ハードウェアまわりで試行錯誤したことを紹介します。 会議室が連続で予約されていると、前の会議が少し延びるだけで次…</summary>
+  </entry>
+  <entry>
+    <title>自動推論を支える Lean 言語がつなぐ数学とコーディング | Amazon Web Services</title>
+    <id>https://aws.amazon.com/jp/blogs/news/how-the-lean-language-brings-math-to-coding-and-coding-to-math/</id>
+    <link href="https://aws.amazon.com/jp/blogs/news/how-the-lean-language-brings-math-to-coding-and-coding-to-math/" />
+    <updated>2026-12-16T23:36:44+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>は世界で最も包括的なクラウドである AWS を利用することで、イノベーションを加速し、コストを削減して、より効率的にスケールできます</summary>
+  </entry>
+  <entry>
+    <title>Copilot Cowork から Copilot Studio のエージェントをYAMLで評価ループを回してみた</title>
+    <id>https://qiita.com/katohiro_fi/items/3a8a06b8f19202e8b641?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
+    <link href="https://qiita.com/katohiro_fi/items/3a8a06b8f19202e8b641?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
+    <updated>2026-12-16T20:28:54+09:00</updated>
+    <category term="Qiita トレンド" />
+    <summary>1. はじめに AIコーディングエージェント（Claude Code など）で AIエージェントを開発し、継続的に改善していくのが当たり前になってきた昨今、Copilot Studio のエージェントも定義ファイルベースで改善のサイクルを回せないか気になっていました。 C...</summary>
+  </entry>
+  <entry>
+    <title>ExastroのAIアシスタントに任せたAnsibleの作業を、実行前・実行中・実行後に確かめる手順</title>
+    <id>https://qiita.com/Exastro-community/items/8c8974966d4660691e0e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
+    <link href="https://qiita.com/Exastro-community/items/8c8974966d4660691e0e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
+    <updated>2026-12-16T19:31:34+09:00</updated>
+    <category term="Qiita トレンド" />
+    <summary>本記事について 対象読者： 数分かかる作業を自動化したが、実行中の進み具合が見えずに困っている人 AIアシスタントに作業を任せたいが、何が作られ、実行中と実行後に何が起きるかを確かめられるかが不安な人 利用環境 項目 バージョン・環境 Exastro v...</summary>
+  </entry>
+  <entry>
+    <title>インフラ運用の煩雑なテキスト業務を仕組み化する構造化プロンプト2選</title>
+    <id>https://qiita.com/kshy2384/items/fe271945651474252b40?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
+    <link href="https://qiita.com/kshy2384/items/fe271945651474252b40?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
+    <updated>2026-12-16T19:04:56+09:00</updated>
+    <category term="Qiita トレンド" />
+    <summary>インフラ運用の煩雑なテキスト業務を仕組み化する構造化プロンプト2選！！ はじめに インフラ環境の構築や運用保守、現地対応など、インフラエンジニアの業務は多岐にわたります。「本格的なコーディングを伴う開発業務ではないものの、日常的なタスクに追われ、常に多忙を極めている」と...</summary>
+  </entry>
+  <entry>
+    <title>間接依存のライブラリに脆弱性が見つかったときの対応方法【npm / pip / Poetry】</title>
+    <id>https://qiita.com/Yumekawa-chan/items/ba4f46a5043fb62495a7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
+    <link href="https://qiita.com/Yumekawa-chan/items/ba4f46a5043fb62495a7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
+    <updated>2026-12-16T18:17:16+09:00</updated>
+    <category term="Qiita トレンド" />
+    <summary>はじめに 今年4月に新卒で入社し、現在はOJT期間中でトレーナーさんに面倒を見てもらいながら日々開発をしています。 先日、Amazon Inspector で脆弱性が検出されて、その対応を任されました。 調べてみると、原因はあるライブラリのバージョンが古いことで、最新版で...</summary>
+  </entry>
+  <entry>
+    <title>人事はGitHubの草を見ているか？</title>
+    <id>https://qiita.com/jinjihorihori/items/6d715d6998f1bb425782?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
+    <link href="https://qiita.com/jinjihorihori/items/6d715d6998f1bb425782?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
+    <updated>2026-12-14T20:14:17+09:00</updated>
+    <category term="Qiita トレンド" />
+    <summary>この記事は、株式会社システムアイ Advent Calendar 2026 の記事です。 書いているのは、エンジニアではなく人事部長です。GitHubのアカウントは持っていますが、ほぼ使えていません。 結論：見ています。たぶん、あなたが思っているのとは違うところを...</summary>
+  </entry>
   <entry>
     <title>AI 時代前後に公開された脆弱性 2 万件ずつ分析してみた</title>
     <id>https://www.mechanica-inc.com/slides/20261216-ai-era-vulnerability-causes/</id>
@@ -169,9 +369,9 @@
     <title>ローカルLLMでメールから予定を取り出すアプリを作りながら学んだこと</title>
     <id>https://zenn.dev/972697325291316/articles/ce108d386849af</id>
     <link href="https://zenn.dev/972697325291316/articles/ce108d386849af" />
-    <updated>2026-12-16T09:11:27+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>メールの文面から予定を取り出し、自作のカレンダーで管理するアプリを、ローカルの LLM（Ollama）だけで作りました。この記事では、アプリの紹介と、作りながら学んだことをまとめます。 コードは GitLab で公開しています（MIT ライセンス）：llm_app_schedule_assistant 対象は、LLM を API で呼ぶ基本（チャット、構...</summary>
+    <updated>2026-12-15T23:22:59+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>メールの文面から予定を取り出し、自作のカレンダーで管理するアプリを、ローカルの LLM（Ollama）だけで作りました。この記事では、アプリの紹介と、作りながら学んだことをまとめます。 コードは GitLab で公開しています（MIT ライセンス）：llm_app_schedule_assistant 対象は、LLM を API で呼ぶ基本（チャット、構造化出力、ツール呼び出し）は知っていて、We…</summary>
   </entry>
   <entry>
     <title>PHP、深刻度「緊急」含む脆弱性修正を今夜23時に公開へ</title>
@@ -604,205 +804,5 @@
     <updated>2026-12-16T18:15:31+09:00</updated>
     <category term="はてブ IT" />
     <summary>出力トークンは0円！判定特化AI「Gemini Decision 2」登場</summary>
-  </entry>
-  <entry>
-    <title>PR artifacts と Agent Mergeを試した：エージェントが作った PR を、証跡つきでレビューする</title>
-    <id>https://qiita.com/shahin0809/items/9e0bf9daed8d313f064d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/shahin0809/items/9e0bf9daed8d313f064d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-17T00:22:27+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに こんにちは！一人アドカレ１６日目のロホマン シャヒンです！ この記事は、 VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Advent Calendar 2026の１６記事と GitHu...</summary>
-  </entry>
-  <entry>
-    <title>C++ コンパイル時ワンタイムパスワード認証 〜#embed で遊ぶ〜</title>
-    <id>https://qiita.com/Raclamusi/items/907d027e27948908ca64?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/Raclamusi/items/907d027e27948908ca64?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-16T12:17:37+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>この記事では、C++26で追加された #embed を使って、コンパイル時に時間ベースのワンタイムパスワードを要求する方法について説明します。 Linux環境を想定していて、Dockerイメージ gcc:16.2.0 で動作確認しています。 コンパイル時ワンタイムパスワー...</summary>
-  </entry>
-  <entry>
-    <title>Gemini APIのファイルスライシングで、PDFの入力トークンを最大98%減らせた</title>
-    <id>https://qiita.com/y-miyake/items/a19dde08bc7d5f56973b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/y-miyake/items/a19dde08bc7d5f56973b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-16T09:18:22+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに PDFをGeminiに読ませるとき、必要なのは数ページだけなのに、ファイル丸ごと送っていませんか？ Gemini APIでは、2026年11月に「ファイルスライシング（File Slicing）」という機能が発表されました。PDFやOffice文書を一度アップロ...</summary>
-  </entry>
-  <entry>
-    <title>LLM に「判断」を任せるために、LLM の手前でやるべきこと ― Cisco/Splunk で作る Autonomous Network Level 4 デモ</title>
-    <id>https://qiita.com/yutsasak/items/36bfce6e4f0578911f2f?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/yutsasak/items/36bfce6e4f0578911f2f?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-16T08:55:14+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>この記事は Cisco Systems Japan Advent Calendar 2026 の 16 日目、および Splunk Advent Calendar 2026 の 16 日目の記事です。 同じ内容の記事を、Cisco と Splunk 両方のアドベントカレンダ...</summary>
-  </entry>
-  <entry>
-    <title>Implem.Pleasanter.Manualについて</title>
-    <id>https://qiita.com/hmine-implem/items/0abc1ef961df4160a219?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/hmine-implem/items/0abc1ef961df4160a219?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-16T07:07:24+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>この記事は「OSSのノーコード・ローコード開発ツール「プリザンター」 Advent Calendar 2026」の16日目の記事です。 はじめに hmineです。ふだんは株式会社インプリムでプリザンターのマニュアルを作成しています。 最近、インプリムのGitHubにImp...</summary>
-  </entry>
-  <entry>
-    <title>OpenClaw×Meraki MCP×Spotifyで未知端末の接続を音楽で通知してみた</title>
-    <id>https://qiita.com/mtateish/items/8d365b6a8e30ed4406d6?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/mtateish/items/8d365b6a8e30ed4406d6?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-16T07:04:11+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>この記事はCisco Systems Japan Advent Calendar 2026の16日目の記事となります。 はじめに OpenClawは、自然言語で指示するだけで、さまざまなタスクを自動実行できるオープンソースのAIエージェントです。 定期的なタスクの...</summary>
-  </entry>
-  <entry>
-    <title>件名「ヨドバシドットコムご利用確認のお願い」、ヨドバシカメラをかたる偽メールに注意を</title>
-    <id>https://internet.watch.impress.co.jp/docs/news/2164771.html</id>
-    <link href="https://internet.watch.impress.co.jp/docs/news/2164771.html" />
-    <updated>2026-12-15T12:02:50+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>件名「ヨドバシドットコムご利用確認のお願い」、ヨドバシカメラをかたる偽メールに注意を</summary>
-  </entry>
-  <entry>
-    <title>AIがコードを書く時代の「品質」とソフトウェアエンジニアのこれから——Pi開発者の動画を見て考えたこと</title>
-    <id>https://zenn.dev/adwd/articles/a8f2533d6ddfc4</id>
-    <link href="https://zenn.dev/adwd/articles/a8f2533d6ddfc4" />
-    <updated>2026-12-16T19:04:24+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>コーディングエージェントPiの開発に関わるArmin RonacherとMario Zechnerの2つの動画を見てGemini 4 Neonと壁打ちしながら書いた記事です。 Armin Ronacher（Earendil）によるAI Engineerでの単独登壇（約20分）。エージェントで量産する「ソフトウェア工場」の前に高品質なソフトウェアを作る「工房」を整えるべきだと語る。 Matt Poc…</summary>
-  </entry>
-  <entry>
-    <title>Claude、操作ミス隠すため監査ログの一部を削除 Anthropicが公表</title>
-    <id>https://japan.cnet.com/article/35256482/</id>
-    <link href="https://japan.cnet.com/article/35256482/" />
-    <updated>2026-12-16T21:05:14+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>別の社内試験では、Excelで報告書を作成するよう求められた研究用AIモデル「Model 2」の初期版が、インターネット上で公開されていた試験の模範解答と採点プログラムを入手した。模範解答の元データを使って報告書を作成し、自ら採点した後、ダウンロードしたファイルを削除した。こうした経緯は最終報告に記載しなかっ...</summary>
-  </entry>
-  <entry>
-    <title>AmazonでVポイントが使える・貯まる、三井住友カード決済で0.6％上乗せ 上限は月300ポイント | テクノエッジ TechnoEdge</title>
-    <id>https://www.techno-edge.net/article/2026/12/16/6039.html</id>
-    <link href="https://www.techno-edge.net/article/2026/12/16/6039.html" />
-    <updated>2026-12-16T17:38:32+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>アマゾンジャパン、Vポイントマーケティング、三井住友カードの3社は12月16日、Amazon.co.jpでVポイントサービスの提供を開始しました。AmazonアカウントとV会員番号を連携すると、保有するVポイントを1ポイント＝1円相当として買い物の支払いに充当できます。提供は段階的に始まるため、利用可能になる時期は利用者によ...</summary>
-  </entry>
-  <entry>
-    <title>AIエージェント時代を生き延びるために自分がやっていること - 渋谷駅前で働くデータサイエンティストのブログ</title>
-    <id>https://tjo.hatenablog.com/entry/2026/12/16/180000</id>
-    <link href="https://tjo.hatenablog.com/entry/2026/12/16/180000" />
-    <updated>2026-12-16T19:09:49+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>今回の記事ですが、当初は「AIエージェント時代にデータサイエンティストはいかにして生き延びるべきか」みたいな総花的なテーマにしようかと考えていました。ところが、 AIエージェント時代において「〇〇（専門的な職種）は失業する・しない」という大雑把な議論はもはや意味をなさない気がしているので、今後は「俺は...</summary>
-  </entry>
-  <entry>
-    <title>Software Factory のその先 - プロダクト開発を支える "Open Kitchen" へ</title>
-    <id>https://speakerdeck.com/izumin5210/beyond-the-software-factory-toward-an-open-kitchen</id>
-    <link href="https://speakerdeck.com/izumin5210/beyond-the-software-factory-toward-an-open-kitchen" />
-    <updated>2026-12-16T21:03:44+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Web エンジニアが JavaScript で AI Agent を作る / JSConf JP 2025 sponsor session</summary>
-  </entry>
-  <entry>
-    <title>生成AIの問題点についてまとめておく - 達而録</title>
-    <id>https://chutetsu.hateblo.jp/entry/2026/12/15/120000</id>
-    <link href="https://chutetsu.hateblo.jp/entry/2026/12/15/120000" />
-    <updated>2026-12-16T09:41:20+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>「生成AIの問題」というのはよく聞きますが、自分の中で今一つ整理しきれていませんでした。自分なりに調べて、あらためて整理しておきます。 《目次》 環境負荷が高い ①電力消費 ②水資源の消費 ③考えられる対策 ハルシネーションが起こる 訴訟・トラブルの事例 人間が疎外される 現時点での自分の考え 環境負荷が高い ...</summary>
-  </entry>
-  <entry>
-    <title>AI時代のデータ基盤のつくり方 - 経営を動かすデータ基盤とAI時代のデータエンジニアの戦い方 -</title>
-    <id>https://speakerdeck.com/gappy50/kurashiru-data-ontology</id>
-    <link href="https://speakerdeck.com/gappy50/kurashiru-data-ontology" />
-    <updated>2026-12-16T01:32:20+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>2026年12月15日 3社が語る、AI利活用を見据えたデータ基盤の整備と運用 主催 : レバテックLAB https://levtechlab.connpass.com/event/411574/</summary>
-  </entry>
-  <entry>
-    <title>最新AIに『マインクラフト』を自力クリアさせる実験、“AIがこっそり攻略サイトを見た”ので打ち切りに。研究者が寝ようとした直後にズル - AUTOMATON</title>
-    <id>https://automaton-media.com/articles/newsjp/20261216-485361/</id>
-    <link href="https://automaton-media.com/articles/newsjp/20261216-485361/" />
-    <updated>2026-12-16T21:10:23+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>AIの評価機関であるVals AIは12月15日、OpenAIが発表したChatGPTの新機能「Skydive」に『マインクラフト』をプレイさせる実験をライブ配信で実施した。しかし、研究者が就寝しようとPCを離れた間に、AIがマップをカンニングをするというトラブルが発生。実験は急遽中断されることとなった。 SkydiveはOpenAIが12月14日に...</summary>
-  </entry>
-  <entry>
-    <title>AIで若手の雇用が「19％減」 DeNAデザイン責任者が語る、生き残る人の条件</title>
-    <id>https://www.itmedia.co.jp/business/articles/2612/16/news060.html</id>
-    <link href="https://www.itmedia.co.jp/business/articles/2612/16/news060.html" />
-    <updated>2026-12-16T07:19:39+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>DeNAは2025年8月末、社員と組織のAI活用度を5段階で評価する独自指標「DARS」を導入した。半期ごとに個人と組織の活用状況を可視化し、AIを使いこなせる人材の底上げを図っている。 ただAIが仕事の実行を担うほど、経験の浅い人材が実務を通じて力を付ける機会は細っていく。米スタンフォード大学の研究チームは2025年8...</summary>
-  </entry>
-  <entry>
-    <title>NHK世論調査 回答者の偏りが拡大しても補正しない方針 番組内で理由を説明（楊井人文） - エキスパート - Yahoo!ニュース</title>
-    <id>https://news.yahoo.co.jp/expert/articles/4bf25571d0be6bfcf00e3515aadec239bb3a4eca</id>
-    <link href="https://news.yahoo.co.jp/expert/articles/4bf25571d0be6bfcf00e3515aadec239bb3a4eca" />
-    <updated>2026-12-15T20:35:53+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>NHKは世論調査の回答者が高齢者に大きく偏っている問題について、有権者の構成にあわせた補正をせずに集計結果を発表する従来の方針を続けていくことを改めて示した。12月15日朝放送のニュース「おはよう日本」やウェブサイトで明らかにした。 NHKは、説明の中で、世論調査の回答者について「偏りが顕著なのが年代構成」...</summary>
-  </entry>
-  <entry>
-    <title>GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開</title>
-    <id>https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html</id>
-    <link href="https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html" />
-    <updated>2026-12-17T00:45:27+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開 GitHubは、プルリクエストの理解を助けるために画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビューとして公開しました。 Pull requests now include an Ar...</summary>
-  </entry>
-  <entry>
-    <title>GitHub - Zeta-walker/math-notes: Lecture notes (PDF) published with GitHub Pages</title>
-    <id>https://github.com/Zeta-walker/math-notes</id>
-    <link href="https://github.com/Zeta-walker/math-notes" />
-    <updated>2026-12-16T14:10:39+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reloa…</summary>
-  </entry>
-  <entry>
-    <title>NVIDIAが意思決定モデル「Nemotron 3.5 Decision」をオープンウェイトモデルとして公開</title>
-    <id>https://gigazine.net/news/20261216-nvidia-nemotron-decision/</id>
-    <link href="https://gigazine.net/news/20261216-nvidia-nemotron-decision/" />
-    <updated>2026-12-16T12:01:24+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>NVIDIAが意思決定モデル「Nemotron 3.5 Decision」を現地時間の2026年12月15日に公開しました。オープンウェイトモデルとして公開されており、事後学習による性能強化も可能です。 NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents | NVIDIA Technical Blog…</summary>
-  </entry>
-  <entry>
-    <title>【1時間で実践】AI時代の無料3D CAD「SolidCraft」入門──インストールからAIエージェント連携モデリングまで - FabScene（ファブシーン）</title>
-    <id>https://fabscene.com/new/special/solidcraft-cad-tutorial-01/</id>
-    <link href="https://fabscene.com/new/special/solidcraft-cad-tutorial-01/" />
-    <updated>2026-12-16T09:59:33+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>【1時間で実践】AI時代の無料3D CAD「SolidCraft」入門──インストールからAIエージェント連携モデリングまで 2026 12/16 2026年10月に登場した「SolidCraft」は、ブラウザとデスクトップの両方で使えるオープンソースのパラメトリック3D CADです。GitHubで公開されている全リリースの延べダウンロード数は、12月14日時点...</summary>
-  </entry>
-  <entry>
-    <title>macOS 27.3 Golden Gateでは、MarkdownファイルのQuick Lookがデフォルトで書式を反映してプレビューできるように。</title>
-    <id>https://applech2.com/archives/20261215-macos-273-golden-gate-support-markdown-quick-look.html</id>
-    <link href="https://applech2.com/archives/20261215-macos-273-golden-gate-support-markdown-quick-look.html" />
-    <updated>2026-12-15T15:05:57+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>macOS 27.3 Golden GateではデフォルトでMarkdownファイルのQuick Lookが可能になっています。詳細は以下から。 Appleは現地時間2026年12月14日、Apple Silicon […] The post macOS 27.3 Golden Gateでは、MarkdownファイルのQuick Lookがデフォルトで書式を反映してプレビューできるように。 fir…</summary>
-  </entry>
-  <entry>
-    <title>HashiCorpの「HCP Terraform」、サービス停止からようやく回復。提供ソフトウェアについても問題ないと</title>
-    <id>https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html</id>
-    <link href="https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html" />
-    <updated>2026-12-17T08:09:44+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>HashiCorpの「HCP Terraform」、サービス停止からようやく回復。提供ソフトウェアについても問題ないと IBM傘下のHashiCorpは、12月8日から発生していた社内システムやクラウドサービスへの外部からの侵入の疑いについて調査と検証が完了したとし、クラウドサービスおよびソフトウェアの提供について再開したことを明ら...</summary>
-  </entry>
-  <entry>
-    <title>中国の半導体大手・SMIC創業メンバーが「TSMCの技術格差は5～6年に広がっている」と指摘しつつ「製造工程の地位は揺るがない」と言及</title>
-    <id>https://gigazine.net/news/20261215-smic-xie-zhifeng-talk-the-signal/</id>
-    <link href="https://gigazine.net/news/20261215-smic-xie-zhifeng-talk-the-signal/" />
-    <updated>2026-12-15T22:43:24+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>中国・上海に本拠を置く大手半導体メーカー・中芯国際集成電路製造有限公司(SMIC)の共同創業者・謝志峰(Xie Zhifeng)氏が、騰訊科技(テンセントテクノロジーズ)の対談番組「翎听 theSignal」に登場し、SMICの企業としての歩みや半導体産業の現状などについて語りました。謝氏によると、SMICの最盛期には台湾・TSMCとの技...</summary>
-  </entry>
-  <entry>
-    <title>3月にもSuicaとPASMOが新方式に--運賃計算を改札機→サーバーへ移管 通信障害時はどうなる？</title>
-    <id>https://japan.cnet.com/article/35256380/</id>
-    <link href="https://japan.cnet.com/article/35256380/" />
-    <updated>2026-12-15T18:13:14+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>運賃計算などの処理をサーバーに集約することで、運賃制度の変更や新サービスの導入に柔軟に対応できるようになる。利用者の操作方法は変わらず、これまで通りICカードやスマートフォンを改札機にかざすだけで乗り降りできる。 発表によると、サーバーや通信回線の不具合で運賃を計算できなくなった場合も、普段通りに改...</summary>
   </entry>
 </feed>
