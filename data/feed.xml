@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-18T07:30:17.650909+09:00</updated>
+  <updated>2026-12-18T08:00:21.829288+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>ローカルLLMのコーディングエージェントを試してみた</title>
+    <id>https://zenn.dev/mediba/articles/bda41840a0f52f</id>
+    <link href="https://zenn.dev/mediba/articles/bda41840a0f52f" />
+    <updated>2026-12-18T00:00:05+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は、mediba Advent Calendar 2026 の18日目の記事です。 この記事は、私用のMacを使って個人的に行った検証をもとにしています。業務で私用のMacを使うことはありません。 記事中の検証結果や考察は個人の見解であり、所属する会社を代表するものではありません。 先日、私用のMacBook Proを買い替えました。 M1世代から買い替えを我慢して待っていたOLEDモデル…</summary>
+  </entry>
+  <entry>
+    <title>算術テンソル幾何学／AIが切り拓いた数学の新天地｜柴崎（銀河企画；ゲーム開発＋出版社）</title>
+    <id>https://note.com/sbskgng/n/ne58067c9181f</id>
+    <link href="https://note.com/sbskgng/n/ne58067c9181f" />
+    <updated>2026-12-16T13:00:27+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>素数の謎を解くのに必要な電線の長さ 正三角形の３つの頂点に、それぞれコンピュータが置かれているとします。この３台のコンピュータで同じ情報を共有するためには、どれだけの長さの通信回線が必要でしょうか。 正三角形の一辺の長さを1とします。二辺を使って３台を接続すれば、回線の総延長は2になります。真ん中に...</summary>
+  </entry>
   <entry>
     <title>デジタル庁「AI駆動開発実践ガイドブック」、確定したテストはAIに触らせない Claude Codeの権限設定例まで収録 | テクノエッジ TechnoEdge</title>
     <id>https://www.techno-edge.net/article/2026/12/17/6049.html</id>
@@ -599,22 +615,6 @@
     <summary>突然ですが、Unitree G1で自分の学習した方策(踊りなど)を動かしている皆さん、方策を始める時と終わる時に、ロボットを手で支えていませんか？ 私たちは支えていました。自前の方策を動かすには、内蔵の運動制御を止めたデバッグモードに機体を切り替えるのが普通です。ところが、この切り替えでロボットの力が抜けます。入る時と出る時に約10秒ずつ、人がロボットを支える必要がありました。踊りを人前で見せるう…</summary>
   </entry>
   <entry>
-    <title>自作RDBで学ぶストレージ管理</title>
-    <id>https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management</id>
-    <link href="https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management" />
-    <updated>2026-12-17T15:46:56+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>1. はじめに スマサテのSaaS版Webアプリケーションの開発を担当している望月です。 最近、RDBの内部構造を理解するために、Database Design and Implementation という書籍を参考にしながらRustでSimpleDBを自作しています。 今回は書籍の第3章に登場するFile Managerを実装する中で、特に面白いなと思ったファイルとブ...</summary>
-  </entry>
-  <entry>
-    <title>HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと</title>
-    <id>https://zenn.dev/aishift/articles/4cca1dab7c3ee6</id>
-    <link href="https://zenn.dev/aishift/articles/4cca1dab7c3ee6" />
-    <updated>2026-12-17T15:08:13+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>こんにちは、@key60228です。 この記事は AI Shift Advent Calendar 2026 の17日目の記事です。 AI Shift では Terraform の実行環境として HCP Terraform を採用しています。 …そう、日本時間12月10日から急遽サービスを停止したあの HCP Terraform (旧 Terraform Cloud) です。 幸い日本時間12月1…</summary>
-  </entry>
-  <entry>
     <title>Fly.io の Free plan で Nostr リレーを 24 時間 365 日動かし続ける</title>
     <id>https://zenn.dev/mattn/articles/64c542ce84e5db</id>
     <link href="https://zenn.dev/mattn/articles/64c542ce84e5db" />
@@ -623,12 +623,28 @@
     <summary>実は僕は以前、SQLite を使った Nostr リレーを 2 年間動かし続けていた事があります。Litestream で S3 にバックアップしていたのですが、データベースが 8GB 近くまで太ると、コンテナが再起動する度にフルリストアが走り、これに時間が掛かる様になりました。しかもリストアしたデータがよく欠損していました。古いレコードを消していけば済む話ではあるのですが、その頃はリレーに預けら…</summary>
   </entry>
   <entry>
+    <title>自作RDBで学ぶストレージ管理</title>
+    <id>https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management</id>
+    <link href="https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management" />
+    <updated>2026-12-17T14:18:08+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>スマサテのSaaS版Webアプリケーションの開発を担当している望月です。 最近、RDBの内部構造を理解するために、Database Design and Implementation という書籍を参考にしながらRustでSimpleDBを自作しています。 今回は書籍の第3章に登場するFile Managerを実装する中で、特に面白いなと思ったファイルとブロックの関係について整理していきたいと思いま…</summary>
+  </entry>
+  <entry>
     <title>電子契約「ジンジャーサイン」に不正アクセス、5社の契約書6件閲覧される</title>
     <id>https://www.itmedia.co.jp/news/article/2612/17/2000004125/</id>
     <link href="https://www.itmedia.co.jp/news/article/2612/17/2000004125/" />
     <updated>2026-12-17T12:35:47+09:00</updated>
     <category term="はてブ IT" />
     <summary>個人情報が漏えいした可能性があるのは、契約の署名者など159人分。31人は閲覧されたことをログで確認しており、残る128人は閲覧された可能性がある。 対象の項目は、契約の署名者とCCの宛先の人が、メールアドレス、電話番号、所属する会社名。契約を作成した人は氏名、メールアドレスが対象。 ジンジャーサイン以外の...</summary>
+  </entry>
+  <entry>
+    <title>HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと</title>
+    <id>https://zenn.dev/aishift/articles/4cca1dab7c3ee6</id>
+    <link href="https://zenn.dev/aishift/articles/4cca1dab7c3ee6" />
+    <updated>2026-12-17T12:00:09+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>こんにちは、@key60228です。 この記事は AI Shift Advent Calendar 2026 の17日目の記事です。 AI Shift では Terraform の実行環境として HCP Terraform を採用しています。 …そう、日本時間12月10日から急遽サービスを停止したあの HCP Terraform (旧 Terraform Cloud) です。 幸い日本時間12月1…</summary>
   </entry>
   <entry>
     <title>GitHub の新機能 PR artifacts を色々試してみた</title>
@@ -789,21 +805,5 @@
     <updated>2026-12-14T20:14:17+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>この記事は、株式会社システムアイ Advent Calendar 2026 の記事です。 書いているのは、エンジニアではなく人事部長です。GitHubのアカウントは持っていますが、ほぼ使えていません。 結論：見ています。たぶん、あなたが思っているのとは違うところを...</summary>
-  </entry>
-  <entry>
-    <title>AI 時代前後に公開された脆弱性 2 万件ずつ分析してみた</title>
-    <id>https://www.mechanica-inc.com/slides/20261216-ai-era-vulnerability-causes/</id>
-    <link href="https://www.mechanica-inc.com/slides/20261216-ai-era-vulnerability-causes/" />
-    <updated>2026-12-17T15:28:40+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>AI の前と後 5,000 10,000 15,000 2020 年 2021 年 2022 年 2023 年 2024 年 2025 年 2026 年 月平均 2,363 件 月平均 14,244 件 公開された脆弱性（件／月） 37 種類に分類 Broken Authentication Missing / Incorrect Authorization IDOR Mass Assignmen…</summary>
-  </entry>
-  <entry>
-    <title>朝起きたら、Claude Code が改善 PR を作っている生活を半年続けてみた - kickflow Tech Blog</title>
-    <id>https://tech.kickflow.co.jp/entry/2026/12/17/150256</id>
-    <link href="https://tech.kickflow.co.jp/entry/2026/12/17/150256" />
-    <updated>2026-12-17T16:33:15+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>こんにちは。kickflow でエンジニアをしている川島です。 先日、「Devin Bot に毎朝のパフォーマンス改善を任せてみた」という記事が公開されました。 社内では Devin Bot を使った取り組みが複数始まっており、Devin の機運が高まっています。 今回は、それより以前から私がコツコツ取り組んでいた Claude Code を使っ...</summary>
   </entry>
 </feed>
