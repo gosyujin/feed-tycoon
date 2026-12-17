@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-18T01:30:16.388340+09:00</updated>
+  <updated>2026-12-18T02:00:17.450401+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
@@ -391,6 +391,14 @@
     <summary>突然ですが、Unitree G1で自分の学習した方策(踊りなど)を動かしている皆さん、方策を始める時と終わる時に、ロボットを手で支えていませんか？ 私たちは支えていました。自前の方策を動かすには、内蔵の運動制御を止めたデバッグモードに機体を切り替えるのが普通です。ところが、この切り替えでロボットの力が抜けます。入る時と出る時に約10秒ずつ、人がロボットを支える必要がありました。踊りを人前で見せるう…</summary>
   </entry>
   <entry>
+    <title>HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと</title>
+    <id>https://zenn.dev/aishift/articles/4cca1dab7c3ee6</id>
+    <link href="https://zenn.dev/aishift/articles/4cca1dab7c3ee6" />
+    <updated>2026-12-17T15:08:13+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>こんにちは、@key60228です。 この記事は AI Shift Advent Calendar 2026 の17日目の記事です。 AI Shift では Terraform の実行環境として HCP Terraform を採用しています。 …そう、日本時間12月10日から急遽サービスを停止したあの HCP Terraform (旧 Terraform Cloud) です。 幸い日本時間12月1…</summary>
+  </entry>
+  <entry>
     <title>Fly.io の Free plan で Nostr リレーを 24 時間 365 日動かし続ける</title>
     <id>https://zenn.dev/mattn/articles/64c542ce84e5db</id>
     <link href="https://zenn.dev/mattn/articles/64c542ce84e5db" />
@@ -413,14 +421,6 @@
     <updated>2026-12-17T12:35:47+09:00</updated>
     <category term="はてブ IT" />
     <summary>個人情報が漏えいした可能性があるのは、契約の署名者など159人分。31人は閲覧されたことをログで確認しており、残る128人は閲覧された可能性がある。 対象の項目は、契約の署名者とCCの宛先の人が、メールアドレス、電話番号、所属する会社名。契約を作成した人は氏名、メールアドレスが対象。 ジンジャーサイン以外の...</summary>
-  </entry>
-  <entry>
-    <title>HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと</title>
-    <id>https://zenn.dev/aishift/articles/4cca1dab7c3ee6</id>
-    <link href="https://zenn.dev/aishift/articles/4cca1dab7c3ee6" />
-    <updated>2026-12-17T12:00:09+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>こんにちは、@key60228です。 この記事は AI Shift Advent Calendar 2026 の17日目の記事です。 AI Shift では Terraform の実行環境として HCP Terraform を採用しています。 …そう、日本時間12月10日から急遽サービスを停止したあの HCP Terraform (旧 Terraform Cloud) です。 幸い日本時間12月1…</summary>
   </entry>
   <entry>
     <title>GitHub の新機能 PR artifacts を色々試してみた</title>
