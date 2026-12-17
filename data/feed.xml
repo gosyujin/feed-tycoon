@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-18T01:00:22.978885+09:00</updated>
+  <updated>2026-12-18T01:30:16.388340+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>その個人情報、手放せます。住所を持たずに配送できる設計</title>
+    <id>https://zenn.dev/pandanoir/articles/payment-token-official-name</id>
+    <link href="https://zenn.dev/pandanoir/articles/payment-token-official-name" />
+    <updated>2026-12-17T21:46:58+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>昨今の漏洩祭りを考えると、個人情報は持てばもつほど危ないものになってきています。 「そうは言っても住所情報は配送のために保存しなきゃいけないじゃん」、僕もそう思っていました。 しかし、うまく設計すれば 住所情報を保存してなくても配送できます。 「クレカ番号を保存せずにクレカ決済する」一見魔法のようですが、これはすでに当たり前に行われています。決済トークンを使う 方法です。 最初にクレカを登録しても…</summary>
+  </entry>
   <entry>
     <title>MicrosoftがChromium系ブラウザーにWebアプリの導入を容易にする「Web Install API」を導入／</title>
     <id>https://forest.watch.impress.co.jp/docs/news/2165732.html</id>
@@ -796,13 +804,5 @@
     <updated>2026-12-16T11:00:05+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>※この記事は「COUNTER WORKS Advent Calendar 2026」の16日目の記事です。 今回は私の番なんですが、正直、AI まわりの技術記事はもう山ほどあるし、何なら AI に直接聞いたほうが早いまであるので、技術ブログに何を残そうか色々迷いながら書いています。 最初は、Claude Code を何本も並べて動かすための自作ターミナルの話を書こうとしたんですが、こんなの無限に作…</summary>
-  </entry>
-  <entry>
-    <title>Djangoのbulk_updateで大量データを更新すると何が起きるのか！？ - iimon TECH BLOG</title>
-    <id>https://tech.iimon.co.jp/entry/2026/12/17</id>
-    <link href="https://tech.iimon.co.jp/entry/2026/12/17" />
-    <updated>2026-12-17T12:06:50+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>株式会社iimonでエンジニアをしているossunです！ 本記事はiimon Advent Calendar 2026の17日目の記事となります！ Djangoのbulk_updateは、複数のオブジェクトをまとめて更新できる便利なメソッドですが、MySQLで一度に数千件更新しようとすると、思った以上に遅くなる傾向がありました。 何が原因で遅いのか、どのよう...</summary>
   </entry>
 </feed>
