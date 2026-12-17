@@ -2,10 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-17T09:00:16.248461+09:00</updated>
+  <updated>2026-12-17T09:30:16.407984+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>平成13年生まれの僕が、赤ちゃんの時にChatGPTを作るなら</title>
+    <id>https://zenn.dev/bocek/articles/037e2b8c79b53c</id>
+    <link href="https://zenn.dev/bocek/articles/037e2b8c79b53c" />
+    <updated>2026-12-17T08:00:07+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>僕は平成13年、西暦でいうと2001年生まれです。最近はClaude・Codexに任せきりで、自分でコードを書くことすら減りました。そんな中でふと、僕が赤ちゃんだった頃のエンジニアはどうやってWebサービスを作っていたんだろう、と気になりました。 そこで、2001年ごろの技術だけでChatGPTを作ってみることにしました。しかも今回は当時のLinuxを仮想マシンに入れて、当時のApacheとPer…</summary>
+  </entry>
+  <entry>
+    <title>「Claudeでログイン」始動 22サービスのプラグインに対応 ログインの手間低減</title>
+    <id>https://japan.cnet.com/article/35256486/</id>
+    <link href="https://japan.cnet.com/article/35256486/" />
+    <updated>2026-12-17T07:15:39+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>米Anthropicは12月16日（現地時間）、AI「Claude」のアカウントを使い、外部サービスに新規登録したりログインしたりできる機能のベータ版を公開した。EvernoteやWordPress.comなど22サービスのプラグインで利用できる。</summary>
+  </entry>
+  <entry>
+    <title>Orcaでworktreeを作るだけで、Claude・Codex・Geminiのオーケストレーションを始められるようにした</title>
+    <id>https://zenn.dev/naokimat/articles/31d156a8b7f3fe</id>
+    <link href="https://zenn.dev/naokimat/articles/31d156a8b7f3fe" />
+    <updated>2026-12-17T06:35:07+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>「今日はClaudeを司令塔にして、Codex2人とGeminiで作業を回してみよう」 そう思ってから、実際に最初の依頼を出すまで、手でやると結構手間なんですよね。 ターミナルを分割して、Codexを二つ開いて、Geminiも起動して。誰に何を任せるか説明し直して、宛先も調べて...。 これが地味ストレスだったので、Orcaでworktreeを作るついでに、チームごと立ち上がるようにしました。 撮…</summary>
+  </entry>
+  <entry>
+    <title>「住所もばれた、本当に怖い」 楽天証券が見逃したデータ管理の穴 - 日本経済新聞</title>
+    <id>https://www.nikkei.com/article/DGXZQOUB04C4H0U6A201C2000000/</id>
+    <link href="https://www.nikkei.com/article/DGXZQOUB04C4H0U6A201C2000000/" />
+    <updated>2026-12-17T04:31:41+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>「住所もばれている。万が一でも狙われるかと思うと本当に怖い」。楽天証券への不正アクセスで勤務先や資産などの個人情報が流出した愛知県在住の女性（26）は吐露する。楽天のネット通販やカードを使う「楽天経済圏」にいた女性は楽天証券の口座で積み立て投資をしてきた。信頼は崩れ、楽天証券への集団訴訟の参加希望...</summary>
+  </entry>
+  <entry>
+    <title>無料で凄すぎ…メタのAI「Muse」、Claude Code連携でスライドまで丸投げ「活用術4選」</title>
+    <id>https://www.sbbit.jp/article/cont1/189177</id>
+    <link href="https://www.sbbit.jp/article/cont1/189177" />
+    <updated>2026-12-16T14:00:36+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>FacebookやInstagramを運営するメタが、2026年10月に日本で提供を始めたAIエージェント「Muse（ミューズ）」。質問に答えるだけのAIとは違い、利用者の代わりにInstagramの投稿を探し、画像を作って投稿し、買い物まで進めてくれます。しかも、多くの機能は無料プランのまま使えます。とはいえ、勝手に投稿や支払いをさ...</summary>
+  </entry>
   <entry>
     <title>守りを固めたら、自分たちの運用が詰んだ話（依存関係サプライチェーン対策の失敗録） - ANDPAD Tech Blog</title>
     <id>https://tech.andpad.co.jp/entry/2026/12/15/100000</id>
@@ -711,14 +751,6 @@
     <summary>こんにちは！普段はSI企業で人事を担当しています。 私が最近始めた「テニス」を通じて気づいた、人の成長とソフトウェア開発の共通点について書いてみたいと思います。 最近、テニスを習い始めました。 テニスって、ただボールを打ち返せばいいというものではなく、フォームや打点、身体...</summary>
   </entry>
   <entry>
-    <title>E2EをAIに丸投げする前の整備</title>
-    <id>https://zenn.dev/levtech/articles/c022b2c9d5c019</id>
-    <link href="https://zenn.dev/levtech/articles/c022b2c9d5c019" />
-    <updated>2026-12-16T17:26:21+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>下の2つも無条件ではない。型は後述する方法で迂回できるし、どちらも、検査自体が動いていない状態になりうる（型側については4-3で書く。lint側は見ていない）。それでも、読み手が気づくかどうかに依存しない点で、文書とは性質が違う。 1-2. この記事が立っている前提 ここまでの問題は規模によらないが、以降の判断...</summary>
-  </entry>
-  <entry>
     <title>コードを1行も書かず、レビューもAIに任せる。Rubyの父・まつもとゆきひろが自らを開発ループから外した理由 - エンジニアtype | 転職type</title>
     <id>https://type.jp/et/feature/32323/</id>
     <link href="https://type.jp/et/feature/32323/" />
@@ -733,6 +765,14 @@
     <updated>2026-12-16T12:35:27+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>この記事は bitA Advent Calendar 2026 14日目の記事です。 私は有料ライブ・VOD配信やグッズ販売をしているウェブアプリのシステムを開発する業務に関わっています。新規機能はTypeScriptで実装されており、システム全体の大部分はTypeScriptで書かれているのですが、実装された配信チケットやグッズ販売の機能の中には、Pythonを用いてAPIサーバーが実装されてい…</summary>
+  </entry>
+  <entry>
+    <title>E2EをAIに丸投げする前の整備</title>
+    <id>https://zenn.dev/levtech/articles/c022b2c9d5c019</id>
+    <link href="https://zenn.dev/levtech/articles/c022b2c9d5c019" />
+    <updated>2026-12-16T12:00:06+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は レバテック開発部 Advent Calendar 2026 16日目の記事です。 E2Eテストを書く量は増やしたい。AIに丸投げすれば増える。ただし、書かせたものを人が確かめ、テストが失敗したら人が直すのでは、丸投げしたことにならない。作り方の取り決めを、文書に書いて読んでもらうものから、守られていなければエラーとして出るものに移すしかない。 E2Eテストには規約がある。「テストケース…</summary>
   </entry>
   <entry>
     <title>『エンジニアのための自己管理入門』はいつか燃え尽きてしまうあなたのための一冊</title>
@@ -765,45 +805,5 @@
     <updated>2026-12-15T16:10:20+09:00</updated>
     <category term="はてブ IT" />
     <summary>はじめに こんにちは、「拳で」と申します！ 本記事は NRI xPalette Advent Calendar 2026 の15日目の記事です。 12月の頭に、MetaのパーソナルAIエージェント「Muse」をセットアップしました。 触ってみると、中身はLinuxのVMとMarkdownファイル。 Claude Codeの各種設定やプロンプトをいじる感覚で、どんどん手を入れ...</summary>
-  </entry>
-  <entry>
-    <title>縁切り神社として知られる安井金比羅宮で「病気再発せず長く働けますように」と願ったら月80時間の残業が常態化、労働時間が長くなるとは…→AI並みのプロンプトが大事かも</title>
-    <id>https://togetter.com/li/2784581</id>
-    <link href="https://togetter.com/li/2784581" />
-    <updated>2026-12-16T14:56:53+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>32ky（さに） @32ky393133 安井金比羅宮で「病気再発せず長く働けますように」と願ったら月80時間残業が常態化してしまったので「そういう長くじゃないです」を言いに行かないといけない 2026-12-16 00:29:50 安井金比羅宮 京都市東山区。悪縁を切り、良縁を結ぶ神社。由緒、年中行事の案内。 14 users 2188 www.yasui-k...</summary>
-  </entry>
-  <entry>
-    <title>絵の世界では「エアブラシを使えるだけで一生食いっぱぐれない」と言われた時代があり、高給取りを目指して大勢の人が大金を払った→技術の発展で今や過去の話に</title>
-    <id>https://togetter.com/li/2784546</id>
-    <link href="https://togetter.com/li/2784546" />
-    <updated>2026-12-16T13:54:05+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>榊正宗🫛ずんだもん＆デルタもん発案者 @masamune_sakaki あのさ…この絵、1995年頃に大学の卒業制作で描いた絵なんだけど、これ一枚描くのに一ヶ月かかってるんよ。 あのね…エアブラシって使ったことない人には分からんと思うんだけど、色を変えるたびにいちいち洗わないといかんのよ。しかも、塗る場所をマスキングテー...</summary>
-  </entry>
-  <entry>
-    <title>「AI時代における金融機関等のサイバーセキュリティ対策の高度化」の公表について</title>
-    <id>https://www.fsa.go.jp/news/r8/sonota/20261215_2/20261215_2.html</id>
-    <link href="https://www.fsa.go.jp/news/r8/sonota/20261215_2/20261215_2.html" />
-    <updated>2026-12-15T21:35:29+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>「AI時代における金融機関等のサイバーセキュリティ対策の高度化」レポートの公表について 今般、金融機関等におけるサイバーセキュリティ対策の更なる高度化を推進する際に参考となる考え方等を官民連携会議の作業部会においてレポートとして取りまとめましたので公表します。 「AI時代における金融機関等のサイバーセ...</summary>
-  </entry>
-  <entry>
-    <title>ClaudeでSOC業務をお試し運用してみた - Qiita</title>
-    <id>https://qiita.com/jjjj221/items/2679788aa8406a1b9296</id>
-    <link href="https://qiita.com/jjjj221/items/2679788aa8406a1b9296" />
-    <updated>2026-12-15T15:11:08+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>はじめに TVerでは、現時点で毎月数百件ほどのセキュリティアラートが発生しており、それらの解析をはじめとした初動対応をしています。 セキュリティアラートは、重大なインシデントにつながる可能性があるため、スピード感を持った対応が必要ですが、その一方で初動を大きく見誤らないように、ある程度高い品質が必要...</summary>
-  </entry>
-  <entry>
-    <title>ChatGPTやGeminiの会話をまとめて自動整理 元マイクロソフト幹部が「Galileo」発表</title>
-    <id>https://japan.cnet.com/article/35256445/</id>
-    <link href="https://japan.cnet.com/article/35256445/" />
-    <updated>2026-12-16T12:57:00+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Microsoftの元幹部Joe Belfiore氏は米国時間12月15日、息子のAlexander Belfiore氏と開発したAIチャットアプリ「Galileo」を発表した。「ChatGPT」「Gemini」「Claude」「Microsoft Copilot」に散らばった会話を取り込み、話題ごとに要点を1ページにまとめる。公式サイトで招待制ベータ版への参加申し込みを受け付けてい...</summary>
   </entry>
 </feed>
