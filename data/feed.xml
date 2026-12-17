@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-18T00:09:05.988329+09:00</updated>
+  <updated>2026-12-18T00:30:14.507502+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>iPhoneでカメラへのアクセスを許可していなくてもカメラの映像を取得されてしまう脆弱性が発見される</title>
+    <id>https://gigazine.net/news/20261217-cve-2026-86990-camera-permission-bypass-ios/</id>
+    <link href="https://gigazine.net/news/20261217-cve-2026-86990-camera-permission-bypass-ios/" />
+    <updated>2026-12-17T21:00:56+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>iPhoneではあるアプリから「連絡先」や「写真」など別アプリの情報にアクセスする場合、ユーザーからの許可が必要となります。アプリによるカメラへのアクセスを「許可しない」とした選択した場合でも、アプリがライブカメラ映像を受信することを止めることができない脆弱性「CVE-2026-86990」を、セキュリティエンジニ...</summary>
+  </entry>
   <entry>
     <title>AIが人間を超える「シンギュラリティー」は到来している 米アンソロピック共同創業者が発言 - BBCニュース</title>
     <id>https://www.bbc.com/japanese/articles/cqvg2rdnl2ldo</id>
@@ -796,13 +804,5 @@
     <updated>2026-12-17T11:26:04+09:00</updated>
     <category term="はてブ IT" />
     <summary>株式会社クリアコード 代表取締役 須藤 功平（すとう・こうへい） 2006年、株式会社クリアコードの設立に参画し、2008年より代表取締役。全文検索エンジン「Groonga」の主開発者であり、データ処理基盤「Apache Arrow」では過去にPMC chair（プロジェクト管理委員会議長）を務めるなど、国内外のフリーソフトウェア開発...</summary>
-  </entry>
-  <entry>
-    <title>JSConf JP 2026 にスポンサーとして参加しました！ - ドワンゴ教育サービス開発者ブログ</title>
-    <id>https://blog.nnn.dev/entry/jsconf-jp-2026</id>
-    <link href="https://blog.nnn.dev/entry/jsconf-jp-2026" />
-    <updated>2026-12-17T11:21:30+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>こんにちは！ 教育事業の Web フロントでエンジニアをしています takosu です。 ドワンゴの教育事業では、学習サービス「ZEN Study」をはじめとする教育サービスを開発しています。 2026 年 11 月 22 日にベルサール神田で開催された JSConf JP 2026 に、ドワンゴはプレミアムスポンサーとして参加しました。 当日はブ...</summary>
   </entry>
 </feed>
