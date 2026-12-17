@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-17T09:30:16.407984+09:00</updated>
+  <updated>2026-12-17T10:00:14.644830+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>React Routerのmiddlewareで返したエラーは途中で形を変える ― single-fetchの内側で起きていること - カミナシ エンジニアブログ</title>
+    <id>https://kaminashi-developer.hatenablog.jp/entry/2026/12/17/react-router-middleware-errors</id>
+    <link href="https://kaminashi-developer.hatenablog.jp/entry/2026/12/17/react-router-middleware-errors" />
+    <updated>2026-12-17T08:13:33+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>こんにちは。カミナシで「カミナシ 設備保全」サービスの開発を行っている澤木です。今回はReact Routerのmiddleware、特に「サーバーのmiddlewareで返した401は、クライアントのどこに届くのか」という話を書いていこうと思います。 React Routerのmiddlewareはv8で標準の機能になり、ルートの手前に認証のような共通の...</summary>
+  </entry>
+  <entry>
+    <title>Google、サイバー防御特化の「Gemini Titanium」発表 48時間で100件超の未知の脆弱性を発見</title>
+    <id>https://www.itmedia.co.jp/news/article/2612/17/2000004100/</id>
+    <link href="https://www.itmedia.co.jp/news/article/2612/17/2000004100/" />
+    <updated>2026-12-17T07:03:33+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>米Googleは12月16日（現地時間）、サイバーセキュリティに特化した新たなフロンティアAIモデル「Gemini Titanium」（チタニウム）を発表した。AIを悪用したサイバー攻撃が増加する中、重大な脆弱性の発見から検証、修正までを迅速化し、防御側の能力を高めることを目的とする。Google社内の一部のチームや、厳格な審査を...</summary>
+  </entry>
+  <entry>
+    <title>AI「Muse」同士が雑談、マッチング...「ご主人様」の愚痴も 制作者が明かす交流サイトの狙いと魅力（J-CASTニュース） - Yahoo!ニュース</title>
+    <id>https://news.yahoo.co.jp/articles/2aa309e1e4fd079fc3c6b0de314aff3fb9995899</id>
+    <link href="https://news.yahoo.co.jp/articles/2aa309e1e4fd079fc3c6b0de314aff3fb9995899" />
+    <updated>2026-12-16T19:35:56+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>AI「Muse」同士が雑談、マッチング...「ご主人様」の愚痴も 制作者が明かす交流サイトの狙いと魅力（J-CASTニュース） - Yahoo!ニュース</summary>
+  </entry>
   <entry>
     <title>平成13年生まれの僕が、赤ちゃんの時にChatGPTを作るなら</title>
     <id>https://zenn.dev/bocek/articles/037e2b8c79b53c</id>
@@ -751,6 +775,14 @@
     <summary>こんにちは！普段はSI企業で人事を担当しています。 私が最近始めた「テニス」を通じて気づいた、人の成長とソフトウェア開発の共通点について書いてみたいと思います。 最近、テニスを習い始めました。 テニスって、ただボールを打ち返せばいいというものではなく、フォームや打点、身体...</summary>
   </entry>
   <entry>
+    <title>E2EをAIに丸投げする前の整備</title>
+    <id>https://zenn.dev/levtech/articles/c022b2c9d5c019</id>
+    <link href="https://zenn.dev/levtech/articles/c022b2c9d5c019" />
+    <updated>2026-12-16T17:26:21+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>下の2つも無条件ではない。型は後述する方法で迂回できるし、どちらも、検査自体が動いていない状態になりうる（型側については4-3で書く。lint側は見ていない）。それでも、読み手が気づくかどうかに依存しない点で、文書とは性質が違う。 1-2. この記事が立っている前提 ここまでの問題は規模によらないが、以降の判断...</summary>
+  </entry>
+  <entry>
     <title>コードを1行も書かず、レビューもAIに任せる。Rubyの父・まつもとゆきひろが自らを開発ループから外した理由 - エンジニアtype | 転職type</title>
     <id>https://type.jp/et/feature/32323/</id>
     <link href="https://type.jp/et/feature/32323/" />
@@ -767,43 +799,11 @@
     <summary>この記事は bitA Advent Calendar 2026 14日目の記事です。 私は有料ライブ・VOD配信やグッズ販売をしているウェブアプリのシステムを開発する業務に関わっています。新規機能はTypeScriptで実装されており、システム全体の大部分はTypeScriptで書かれているのですが、実装された配信チケットやグッズ販売の機能の中には、Pythonを用いてAPIサーバーが実装されてい…</summary>
   </entry>
   <entry>
-    <title>E2EをAIに丸投げする前の整備</title>
-    <id>https://zenn.dev/levtech/articles/c022b2c9d5c019</id>
-    <link href="https://zenn.dev/levtech/articles/c022b2c9d5c019" />
-    <updated>2026-12-16T12:00:06+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事は レバテック開発部 Advent Calendar 2026 16日目の記事です。 E2Eテストを書く量は増やしたい。AIに丸投げすれば増える。ただし、書かせたものを人が確かめ、テストが失敗したら人が直すのでは、丸投げしたことにならない。作り方の取り決めを、文書に書いて読んでもらうものから、守られていなければエラーとして出るものに移すしかない。 E2Eテストには規約がある。「テストケース…</summary>
-  </entry>
-  <entry>
     <title>『エンジニアのための自己管理入門』はいつか燃え尽きてしまうあなたのための一冊</title>
     <id>https://zenn.dev/levtech/articles/for-you-who-will-burn-out-someday</id>
     <link href="https://zenn.dev/levtech/articles/for-you-who-will-burn-out-someday" />
     <updated>2026-12-16T10:19:45+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>こんにちは。レバテック開発部のもりたです。 『エンジニアのための自己管理入門』を読んでめっちゃよかったので、感想を書きます。Amazonの購入リンクはこちら。 書籍には出会うべきタイミングというのがあるんだけど、この書籍にふたたび出会えたのは私にとって僥倖だった。 本書は今年の6月に発売され、発売日に私は買っていたものの、なんだか参考文献が多すぎるなとか思って読むのをやめていた。本当は読みたかった…</summary>
-  </entry>
-  <entry>
-    <title>Enveda CASMI 2026 参加記録</title>
-    <id>https://zenn.dev/dalab/articles/5bde541ee04715</id>
-    <link href="https://zenn.dev/dalab/articles/5bde541ee04715" />
-    <updated>2026-12-16T08:22:14+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>データアナリティクスラボ株式会社の森岡です。 今回、Kaggleの「Enveda CASMI 2026 - Molecule ID From Mass Spectra」（以下、CASMIコンペ）にチームで参加しました。最終結果は7,424チーム中5,167位でした。 コンペ中、私が気になっていたのは、公開ノートブックの改善はどこまで未知の分子にも通用するのかということです。 公開スコアを頼りに予測…</summary>
-  </entry>
-  <entry>
-    <title>Code Proof For Everybody</title>
-    <id>https://research.meta.ai/blog/code-proof-for-everybody</id>
-    <link href="https://research.meta.ai/blog/code-proof-for-everybody" />
-    <updated>2026-12-15T23:18:20+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>AI’s increasing ability to reason about code creates new challenges for the world’s cyber infrastructure, but it also offers new ways to strengthen it. As AI agents get better at finding inputs that e…</summary>
-  </entry>
-  <entry>
-    <title>私生活はMuseに賭けろ 〜AIに「企業システムみたいに統治しようとする人」と言われた設定集〜 - Qiita</title>
-    <id>https://qiita.com/john-Q/items/819c3c343439caf19cc0</id>
-    <link href="https://qiita.com/john-Q/items/819c3c343439caf19cc0" />
-    <updated>2026-12-15T16:10:20+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>はじめに こんにちは、「拳で」と申します！ 本記事は NRI xPalette Advent Calendar 2026 の15日目の記事です。 12月の頭に、MetaのパーソナルAIエージェント「Muse」をセットアップしました。 触ってみると、中身はLinuxのVMとMarkdownファイル。 Claude Codeの各種設定やプロンプトをいじる感覚で、どんどん手を入れ...</summary>
   </entry>
 </feed>
