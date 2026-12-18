@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-18T10:30:18.869310+09:00</updated>
+  <updated>2026-12-18T11:00:20.545322+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Announcing TypeScript 7.1 - TypeScript</title>
+    <id>https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/</id>
+    <link href="https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/" />
+    <updated>2026-12-18T07:17:48+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Today we’re excited to announce the release of TypeScript 7.1! If you’re not familiar with TypeScript, it’s a language that builds on JavaScript by adding syntax for types. Using TypeScript’s compiler…</summary>
+  </entry>
+  <entry>
+    <title>【西川和久の不定期コラム】 1.6bitでも城は建った！DeepSeek-V4.1-Flash-1214を64GBのPCで試してみた</title>
+    <id>https://pc.watch.impress.co.jp/docs/column/nishikawa/2165716.html</id>
+    <link href="https://pc.watch.impress.co.jp/docs/column/nishikawa/2165716.html" />
+    <updated>2026-12-18T07:15:43+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>【西川和久の不定期コラム】 1.6bitでも城は建った！DeepSeek-V4.1-Flash-1214を64GBのPCで試してみた</summary>
+  </entry>
+  <entry>
+    <title>Gmail、他社アドレスでの送信機能を存続へ 廃止を撤回 POP取り込みは1月終了</title>
+    <id>https://japan.cnet.com/article/35256549/</id>
+    <link href="https://japan.cnet.com/article/35256549/" />
+    <updated>2026-12-17T19:44:09+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>米Googleは12月16日、2027年1月に予定していたGmailの「他社のメールアドレスを使って送信する機能」の終了方針を撤回したと、英語版のヘルプで明らかにした。利用者から寄せられた声を受けて方針を転換した。一方、他社のメールをPOPでGmailに取り込む機能は予定通り終了する。 存続が決まったのは、Gmailの画面からメ...</summary>
+  </entry>
   <entry>
     <title>【特集】 SSDは1年後に半額になる？筆者は「そこまでは落ちない」に賭ける。メモリは高止まり</title>
     <id>https://pc.watch.impress.co.jp/docs/topic/feature/2165856.html</id>
@@ -167,20 +191,20 @@
     <summary>オープンソースのAIエージェント「Hermes Agent」を開発するNous Researchが、iOSおよびAndroid向けの公式アプリ「Hermes Mobile」を公開しました。スマートフォンからAIエージェントに仕事を依頼したり、PCで進めていた作業を外出先で引き継いだりすることが可能です。 Hermes Mobile App for iOS and Android (Officia.…</summary>
   </entry>
   <entry>
+    <title>Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる</title>
+    <id>https://zenn.dev/nanasess/articles/cloudflare-mcp-claude</id>
+    <link href="https://zenn.dev/nanasess/articles/cloudflare-mcp-claude" />
+    <updated>2026-12-18T01:29:41+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Cloudflare が公式に提供している MCP サーバー(https://mcp.cloudflare.com/mcp)を、Claude(claude.ai / Claude Desktop)につないでみました。 「example.net にはどんな不正アクセスが来ていますか?」と聞くだけで、Claude がセキュリティイベントを集計して分析してくれます。ダッシュボードの画面を何枚も行き来して…</summary>
+  </entry>
+  <entry>
     <title>Cloudflare Workers の OIDC Bindings を試してみる</title>
     <id>https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings</id>
     <link href="https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings" />
     <updated>2026-12-18T01:26:54+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>Cloudflare から Workers 向けの OIDC Bindings（federated_credentials / oidc_tokens）が発表されました。 公式ブログのタイトルが「You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers」で、そのままなんですが「Worker 自身が見…</summary>
-  </entry>
-  <entry>
-    <title>Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる</title>
-    <id>https://zenn.dev/nanasess/articles/cloudflare-mcp-claude</id>
-    <link href="https://zenn.dev/nanasess/articles/cloudflare-mcp-claude" />
-    <updated>2026-12-17T23:04:30+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事は Claude Code で執筆しています。 Cloudflare が公式に提供している MCP サーバー(https://mcp.cloudflare.com/mcp)を、Claude(claude.ai / Claude Desktop)につないでみました。 「example.net にはどんな不正アクセスが来ていますか?」と聞くだけで、Claude がセキュリティイベントを集計して…</summary>
   </entry>
   <entry>
     <title>Google Docs API のコメント機能で表記ゆれの指摘を自動化！Apps Script で該当箇所にコメントを付けて、直ったら自動で解決【Google Cloud で業務効率化】</title>
@@ -735,20 +759,20 @@
     <summary>突然ですが、Unitree G1で自分の学習した方策(踊りなど)を動かしている皆さん、方策を始める時と終わる時に、ロボットを手で支えていませんか？ 私たちは支えていました。自前の方策を動かすには、内蔵の運動制御を止めたデバッグモードに機体を切り替えるのが普通です。ところが、この切り替えでロボットの力が抜けます。入る時と出る時に約10秒ずつ、人がロボットを支える必要がありました。踊りを人前で見せるう…</summary>
   </entry>
   <entry>
+    <title>自作RDBで学ぶストレージ管理</title>
+    <id>https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management</id>
+    <link href="https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management" />
+    <updated>2026-12-17T15:46:56+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>1. はじめに スマサテのSaaS版Webアプリケーションの開発を担当している望月です。 最近、RDBの内部構造を理解するために、Database Design and Implementation という書籍を参考にしながらRustでSimpleDBを自作しています。 今回は書籍の第3章に登場するFile Managerを実装する中で、特に面白いなと思ったファイルとブ...</summary>
+  </entry>
+  <entry>
     <title>Fly.io の Free plan で Nostr リレーを 24 時間 365 日動かし続ける</title>
     <id>https://zenn.dev/mattn/articles/64c542ce84e5db</id>
     <link href="https://zenn.dev/mattn/articles/64c542ce84e5db" />
     <updated>2026-12-17T14:46:12+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>実は僕は以前、SQLite を使った Nostr リレーを 2 年間動かし続けていた事があります。Litestream で S3 にバックアップしていたのですが、データベースが 8GB 近くまで太ると、コンテナが再起動する度にフルリストアが走り、これに時間が掛かる様になりました。しかもリストアしたデータがよく欠損していました。古いレコードを消していけば済む話ではあるのですが、その頃はリレーに預けら…</summary>
-  </entry>
-  <entry>
-    <title>自作RDBで学ぶストレージ管理</title>
-    <id>https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management</id>
-    <link href="https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management" />
-    <updated>2026-12-17T14:18:08+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>スマサテのSaaS版Webアプリケーションの開発を担当している望月です。 最近、RDBの内部構造を理解するために、Database Design and Implementation という書籍を参考にしながらRustでSimpleDBを自作しています。 今回は書籍の第3章に登場するFile Managerを実装する中で、特に面白いなと思ったファイルとブロックの関係について整理していきたいと思いま…</summary>
   </entry>
   <entry>
     <title>電子契約「ジンジャーサイン」に不正アクセス、5社の契約書6件閲覧される</title>
@@ -781,29 +805,5 @@
     <updated>2026-12-17T09:34:23+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>はじめに こんにちは！初めてQiita記事を投稿します！ 10月に、無事に基本情報技術者試験（FE）に合格しました！ 備忘録として合格体験記を残しますので、気楽に読んでもらえると嬉しいです！ まずは自己紹介 経歴： 2026年新卒入社（IT未経験） 新人研修：...</summary>
-  </entry>
-  <entry>
-    <title>最近文字化け見ないのなんでだっけ？文字コードについて理解するよ</title>
-    <id>https://qiita.com/tomo-ryo/items/343d9e37969297eb013b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/tomo-ryo/items/343d9e37969297eb013b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-17T09:34:22+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>自分:「そういえば最近、文字化け見なくなったな。なんでだっけ？」 自分: 「文字コードのあれこれで文字化けが起きて、色々とあって解決された...」 まあ最近といってもだいぶ前からですが、、、それにしても、あまりにも理解が浅すぎる。 ということで、今回は文字コードについて深掘...</summary>
-  </entry>
-  <entry>
-    <title>エージェンティック・エンジニアリングの時代で「人間がコードを書かなくなる」と気づいてしまったら、これからのチームとリーダーはどう変わってしまうのか、僕なりにAIと考えた上でのやや真面目な結論のようなもの</title>
-    <id>https://qiita.com/ussy_k/items/084dbaf07d4429e5b24c?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/ussy_k/items/084dbaf07d4429e5b24c?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-17T07:12:02+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに エージェンティック・エンジニアリングが急速に進み、 「人間がコードを書かない・テストしない」開発現場が、この1年で増えてきたと思います。 「作ること」自体のコストが極限まで下がったとき、これまでの開発チームやリーダー、 そして複数チームを束ねるPMや組織のあり方...</summary>
-  </entry>
-  <entry>
-    <title>【脱・「大丈夫です」】人事が教える、1on1で本当の状況が見える聞き方</title>
-    <id>https://qiita.com/ryoTSS/items/54ad322e83fc90ba12d5?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/ryoTSS/items/54ad322e83fc90ba12d5?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-17T07:10:40+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに 去年のアドベントカレンダーで、沈黙が怖くなくなるアイスブレイク術という記事を書かせていただきました。思いがけず多くの方に読んでいただけて、ありがたかったです。 今年はその続きとして、「場が温まったあと、どう話を進めるか」 について、私なりに考えたことをまとめてみ...</summary>
   </entry>
 </feed>
