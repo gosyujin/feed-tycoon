@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-18T08:30:15.994932+09:00</updated>
+  <updated>2026-12-18T09:00:20.678887+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>e2e を選ぶ理由 ── 成り立ち・コンセプト・Playwright との違いから整理する｜Hideaki Isono</title>
+    <id>https://note.com/hideaki_isono/n/n1ac7f7496349</id>
+    <link href="https://note.com/hideaki_isono/n/n1ac7f7496349" />
+    <updated>2026-12-17T12:29:04+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>この記事は e2e Advent Calendar 2026 の17日目の記事です。 開発本部でQA組織とデザイン組織のマネージャーをやっている磯野です。 AI にアプリの実装を頼むとき、テストコードも一緒に書いてもらう。画面の変更でテストが壊れたら、その修正も AI に頼む。そこまでできるなら、今使っている Playwright で十分ではない...</summary>
+  </entry>
   <entry>
     <title>「PHP」で15件の脆弱性を修正、「CVSS 4.0」の基本値は最高「9.3」／v8.6.1、v8.5.14、v8.4.29、v8.3.38、v8.2.37が公開</title>
     <id>https://forest.watch.impress.co.jp/docs/news/2165864.html</id>
@@ -797,13 +805,5 @@
     <updated>2026-12-16T20:28:54+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>1. はじめに AIコーディングエージェント（Claude Code など）で AIエージェントを開発し、継続的に改善していくのが当たり前になってきた昨今、Copilot Studio のエージェントも定義ファイルベースで改善のサイクルを回せないか気になっていました。 C...</summary>
-  </entry>
-  <entry>
-    <title>ExastroのAIアシスタントに任せたAnsibleの作業を、実行前・実行中・実行後に確かめる手順</title>
-    <id>https://qiita.com/Exastro-community/items/8c8974966d4660691e0e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/Exastro-community/items/8c8974966d4660691e0e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-16T19:31:34+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>本記事について 対象読者： 数分かかる作業を自動化したが、実行中の進み具合が見えずに困っている人 AIアシスタントに作業を任せたいが、何が作られ、実行中と実行後に何が起きるかを確かめられるかが不安な人 利用環境 項目 バージョン・環境 Exastro v...</summary>
   </entry>
 </feed>
