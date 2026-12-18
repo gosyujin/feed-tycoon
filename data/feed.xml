@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-18T20:00:15.301286+09:00</updated>
+  <updated>2026-12-18T20:30:14.134400+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>1Passwordの自動入力機能に情報漏えいのおそれ 設定確認を - 週刊アスキー</title>
+    <id>https://weekly.ascii.jp/elem/000/004/462/4462158/</id>
+    <link href="https://weekly.ascii.jp/elem/000/004/462/4462158/" />
+    <updated>2026-12-18T15:07:37+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>パスワード管理サービス「1Password」のブラウザー拡張機能に、保存している個人情報が漏えいする恐れがあることがわかった。セキュリティー企業のTerra Securityが12月17日、「1Leak」と名付けた問題の詳細を公表した。 問題が見つかったのは、Webサイトのログイン画面や決済画面などで、保存している情報を自動入力す...</summary>
+  </entry>
   <entry>
     <title>「SwitchBot ハブ4」をハブ3ユーザーが試して分かったこと AI音声「Kata」は“割と使える”が、設定のハードルは高い</title>
     <id>https://www.itmedia.co.jp/pcuser/articles/2612/18/news086.html</id>
@@ -796,13 +804,5 @@
     <updated>2026-12-17T07:10:22+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>皆様、こんにちは！ KDDIアイレット株式会社 DX開発事業部の楊林と申します。 前回の投稿では、ADK の主要な概念とエージェントの定義方法、操作方法について整理しました。 今回はその続きとして、ADK でマルチエージェントシステムを構築する方法と、エージェントの処理に割...</summary>
-  </entry>
-  <entry>
-    <title>【実機検証】Cloud Run sandboxesの隔離性を試す｜AI生成コードを安全に実行</title>
-    <id>https://qiita.com/s-kato-iret/items/87e702a135bb5250bd2d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/s-kato-iret/items/87e702a135bb5250bd2d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-17T07:08:53+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに 生成 AI にコードを書かせて、そのまま実行させる。データ分析エージェントやコーディングエージェントでは当たり前になってきた使い方ですが、「そのコードをどこで動かすか」は悩ましい問題です。アプリと同じコンテナでそのまま動かすと、環境変数の秘密情報やサービスアカウ...</summary>
   </entry>
 </feed>
