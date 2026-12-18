@@ -2,10 +2,42 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-18T12:30:14.483261+09:00</updated>
+  <updated>2026-12-18T13:00:21.106987+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>高校数学でわかるロケット方程式</title>
+    <id>https://zenn.dev/dai62zk/articles/rocket-equation-highschool-math</id>
+    <link href="https://zenn.dev/dai62zk/articles/rocket-equation-highschool-math" />
+    <updated>2026-12-18T09:55:03+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>ロケットや人工衛星の話をしていると、必ず出てくる式がある。ロケット方程式（ツィオルコフスキーの式）である。 は噴射前の質量、は噴射後の質量、はガスを吐き出す速さ（ロケットから見た速さ）、は噴射で増えた速さである。は自然対数である。 打ち上げロケットがなぜ巨大なのか、なぜ何段にも分かれているのか、人工衛星はどれだけ軌道を変えられるのか、どれもこの式から答えを出すことができる。 それなのに、この式がど…</summary>
+  </entry>
+  <entry>
+    <title>Snowflake: Inverse Function を使ってみる</title>
+    <id>https://zenn.dev/snowflakejp/articles/9373b08b9d0b2a</id>
+    <link href="https://zenn.dev/snowflakejp/articles/9373b08b9d0b2a" />
+    <updated>2026-12-18T09:13:19+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は Snowflake Advent Calendar 2026 の 18 日目です。 Disclaimer: 筆者は Snowflake で Principal Performance Engineer として働いていますが、この記事は公式の見解ではなく、あくまでも個人的な内容になります。 Inverse Function という機能が公開されました。逆関数です。 ALTER FUNCT…</summary>
+  </entry>
+  <entry>
+    <title>コンパイラ言語？インタプリタ言語？</title>
+    <id>https://zenn.dev/gohan5858/articles/24e965f17c1aa9</id>
+    <link href="https://zenn.dev/gohan5858/articles/24e965f17c1aa9" />
+    <updated>2026-12-18T08:35:46+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は STECH Advent Calendar 2026 の 17 日目の記事です。 先日の STECH FES 2026 で「コンパイラ言語とインタプリタ言語」の話をしたのですが、当日は話し切れなかった部分もあったので、この記事で改めてまとめ直しました。 テーマは「その言語、コンパイラ言語？ インタプリタ言語？」という問いです。 よく「Java はコンパイラ言語、Python はインタプ…</summary>
+  </entry>
+  <entry>
+    <title>現在のAIは人間の「自律性」「集中力」「柔軟性」を損なっているという指摘</title>
+    <id>https://gigazine.net/news/20261218-ai-miserable/</id>
+    <link href="https://gigazine.net/news/20261218-ai-miserable/" />
+    <updated>2026-12-18T08:04:29+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>AIは人間の作業を効率化したり、さまざまな数学の難問を解決したりと、大きな成果をもたらしています。一方で、AIは多くの人々を不幸にしているとして、現在のAIの方向性が効果的な問題解決に関する数十年にわたる研究をいかに損なっているかをサンフランシスコ大学応用データ倫理センター創設者のレイチェル・トーマス...</summary>
+  </entry>
   <entry>
     <title>テスラ、日本のFSD審査「レスポンスが遅い傾向」--国交省などに体制強化を求める</title>
     <id>https://japan.cnet.com/article/35256569/</id>
@@ -263,20 +295,20 @@
     <summary>オープンソースのAIエージェント「Hermes Agent」を開発するNous Researchが、iOSおよびAndroid向けの公式アプリ「Hermes Mobile」を公開しました。スマートフォンからAIエージェントに仕事を依頼したり、PCで進めていた作業を外出先で引き継いだりすることが可能です。 Hermes Mobile App for iOS and Android (Officia.…</summary>
   </entry>
   <entry>
-    <title>Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる</title>
-    <id>https://zenn.dev/nanasess/articles/cloudflare-mcp-claude</id>
-    <link href="https://zenn.dev/nanasess/articles/cloudflare-mcp-claude" />
-    <updated>2026-12-18T01:29:41+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Cloudflare が公式に提供している MCP サーバー(https://mcp.cloudflare.com/mcp)を、Claude(claude.ai / Claude Desktop)につないでみました。 「example.net にはどんな不正アクセスが来ていますか?」と聞くだけで、Claude がセキュリティイベントを集計して分析してくれます。ダッシュボードの画面を何枚も行き来して…</summary>
-  </entry>
-  <entry>
     <title>Cloudflare Workers の OIDC Bindings を試してみる</title>
     <id>https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings</id>
     <link href="https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings" />
     <updated>2026-12-18T01:26:54+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>Cloudflare から Workers 向けの OIDC Bindings（federated_credentials / oidc_tokens）が発表されました。 公式ブログのタイトルが「You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers」で、そのままなんですが「Worker 自身が見…</summary>
+  </entry>
+  <entry>
+    <title>Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる</title>
+    <id>https://zenn.dev/nanasess/articles/cloudflare-mcp-claude</id>
+    <link href="https://zenn.dev/nanasess/articles/cloudflare-mcp-claude" />
+    <updated>2026-12-17T23:04:30+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は Claude Code で執筆しています。 Cloudflare が公式に提供している MCP サーバー(https://mcp.cloudflare.com/mcp)を、Claude(claude.ai / Claude Desktop)につないでみました。 「example.net にはどんな不正アクセスが来ていますか?」と聞くだけで、Claude がセキュリティイベントを集計して…</summary>
   </entry>
   <entry>
     <title>Google Docs API のコメント機能で表記ゆれの指摘を自動化！Apps Script で該当箇所にコメントを付けて、直ったら自動で解決【Google Cloud で業務効率化】</title>
@@ -450,9 +482,9 @@
     <title>その個人情報、手放せます。住所を持たずに配送できる設計</title>
     <id>https://zenn.dev/pandanoir/articles/payment-token-official-name</id>
     <link href="https://zenn.dev/pandanoir/articles/payment-token-official-name" />
-    <updated>2026-12-18T07:02:40+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>昨今の漏洩祭りを考えると、個人情報は持てばもつほど危ないものになってきています。 「そうは言っても住所情報は配送のために保存しなきゃいけないじゃん」、僕もそう思っていました。 しかし、うまく設計すれば 住所情報を保存してなくても配送できます。 クレカ情報は保存してないんだから住所もいけるのでは 「クレ...</summary>
+    <updated>2026-12-17T21:46:58+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>昨今の漏洩祭りを考えると、個人情報は持てばもつほど危ないものになってきています。 「そうは言っても住所情報は配送のために保存しなきゃいけないじゃん」、僕もそう思っていました。 しかし、うまく設計すれば 住所情報を保存してなくても配送できます。 「クレカ番号を保存せずにクレカ決済する」一見魔法のようですが、これはすでに当たり前に行われています。決済トークンを使う 方法です。 最初にクレカを登録しても…</summary>
   </entry>
   <entry>
     <title>MicrosoftがChromium系ブラウザーにWebアプリの導入を容易にする「Web Install API」を導入／</title>
@@ -773,37 +805,5 @@
     <updated>2026-12-17T17:12:55+09:00</updated>
     <category term="はてブ IT" />
     <summary>プログラミング言語「PHP」の開発元が12月17日（日本時間）、深刻度「緊急」を含む脆弱性を修正するプログラムを同日午後11時～11時半に公開すると予告したことを受け、ゲームから公的機関のサイトまで、官民の多くのサービスが対応のために一時停止すると予告している。 PHPの「緊急」脆弱性の修正は、10月の「PHP2Shel...</summary>
-  </entry>
-  <entry>
-    <title>Gmailで外部のメールアドレスを差出人とする機能の終了が撤回</title>
-    <id>https://k-tai.watch.impress.co.jp/docs/news/2165702.html</id>
-    <link href="https://k-tai.watch.impress.co.jp/docs/news/2165702.html" />
-    <updated>2026-12-17T17:07:05+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Gmailで外部のメールアドレスを差出人とする機能の終了が撤回</summary>
-  </entry>
-  <entry>
-    <title>ComfyUI開発企業が初の独自開発モデル「Comfy Tatami」を公開、3DCGやゲーム制作に役立つPBRマテリアルをローカルで生成可能</title>
-    <id>https://gigazine.net/news/20261217-comfy-tatami/</id>
-    <link href="https://gigazine.net/news/20261217-comfy-tatami/" />
-    <updated>2026-12-17T13:07:48+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>画像生成AIや動画生成AIの実行アプリとして人気を集めているComfyUIの開発企業が、同社初の独自開発モデル「Comfy Tatami」を2026年12月16日に公開しました。Comfy Tatamiはテキストや画像を入力してPBRマテリアルを生成することができます。 Comfy Tatami — PBR material estimation in ComfyUI https://comfy.…</summary>
-  </entry>
-  <entry>
-    <title>Apple Vision Proの在庫がほぼすべての店舗で尽きかけとの報道、従業員からは「すでに終わった製品」との声も</title>
-    <id>https://gigazine.net/news/20261217-apple-vision-pro-out-stock/</id>
-    <link href="https://gigazine.net/news/20261217-apple-vision-pro-out-stock/" />
-    <updated>2026-12-17T12:14:38+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Apple初の複合現実(MR)ヘッドセットである「Apple Vision Pro」の在庫が尽きかけているとBloombergが報じています。 Apple Vision Pro: Headset Out of Stock at 99% of Stores for Online Pickup (AAPL) - Bloomberg https://www.bloomberg.com/news/arti…</summary>
-  </entry>
-  <entry>
-    <title>PHPにまた「緊急」脆弱性、17日夜修正版公開へ サポート中の全バージョンに影響</title>
-    <id>https://www.itmedia.co.jp/news/article/2612/17/2000004135/</id>
-    <link href="https://www.itmedia.co.jp/news/article/2612/17/2000004135/" />
-    <updated>2026-12-17T14:15:25+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>プログラミング言語「PHP」開発プロジェクトのセキュリティチームは12月17日（日本時間、以下同）、深刻度が最高で「緊急」（Critical）の脆弱性を修正するセキュリティリリースを、17日午後11時～11時30分ごろに公開すると発表した。 脆弱性はサポート中のすべてのPHPバージョン（8.2／8.3／8.4／8.5／8.6）に影響する...</summary>
   </entry>
 </feed>
