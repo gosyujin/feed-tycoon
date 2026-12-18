@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-18T13:30:16.976678+09:00</updated>
+  <updated>2026-12-18T14:00:14.615571+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Kibana 9.6のCustom Panelを試す！AIに指示を出して売上実績と目標を可視化 - Taste of Tech Topics</title>
+    <id>https://acro-engineer.hatenablog.com/entry/2026/12/18/120000</id>
+    <link href="https://acro-engineer.hatenablog.com/entry/2026/12/18/120000" />
+    <updated>2026-12-18T12:46:05+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>こんにちは、ノムラです。 この記事は、Elastic Stack (Elasticsearch) Advent Calendar 2026の18日目の記事です。 今回は、Kibana 9.6で新しく追加されたCustom Panelを使い、AIとの対話で、以前作成したECサイトの売上ダッシュボードをよりリッチなものにしてみます。 はじめに 1. Kibana 9.6のCustom Panelとは…</summary>
+  </entry>
+  <entry>
+    <title>AI時代でも学び続ける｜すてぃお</title>
+    <id>https://note.com/suthio/n/n0d5f1fd7ea09</id>
+    <link href="https://note.com/suthio/n/n0d5f1fd7ea09" />
+    <updated>2026-12-18T11:41:55+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>僕はAI時代でも、学んでいくこと、知識をつけていくことを非常に大事だと考えています。 最近、「AIがあるから、もう知識や暗記はいらない」という話を見かけることがあります。 僕は、これは間違いだと思っています。 むしろAIを使う時代だからこそ、自分の頭に知識を入れておく必要があるのではないでしょうか。 知識...</summary>
+  </entry>
+  <entry>
+    <title>What to do when you suspect a security event in your AWS account | Amazon Web Services</title>
+    <id>https://aws.amazon.com/blogs/security/what-to-do-when-you-suspect-a-security-event-in-your-aws-account/</id>
+    <link href="https://aws.amazon.com/blogs/security/what-to-do-when-you-suspect-a-security-event-in-your-aws-account/" />
+    <updated>2026-12-18T10:10:50+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Fast, low cost frontier open weight model for agentic work</summary>
+  </entry>
   <entry>
     <title>AIで大きく変わった開発プロセスを1年分振り返り、AIが力を発揮できる環境の整え方を考えてみる - ぐるなびをちょっと良くするエンジニアブログ</title>
     <id>https://developers.gnavi.co.jp/entry/ai-dev-process-retrospective-2026</id>
@@ -311,20 +335,20 @@
     <summary>オープンソースのAIエージェント「Hermes Agent」を開発するNous Researchが、iOSおよびAndroid向けの公式アプリ「Hermes Mobile」を公開しました。スマートフォンからAIエージェントに仕事を依頼したり、PCで進めていた作業を外出先で引き継いだりすることが可能です。 Hermes Mobile App for iOS and Android (Officia.…</summary>
   </entry>
   <entry>
+    <title>Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる</title>
+    <id>https://zenn.dev/nanasess/articles/cloudflare-mcp-claude</id>
+    <link href="https://zenn.dev/nanasess/articles/cloudflare-mcp-claude" />
+    <updated>2026-12-18T01:29:41+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Cloudflare が公式に提供している MCP サーバー(https://mcp.cloudflare.com/mcp)を、Claude(claude.ai / Claude Desktop)につないでみました。 「example.net にはどんな不正アクセスが来ていますか?」と聞くだけで、Claude がセキュリティイベントを集計して分析してくれます。ダッシュボードの画面を何枚も行き来して…</summary>
+  </entry>
+  <entry>
     <title>Cloudflare Workers の OIDC Bindings を試してみる</title>
     <id>https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings</id>
     <link href="https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings" />
     <updated>2026-12-18T01:26:54+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>Cloudflare から Workers 向けの OIDC Bindings（federated_credentials / oidc_tokens）が発表されました。 公式ブログのタイトルが「You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers」で、そのままなんですが「Worker 自身が見…</summary>
-  </entry>
-  <entry>
-    <title>Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる</title>
-    <id>https://zenn.dev/nanasess/articles/cloudflare-mcp-claude</id>
-    <link href="https://zenn.dev/nanasess/articles/cloudflare-mcp-claude" />
-    <updated>2026-12-17T23:04:30+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事は Claude Code で執筆しています。 Cloudflare が公式に提供している MCP サーバー(https://mcp.cloudflare.com/mcp)を、Claude(claude.ai / Claude Desktop)につないでみました。 「example.net にはどんな不正アクセスが来ていますか?」と聞くだけで、Claude がセキュリティイベントを集計して…</summary>
   </entry>
   <entry>
     <title>Google Docs API のコメント機能で表記ゆれの指摘を自動化！Apps Script で該当箇所にコメントを付けて、直ったら自動で解決【Google Cloud で業務効率化】</title>
@@ -498,9 +522,9 @@
     <title>その個人情報、手放せます。住所を持たずに配送できる設計</title>
     <id>https://zenn.dev/pandanoir/articles/payment-token-official-name</id>
     <link href="https://zenn.dev/pandanoir/articles/payment-token-official-name" />
-    <updated>2026-12-17T21:46:58+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>昨今の漏洩祭りを考えると、個人情報は持てばもつほど危ないものになってきています。 「そうは言っても住所情報は配送のために保存しなきゃいけないじゃん」、僕もそう思っていました。 しかし、うまく設計すれば 住所情報を保存してなくても配送できます。 「クレカ番号を保存せずにクレカ決済する」一見魔法のようですが、これはすでに当たり前に行われています。決済トークンを使う 方法です。 最初にクレカを登録しても…</summary>
+    <updated>2026-12-18T07:02:40+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>昨今の漏洩祭りを考えると、個人情報は持てばもつほど危ないものになってきています。 「そうは言っても住所情報は配送のために保存しなきゃいけないじゃん」、僕もそう思っていました。 しかし、うまく設計すれば 住所情報を保存してなくても配送できます。 クレカ情報は保存してないんだから住所もいけるのでは 「クレ...</summary>
   </entry>
   <entry>
     <title>MicrosoftがChromium系ブラウザーにWebアプリの導入を容易にする「Web Install API」を導入／</title>
@@ -781,29 +805,5 @@
     <updated>2026-12-17T00:00:08+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>株式会社 松尾研究所の楳野です。本記事は、松尾研究所 Advent Calendar 2026の17日目の記事です。 2026年7月に松尾研究所に入社してから、それ以前とは比較にならないくらいエージェントを活用する場面が増えました。ただ、当初はエージェントを上手に扱うのが難しく、次々に出てくる大量の情報に理解が追いつかないことも多くありました。 エージェントにどこまで任せるかは、使い慣れるにつれて…</summary>
-  </entry>
-  <entry>
-    <title>GitHub CLI: Expiring tokens by default for new sign-ins</title>
-    <id>https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/</id>
-    <link href="https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/" />
-    <updated>2026-12-17T08:39:27+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>ImprovementDecember 16, 2026•1 minute read GitHub CLI: Expiring tokens by default for new sign-ins Starting with GitHub CLI 2.108, when you sign in with gh auth login through the OAuth device flow in…</summary>
-  </entry>
-  <entry>
-    <title>Go vs Rust: What happens under the hood — PlanetScale</title>
-    <id>https://planetscale.com/blog/go-vs-rust</id>
-    <link href="https://planetscale.com/blog/go-vs-rust" />
-    <updated>2026-12-17T04:11:53+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>PlanetScale, the fastest cloud Postgres, from $5/month. Start now Not so long ago, abstraction in the software world was revered. Developers everywhere would look for ways to simplify their codebases.…</summary>
-  </entry>
-  <entry>
-    <title>ソニー銀行に不正アクセス、顧客121人の口座番号や氏名、住所が漏えい</title>
-    <id>https://japan.cnet.com/article/35256545/</id>
-    <link href="https://japan.cnet.com/article/35256545/" />
-    <updated>2026-12-17T18:32:32+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>ソニー銀行は12月17日、同行のウェブサイトへの不正アクセスで、顧客121人の口座番号、店番、氏名（漢字）、住所が漏えいしたと発表した。発表時点で、今回の漏えいに伴う不正取引は確認されていないという。</summary>
   </entry>
 </feed>
