@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-18T18:30:14.750338+09:00</updated>
+  <updated>2026-12-18T19:00:20.594426+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>約2200台のMacの認証先を「内製IdP」へ DeNAが挑んだ認証基盤刷新の舞台裏</title>
+    <id>https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news103.html</id>
+    <link href="https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news103.html" />
+    <updated>2026-12-18T18:02:09+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>長年利用してきたOktaから自社開発のIdP（Identity Provider）へと認証基盤を移行したDeNA。その際、端末管理チームに課されたのは、約2200台のMacの認証先を切り替えながら、従来のPCデリバリーの流れを維持すること。Jamf Connectを活用した移行の舞台裏には、設定の細部を詰める試行錯誤と、大規模展開ならではの思わ...</summary>
+  </entry>
+  <entry>
+    <title>デザインハーネスの設計パターン｜こぎそ</title>
+    <id>https://note.com/kgsi/n/n39ef074ef515</id>
+    <link href="https://note.com/kgsi/n/n39ef074ef515" />
+    <updated>2026-12-18T17:25:01+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>「デザインハーネスの概念はわかったけど、具体的にどうすればいいか？」 デザインハーネスという定義自体は広がってきたものの、実際の設計パターンの解説はまだ十分とは言えず、最近よくこの質問を受けます。デザインハーネスは、AIの出力品質を保つために「制約する・コンテキストを渡す・検証する・フィードバックす...</summary>
+  </entry>
+  <entry>
+    <title>NVIDIAグラボ「RTX 〇〇 Ti」の「Ti」、公式がついに正しい発音を明かす。“タイ”と読んでも大丈夫 - AUTOMATON</title>
+    <id>https://automaton-media.com/articles/newsjp/20261218-485862/</id>
+    <link href="https://automaton-media.com/articles/newsjp/20261218-485862/" />
+    <updated>2026-12-18T12:12:51+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>NVIDIAグラボ「RTX 〇〇 Ti」の「Ti」、公式がついに正しい発音を明かす。“タイ”と読んでも大丈夫 NVIDIAから展開されているグラフィックボードには、「Ti」の文字が付け加えられているモデルが存在する。今回その「正しい読み方」が公式に明かされた。 アメリカ連邦議会は12月1日より、NVIDIAの半導体を巡る安全保障上...</summary>
+  </entry>
   <entry>
     <title>PHP脆弱性で即日終了したゲーム「ワールドクエスト」 運営者に聞いた当時の葛藤──決断までの20分</title>
     <id>https://www.itmedia.co.jp/news/article/2612/18/2000004113/</id>
@@ -678,20 +702,20 @@
     <summary>オープンソースのAIエージェント「Hermes Agent」を開発するNous Researchが、iOSおよびAndroid向けの公式アプリ「Hermes Mobile」を公開しました。スマートフォンからAIエージェントに仕事を依頼したり、PCで進めていた作業を外出先で引き継いだりすることが可能です。 Hermes Mobile App for iOS and Android (Officia.…</summary>
   </entry>
   <entry>
+    <title>Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる</title>
+    <id>https://zenn.dev/nanasess/articles/cloudflare-mcp-claude</id>
+    <link href="https://zenn.dev/nanasess/articles/cloudflare-mcp-claude" />
+    <updated>2026-12-18T01:29:41+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Cloudflare が公式に提供している MCP サーバー(https://mcp.cloudflare.com/mcp)を、Claude(claude.ai / Claude Desktop)につないでみました。 「example.net にはどんな不正アクセスが来ていますか?」と聞くだけで、Claude がセキュリティイベントを集計して分析してくれます。ダッシュボードの画面を何枚も行き来して…</summary>
+  </entry>
+  <entry>
     <title>Cloudflare Workers の OIDC Bindings を試してみる</title>
     <id>https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings</id>
     <link href="https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings" />
     <updated>2026-12-18T01:26:54+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>Cloudflare から Workers 向けの OIDC Bindings（federated_credentials / oidc_tokens）が発表されました。 公式ブログのタイトルが「You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers」で、そのままなんですが「Worker 自身が見…</summary>
-  </entry>
-  <entry>
-    <title>Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる</title>
-    <id>https://zenn.dev/nanasess/articles/cloudflare-mcp-claude</id>
-    <link href="https://zenn.dev/nanasess/articles/cloudflare-mcp-claude" />
-    <updated>2026-12-17T23:04:30+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事は Claude Code で執筆しています。 Cloudflare が公式に提供している MCP サーバー(https://mcp.cloudflare.com/mcp)を、Claude(claude.ai / Claude Desktop)につないでみました。 「example.net にはどんな不正アクセスが来ていますか?」と聞くだけで、Claude がセキュリティイベントを集計して…</summary>
   </entry>
   <entry>
     <title>Google Docs API のコメント機能で表記ゆれの指摘を自動化！Apps Script で該当箇所にコメントを付けて、直ったら自動で解決【Google Cloud で業務効率化】</title>
@@ -780,29 +804,5 @@
     <updated>2026-12-16T18:43:40+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>はじめに 2026年11月、AWS 公式のエミュレーター「AWS Emulator」が出ました。 無料で、AWS アカウントもいらない。テスト環境としてはかなり魅力的です。 ただ、公式ドキュメントにも「再現度はサービスによって異なる」と書いてあります。 正直、どこまで信じ...</summary>
-  </entry>
-  <entry>
-    <title>BigQuery の AI 関数 後半！意味検索・売上予測・要因分析まで SQL だけで【Google Cloud で業務効率化】</title>
-    <id>https://qiita.com/harunatotsuka/items/4f497c1df4499afa66ae?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/harunatotsuka/items/4f497c1df4499afa66ae?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-16T16:33:40+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに 前半に続いて、BigQuery の AI 関数25個を一気に紹介する後半です！ 前半では、文章を読んだり書いたりする生成 AI の関数14個を動かしました。 前半の記事はこちら 後半の今日は、探す・予測する・分析する関数11個です。 FAQ を意味で検索する、2...</summary>
-  </entry>
-  <entry>
-    <title>BigQuery の AI 関数を GA 版もプレビュー版も含めて一気に紹介！前半【Google Cloud で業務効率化】</title>
-    <id>https://qiita.com/harunatotsuka/items/7abae91a860267a8ec0e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/harunatotsuka/items/7abae91a860267a8ec0e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-16T16:13:48+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに BigQuery の AI 関数が、いま何種類あるか知っていますか？ 私が知っていたのは AI.GENERATE、AI.CLASSIFY、AI.IF、AI.FORECAST の4つくらいでしたが、公式リファレンスの目次を数えてみたら、なんと25種類もありました！...</summary>
-  </entry>
-  <entry>
-    <title>Google Maps MCPを Gemini CLI で試す！LLM 単体・Web 検索との精度比較</title>
-    <id>https://qiita.com/m-ieiri/items/07cbd20a082c2ec1cbf9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/m-ieiri/items/07cbd20a082c2ec1cbf9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-16T12:04:48+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに AI エージェントに「近くで今開いているお店」を聞くと、それらしい答えが返ってきます。では、その評価や営業時間はどれくらい正しいのでしょうか。 Google が提供する Google Maps の MCP サーバー、Maps Experience agent t...</summary>
   </entry>
 </feed>
