@@ -2,10 +2,42 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-19T08:30:18.800884+09:00</updated>
+  <updated>2026-12-19T08:55:58.350038+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>GitHub Apps now trust Actions workflows as credentials</title>
+    <id>https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/</id>
+    <link href="https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/" />
+    <updated>2026-12-19T04:31:57+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>ReleaseDecember 18, 2026•2 minutes read GitHub Apps now trust Actions workflows as credentials As part of our continued efforts to strengthen GitHub Actions security, GitHub Apps introduced workload f…</summary>
+  </entry>
+  <entry>
+    <title>カバヤ食品に不正アクセス、「タフグミ」など全商品を出荷停止 - 日本経済新聞</title>
+    <id>https://www.nikkei.com/article/DGXZQOUC18CDC0Y6A211C2000000/</id>
+    <link href="https://www.nikkei.com/article/DGXZQOUC18CDC0Y6A211C2000000/" />
+    <updated>2026-12-19T01:01:49+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>カバヤ食品（岡山市）は18日、同社が運用するサーバーに外部から不正アクセスがあったと発表した。被害拡大防止のためネットワークを遮断し、主力の「タフグミ」を含む全商品の出荷を停止した。17日午前8時ごろに外部からの不正アクセスを確認し、基幹システムと関連するネットワークを遮断した。オンライン受注</summary>
+  </entry>
+  <entry>
+    <title>「ファミマネットワークプリント」スマートフォンアプリにおける 不正アクセスおよび印刷情報の一部漏洩のおそれに関するお知らせ</title>
+    <id>https://www.family.co.jp/info/info_20261218.html</id>
+    <link href="https://www.family.co.jp/info/info_20261218.html" />
+    <updated>2026-12-19T00:30:02+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>「ファミマネットワークプリント」スマートフォンアプリにおける 不正アクセスおよび印刷情報の一部漏洩のおそれに関するお知らせ 2026年12月18日 お客さま各位 株式会社ファミリーマート シャープマーケティングジャパン株式会社 このたび、株式会社ファミリーマートが、シャープマーケティングジャパン株式会社のネッ...</summary>
+  </entry>
+  <entry>
+    <title>iOSアプリにMCPサーバーを組み込み、AIエージェントからデバッグ機能を操作する - GO Tech Blog</title>
+    <id>https://techblog.goinc.jp/entry/2026/12/20/090000</id>
+    <link href="https://techblog.goinc.jp/entry/2026/12/20/090000" />
+    <updated>2026-12-18T17:24:30+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>こんにちは！タクシーアプリ『GO』のiOS版を開発している和尚です。 GO Tech Blogでは初めまして！ さっそくですが、今回はアプリ内のデバッグ機能をCodexやClaude CodeといったAIエージェントから操作できるようにした話を書いていきたいと思います。 この記事で話したいこと ここ一年の開発プロセスの変わりようには、...</summary>
+  </entry>
   <entry>
     <title>カバヤ食品に不正アクセス 全商品の出荷停止（共同通信） - Yahoo!ニュース</title>
     <id>https://news.yahoo.co.jp/articles/d606ca62d47b42e935dca94e837ba969ab2f24ca</id>
@@ -271,20 +303,20 @@
     <summary>人工知能（AI）の普及と人口減少が進む日本では、人手不足よりも人材のミスマッチが深刻な課題となる。経済産業省の推計では、2040年に事務職が437万人余る一方で、AIやロボットの利活用を担う人材は339万人不足する見通しだ。人材は石油のようには備蓄できず、新たな世代の成長を待つ時間もない。国家が環境変化に適応...</summary>
   </entry>
   <entry>
+    <title>Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった</title>
+    <id>https://zenn.dev/atamaplus/articles/04f7cca0ef37b0</id>
+    <link href="https://zenn.dev/atamaplus/articles/04f7cca0ef37b0" />
+    <updated>2026-12-18T22:07:33+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>こんにちは！ atama plusのtakeiです。 最近、Claude CodeのProjectsがTeamプランでも使えるようになりました[1]。2週間ほど使ってみてとても気に入り、Claude Codeでの作業はすべてProjectsに移しました。ターミナルでClaude Codeを起動することもなくなりました。もともとクラウドセッション（Claude Code on the web...</summary>
+  </entry>
+  <entry>
     <title>Rustでホットリロードを実現する仕組みを追う</title>
     <id>https://zenn.dev/uniquevision/articles/e1509097c79e8d</id>
     <link href="https://zenn.dev/uniquevision/articles/e1509097c79e8d" />
     <updated>2026-12-18T18:40:47+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>Rustのコンパイル時間が長いことは周知の事実となりつつあるところですが、これはRustそのものの設計思想からくるものです。しかし実際に開発をするとなると、コンパイラの遅さは気になるところでしょう。そうなると、全体の再コンパイルを必要としないホットリロードが欲しくなってくる気がします。 Rustでホットリロードを実現する、hot_lib_reloaderという開発用のツールが存在します。cargo…</summary>
-  </entry>
-  <entry>
-    <title>Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった</title>
-    <id>https://zenn.dev/atamaplus/articles/04f7cca0ef37b0</id>
-    <link href="https://zenn.dev/atamaplus/articles/04f7cca0ef37b0" />
-    <updated>2026-12-18T17:03:09+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>こんにちは！ atama plusのtakeiです。 最近、Claude CodeのProjectsがTeamプランでも使えるようになりました。2週間ほど使ってみてとても気に入り、Claude Codeでの作業はすべてProjectsに移しました。ターミナルでClaude Codeを起動することもなくなりました。もともとクラウドセッション（Claude Code on the web）をよく使って…</summary>
   </entry>
   <entry>
     <title>小型立体ディスプレイと新オーディオ技術。ソニーが狙う「ビジネスのタネ」【西田宗千佳のRandomTracking】</title>
@@ -367,20 +399,20 @@
     <summary>「Leanがすごいらしい」と聞いてLeanの公式サイトを開いたものの、数学記号や型理論の用語を見てあまりの敷居の高さにそっとタブを閉じた経験はないでしょうか。 本書は、TypeScriptやRust、Goなどで普段開発しているエンジニアのためのLean 4入門書です。純粋数学や圏論の知識は前提にしません。 Leanは、プログラミング言語であると同時に、書いた主張が正しいことを機械的に確かめる「定理…</summary>
   </entry>
   <entry>
+    <title>AI駆動開発の認知負荷を下げるために自分がやっている工夫</title>
+    <id>https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips</id>
+    <link href="https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips" />
+    <updated>2026-12-18T17:05:40+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめに こんにちは。今回は、AIを使ってソフトウェア開発を進める中で増え続ける「認知負荷」をどう下げているか、自分が実践している工夫や考え方について書いてみます。 この記事で想定しているのは、次のような開発現場です。 扱う情報の8割くらいがAIによって生成されており、人間が直接読むにはつらい量と粒度に...</summary>
+  </entry>
+  <entry>
     <title>お客さまのサービスのご利用状態に関する確認・管理記録の情報流出の可能性について</title>
     <id>https://about.mercari.com/press/news/articles/20261218_incidentreport/</id>
     <link href="https://about.mercari.com/press/news/articles/20261218_incidentreport/" />
     <updated>2026-12-18T16:54:32+09:00</updated>
     <category term="はてブ IT" />
     <summary>株式会社メルカリは、お客さまの当社グループ（株式会社メルカリ、株式会社メルペイ、株式会社メルコイン）サービスのご利用状態を確認・管理する社内システム（以下、本システム）について、記録を参照するための接続口の一部（以下、本API）が、外部からアクセスできる状態になっていたことにより、本システムに記録さ...</summary>
-  </entry>
-  <entry>
-    <title>AI駆動開発の認知負荷を下げるために自分がやっている工夫</title>
-    <id>https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips</id>
-    <link href="https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips" />
-    <updated>2026-12-18T13:25:45+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>こんにちは。今回は、AIを使ってソフトウェア開発を進める中で増え続ける「認知負荷」をどう下げているか、自分が実践している工夫や考え方について書いてみます。 この記事で想定しているのは、次のような開発現場です。 扱う情報の8割くらいがAIによって生成されており、人間が直接読むにはつらい量と粒度になっている タスクが常に100個ほど溜まっており、複数の実装やレビュー依頼を並列でさばかなければならない…</summary>
   </entry>
   <entry>
     <title>Terraform Monorepo: How to Structure Code and State</title>
@@ -772,37 +804,5 @@
     <updated>2026-12-18T10:55:42+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>こんにちは、Noetraの大規模言語モデル開発部です。 Noetraでは、日本語に強く、実社会の課題解決に使える大規模言語モデル（LLM）の開発に取り組んでいます。本記事では、その取り組みの1つとして開発した総パラメータ数226BのMoEモデル(以下、Noetra-226B)と、その生成の高速化について報告します。 Noetra-226Bは、2026年7月の発足以降にNoetraが手がけたモデルの…</summary>
-  </entry>
-  <entry>
-    <title>大規模言語モデル(Noetra-110B)の開発：事前学習と長いコンテキストへの対応</title>
-    <id>https://zenn.dev/noetra_techblog/articles/8636c4606ff271</id>
-    <link href="https://zenn.dev/noetra_techblog/articles/8636c4606ff271" />
-    <updated>2026-12-18T10:54:32+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>こんにちは、Noetraの大規模言語モデル開発部です。 Noetraでは、日本語に強く、実社会の課題解決に使える大規模言語モデル（LLM）の開発に取り組んでいます。Noetra-226Bの記事では、総パラメータ数226BのMoEモデルであるNoetra-226Bについて、事後学習と生成の高速化を紹介しました。本記事では、もう1つのモデルである総パラメータ数110BのDenseモデル（以下、Noet…</summary>
-  </entry>
-  <entry>
-    <title>RustはRustで書かれている</title>
-    <id>https://zenn.dev/tika/articles/d53f169a679b7d</id>
-    <link href="https://zenn.dev/tika/articles/d53f169a679b7d" />
-    <updated>2026-12-18T07:00:13+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>GLOBISでエンジニアをしているkazukiと申します。 近年、Rustの人気が高まり、学習する方も増えています。 しかし、Rustがなぜ安全なのかを考える機会は少ないのではないでしょうか。 その仕組みや設計思想を理解することで、安全にコードを書く感覚が身につきます。 この感覚は、他の言語での開発や設計にも応用できます。 そこで今回は、Rustの安全性を支える仕組みを自分なりに噛み砕いて説明しま…</summary>
-  </entry>
-  <entry>
-    <title>Museの限界（主にセキュリティ） 12/17更新</title>
-    <id>https://zenn.dev/altiveil/articles/bb2c8ab5a2922b</id>
-    <link href="https://zenn.dev/altiveil/articles/bb2c8ab5a2922b" />
-    <updated>2026-12-18T02:08:19+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Meta のパーソナル AI エージェント 「Muse」（主に Windows ネイティブ版）のセキュリティ上の限界・想定される攻撃手口・運用時の注意点を 随時追加していく備忘録 です 長文の読み物ではなく、後から見返しやすいリスト形式でまとめています 最終更新 2026-12-17（初版: Windows 版公開に伴う 10 の脅威と防衛ルール...</summary>
-  </entry>
-  <entry>
-    <title>AI時代、エンジニアは何を勉強すればいいのか？ジュニア目線で語ってみた</title>
-    <id>https://zenn.dev/satto_workspace/articles/fb42320d69f5d6</id>
-    <link href="https://zenn.dev/satto_workspace/articles/fb42320d69f5d6" />
-    <updated>2026-12-17T22:08:44+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>「あ、もうエンジニア要らない」 satto に来て、最初に思ったことです。開発が効率化されすぎていて、指示しただけで勝手に色々動いてくれる。（どんな環境かは こちらの記事 を見てほしいです） プログラミングは勉強しなくていい。エンジニアは終わり。新卒エンジニアは就活が厳しい。そう言われていますが、実際どうなのでしょうか？ 社会人歴 3 年目のジュニアエンジニア目線で、見えているリアルを語ってみます…</summary>
   </entry>
 </feed>
