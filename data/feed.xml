@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-18T20:30:14.134400+09:00</updated>
+  <updated>2026-12-18T21:00:19.788247+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Terraform Monorepo: How to Structure Code and State</title>
+    <id>https://stategraph.com/blog/terraform-monorepo</id>
+    <link href="https://stategraph.com/blog/terraform-monorepo" />
+    <updated>2026-12-18T10:45:07+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Say you have a repository that holds multiple Terraform root modules, a shared VPC module that three of them consume, and a pull request that sets out to add autoscaling support to a service module. T…</summary>
+  </entry>
   <entry>
     <title>1Passwordの自動入力機能に情報漏えいのおそれ 設定確認を - 週刊アスキー</title>
     <id>https://weekly.ascii.jp/elem/000/004/462/4462158/</id>
@@ -796,13 +804,5 @@
     <updated>2026-12-17T07:11:15+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>はじめに 「AI エージェント」という言葉はよく聞くものの、実際に何がどう動いているのかは、自分で作ってみないとなかなかイメージできません。 そこで、Google の Agent Development Kit（ADK） を使い、手元の Mac だけで小さなエージェントを...</summary>
-  </entry>
-  <entry>
-    <title>【PAA学習メモ】ADKのマルチエージェントとコールバック</title>
-    <id>https://qiita.com/personal_linyang/items/948f39097c6b6310af07?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/personal_linyang/items/948f39097c6b6310af07?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-17T07:10:22+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>皆様、こんにちは！ KDDIアイレット株式会社 DX開発事業部の楊林と申します。 前回の投稿では、ADK の主要な概念とエージェントの定義方法、操作方法について整理しました。 今回はその続きとして、ADK でマルチエージェントシステムを構築する方法と、エージェントの処理に割...</summary>
   </entry>
 </feed>
