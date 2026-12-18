@@ -2,10 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-18T14:00:14.615571+09:00</updated>
+  <updated>2026-12-18T14:30:23.331590+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>大規模言語モデル(Noetra-226B-A20)の開発：事後学習と生成の高速化</title>
+    <id>https://zenn.dev/noetra_techblog/articles/090c0938ed32b7</id>
+    <link href="https://zenn.dev/noetra_techblog/articles/090c0938ed32b7" />
+    <updated>2026-12-18T10:55:42+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>こんにちは、Noetraの大規模言語モデル開発部です。 Noetraでは、日本語に強く、実社会の課題解決に使える大規模言語モデル（LLM）の開発に取り組んでいます。本記事では、その取り組みの1つとして開発した総パラメータ数226BのMoEモデル(以下、Noetra-226B)と、その生成の高速化について報告します。 Noetra-226Bは、2026年7月の発足以降にNoetraが手がけたモデルの…</summary>
+  </entry>
+  <entry>
+    <title>大規模言語モデル(Noetra-110B)の開発：事前学習と長いコンテキストへの対応</title>
+    <id>https://zenn.dev/noetra_techblog/articles/8636c4606ff271</id>
+    <link href="https://zenn.dev/noetra_techblog/articles/8636c4606ff271" />
+    <updated>2026-12-18T10:54:32+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>こんにちは、Noetraの大規模言語モデル開発部です。 Noetraでは、日本語に強く、実社会の課題解決に使える大規模言語モデル（LLM）の開発に取り組んでいます。Noetra-226Bの記事では、総パラメータ数226BのMoEモデルであるNoetra-226Bについて、事後学習と生成の高速化を紹介しました。本記事では、もう1つのモデルである総パラメータ数110BのDenseモデル（以下、Noet…</summary>
+  </entry>
+  <entry>
+    <title>RustはRustで書かれている</title>
+    <id>https://zenn.dev/tika/articles/d53f169a679b7d</id>
+    <link href="https://zenn.dev/tika/articles/d53f169a679b7d" />
+    <updated>2026-12-18T07:00:13+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>GLOBISでエンジニアをしているkazukiと申します。 近年、Rustの人気が高まり、学習する方も増えています。 しかし、Rustがなぜ安全なのかを考える機会は少ないのではないでしょうか。 その仕組みや設計思想を理解することで、安全にコードを書く感覚が身につきます。 この感覚は、他の言語での開発や設計にも応用できます。 そこで今回は、Rustの安全性を支える仕組みを自分なりに噛み砕いて説明しま…</summary>
+  </entry>
+  <entry>
+    <title>Museの限界（主にセキュリティ） 12/17更新</title>
+    <id>https://zenn.dev/altiveil/articles/bb2c8ab5a2922b</id>
+    <link href="https://zenn.dev/altiveil/articles/bb2c8ab5a2922b" />
+    <updated>2026-12-18T02:08:19+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Meta のパーソナル AI エージェント 「Muse」（主に Windows ネイティブ版）のセキュリティ上の限界・想定される攻撃手口・運用時の注意点を 随時追加していく備忘録 です 長文の読み物ではなく、後から見返しやすいリスト形式でまとめています 最終更新 2026-12-17（初版: Windows 版公開に伴う 10 の脅威と防衛ルール...</summary>
+  </entry>
+  <entry>
+    <title>AI時代、エンジニアは何を勉強すればいいのか？ジュニア目線で語ってみた</title>
+    <id>https://zenn.dev/satto_workspace/articles/fb42320d69f5d6</id>
+    <link href="https://zenn.dev/satto_workspace/articles/fb42320d69f5d6" />
+    <updated>2026-12-17T22:08:44+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>「あ、もうエンジニア要らない」 satto に来て、最初に思ったことです。開発が効率化されすぎていて、指示しただけで勝手に色々動いてくれる。（どんな環境かは こちらの記事 を見てほしいです） プログラミングは勉強しなくていい。エンジニアは終わり。新卒エンジニアは就活が厳しい。そう言われていますが、実際どうなのでしょうか？ 社会人歴 3 年目のジュニアエンジニア目線で、見えているリアルを語ってみます…</summary>
+  </entry>
   <entry>
     <title>Kibana 9.6のCustom Panelを試す！AIに指示を出して売上実績と目標を可視化 - Taste of Tech Topics</title>
     <id>https://acro-engineer.hatenablog.com/entry/2026/12/18/120000</id>
@@ -335,20 +375,20 @@
     <summary>オープンソースのAIエージェント「Hermes Agent」を開発するNous Researchが、iOSおよびAndroid向けの公式アプリ「Hermes Mobile」を公開しました。スマートフォンからAIエージェントに仕事を依頼したり、PCで進めていた作業を外出先で引き継いだりすることが可能です。 Hermes Mobile App for iOS and Android (Officia.…</summary>
   </entry>
   <entry>
-    <title>Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる</title>
-    <id>https://zenn.dev/nanasess/articles/cloudflare-mcp-claude</id>
-    <link href="https://zenn.dev/nanasess/articles/cloudflare-mcp-claude" />
-    <updated>2026-12-18T01:29:41+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Cloudflare が公式に提供している MCP サーバー(https://mcp.cloudflare.com/mcp)を、Claude(claude.ai / Claude Desktop)につないでみました。 「example.net にはどんな不正アクセスが来ていますか?」と聞くだけで、Claude がセキュリティイベントを集計して分析してくれます。ダッシュボードの画面を何枚も行き来して…</summary>
-  </entry>
-  <entry>
     <title>Cloudflare Workers の OIDC Bindings を試してみる</title>
     <id>https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings</id>
     <link href="https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings" />
     <updated>2026-12-18T01:26:54+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>Cloudflare から Workers 向けの OIDC Bindings（federated_credentials / oidc_tokens）が発表されました。 公式ブログのタイトルが「You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers」で、そのままなんですが「Worker 自身が見…</summary>
+  </entry>
+  <entry>
+    <title>Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる</title>
+    <id>https://zenn.dev/nanasess/articles/cloudflare-mcp-claude</id>
+    <link href="https://zenn.dev/nanasess/articles/cloudflare-mcp-claude" />
+    <updated>2026-12-17T23:04:30+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は Claude Code で執筆しています。 Cloudflare が公式に提供している MCP サーバー(https://mcp.cloudflare.com/mcp)を、Claude(claude.ai / Claude Desktop)につないでみました。 「example.net にはどんな不正アクセスが来ていますか?」と聞くだけで、Claude がセキュリティイベントを集計して…</summary>
   </entry>
   <entry>
     <title>Google Docs API のコメント機能で表記ゆれの指摘を自動化！Apps Script で該当箇所にコメントを付けて、直ったら自動で解決【Google Cloud で業務効率化】</title>
@@ -522,9 +562,9 @@
     <title>その個人情報、手放せます。住所を持たずに配送できる設計</title>
     <id>https://zenn.dev/pandanoir/articles/payment-token-official-name</id>
     <link href="https://zenn.dev/pandanoir/articles/payment-token-official-name" />
-    <updated>2026-12-18T07:02:40+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>昨今の漏洩祭りを考えると、個人情報は持てばもつほど危ないものになってきています。 「そうは言っても住所情報は配送のために保存しなきゃいけないじゃん」、僕もそう思っていました。 しかし、うまく設計すれば 住所情報を保存してなくても配送できます。 クレカ情報は保存してないんだから住所もいけるのでは 「クレ...</summary>
+    <updated>2026-12-17T21:46:58+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>昨今の漏洩祭りを考えると、個人情報は持てばもつほど危ないものになってきています。 「そうは言っても住所情報は配送のために保存しなきゃいけないじゃん」、僕もそう思っていました。 しかし、うまく設計すれば 住所情報を保存してなくても配送できます。 「クレカ番号を保存せずにクレカ決済する」一見魔法のようですが、これはすでに当たり前に行われています。決済トークンを使う 方法です。 最初にクレカを登録しても…</summary>
   </entry>
   <entry>
     <title>MicrosoftがChromium系ブラウザーにWebアプリの導入を容易にする「Web Install API」を導入／</title>
@@ -765,45 +805,5 @@
     <updated>2026-12-17T18:17:10+09:00</updated>
     <category term="はてブ IT" />
     <summary>アメリカ西部のカリフォルニア州で、警察が、盗難に遭ったトレーラー2台から半導体大手エヌビディアの半導体を発見しました。積んでいた半導体の推定価格はあわせて2億ドル、日本円にして320億円を超えるという…</summary>
-  </entry>
-  <entry>
-    <title>AI駆動開発実践ガイドブック</title>
-    <id>https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf</id>
-    <link href="https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf" />
-    <updated>2026-12-17T15:08:15+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>DS-930 デジタル社会推進実践ガイドブック AI 駆動開発実践ガイドブック ― AI を活用した政府情報システム開発の実践的な指針 ― 2026 年（令和 8 年） デジタル庁 戦略・組織グループ Informative 改定履歴 改定年月日 版 改定内容 2026年12月17日 1.0 初版公開 CONTENTS 1. 考え方とルール.............................…</summary>
-  </entry>
-  <entry>
-    <title>大企業を襲う「AI疲れ」 生成AIで時短したはずが約4割は「逆に負担増」の泥臭い実態</title>
-    <id>https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news024.html</id>
-    <link href="https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news024.html" />
-    <updated>2026-12-17T14:18:28+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>テックタッチは2026年11月17日、「AI疲れの実態と原因構造に関する調査」の結果を公表した。同調査は従業員1000人以上の企業に勤務し、業務で生成AIを1日1回以上利用しているビジネスパーソン309人を対象に、2026年10月9～15日に実施された。 同調査では、AIへの指示や出力の確認、前提の再説明など「AIを使うための作業...</summary>
-  </entry>
-  <entry>
-    <title>AIに指の動きからスマホのパスコードを推測させたところGPT-6.3 Astraが5回中4回成功、Claude Opus 5.5はタスクを拒否</title>
-    <id>https://gigazine.net/news/20261217-ai-can-guess-pin/</id>
-    <link href="https://gigazine.net/news/20261217-ai-can-guess-pin/" />
-    <updated>2026-12-17T11:58:00+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>AIのパフォーマンスを評価する企業Intelligenceが、OpenAIやAnthropicなど各社のAIモデルを使って「スマートフォンのロック解除時の映像を見せてパスコードを推測させる」という実験を行いました。その結果が報告されています。 OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secre…</summary>
-  </entry>
-  <entry>
-    <title>自分の認知特性にあったアウトプットを探求する</title>
-    <id>https://zenn.dev/moshjp/articles/b6963d76f3b190</id>
-    <link href="https://zenn.dev/moshjp/articles/b6963d76f3b190" />
-    <updated>2026-12-17T10:48:48+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>技術部プロダクティビティチームの遠藤(@ut61z)です。 この記事は MOSH Advent Calendar 2026 17日目の記事です。 生成AIの進化に伴い、開発スピードは加速し、PRの量は爆発的に増加し、自社のプロダクトやシステムはどんどんアップデートされ、サイバー攻撃も激化し、AIエージェントの進化自体にも追従する必要があり、新しい規格やサービスがバンバン登場するのでキャッチアップを…</summary>
-  </entry>
-  <entry>
-    <title>疲れを知らないAIエージェントに置いていかれないために、任せる前に考えていること</title>
-    <id>https://zenn.dev/mkj/articles/dc7444d3bfb33e</id>
-    <link href="https://zenn.dev/mkj/articles/dc7444d3bfb33e" />
-    <updated>2026-12-17T00:00:08+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>株式会社 松尾研究所の楳野です。本記事は、松尾研究所 Advent Calendar 2026の17日目の記事です。 2026年7月に松尾研究所に入社してから、それ以前とは比較にならないくらいエージェントを活用する場面が増えました。ただ、当初はエージェントを上手に扱うのが難しく、次々に出てくる大量の情報に理解が追いつかないことも多くありました。 エージェントにどこまで任せるかは、使い慣れるにつれて…</summary>
   </entry>
 </feed>
