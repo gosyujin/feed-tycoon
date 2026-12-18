@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-18T17:52:11.466112+09:00</updated>
+  <updated>2026-12-18T18:00:36.811974+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>自作RDBで学ぶストレージ管理</title>
+    <id>https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management</id>
+    <link href="https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management" />
+    <updated>2026-12-17T14:18:08+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>スマサテのSaaS版Webアプリケーションの開発を担当している望月です。 最近、RDBの内部構造を理解するために、Database Design and Implementation という書籍を参考にしながらRustでSimpleDBを自作しています。 今回は書籍の第3章に登場するFile Managerを実装する中で、特に面白いなと思ったファイルとブロックの関係について整理していきたいと思いま…</summary>
+  </entry>
   <entry>
     <title>JR東日本、「えきねっと」への不正アクセスで1万3336人分のJRE IDが漏えい JRE IDによるログインや一部機能が停止中</title>
     <id>https://internet.watch.impress.co.jp/docs/news/2166125.html</id>
@@ -630,20 +638,20 @@
     <summary>オープンソースのAIエージェント「Hermes Agent」を開発するNous Researchが、iOSおよびAndroid向けの公式アプリ「Hermes Mobile」を公開しました。スマートフォンからAIエージェントに仕事を依頼したり、PCで進めていた作業を外出先で引き継いだりすることが可能です。 Hermes Mobile App for iOS and Android (Officia.…</summary>
   </entry>
   <entry>
-    <title>Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる</title>
-    <id>https://zenn.dev/nanasess/articles/cloudflare-mcp-claude</id>
-    <link href="https://zenn.dev/nanasess/articles/cloudflare-mcp-claude" />
-    <updated>2026-12-18T01:29:41+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Cloudflare が公式に提供している MCP サーバー(https://mcp.cloudflare.com/mcp)を、Claude(claude.ai / Claude Desktop)につないでみました。 「example.net にはどんな不正アクセスが来ていますか?」と聞くだけで、Claude がセキュリティイベントを集計して分析してくれます。ダッシュボードの画面を何枚も行き来して…</summary>
-  </entry>
-  <entry>
     <title>Cloudflare Workers の OIDC Bindings を試してみる</title>
     <id>https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings</id>
     <link href="https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings" />
     <updated>2026-12-18T01:26:54+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>Cloudflare から Workers 向けの OIDC Bindings（federated_credentials / oidc_tokens）が発表されました。 公式ブログのタイトルが「You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers」で、そのままなんですが「Worker 自身が見…</summary>
+  </entry>
+  <entry>
+    <title>Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる</title>
+    <id>https://zenn.dev/nanasess/articles/cloudflare-mcp-claude</id>
+    <link href="https://zenn.dev/nanasess/articles/cloudflare-mcp-claude" />
+    <updated>2026-12-17T23:04:30+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は Claude Code で執筆しています。 Cloudflare が公式に提供している MCP サーバー(https://mcp.cloudflare.com/mcp)を、Claude(claude.ai / Claude Desktop)につないでみました。 「example.net にはどんな不正アクセスが来ていますか?」と聞くだけで、Claude がセキュリティイベントを集計して…</summary>
   </entry>
   <entry>
     <title>Google Docs API のコメント機能で表記ゆれの指摘を自動化！Apps Script で該当箇所にコメントを付けて、直ったら自動で解決【Google Cloud で業務効率化】</title>
@@ -796,13 +804,5 @@
     <updated>2026-12-17T19:12:39+09:00</updated>
     <category term="はてブ IT" />
     <summary>米メトロポリタン州立大学などはヘビーメタルのバンドにおいて、死亡リスクが最も高いパートは「ボーカル」だとする研究成果をまとめた。61万人のミュージシャンについて調べたところ、ボーカルの死亡率はギタリストより25%高かった。研究成果は英国の医学誌「BMJ」に掲載された。世界のヘビーメタルのバンド情報を網羅...</summary>
-  </entry>
-  <entry>
-    <title>同じ5Gでも「低遅延」に大差--KDDIが「au・ソフトバンク・ドコモ・楽天」の比較地図を公開</title>
-    <id>https://japan.cnet.com/article/35256502/</id>
-    <link href="https://japan.cnet.com/article/35256502/" />
-    <updated>2026-12-17T12:44:26+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>KDDIは12月16日に開いた通信品質に関する説明会で、国内の携帯電話4社の5G通信の応答時間（レイテンシ）を比較した地図を公開した。 携帯電話4社の5G通信の応答時間を比較した地図。青いエリアほど応答時間が30ミリ秒以下に収まる割合が高い（画像：KDDI、地図：国土地理院） ※クリックすると拡大画像が見られます KDDI...</summary>
   </entry>
 </feed>
