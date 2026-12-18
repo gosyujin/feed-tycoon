@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-18T16:30:19.808696+09:00</updated>
+  <updated>2026-12-18T17:00:17.876521+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>piyolog運営者が憂う 「サイバー攻撃のお知らせ」の大問題</title>
+    <id>https://kn.itmedia.co.jp/kn/article/2612/18/2000004151/</id>
+    <link href="https://kn.itmedia.co.jp/kn/article/2612/18/2000004151/" />
+    <updated>2026-12-18T09:43:19+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>piyolog運営者が憂う 「サイバー攻撃のお知らせ」の大問題 2026年に公表された不正アクセスによるインシデントは543例に上り、その64.8％で侵入原因などの詳細が共有されていない。セキュリティ専門家のpiyokango氏が、被害の波及に備えるために企業が取り組むべき対策を示した。 セキュリティインシデントや深刻な脆弱...</summary>
+  </entry>
   <entry>
     <title>注意喚起: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起 (公開)</title>
     <id>https://www.jpcert.or.jp/at/2026/at260041.html</id>
@@ -462,20 +470,20 @@
     <summary>オープンソースのAIエージェント「Hermes Agent」を開発するNous Researchが、iOSおよびAndroid向けの公式アプリ「Hermes Mobile」を公開しました。スマートフォンからAIエージェントに仕事を依頼したり、PCで進めていた作業を外出先で引き継いだりすることが可能です。 Hermes Mobile App for iOS and Android (Officia.…</summary>
   </entry>
   <entry>
+    <title>Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる</title>
+    <id>https://zenn.dev/nanasess/articles/cloudflare-mcp-claude</id>
+    <link href="https://zenn.dev/nanasess/articles/cloudflare-mcp-claude" />
+    <updated>2026-12-18T01:29:41+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Cloudflare が公式に提供している MCP サーバー(https://mcp.cloudflare.com/mcp)を、Claude(claude.ai / Claude Desktop)につないでみました。 「example.net にはどんな不正アクセスが来ていますか?」と聞くだけで、Claude がセキュリティイベントを集計して分析してくれます。ダッシュボードの画面を何枚も行き来して…</summary>
+  </entry>
+  <entry>
     <title>Cloudflare Workers の OIDC Bindings を試してみる</title>
     <id>https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings</id>
     <link href="https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings" />
     <updated>2026-12-18T01:26:54+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>Cloudflare から Workers 向けの OIDC Bindings（federated_credentials / oidc_tokens）が発表されました。 公式ブログのタイトルが「You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers」で、そのままなんですが「Worker 自身が見…</summary>
-  </entry>
-  <entry>
-    <title>Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる</title>
-    <id>https://zenn.dev/nanasess/articles/cloudflare-mcp-claude</id>
-    <link href="https://zenn.dev/nanasess/articles/cloudflare-mcp-claude" />
-    <updated>2026-12-17T23:04:30+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事は Claude Code で執筆しています。 Cloudflare が公式に提供している MCP サーバー(https://mcp.cloudflare.com/mcp)を、Claude(claude.ai / Claude Desktop)につないでみました。 「example.net にはどんな不正アクセスが来ていますか?」と聞くだけで、Claude がセキュリティイベントを集計して…</summary>
   </entry>
   <entry>
     <title>Google Docs API のコメント機能で表記ゆれの指摘を自動化！Apps Script で該当箇所にコメントを付けて、直ったら自動で解決【Google Cloud で業務効率化】</title>
@@ -649,9 +657,9 @@
     <title>その個人情報、手放せます。住所を持たずに配送できる設計</title>
     <id>https://zenn.dev/pandanoir/articles/payment-token-official-name</id>
     <link href="https://zenn.dev/pandanoir/articles/payment-token-official-name" />
-    <updated>2026-12-17T21:46:58+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>昨今の漏洩祭りを考えると、個人情報は持てばもつほど危ないものになってきています。 「そうは言っても住所情報は配送のために保存しなきゃいけないじゃん」、僕もそう思っていました。 しかし、うまく設計すれば 住所情報を保存してなくても配送できます。 「クレカ番号を保存せずにクレカ決済する」一見魔法のようですが、これはすでに当たり前に行われています。決済トークンを使う 方法です。 最初にクレカを登録しても…</summary>
+    <updated>2026-12-18T07:02:40+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>昨今の漏洩祭りを考えると、個人情報は持てばもつほど危ないものになってきています。 「そうは言っても住所情報は配送のために保存しなきゃいけないじゃん」、僕もそう思っていました。 しかし、うまく設計すれば 住所情報を保存してなくても配送できます。 クレカ情報は保存してないんだから住所もいけるのでは 「クレ...</summary>
   </entry>
   <entry>
     <title>MicrosoftがChromium系ブラウザーにWebアプリの導入を容易にする「Web Install API」を導入／</title>
@@ -796,13 +804,5 @@
     <updated>2026-12-17T16:00:11+09:00</updated>
     <category term="はてブ IT" />
     <summary>委員会によると、パーク24は不正アクセスに悪用されたシステムの脆弱性を2022年ごろから把握していた。脆弱性診断で「中」や「Low」（低）などと判定されていたことや、大規模なシステム改修が必要だったことなどから、脆弱性を修正せず、代替措置も講じていなかったという。 委員会はまた、タイムズモビリティが運転免...</summary>
-  </entry>
-  <entry>
-    <title>Meta、最大30秒の動画を生成できる「Muse Video 2」。画像生成モデルも</title>
-    <id>https://pc.watch.impress.co.jp/docs/news/2165589.html</id>
-    <link href="https://pc.watch.impress.co.jp/docs/news/2165589.html" />
-    <updated>2026-12-17T15:07:10+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Meta、最大30秒の動画を生成できる「Muse Video 2」。画像生成モデルも</summary>
   </entry>
 </feed>
