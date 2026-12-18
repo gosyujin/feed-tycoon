@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-18T09:00:20.678887+09:00</updated>
+  <updated>2026-12-18T09:30:10.596310+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」 対面会話の音声翻訳も</title>
+    <id>https://www.itmedia.co.jp/news/article/2612/18/2000004168/</id>
+    <link href="https://www.itmedia.co.jp/news/article/2612/18/2000004168/" />
+    <updated>2026-12-18T07:19:10+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>米Anthropicは12月17日（現地時間）、AIアシスタント「Claude」のデスクトップアプリに、声で文章を入力、編集できる新機能「クイック入力」（英語名は「quick write」）をβ版として追加したと発表した。PCで使っているほぼ全てのアプリやWebサイトが対象で、無料プランでも利用できる。スマートフォンアプリには、言語...</summary>
+  </entry>
+  <entry>
+    <title>無料でOpenAIのSkydiveと同じことがmacOS・Windows・Linuxでできるオープンソースツール「Opensky」、ChatGPTやGemini Liveを使って音声やテキストでデスクトップPCを操作しOllamaやWhisperを使えばオフラインでも動作</title>
+    <id>https://gigazine.net/news/20261218-opensky/</id>
+    <link href="https://gigazine.net/news/20261218-opensky/" />
+    <updated>2026-12-18T07:00:42+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>OpenskyはmacOS・Windows・Linuxで動作する無料のオープンソースAIデスクトップエージェントです。音声またはテキストで指示を与えることで「アプリケーションの起動」「ボタンの指定」「クリック」「スクロール」「ウィンドウをまたいだ文字入力」といったデスクトップ操作を実行できます。 GitHub - saadkamal/opensky...</summary>
+  </entry>
   <entry>
     <title>e2e を選ぶ理由 ── 成り立ち・コンセプト・Playwright との違いから整理する｜Hideaki Isono</title>
     <id>https://note.com/hideaki_isono/n/n1ac7f7496349</id>
@@ -79,20 +95,20 @@
     <summary>オープンソースのAIエージェント「Hermes Agent」を開発するNous Researchが、iOSおよびAndroid向けの公式アプリ「Hermes Mobile」を公開しました。スマートフォンからAIエージェントに仕事を依頼したり、PCで進めていた作業を外出先で引き継いだりすることが可能です。 Hermes Mobile App for iOS and Android (Officia.…</summary>
   </entry>
   <entry>
+    <title>Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる</title>
+    <id>https://zenn.dev/nanasess/articles/cloudflare-mcp-claude</id>
+    <link href="https://zenn.dev/nanasess/articles/cloudflare-mcp-claude" />
+    <updated>2026-12-18T01:29:41+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Cloudflare が公式に提供している MCP サーバー(https://mcp.cloudflare.com/mcp)を、Claude(claude.ai / Claude Desktop)につないでみました。 「example.net にはどんな不正アクセスが来ていますか?」と聞くだけで、Claude がセキュリティイベントを集計して分析してくれます。ダッシュボードの画面を何枚も行き来して…</summary>
+  </entry>
+  <entry>
     <title>Cloudflare Workers の OIDC Bindings を試してみる</title>
     <id>https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings</id>
     <link href="https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings" />
     <updated>2026-12-18T01:26:54+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>Cloudflare から Workers 向けの OIDC Bindings（federated_credentials / oidc_tokens）が発表されました。 公式ブログのタイトルが「You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers」で、そのままなんですが「Worker 自身が見…</summary>
-  </entry>
-  <entry>
-    <title>Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる</title>
-    <id>https://zenn.dev/nanasess/articles/cloudflare-mcp-claude</id>
-    <link href="https://zenn.dev/nanasess/articles/cloudflare-mcp-claude" />
-    <updated>2026-12-17T23:04:30+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事は Claude Code で執筆しています。 Cloudflare が公式に提供している MCP サーバー(https://mcp.cloudflare.com/mcp)を、Claude(claude.ai / Claude Desktop)につないでみました。 「example.net にはどんな不正アクセスが来ていますか?」と聞くだけで、Claude がセキュリティイベントを集計して…</summary>
   </entry>
   <entry>
     <title>Google Docs API のコメント機能で表記ゆれの指摘を自動化！Apps Script で該当箇所にコメントを付けて、直ったら自動で解決【Google Cloud で業務効率化】</title>
@@ -789,21 +805,5 @@
     <updated>2026-12-17T00:00:06+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>この記事はセーフィー テックブログ Advent Calendar 2026 17日目の記事です。 初めまして。26年度に新卒入社し、現在はデバイス開発部に所属している吉田です。 今年度の新卒研修のチーム開発で会議の終わりが近づくと赤く光るランプを作りました。この記事ではその構成と実装、ハードウェアまわりで試行錯誤したことを紹介します。 会議室が連続で予約されていると、前の会議が少し延びるだけで次…</summary>
-  </entry>
-  <entry>
-    <title>自動推論を支える Lean 言語がつなぐ数学とコーディング | Amazon Web Services</title>
-    <id>https://aws.amazon.com/jp/blogs/news/how-the-lean-language-brings-math-to-coding-and-coding-to-math/</id>
-    <link href="https://aws.amazon.com/jp/blogs/news/how-the-lean-language-brings-math-to-coding-and-coding-to-math/" />
-    <updated>2026-12-16T23:36:44+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>は世界で最も包括的なクラウドである AWS を利用することで、イノベーションを加速し、コストを削減して、より効率的にスケールできます</summary>
-  </entry>
-  <entry>
-    <title>Copilot Cowork から Copilot Studio のエージェントをYAMLで評価ループを回してみた</title>
-    <id>https://qiita.com/katohiro_fi/items/3a8a06b8f19202e8b641?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/katohiro_fi/items/3a8a06b8f19202e8b641?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-16T20:28:54+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>1. はじめに AIコーディングエージェント（Claude Code など）で AIエージェントを開発し、継続的に改善していくのが当たり前になってきた昨今、Copilot Studio のエージェントも定義ファイルベースで改善のサイクルを回せないか気になっていました。 C...</summary>
   </entry>
 </feed>
