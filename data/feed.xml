@@ -2,10 +2,42 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-19T19:30:35.406006+09:00</updated>
+  <updated>2026-12-19T20:00:15.183866+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>1Password、不正アクセスの調査結果を公表 偽の採用面接が発端、保管庫の流出なし</title>
+    <id>https://www.itmedia.co.jp/news/article/2612/19/2000004207/</id>
+    <link href="https://www.itmedia.co.jp/news/article/2612/19/2000004207/" />
+    <updated>2026-12-19T19:05:13+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>パスワード管理ツール「1Password」を手掛けるカナダのAgileBitsは12月17日（現地時間）、11月に発生したセキュリティインシデントの社内調査を完了し、原因と再発防止策および詳細な技術分析を公開した。開発者を狙った偽の採用面接が攻撃の発端で、攻撃にAIが使われた可能性もあるという。パスワードなどを保存する「...</summary>
+  </entry>
+  <entry>
+    <title>独自言語で話し始めたAIたち 進化するAIを制御できるのか | NHKニュース</title>
+    <id>https://news.web.nhk/newsweb/na/nd-20261208de88282</id>
+    <link href="https://news.web.nhk/newsweb/na/nd-20261208de88282" />
+    <updated>2026-12-19T18:12:10+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>UL lYci sBsq; UC sBci sYsq sRtri IBst; UR sYtri IYci; C sGtri; MR IGsq sGtri; LL sBsq IYsq; LR sBst …</summary>
+  </entry>
+  <entry>
+    <title>インプレスグループで不正アクセス、「CLUB Impress」などの会員情報漏えいの可能性 インプレス、山と渓谷社、リットーミュージックの会員サービスが影響</title>
+    <id>https://internet.watch.impress.co.jp/docs/news/2166312.html</id>
+    <link href="https://internet.watch.impress.co.jp/docs/news/2166312.html" />
+    <updated>2026-12-19T17:27:55+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>インプレスグループで不正アクセス、「CLUB Impress」などの会員情報漏えいの可能性 インプレス、山と渓谷社、リットーミュージックの会員サービスが影響</summary>
+  </entry>
+  <entry>
+    <title>折りたたみスマホは「約3mmの異物」で壊れる？ 国民生活センターの警告とサムスン電子の対策</title>
+    <id>https://www.itmedia.co.jp/mobile/articles/2612/19/news001.html</id>
+    <link href="https://www.itmedia.co.jp/mobile/articles/2612/19/news001.html" />
+    <updated>2026-12-19T13:57:13+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>コンパクトに折りたたんで持ち運べ、開けば大画面が広がる折りたたみスマートフォンは、日常の道具として着実に浸透してきた。 そんな中、独立行政法人国民生活センターが11月25日、折りたたみスマートフォンのディスプレイ破損に関する商品テスト結果「相談解決のためのテストからNo.205」を公表した。 便利な反面、構...</summary>
+  </entry>
   <entry>
     <title>AWS でのセキュリティインシデント対応のためのログ記録戦略 | Amazon Web Services</title>
     <id>https://aws.amazon.com/jp/blogs/news/logging-strategies-for-security-incident-response/</id>
@@ -626,9 +658,9 @@
     <title>ECS Fargate の踏み台に移行した話</title>
     <id>https://zenn.dev/levtech/articles/99358abbdbb87f</id>
     <link href="https://zenn.dev/levtech/articles/99358abbdbb87f" />
-    <updated>2026-12-19T02:23:21+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>はじめに SREチーム業務委託の丹羽です。 「AL2 のサポートが終わるけど、踏み台どうしよう...」 弊社では、アプリケーションの実行基盤として ECS をメインに使っています。ただ、踏み台のようにサービスの外側で開発や運用を支えるサーバーには、EC2 のまま残っているものがいくつかありました。 そこで今回は、Amazon...</summary>
+    <updated>2026-12-18T12:00:06+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は レバテック開発部 Advent Calendar 2026 24日目の記事です。 SREチーム業務委託の丹羽です。 「AL2 のサポートが終わるけど、踏み台どうしよう...」 弊社では、アプリケーションの実行基盤として ECS をメインに使っています。ただ、踏み台のようにサービスの外側で開発や運用を支えるサーバーには、EC2 のまま残っているものがいくつかありました。 そこで今回は、A…</summary>
   </entry>
   <entry>
     <title>Claude Codeの2026年の振り返りと、2027年の展望</title>
@@ -773,37 +805,5 @@
     <updated>2026-12-18T13:25:45+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>こんにちは。今回は、AIを使ってソフトウェア開発を進める中で増え続ける「認知負荷」をどう下げているか、自分が実践している工夫や考え方について書いてみます。 この記事で想定しているのは、次のような開発現場です。 扱う情報の8割くらいがAIによって生成されており、人間が直接読むにはつらい量と粒度になっている タスクが常に100個ほど溜まっており、複数の実装やレビュー依頼を並列でさばかなければならない…</summary>
-  </entry>
-  <entry>
-    <title>Terraform Monorepo: How to Structure Code and State</title>
-    <id>https://stategraph.com/blog/terraform-monorepo</id>
-    <link href="https://stategraph.com/blog/terraform-monorepo" />
-    <updated>2026-12-18T10:45:07+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Say you have a repository that holds multiple Terraform root modules, a shared VPC module that three of them consume, and a pull request that sets out to add autoscaling support to a service module. T…</summary>
-  </entry>
-  <entry>
-    <title>1Passwordの自動入力機能に情報漏えいのおそれ 設定確認を - 週刊アスキー</title>
-    <id>https://weekly.ascii.jp/elem/000/004/462/4462158/</id>
-    <link href="https://weekly.ascii.jp/elem/000/004/462/4462158/" />
-    <updated>2026-12-18T15:07:37+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>パスワード管理サービス「1Password」のブラウザー拡張機能に、保存している個人情報が漏えいする恐れがあることがわかった。セキュリティー企業のTerra Securityが12月17日、「1Leak」と名付けた問題の詳細を公表した。 問題が見つかったのは、Webサイトのログイン画面や決済画面などで、保存している情報を自動入力す...</summary>
-  </entry>
-  <entry>
-    <title>「SwitchBot ハブ4」をハブ3ユーザーが試して分かったこと AI音声「Kata」は“割と使える”が、設定のハードルは高い</title>
-    <id>https://www.itmedia.co.jp/pcuser/articles/2612/18/news086.html</id>
-    <link href="https://www.itmedia.co.jp/pcuser/articles/2612/18/news086.html" />
-    <updated>2026-12-18T16:56:46+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>SWITCHBOTが11月に発売した「SwitchBot ハブ4」は、同社の卓上型スマートリモコンシリーズの新モデルだ。価格は1万9980円で、直販サイトや各種ECサイト、家電量販店などで購入できる。 2025年5月に登場した「SwitchBot ハブ3」は、大きなジョグダイヤルと温湿度表示用の液晶を備え、アプリからカスタマイズすることで、...</summary>
-  </entry>
-  <entry>
-    <title>東大、Linuxのプログラム読み込みを最大11倍に高速化 WindowsやmacOSの技術を導入</title>
-    <id>https://xenospectrum.com/linux-program-loading-11x-glibc/</id>
-    <link href="https://xenospectrum.com/linux-program-loading-11x-glibc/" />
-    <updated>2026-12-17T22:58:44+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>この記事のポイント何が起きた: 東京大学の植山類氏と品川高廣氏が12月15日、Linuxのプログラム読み込みを2.7〜11倍速くする手法の論文を公開したなぜ重要か: 手法は他のOSで使われてきた仕組みが中心で、普及には性能より、変更の約6割が入るglibcの採用が大きく影響する次に見るべき点: mfixupのパッチがLinuxカーネル...</summary>
   </entry>
 </feed>
