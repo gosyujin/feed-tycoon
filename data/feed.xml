@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-19T23:30:17.992694+09:00</updated>
+  <updated>2026-12-20T00:00:12.402677+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>なぜAI駆動開発の実戦派は一周回って「ビルドなし・Vanilla JS」を選ぶのか──仕様は固めて実装は引き算するGoogle本国流の最適解 - Qiita</title>
+    <id>https://qiita.com/Pulsar-K/items/8e34d397088a9caf2d05</id>
+    <link href="https://qiita.com/Pulsar-K/items/8e34d397088a9caf2d05" />
+    <updated>2026-12-19T15:06:31+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? この記事自体を証明する「依存ゼロ・ビルドゼロ（単一 index.html 6KB）」の比較シミュレータ： https://npulsar-dr…</summary>
+  </entry>
   <entry>
     <title>『Noita』の“難問目玉だらけ暗号”が6年越しに解読され大騒ぎ。AIの“最後のひと押し”でようやく解決も、「全部人の手で解き切りたかった」と悔しがる声も - AUTOMATON</title>
     <id>https://automaton-media.com/articles/newsjp/20261219-486107/</id>
@@ -754,9 +762,9 @@
     <title>ECS Fargate の踏み台に移行した話</title>
     <id>https://zenn.dev/levtech/articles/99358abbdbb87f</id>
     <link href="https://zenn.dev/levtech/articles/99358abbdbb87f" />
-    <updated>2026-12-18T12:00:06+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事は レバテック開発部 Advent Calendar 2026 24日目の記事です。 SREチーム業務委託の丹羽です。 「AL2 のサポートが終わるけど、踏み台どうしよう...」 弊社では、アプリケーションの実行基盤として ECS をメインに使っています。ただ、踏み台のようにサービスの外側で開発や運用を支えるサーバーには、EC2 のまま残っているものがいくつかありました。 そこで今回は、A…</summary>
+    <updated>2026-12-19T02:23:21+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめに SREチーム業務委託の丹羽です。 「AL2 のサポートが終わるけど、踏み台どうしよう...」 弊社では、アプリケーションの実行基盤として ECS をメインに使っています。ただ、踏み台のようにサービスの外側で開発や運用を支えるサーバーには、EC2 のまま残っているものがいくつかありました。 そこで今回は、Amazon...</summary>
   </entry>
   <entry>
     <title>Claude Codeの2026年の振り返りと、2027年の展望</title>
@@ -797,13 +805,5 @@
     <updated>2026-12-18T18:40:47+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>Rustのコンパイル時間が長いことは周知の事実となりつつあるところですが、これはRustそのものの設計思想からくるものです。しかし実際に開発をするとなると、コンパイラの遅さは気になるところでしょう。そうなると、全体の再コンパイルを必要としないホットリロードが欲しくなってくる気がします。 Rustでホットリロードを実現する、hot_lib_reloaderという開発用のツールが存在します。cargo…</summary>
-  </entry>
-  <entry>
-    <title>Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった</title>
-    <id>https://zenn.dev/atamaplus/articles/04f7cca0ef37b0</id>
-    <link href="https://zenn.dev/atamaplus/articles/04f7cca0ef37b0" />
-    <updated>2026-12-18T17:03:09+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>こんにちは！ atama plusのtakeiです。 最近、Claude CodeのProjectsがTeamプランでも使えるようになりました。2週間ほど使ってみてとても気に入り、Claude Codeでの作業はすべてProjectsに移しました。ターミナルでClaude Codeを起動することもなくなりました。もともとクラウドセッション（Claude Code on the web）をよく使って…</summary>
   </entry>
 </feed>
