@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-19T14:30:19.764368+09:00</updated>
+  <updated>2026-12-19T15:00:15.045131+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>（Lean入門）証明が通っても、実装が正しいとは限らない</title>
+    <id>https://zenn.dev/knih/articles/fb3edb9ab48c4e</id>
+    <link href="https://zenn.dev/knih/articles/fb3edb9ab48c4e" />
+    <updated>2026-12-18T12:05:11+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は Lean 定理証明支援系言語 Advent Calendar 2026 の18日目の記事です。 Lean では、プログラムと同じ言語で、そのプログラムが満たすべき性質を定理として書き、証明できます。証明が正しいかどうかは Lean が機械的に検査します。 本記事では、リクエストを許可するかどうかを、許可ポリシーと拒否ポリシーから判定する関数を2つ扱います。1つは正しい実装で、もう1つは…</summary>
+  </entry>
   <entry>
     <title>なぜチームで共有したスキル（SKILL.md）は使われないのか | DevelopersIO</title>
     <id>https://dev.classmethod.jp/articles/why-shared-ai-skills-go-unused/</id>
@@ -90,9 +98,9 @@
     <title>今年使ったGo周りの技術スタック</title>
     <id>https://zenn.dev/aqyuki/articles/2026-go-tech-stack</id>
     <link href="https://zenn.dev/aqyuki/articles/2026-go-tech-stack" />
-    <updated>2026-12-17T18:31:17+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>はじめに 今年も残るところ2週間程度となりました。年末にやることといえば一年を振り返って来年の目標とかを考えることだと思います。 ということで、この記事では、今年一年によく使ったライブラリやツールをまとめ、使ってみた感想や来年以降も使っていきたいかということをまとめていこうと思います。 ためになるか...</summary>
+    <updated>2026-12-17T10:01:59+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事はGo Advent Calendar 2026 17日目の記事です。 今年も残るところ2週間程度となりました。年末にやることといえば一年を振り返って来年の目標とかを考えることだと思います。 ということで、この記事では、今年一年によく使ったライブラリやツールをまとめ、使ってみた感想や来年以降も使っていきたいかということをまとめていこうと思います。 ためになるかは怪しいので休憩中の読み物とし…</summary>
   </entry>
   <entry>
     <title>複合機のメールが止まっても「仕様通り」 Exchange OnlineのSMTP基本認証、1月末から無効化</title>
@@ -431,20 +439,20 @@
     <summary>人工知能（AI）の普及と人口減少が進む日本では、人手不足よりも人材のミスマッチが深刻な課題となる。経済産業省の推計では、2040年に事務職が437万人余る一方で、AIやロボットの利活用を担う人材は339万人不足する見通しだ。人材は石油のようには備蓄できず、新たな世代の成長を待つ時間もない。国家が環境変化に適応...</summary>
   </entry>
   <entry>
-    <title>Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった</title>
-    <id>https://zenn.dev/atamaplus/articles/04f7cca0ef37b0</id>
-    <link href="https://zenn.dev/atamaplus/articles/04f7cca0ef37b0" />
-    <updated>2026-12-18T22:07:33+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>こんにちは！ atama plusのtakeiです。 最近、Claude CodeのProjectsがTeamプランでも使えるようになりました[1]。2週間ほど使ってみてとても気に入り、Claude Codeでの作業はすべてProjectsに移しました。ターミナルでClaude Codeを起動することもなくなりました。もともとクラウドセッション（Claude Code on the web...</summary>
-  </entry>
-  <entry>
     <title>Rustでホットリロードを実現する仕組みを追う</title>
     <id>https://zenn.dev/uniquevision/articles/e1509097c79e8d</id>
     <link href="https://zenn.dev/uniquevision/articles/e1509097c79e8d" />
     <updated>2026-12-18T18:40:47+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>Rustのコンパイル時間が長いことは周知の事実となりつつあるところですが、これはRustそのものの設計思想からくるものです。しかし実際に開発をするとなると、コンパイラの遅さは気になるところでしょう。そうなると、全体の再コンパイルを必要としないホットリロードが欲しくなってくる気がします。 Rustでホットリロードを実現する、hot_lib_reloaderという開発用のツールが存在します。cargo…</summary>
+  </entry>
+  <entry>
+    <title>Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった</title>
+    <id>https://zenn.dev/atamaplus/articles/04f7cca0ef37b0</id>
+    <link href="https://zenn.dev/atamaplus/articles/04f7cca0ef37b0" />
+    <updated>2026-12-18T17:03:09+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>こんにちは！ atama plusのtakeiです。 最近、Claude CodeのProjectsがTeamプランでも使えるようになりました。2週間ほど使ってみてとても気に入り、Claude Codeでの作業はすべてProjectsに移しました。ターミナルでClaude Codeを起動することもなくなりました。もともとクラウドセッション（Claude Code on the web）をよく使って…</summary>
   </entry>
   <entry>
     <title>小型立体ディスプレイと新オーディオ技術。ソニーが狙う「ビジネスのタネ」【西田宗千佳のRandomTracking】</title>
@@ -797,13 +805,5 @@
     <updated>2026-12-17T18:44:44+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>本記事について 対象読者は、次のような方です。 Ansible の Playbook は書けるが、設定値を Exastro のパラメータシートで管理する設計に慣れておらず、単一値とリスト型の判断や、代入値自動登録設定までの手順の多さで手が止まっている方 Ansible...</summary>
-  </entry>
-  <entry>
-    <title>戦争アプリ作った【臺海衝突】</title>
-    <id>https://qiita.com/yangon/items/dce8ec1e4ce00046413d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/yangon/items/dce8ec1e4ce00046413d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-17T17:02:37+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>ブラウザで今すぐ遊べます（無料・登録なし・広告なし） 30秒でわかるこの記事 Flash時代の「左右の陣地から艦を送り出して敵の城塞を落とす」系ゲームを、フォトリアル寄りの3Dで作った 作ったのは Claude Code。僕が出したゲームへの指示は2回だけで、...</summary>
   </entry>
 </feed>
