@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-19T15:00:15.045131+09:00</updated>
+  <updated>2026-12-19T15:30:16.564621+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Cloudflare Workers で、VPC も API キーもなしに内部 API を閉じる</title>
+    <id>https://zenn.dev/yasuakiomokawa/articles/d0054769f4f69d</id>
+    <link href="https://zenn.dev/yasuakiomokawa/articles/d0054769f4f69d" />
+    <updated>2026-12-18T20:38:19+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>自分は認証のサービス taimei-auth を個人で開発していて、それを呼ぶ app と合わせて 2 つの Cloudflare Worker を動かしています。app だけが呼ぶ API をインターネットから届く URL に置き、共有の API キーで守っていました。この API を service binding だけで受ける形に変えて API キーを無くしたので、決めたことと、気をつける所…</summary>
+  </entry>
+  <entry>
+    <title>イラストシステムをClaudeでツール化して、任せたこと、任せなかったこと</title>
+    <id>https://zenn.dev/port_inc/articles/322c17e0690a14</id>
+    <link href="https://zenn.dev/port_inc/articles/322c17e0690a14" />
+    <updated>2026-12-18T09:00:06+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>🎄この記事はポート株式会社 サービス開発部 Advent Calendar 2026の18日目の記事です🎄 就活会議デザイナーのkonです。 AIが出てきてから、デザイナーの仕事ってこの先どうなるんだろう、と日々考えています。 そんな中、Figmaの中で眠っていたキャラクターのイラストシステムを、AIを使ってブラウザで誰でも使えるツールにしました。コードは一行も書かず、Claudeとの会話だけで作…</summary>
+  </entry>
   <entry>
     <title>（Lean入門）証明が通っても、実装が正しいとは限らない</title>
     <id>https://zenn.dev/knih/articles/fb3edb9ab48c4e</id>
@@ -223,7 +239,7 @@
     <summary>1.はじめに 国内の企業等の組織の皆様が年末年始の長期休暇を迎えるに当たり、長期休暇期間中に必要となるセキュリティ対策についてご案内します。長期休暇期間中は、システム管理者をはじめとする関係者が長期間不在となるなど、通常とは異なる体制となることが想定されます。その間にセキュリティインシデントが発生し...</summary>
   </entry>
   <entry>
-    <title>Introducing Gemini Helium</title>
+    <title>Gemini Helium: fast AI for high-volume workloads</title>
     <id>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</id>
     <link href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/" />
     <updated>2026-12-19T01:42:33+09:00</updated>
@@ -789,21 +805,5 @@
     <updated>2026-12-18T03:21:12+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>はじめに こんにちは！一人アドカレDay17のロホマン シャヒンです！ この記事は、次の Advent Calendar 2026 の17日目です。 VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 A...</summary>
-  </entry>
-  <entry>
-    <title>会社のお金でAWSを試したい ― Innovation Sandbox on AWS を構築して中身を覗いてみた</title>
-    <id>https://qiita.com/namatya/items/ba78b0377da0097df230?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/namatya/items/ba78b0377da0097df230?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-18T00:52:18+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>※タイトルで遊んでいます。 この記事は個人の見解で、実在の企業や私の所属組織とは関係ありません。また、会社の経費を私的に使うことをすすめる記事でもありません。「会社が正式に用意してくれる検証環境を作る仕組み」の話です。 会社のお金で、自由に触れる AWS 環境が欲...</summary>
-  </entry>
-  <entry>
-    <title>ExastroのAIアシスタントでパラメータシートを作成し、Ansible Playbookの変数連携から実行までを行う手順</title>
-    <id>https://qiita.com/Exastro-community/items/22f21fe6073b5d27c0ac?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/Exastro-community/items/22f21fe6073b5d27c0ac?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-17T18:44:44+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>本記事について 対象読者は、次のような方です。 Ansible の Playbook は書けるが、設定値を Exastro のパラメータシートで管理する設計に慣れておらず、単一値とリスト型の判断や、代入値自動登録設定までの手順の多さで手が止まっている方 Ansible...</summary>
   </entry>
 </feed>
