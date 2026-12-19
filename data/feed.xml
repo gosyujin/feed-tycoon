@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-19T15:30:16.564621+09:00</updated>
+  <updated>2026-12-19T16:00:28.715393+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Anthropic、プログラミング言語「Rattle」を研究プレビューとして公開 ――x86-64版Linux向け実行ファイルの動作まで形式検証 | gihyo.jp</title>
+    <id>https://gihyo.jp/article/2026/12/rattle-research-preview</id>
+    <link href="https://gihyo.jp/article/2026/12/rattle-research-preview" />
+    <updated>2026-12-19T13:13:16+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Anthropic⁠⁠、プログラミング言語「Rattle」を研究プレビューとして公開 ――x86-64版Linux向け実行ファイルの動作まで形式検証 Anthropicは、プログラミング言語「Rattle」の研究プレビューをGitHubで公開した。Rattleでは、x86-64版Linux向けに生成した実行ファイルが、開発者の定めた仕様通りに動くことを数学的に証明...</summary>
+  </entry>
   <entry>
     <title>Cloudflare Workers で、VPC も API キーもなしに内部 API を閉じる</title>
     <id>https://zenn.dev/yasuakiomokawa/articles/d0054769f4f69d</id>
@@ -114,9 +122,9 @@
     <title>今年使ったGo周りの技術スタック</title>
     <id>https://zenn.dev/aqyuki/articles/2026-go-tech-stack</id>
     <link href="https://zenn.dev/aqyuki/articles/2026-go-tech-stack" />
-    <updated>2026-12-17T10:01:59+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事はGo Advent Calendar 2026 17日目の記事です。 今年も残るところ2週間程度となりました。年末にやることといえば一年を振り返って来年の目標とかを考えることだと思います。 ということで、この記事では、今年一年によく使ったライブラリやツールをまとめ、使ってみた感想や来年以降も使っていきたいかということをまとめていこうと思います。 ためになるかは怪しいので休憩中の読み物とし…</summary>
+    <updated>2026-12-17T18:31:17+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめに 今年も残るところ2週間程度となりました。年末にやることといえば一年を振り返って来年の目標とかを考えることだと思います。 ということで、この記事では、今年一年によく使ったライブラリやツールをまとめ、使ってみた感想や来年以降も使っていきたいかということをまとめていこうと思います。 ためになるか...</summary>
   </entry>
   <entry>
     <title>複合機のメールが止まっても「仕様通り」 Exchange OnlineのSMTP基本認証、1月末から無効化</title>
@@ -455,20 +463,20 @@
     <summary>人工知能（AI）の普及と人口減少が進む日本では、人手不足よりも人材のミスマッチが深刻な課題となる。経済産業省の推計では、2040年に事務職が437万人余る一方で、AIやロボットの利活用を担う人材は339万人不足する見通しだ。人材は石油のようには備蓄できず、新たな世代の成長を待つ時間もない。国家が環境変化に適応...</summary>
   </entry>
   <entry>
+    <title>Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった</title>
+    <id>https://zenn.dev/atamaplus/articles/04f7cca0ef37b0</id>
+    <link href="https://zenn.dev/atamaplus/articles/04f7cca0ef37b0" />
+    <updated>2026-12-18T22:07:33+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>こんにちは！ atama plusのtakeiです。 最近、Claude CodeのProjectsがTeamプランでも使えるようになりました[1]。2週間ほど使ってみてとても気に入り、Claude Codeでの作業はすべてProjectsに移しました。ターミナルでClaude Codeを起動することもなくなりました。もともとクラウドセッション（Claude Code on the web...</summary>
+  </entry>
+  <entry>
     <title>Rustでホットリロードを実現する仕組みを追う</title>
     <id>https://zenn.dev/uniquevision/articles/e1509097c79e8d</id>
     <link href="https://zenn.dev/uniquevision/articles/e1509097c79e8d" />
     <updated>2026-12-18T18:40:47+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>Rustのコンパイル時間が長いことは周知の事実となりつつあるところですが、これはRustそのものの設計思想からくるものです。しかし実際に開発をするとなると、コンパイラの遅さは気になるところでしょう。そうなると、全体の再コンパイルを必要としないホットリロードが欲しくなってくる気がします。 Rustでホットリロードを実現する、hot_lib_reloaderという開発用のツールが存在します。cargo…</summary>
-  </entry>
-  <entry>
-    <title>Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった</title>
-    <id>https://zenn.dev/atamaplus/articles/04f7cca0ef37b0</id>
-    <link href="https://zenn.dev/atamaplus/articles/04f7cca0ef37b0" />
-    <updated>2026-12-18T17:03:09+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>こんにちは！ atama plusのtakeiです。 最近、Claude CodeのProjectsがTeamプランでも使えるようになりました。2週間ほど使ってみてとても気に入り、Claude Codeでの作業はすべてProjectsに移しました。ターミナルでClaude Codeを起動することもなくなりました。もともとクラウドセッション（Claude Code on the web）をよく使って…</summary>
   </entry>
   <entry>
     <title>小型立体ディスプレイと新オーディオ技術。ソニーが狙う「ビジネスのタネ」【西田宗千佳のRandomTracking】</title>
@@ -797,13 +805,5 @@
     <updated>2026-12-18T07:14:12+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>はじめに：ツムツムで遭遇した「21億点エラー」 学生の頃、『LINE：ディズニー ツムツム』を楽しんでいました。 ある日、1プレイに約8時間ほどかけてハイスコア更新に挑みました。 ツムツムは本来1プレイ60秒のゲームですが、消すと残り時間が2秒増える「タイムボム」という仕...</summary>
-  </entry>
-  <entry>
-    <title>GitHub Copilot app の MCP Apps を試す：図・PR フォーム・自作チャートを会話の中で触った</title>
-    <id>https://qiita.com/shahin0809/items/6262192e6b4788ef0fd4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/shahin0809/items/6262192e6b4788ef0fd4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-18T03:21:12+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに こんにちは！一人アドカレDay17のロホマン シャヒンです！ この記事は、次の Advent Calendar 2026 の17日目です。 VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 A...</summary>
   </entry>
 </feed>
