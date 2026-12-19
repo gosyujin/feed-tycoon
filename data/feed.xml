@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-19T21:00:36.984793+09:00</updated>
+  <updated>2026-12-19T21:30:35.380199+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>人に見せるREADMEをもっとリッチにしよう</title>
+    <id>https://zenn.dev/9me/articles/a56f10b524878f</id>
+    <link href="https://zenn.dev/9me/articles/a56f10b524878f" />
+    <updated>2026-12-19T12:59:45+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は、学生ハッカソン Advent Calendar 2026 の19日目の記事です。 READMEにはプロダクトの概要やセットアップ手順、使い方など、さまざまな情報を書きます。中でも、ハッカソンや個人開発では、プロダクトを紹介するための人に見せるREADMEを書くことも多いと思います。 そんなREADME、こだわれていますか？ というわけで、私が先月つくった、今までで1番こだわったREAD…</summary>
+  </entry>
   <entry>
     <title>GoogleとBingのAI概要をブロックするブラウザ拡張機能「Just the Links」レビュー、電子フロンティア財団が作ったオープンソースの無料アドオン</title>
     <id>https://gigazine.net/news/20261218-just-the-links/</id>
@@ -674,9 +682,9 @@
     <title>ECS Fargate の踏み台に移行した話</title>
     <id>https://zenn.dev/levtech/articles/99358abbdbb87f</id>
     <link href="https://zenn.dev/levtech/articles/99358abbdbb87f" />
-    <updated>2026-12-19T02:23:21+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>はじめに SREチーム業務委託の丹羽です。 「AL2 のサポートが終わるけど、踏み台どうしよう...」 弊社では、アプリケーションの実行基盤として ECS をメインに使っています。ただ、踏み台のようにサービスの外側で開発や運用を支えるサーバーには、EC2 のまま残っているものがいくつかありました。 そこで今回は、Amazon...</summary>
+    <updated>2026-12-18T12:00:06+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は レバテック開発部 Advent Calendar 2026 24日目の記事です。 SREチーム業務委託の丹羽です。 「AL2 のサポートが終わるけど、踏み台どうしよう...」 弊社では、アプリケーションの実行基盤として ECS をメインに使っています。ただ、踏み台のようにサービスの外側で開発や運用を支えるサーバーには、EC2 のまま残っているものがいくつかありました。 そこで今回は、A…</summary>
   </entry>
   <entry>
     <title>Claude Codeの2026年の振り返りと、2027年の展望</title>
@@ -797,13 +805,5 @@
     <updated>2026-12-18T18:19:16+09:00</updated>
     <category term="はてブ IT" />
     <summary>LINEを使っている人は、普段使っているLINEアカウントでログインして手続きを進める。アカウントを持っていない人は、LINEアプリをインストールし、アカウントを新たに作成する。Yahoo! JAPAN IDの登録と同時に連携が完了する。 LINEヤフーは2023年10月、利用者が任意で設定できる仕組みとして両サービスのアカウント連...</summary>
-  </entry>
-  <entry>
-    <title>エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？</title>
-    <id>https://zenn.dev/karamage/books/bd6fad78f81c42</id>
-    <link href="https://zenn.dev/karamage/books/bd6fad78f81c42" />
-    <updated>2026-12-18T17:40:17+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>「Leanがすごいらしい」と聞いてLeanの公式サイトを開いたものの、数学記号や型理論の用語を見てあまりの敷居の高さにそっとタブを閉じた経験はないでしょうか。 本書は、TypeScriptやRust、Goなどで普段開発しているエンジニアのためのLean 4入門書です。純粋数学や圏論の知識は前提にしません。 Leanは、プログラミング言語であると同時に、書いた主張が正しいことを機械的に確かめる「定理…</summary>
   </entry>
 </feed>
