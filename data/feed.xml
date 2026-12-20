@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-20T19:00:30.700589+09:00</updated>
+  <updated>2026-12-20T19:30:15.908624+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Terraform 実行基盤にはどんなシークレットが入りうるのか — HACK The Nikkei</title>
+    <id>https://hack.nikkei.com/blog/advent20261220/</id>
+    <link href="https://hack.nikkei.com/blog/advent20261220/" />
+    <updated>2026-12-20T15:12:15+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>1. state と plan、ログに残るもの state に平文で入るもの Terraform は構成の中で扱ったシークレットを state と plan に保存します（Manage sensitive data）。 典型例は、aws_ssm_parameter の value のようにシークレットを引数で受け取るリソース、data source で読み出したシークレット、sensitive =…</summary>
+  </entry>
+  <entry>
+    <title>AI時代の大学ガバナンスをどう設計するか：龍谷大学の執行部・教職員向け研修で話した論点とプラクティス｜Pogo / gmoriki</title>
+    <id>https://note.com/pogohopper8/n/n78de40126bde</id>
+    <link href="https://note.com/pogohopper8/n/n78de40126bde" />
+    <updated>2026-12-20T12:00:24+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>本記事は、2026年12月14日に龍谷大学で開催された「大学執行部セミナー＆生成AI研修会」（対象：常任理事会・部局長会構成員、管理職・専任事務職員）での講演「生成AIと共存する時代の大学ガバナンス」をもとに内容をまとめたものです。 この度は登壇の機会をいただき、資料の公開をご快諾いただいた龍谷大学の岡田様・...</summary>
+  </entry>
+  <entry>
+    <title>「ガラケーのあのゲーム、また遊びたい…」中国史マニアの俺が「絶対に発売されない自分用歴史ゲーム」をAIで作ったら、めっちゃ幸せになった話 | 文春オンライン</title>
+    <id>https://bunshun.jp/articles/-/94822</id>
+    <link href="https://bunshun.jp/articles/-/94822" />
+    <updated>2026-12-20T10:05:29+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>突然ですがみなさん、過去に熱中したマイナーゲームはありますか？ 私はあります。……それは『覇業 戦国争乱』。2009年ごろにガラケー配信された、超シンプルな戦国SLG（戦略シミュレーションゲーム）です。私は数年単位でハマり、2011年に東日本大震災が起きた瞬間もプレイ中でした。朝倉宗滴に突撃させたときに地震が...</summary>
+  </entry>
   <entry>
     <title>汚染される検索結果、生成AIが偽ショッピングサイトに誘導 8月までで6千件超</title>
     <id>https://www.sankei.com/article/20261220-X4XDY25EIBMI3NB7NVRQV7PFDM/</id>
@@ -346,9 +370,9 @@
     <title>RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40</title>
     <id>https://zenn.dev/bpf/articles/c226ce9dea6851</id>
     <link href="https://zenn.dev/bpf/articles/c226ce9dea6851" />
-    <updated>2026-12-19T22:37:16+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>私共（BitespotFactory）は 専門知識ゼロの状態から クラウドAIとのチャットだけを頼りにローカルAI環境を構築しています. VRAM 12GB の普通の家庭用PCで, 新しいモデルを実際に試した結果をお届けします. Sync-Strata は, 大きな MoE のモデルを家庭のPC1台で動かすための, 個人開発のアプリです（GitHub）. コードのライセンスは MIT です. エン…</summary>
+    <updated>2026-12-20T09:26:55+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>私共（BitespotFactory）は 専門知識ゼロの状態から クラウドAIとのチャットだけを頼りにローカルAI環境を構築しています. VRAM 12GB の普通の家庭用PCで, 新しいモデルを実際に試した結果をお届けします. Sync-Strata とは Sync-Strata は, 大きな MoE のモデルを家庭のPC1台で動かすための, 個人開発のアプリです（Git...</summary>
   </entry>
   <entry>
     <title>Recommended WAF Rule Order - AWS Security Services Best Practices</title>
@@ -781,29 +805,5 @@
     <updated>2026-12-19T10:10:20+09:00</updated>
     <category term="はてブ IT" />
     <summary>Anthropicの目論見書に基づく上場後の発行済み株式数は約133億7000万株で、新規株式公開（IPO）の引受証券会社が追加取得した1億4700万株も含む。これを18日の終値で換算すると、時価総額は約2兆700億ドルとなる。 金融情報サイト「Stock Analysis」の記事によると、11月19日の上場初日にも同社の企業価値が2兆ドルに達...</summary>
-  </entry>
-  <entry>
-    <title>人に見せるREADMEをもっとリッチにしよう</title>
-    <id>https://zenn.dev/9me/articles/a56f10b524878f</id>
-    <link href="https://zenn.dev/9me/articles/a56f10b524878f" />
-    <updated>2026-12-19T12:59:45+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事は、学生ハッカソン Advent Calendar 2026 の19日目の記事です。 READMEにはプロダクトの概要やセットアップ手順、使い方など、さまざまな情報を書きます。中でも、ハッカソンや個人開発では、プロダクトを紹介するための人に見せるREADMEを書くことも多いと思います。 そんなREADME、こだわれていますか？ というわけで、私が先月つくった、今までで1番こだわったREAD…</summary>
-  </entry>
-  <entry>
-    <title>GoogleとBingのAI概要をブロックするブラウザ拡張機能「Just the Links」レビュー、電子フロンティア財団が作ったオープンソースの無料アドオン</title>
-    <id>https://gigazine.net/news/20261218-just-the-links/</id>
-    <link href="https://gigazine.net/news/20261218-just-the-links/" />
-    <updated>2026-12-18T21:02:43+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>GoogleとBingには、検索結果のトップに「AIによる概要(AI Overview)」が表示されることがあります。この概要だけをブロックするブラウザ拡張機能「Just the Links」が登場したので使って見ました。PC版とスマートフォン版があります。 Just the Links: Giving You Control Over AI Overviews | Electronic Fron…</summary>
-  </entry>
-  <entry>
-    <title>ClaudeやGPTなどのAIに現実と異なる物理法則を持つ仮想宇宙を与えて研究させた結果とは？</title>
-    <id>https://gigazine.net/news/20261218-ai-discover-physics-fake-universes/</id>
-    <link href="https://gigazine.net/news/20261218-ai-discover-physics-fake-universes/" />
-    <updated>2026-12-18T15:34:11+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>AIが科学的な発見を行うには、学習した知識を活用するだけでなく、観測データから未知の法則を導き出す能力が求められます。そこで、フラットアイアン研究所やニューヨーク大学などの研究チームは、現実とは異なる物理法則を持つ22種類の仮想宇宙を用意し、ClaudeやGPTなど16種類のAIに実験を通じて未知の物理法則を解明...</summary>
   </entry>
 </feed>
