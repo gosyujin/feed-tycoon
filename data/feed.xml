@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-21T01:00:19.258252+09:00</updated>
+  <updated>2026-12-21T01:30:18.196097+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Anthropic が発表した新言語 Rattle が気になったので覗いてみた</title>
+    <id>https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061</id>
+    <link href="https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061" />
+    <updated>2026-12-19T23:50:47+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>ミライトデザイン Advent Calendar です。 投稿日になってやっと「なに書こうかなぁ」なんて考えながらパソコン点けたら、Anthropic が新しい言語を作ったというポストがありました。 なんだかしらんがおもしろそう。 X 眺めてみたら大体こんな感じ。 Rust は死んだ！ ビルドが超速いのを目指しているらしい！ 数学的にバグがないことを AnTT で証明するらしい！ なるほど。なにも…</summary>
+  </entry>
   <entry>
     <title>スラッシュページ作成のすすめ - ねじまき日記</title>
     <id>https://nejimakinikki.hatenablog.com/entry/slash-pages-kojin-site-text</id>
@@ -82,9 +90,9 @@
     <title>Authorization: Bearer を書くのをやめて、DPoPを使おう</title>
     <id>https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer</id>
     <link href="https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer" />
-    <updated>2026-12-20T20:07:53+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>※この記事は KDIX Advent Calendar 2026 20日の記事です。 こんにちは！ みなさん、ブラウザやモバイルアプリなどのパブリッククライアントでAPIを叩くときに思考停止でこう書いていませんか？ DPoPを使いましょう。 Bearerトークンはチュートリアルやドキュメント、技術記事でもよく見ますよね。ですが、Bearerトークン...</summary>
+    <updated>2026-12-20T07:00:07+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>※この記事は KDIX Advent Calendar 2026 20日の記事です。 こんにちは！ みなさん、ブラウザやモバイルアプリなどのパブリッククライアントでAPIを叩くときに思考停止でこう書いていませんか？ 脆弱だな〜！ って思いません？思いますよね！！思ってください！！！ いいですか？令和最新版の認可はこれです！ DPoPを使いましょう。 Bearerトークンはチュートリアルやドキュメン…</summary>
   </entry>
   <entry>
     <title>当社が提供する金融機関向けアプリへの不正アクセスの原因判明について（第2報）｜SBIネオバンキングシステム株式会社</title>
@@ -474,9 +482,9 @@
     <title>RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40</title>
     <id>https://zenn.dev/bpf/articles/c226ce9dea6851</id>
     <link href="https://zenn.dev/bpf/articles/c226ce9dea6851" />
-    <updated>2026-12-20T09:26:55+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>私共（BitespotFactory）は 専門知識ゼロの状態から クラウドAIとのチャットだけを頼りにローカルAI環境を構築しています. VRAM 12GB の普通の家庭用PCで, 新しいモデルを実際に試した結果をお届けします. Sync-Strata とは Sync-Strata は, 大きな MoE のモデルを家庭のPC1台で動かすための, 個人開発のアプリです（Git...</summary>
+    <updated>2026-12-19T22:37:16+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>私共（BitespotFactory）は 専門知識ゼロの状態から クラウドAIとのチャットだけを頼りにローカルAI環境を構築しています. VRAM 12GB の普通の家庭用PCで, 新しいモデルを実際に試した結果をお届けします. Sync-Strata は, 大きな MoE のモデルを家庭のPC1台で動かすための, 個人開発のアプリです（GitHub）. コードのライセンスは MIT です. エン…</summary>
   </entry>
   <entry>
     <title>Recommended WAF Rule Order - AWS Security Services Best Practices</title>
@@ -797,13 +805,5 @@
     <updated>2026-12-19T01:02:33+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>Nano Banana 3 の「レイヤー分解」で1枚の絵を後ろ髪・顔・前髪などに分けたら、前髪の下の額まで描き足された顔、つまりハゲた顔が返ってきた。これと表情の差分を Live2D Cubism で組んで、首を振ってまばたきして表情が変わるアバターにした Nano Banana 3 は45回呼んで約7.6ドル。Cubism での組み立てには、これとは別に約10時間かかった。出来上がりは PSD…</summary>
-  </entry>
-  <entry>
-    <title>VPNをプロトコルレベルで理解する</title>
-    <id>https://zenn.dev/gorugoo/articles/fe963211a08f90</id>
-    <link href="https://zenn.dev/gorugoo/articles/fe963211a08f90" />
-    <updated>2026-12-19T00:00:05+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事はC3 Advent Calendar 2026 の19日目の記事です。 みなさんこんにちは。GoRuGooです。 自分はちょっと前に自作VPNプロトコルプロジェクトというのを個人開発でやっていました。 最初はVPNは雰囲気ベースでしか知らなかった(~=ほぼわかっていない)のですが、内部構造を見ていくと面白い部分があったので今回の記事ではそれを共有したいと思います。 ではLet's go…</summary>
   </entry>
 </feed>
