@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-20T21:00:22.713272+09:00</updated>
+  <updated>2026-12-20T21:30:16.577678+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>仕様検証に使う形式言語を比較してみた（Z3 / Quint / Alloy / Lean 4 ほか全17種）</title>
+    <id>https://zenn.dev/neko3cs/articles/formal-spec-verification-tools-comparison</id>
+    <link href="https://zenn.dev/neko3cs/articles/formal-spec-verification-tools-comparison" />
+    <updated>2026-12-20T21:07:01+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめに 先日、DSLを仕様の正本にする流れが「MDAと同じ轍」に見えていたけど、話を聞いて見方が変わったという記事を書きました。その最後で、「まずは食わず嫌いをやめて、QuintやLean 4といった周辺の動きも少しずつ追いかけてみようと思います」と書いています。 その続きとして、仕様検証の文脈でよく名前が挙がる...</summary>
+  </entry>
+  <entry>
+    <title>Authorization: Bearer を書くのをやめて、DPoPを使おう</title>
+    <id>https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer</id>
+    <link href="https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer" />
+    <updated>2026-12-20T20:07:53+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>※この記事は KDIX Advent Calendar 2026 20日の記事です。 こんにちは！ みなさん、ブラウザやモバイルアプリなどのパブリッククライアントでAPIを叩くときに思考停止でこう書いていませんか？ DPoPを使いましょう。 Bearerトークンはチュートリアルやドキュメント、技術記事でもよく見ますよね。ですが、Bearerトークン...</summary>
+  </entry>
+  <entry>
+    <title>当社が提供する金融機関向けアプリへの不正アクセスの原因判明について（第2報）｜SBIネオバンキングシステム株式会社</title>
+    <id>https://www.sbineobanking.co.jp/news/20261218</id>
+    <link href="https://www.sbineobanking.co.jp/news/20261218" />
+    <updated>2026-12-18T21:22:16+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>当社が提供する金融機関向けアプリは、アプリケーション基盤として、契約先であるソフトバンク株式会社（以下「ソフトバンク社」）およびHCL社（インド）が提供しているサービス「Volt MX Development Platform」（以下「Volt MX」）を利用しております。 12月17日に公表いたしました第三者による不正アクセスは、そのサ...</summary>
+  </entry>
   <entry>
     <title>Issueの手順どおりに作っていた私が、完了条件を自分で決めて進め方を提案できるようになるまで - Speee DEVELOPER BLOG</title>
     <id>https://tech.speee.jp/entry/define-done-yourself</id>
@@ -260,7 +284,7 @@
     <link href="https://japan.cnet.com/article/35256666/" />
     <updated>2026-12-20T13:36:26+09:00</updated>
     <category term="はてブ IT" />
-    <summary>三井住友銀行は12月20日、iPhone向けの「三井住友銀行アプリ」を最新版の「12.7.0」に更新するよう公式Xで呼びかけた。前日には、アプリの更新を促すメッセージに「はい」と答えた会社員の口座から数百万円が不正に引き出されたと報じられた。Xでは、更新をためらう声が上がっていた。</summary>
+    <summary>同アプリを巡っては、神戸新聞が前日の19日、兵庫県内に住む40代の会社員の口座から数百万円が不正に引き出されたと報じた。被害があったのは「12.7.0」の配信が始まる2日前の17日で、当時の最新版は「12.6.1」だった。 会社員が見たメッセージが正規の案内だったか、実際にアプリが更新されたかは分かっていない。報道...</summary>
   </entry>
   <entry>
     <title>「AIがより賢いAIを作る」連鎖を警戒 Anthropic、Claudeの能力を意図的に制限</title>
@@ -781,29 +805,5 @@
     <updated>2026-12-19T12:50:43+09:00</updated>
     <category term="はてブ IT" />
     <summary>You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reloa…</summary>
-  </entry>
-  <entry>
-    <title>AIコスト増大に悩む企業 月90万円、利用制限も（共同通信） - Yahoo!ニュース</title>
-    <id>https://news.yahoo.co.jp/articles/f46df089bf0e8e596b100feee963f504c9ed4e98</id>
-    <link href="https://news.yahoo.co.jp/articles/f46df089bf0e8e596b100feee963f504c9ed4e98" />
-    <updated>2026-12-19T20:08:11+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>AI利用料の増大の構図（KYODONEWS） 生成AI（人工知能）の高度化でAI開発会社に支払う利用料が増大し、企業の悩みの種となっている。作業の効率化につながる一方、1アカウントの利用料が月90万円に上った例もあり、利用制限などに乗り出す企業も。海外を中心に人をAIで代替する動きも広がる中、人件費を含めた予算の管...</summary>
-  </entry>
-  <entry>
-    <title>Webアプリにすぐ組み込める小さな音声合成モデルを作りました！</title>
-    <id>https://nyosegawa.com/posts/chibi-tts-and-chibi-yomi/</id>
-    <link href="https://nyosegawa.com/posts/chibi-tts-and-chibi-yomi/" />
-    <updated>2026-12-19T19:41:33+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>こんにちは！株式会社Simulacraの逆瀬川ちゃん (@gyakuse) です！ この記事はSimulacraで公開していくchibiシリーズの1本目です。会社については会社をつくりました！！に書きました。 今日はWebアプリにすぐ組み込める小さな日本語の音声合成モデルchibi-ttsと、テキストの読みとアクセントを決めるモデルchibi-yomiを...</summary>
-  </entry>
-  <entry>
-    <title>Seven security projects for defenders to start now</title>
-    <id>https://claude.com/resources/articles/seven-security-projects-defenders-start-now</id>
-    <link href="https://claude.com/resources/articles/seven-security-projects-defenders-start-now" />
-    <updated>2026-12-19T18:57:52+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks. In the first post (opens in new tab) in…</summary>
   </entry>
 </feed>
