@@ -2,10 +2,42 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-20T11:00:23.295493+09:00</updated>
+  <updated>2026-12-20T11:30:15.435675+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40</title>
+    <id>https://zenn.dev/bpf/articles/c226ce9dea6851</id>
+    <link href="https://zenn.dev/bpf/articles/c226ce9dea6851" />
+    <updated>2026-12-19T22:37:16+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>私共（BitespotFactory）は 専門知識ゼロの状態から クラウドAIとのチャットだけを頼りにローカルAI環境を構築しています. VRAM 12GB の普通の家庭用PCで, 新しいモデルを実際に試した結果をお届けします. Sync-Strata は, 大きな MoE のモデルを家庭のPC1台で動かすための, 個人開発のアプリです（GitHub）. コードのライセンスは MIT です. エン…</summary>
+  </entry>
+  <entry>
+    <title>Recommended WAF Rule Order - AWS Security Services Best Practices</title>
+    <id>https://aws.github.io/aws-security-services-best-practices/guides/waf/recommended-waf-rule-order/docs/</id>
+    <link href="https://aws.github.io/aws-security-services-best-practices/guides/waf/recommended-waf-rule-order/docs/" />
+    <updated>2026-12-19T21:28:10+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Home Amazon Certificate Services Best Practices Amazon Detective Best Practices Amazon GuardDuty Best Practices Amazon Inspector Best Practices Amazon Macie Best Practices AWS Continuum Best Practices…</summary>
+  </entry>
+  <entry>
+    <title>複数プロジェクトを並行で回すときに意識していたこと</title>
+    <id>https://zenn.dev/edash_tech_blog/articles/5f6726b16ffd0c</id>
+    <link href="https://zenn.dev/edash_tech_blog/articles/5f6726b16ffd0c" />
+    <updated>2026-12-19T20:41:33+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>こんにちは、e-dash エンジニアの imue です。 寒い季節がやってきました。皆さんはもう部屋の暖房をつけていますか？ お店でも鍋のコーナーが増えてきましたね。 先月まで、ESG データの収集・分析に関わるプロダクトの開発に携わっていました。 本記事では、このプロジェクトで学んだことを備忘録として残しておこうと思います。 開発プロセスはスクラム（本記事では「1 Sprint = 2 週間」と…</summary>
+  </entry>
+  <entry>
+    <title>【第4報】弊社データセンター内の管理サーバーへの不正アクセスに関するお知らせ | サポート | NHN テコラス</title>
+    <id>https://nhn-techorus.com/support/detail/2026_1218_1</id>
+    <link href="https://nhn-techorus.com/support/detail/2026_1218_1" />
+    <updated>2026-12-18T23:40:49+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>先般よりお知らせしております弊社データセンター内の管理サーバーへの不正アクセスにつきまして、その後の調査状況と、2026年12月17日に確認した不正なログインについてご報告いたします。 本件により、弊社のお客様ならびにお客様が提供されているサービスをご利用の皆様、その他関係者の皆様に、多大なご迷惑とご心配...</summary>
+  </entry>
   <entry>
     <title>GitHub Next、形式検証を支援する「PDD Kit」をMITライセンスで公開 ――コードが仕様どおりに動くことをAIエージェントが証明し、仕様が開発者の意図に沿っているかも確認 | gihyo.jp</title>
     <id>https://gihyo.jp/article/2026/12/pdd-kit-mit-license</id>
@@ -773,37 +805,5 @@
     <updated>2026-12-19T08:06:05+09:00</updated>
     <category term="はてブ IT" />
     <summary>米Googleは12月18日（現地時間）、新たなAIモデル「Gemini Helium」（ヘリウム）を発表した。処理速度とコスト効率を重視したモデルで、コーディングや複数のAIエージェントによる並列処理、日常の複雑なタスクなどに適しているという。同日から世界で順次提供を開始した。一般ユーザーは無料版のGeminiアプリでも利用で...</summary>
-  </entry>
-  <entry>
-    <title>e-honサイトの一時停止について│全国書店ネットワーク e-hon</title>
-    <id>https://www.e-hon.ne.jp/Sorry.html</id>
-    <link href="https://www.e-hon.ne.jp/Sorry.html" />
-    <updated>2026-12-18T11:20:20+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>2026年12月18日 不正アクセスによるe-honサイト一時停止および個人情報漏えいのおそれに関するお詫びとお知らせ【第2報】 お客様ならびに関係者の皆様へ 先般お知らせいたしました、当社が運営するECサイト「全国書店ネットワークe-hon」（以下「本サイト」といいます）への不正アクセスにつきまして、その後の調査の結...</summary>
-  </entry>
-  <entry>
-    <title>今年使ったGo周りの技術スタック</title>
-    <id>https://zenn.dev/aqyuki/articles/2026-go-tech-stack</id>
-    <link href="https://zenn.dev/aqyuki/articles/2026-go-tech-stack" />
-    <updated>2026-12-17T10:01:59+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事はGo Advent Calendar 2026 17日目の記事です。 今年も残るところ2週間程度となりました。年末にやることといえば一年を振り返って来年の目標とかを考えることだと思います。 ということで、この記事では、今年一年によく使ったライブラリやツールをまとめ、使ってみた感想や来年以降も使っていきたいかということをまとめていこうと思います。 ためになるかは怪しいので休憩中の読み物とし…</summary>
-  </entry>
-  <entry>
-    <title>複合機のメールが止まっても「仕様通り」 Exchange OnlineのSMTP基本認証、1月末から無効化</title>
-    <id>https://www.itmedia.co.jp/enterprise/articles/2612/18/news037.html</id>
-    <link href="https://www.itmedia.co.jp/enterprise/articles/2612/18/news037.html" />
-    <updated>2026-12-18T11:10:23+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>複合機のメールが止まっても「仕様通り」 Exchange OnlineのSMTP基本認証、1月末から無効化：ITニュースピックアップ MicrosoftはExchange OnlineのSMTP AUTH基本認証を2027年1月末から順次無効化するとあらためて告知した。遮断後の緊急要請は受け付けないとし、OAuthへの移行や、最大50メールボックスを対象とした猶...</summary>
-  </entry>
-  <entry>
-    <title>AIエージェントを使ってこれまで知られていなかった「シェイクスピアが借金で訴えられていた裁判記録」を発見することに成功</title>
-    <id>https://gigazine.net/news/20261218-ai-finding-shakespeare/</id>
-    <link href="https://gigazine.net/news/20261218-ai-finding-shakespeare/" />
-    <updated>2026-12-18T20:03:22+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>歴史学者のベンジャミン・ブリーン氏がClaude CodeやCodexといったAIエージェントを用いてウィリアム・シェイクスピアに関する資料を見いだすことに成功しました。 Finding Shakespeare in a haystack - by Benjamin Breen https://resobscura.substack.com/p/finding-shakespeare-in-a-h…</summary>
   </entry>
 </feed>
