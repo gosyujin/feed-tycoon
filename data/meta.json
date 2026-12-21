@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-21T15:30:19.390891+09:00",
-  "nextEstimate": "16:00",
+  "updatedAt": "2026-12-21T16:00:15.615353+09:00",
+  "nextEstimate": "16:30",
   "sources": {
     "publickey": {
       "name": "Publickey",
       "url": "https://www.publickey1.jp/atom.xml",
-      "fetchedAt": "2026-12-21T15:30:19.390891+09:00",
+      "fetchedAt": "2026-12-21T16:00:15.615353+09:00",
       "etag": "\"67ba-6631bd28bb8c8\"",
       "lastModified": "Mon, 21 Dec 2026 02:43:27 GMT",
       "ok": true,
@@ -15,7 +15,7 @@
     "hateb-it": {
       "name": "はてブ IT",
       "url": "https://b.hatena.ne.jp/hotentry/it.rss",
-      "fetchedAt": "2026-12-21T15:30:19.390891+09:00",
+      "fetchedAt": "2026-12-21T16:00:15.615353+09:00",
       "etag": null,
       "lastModified": null,
       "ok": true,
@@ -24,16 +24,17 @@
     "zenn": {
       "name": "Zenn トレンド",
       "url": "https://zenn.dev/feed",
-      "fetchedAt": "2026-12-21T15:30:19.390891+09:00",
+      "fetchedAt": "2026-12-21T16:00:15.615353+09:00",
       "etag": null,
       "lastModified": "Mon, 21 Dec 2026 04:33:46 GMT",
       "ok": true,
+      "notModified": true,
       "count": 20
     },
     "qiita": {
       "name": "Qiita トレンド",
       "url": "https://qiita.com/popular-items/feed",
-      "fetchedAt": "2026-12-21T15:30:19.390891+09:00",
+      "fetchedAt": "2026-12-21T16:00:15.615353+09:00",
       "etag": "W/\"d7a4b7c2703b4cb5b06853167aad6935\"",
       "lastModified": null,
       "ok": true,
@@ -43,17 +44,16 @@
     "www-jpcert-or-jp-rss": {
       "name": "JPCERT",
       "url": "https://www.jpcert.or.jp/rss/jpcert.rdf",
-      "fetchedAt": "2026-12-21T15:30:19.390891+09:00",
-      "etag": "\"5066-6631e60d4ee40\"",
-      "lastModified": "Mon, 21 Dec 2026 05:46:25 GMT",
+      "fetchedAt": "2026-12-21T16:00:15.615353+09:00",
+      "etag": "\"5066-6631f1897c700\"",
+      "lastModified": "Mon, 21 Dec 2026 06:37:48 GMT",
       "ok": true,
-      "notModified": true,
       "count": 30
     },
     "5ch-rss-kk-ataka-workers-dev-feed-xml": {
       "name": "新日",
       "url": "https://5ch-rss.kk-ataka.workers.dev/feed.xml?…",
-      "fetchedAt": "2026-12-21T15:30:19.390891+09:00",
+      "fetchedAt": "2026-12-21T16:00:15.615353+09:00",
       "etag": null,
       "lastModified": null,
       "ok": true,
