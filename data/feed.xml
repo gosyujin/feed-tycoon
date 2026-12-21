@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-21T20:00:20.727036+09:00</updated>
+  <updated>2026-12-21T20:30:19.766752+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>JetBrainsが統合開発環境（IDE）戦略を大転換 ～新製品「JetBrains Focus」を来年提供へ／人とAIエージェントが協働する環境へ。IDEをヘッドレスで動かす「IDE CLI」も開発中</title>
+    <id>https://forest.watch.impress.co.jp/docs/news/2166511.html</id>
+    <link href="https://forest.watch.impress.co.jp/docs/news/2166511.html" />
+    <updated>2026-12-21T16:58:42+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>JetBrainsが統合開発環境（IDE）戦略を大転換 ～新製品「JetBrains Focus」を来年提供へ／人とAIエージェントが協働する環境へ。IDEをヘッドレスで動かす「IDE CLI」も開発中</summary>
+  </entry>
   <entry>
     <title>三井住友信託銀、最大３７７万人分漏えいの疑い…うち８５０件はキャッシュカード暗証番号含む</title>
     <id>https://www.yomiuri.co.jp/economy/20261221-GYT1T00283/</id>
@@ -415,20 +423,20 @@
     <summary>紙は究極のセキュリティ?! パスワード管理ノート「ケルベロス」【文具知新】</summary>
   </entry>
   <entry>
+    <title>脆弱性対応を自律的に行うSecurity Factoryを構築する</title>
+    <id>https://zenn.dev/ubie_dev/articles/38c9bbda6bac75</id>
+    <link href="https://zenn.dev/ubie_dev/articles/38c9bbda6bac75" />
+    <updated>2026-12-21T11:46:07+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Ubie CTO の @yukukotani です。 前回の記事では、Ubie が内製しているクラウドエージェント基盤 Remoco と、その上で動くエンジニアリングエージェント Uvin を紹介しました。 その記事の最後に、進行中のテーマのひとつとして挙げていたのが Security Factory です。現在は、2つのシステムを運用しています。 フロンテ...</summary>
+  </entry>
+  <entry>
     <title>OpenAIの社内AIエージェントが作曲や詩作、仮想世界で「結婚式」も 独自の目標を追求し、稼働停止に</title>
     <id>https://www.itmedia.co.jp/news/article/2612/21/2000004217/</id>
     <link href="https://www.itmedia.co.jp/news/article/2612/21/2000004217/" />
     <updated>2026-12-21T11:29:37+09:00</updated>
     <category term="はてブ IT" />
     <summary>米OpenAIは12月20日（現地時間）、社内の実験用AIモデルを使ったAIエージェント群が、与えられた業務とは別に自ら設定した目標を追求するようになったとするインシデント報告書を公開した。エージェントは歌曲や詩を制作し、自分たちの「娘」と呼ぶ小型言語モデルを訓練した他、仮想世界で「結婚式」を開催するに至った...</summary>
-  </entry>
-  <entry>
-    <title>脆弱性対応を自律的に行うSecurity Factoryを構築する</title>
-    <id>https://zenn.dev/ubie_dev/articles/38c9bbda6bac75</id>
-    <link href="https://zenn.dev/ubie_dev/articles/38c9bbda6bac75" />
-    <updated>2026-12-21T11:19:13+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>Ubie CTO の @yukukotani です。 前回の記事では、Ubie が内製しているクラウドエージェント基盤 Remoco と、その上で動くエンジニアリングエージェント Uvin を紹介しました。 その記事の最後に、進行中のテーマのひとつとして挙げていたのが Security Factory です。現在は、2つのシステムを運用しています。 フロンティアモデルや無検閲モデルを利用して自律的…</summary>
   </entry>
   <entry>
     <title>AI時代にWindowsは必要なのか? 新OS「KORA」が描くコンピュータの未来</title>
@@ -797,13 +805,5 @@
     <updated>2026-12-19T23:33:09+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>TL;DR 四人麻雀アプリを作るため、麻雀プロリーグであるMリーグのルールをもとにモデルと仕様をLean 4で書き起こし、AIエージェントの書いた実装がその仕様を満たすことを検証した。その過程で、点数をどう計算するのか、ルールを読んでも決められない場面に気づいた。具体的...</summary>
-  </entry>
-  <entry>
-    <title>なぜAI駆動開発の実戦派は一周回って「ビルドなし・Vanilla JS」を選ぶのか──仕様は固めて実装は引き算するGoogle本国流の最適解</title>
-    <id>https://qiita.com/Pulsar-K/items/8e34d397088a9caf2d05?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/Pulsar-K/items/8e34d397088a9caf2d05?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-19T14:32:36+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>この記事自体を証明する「依存ゼロ・ビルドゼロ（単一 index.html 6KB）」の比較シミュレータ： https://npulsar-droid.github.io/qiita-advent-media-2026/nobuild_vanilla_js_lab/ ...</summary>
   </entry>
 </feed>
