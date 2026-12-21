@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-21T18:30:19.449057+09:00</updated>
+  <updated>2026-12-21T19:00:24.884699+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>自作 MCP サーバーをデバッグしよう ~Claude Desktop の開発者ツールで MCP Apps を調 査！~ - Nature Engineering Blog</title>
+    <id>https://engineering.nature.global/entry/mcp-apps-debugging</id>
+    <link href="https://engineering.nature.global/entry/mcp-apps-debugging" />
+    <updated>2026-12-21T09:15:24+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Nature ソフトウェアエンジニアの桒山です。MCP Apps を作っていますか？ 本記事では、Claude Desktop の開発者ツールで MCP Apps の UI について調べる方法を紹介します。 前回の記事で紹介した el-mcp-server の実装中に遭遇した、私の実装ミスによるバグを具体例に説明します。 前回のおさらい MCP Apps は、MCP サー...</summary>
+  </entry>
   <entry>
     <title>高性能AIモデル「Muse Glimmer 1.5」が無償公開される、30Bクラスで同等規模のモデルを上回る性能</title>
     <id>https://gigazine.net/news/20261221-meta-muse-glimmer-1-5/</id>
@@ -399,20 +407,20 @@
     <summary>AI時代にWindowsは必要なのか? 新OS「KORA」が描くコンピュータの未来</summary>
   </entry>
   <entry>
+    <title>BunがJavaScript/TypeScriptをマシンコードにコンパイルするAOTコンパイラを搭載</title>
+    <id>https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html</id>
+    <link href="https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html" />
+    <updated>2026-12-21T12:08:20+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Anthropicが開発するJavaScript/TypeScriptランタイムのBunは、最新バージョンとしてリリースされたBun 1.5でJavaScript/TypeScriptをマシンコードに変換するAOTコンパイラ（事前コンパイラ）を新機能として搭載したと発表しました。 Bun v1.5 - `bun compile` compiles JavaScript &amp; TypeScript t…</summary>
+  </entry>
+  <entry>
     <title>AI ですぐ作れる時代こそ、「どうすれば楽に作れるか」から考える - Speee DEVELOPER BLOG</title>
     <id>https://tech.speee.jp/entry/think-requirements-before-ai-builds</id>
     <link href="https://tech.speee.jp/entry/think-requirements-before-ai-builds" />
     <updated>2026-12-21T11:40:41+09:00</updated>
     <category term="はてブ IT" />
     <summary>※この記事は、2026 Speee Advent Calendar 21日目の記事です。昨日の記事はこちら はじめに こんにちは、DX 事業本部でエンジニアをしている 22 新卒の高島です。去年のアドベントカレンダーでは、R&amp;D を地に足をつけて進めるやり方について書きました。 今年はその一歩先で、新しい機能を本番に入れて価値が出るかを確...</summary>
-  </entry>
-  <entry>
-    <title>BunがJavaScript/TypeScriptをマシンコードにコンパイルするAOTコンパイラを搭載</title>
-    <id>https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html</id>
-    <link href="https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html" />
-    <updated>2026-12-21T11:30:23+09:00</updated>
-    <category term="Publickey" />
-    <summary>Anthropicが開発するJavaScript/TypeScriptランタイムのBunは、最新バージョンとしてリリースされたBun 1.5でJavaScript/TypeScriptをマシンコードに変換するAOTコンパイラ（事前コンパイラ...</summary>
   </entry>
   <entry>
     <title>これからは何をどう学ぶ？ 1000記事の学習記録を振り返ってわかった、AIでも変わらない「選び方」と変わった「学び方」 - レバテックLAB</title>
@@ -797,13 +805,5 @@
     <updated>2026-12-20T13:24:53+09:00</updated>
     <category term="はてブ IT" />
     <summary>この記事は、「ゆる言語学ラジオ非公式 Advent Calendar 2026」の12月20日の記事です。 前の記事はブリンゴさんの記事、明日はDE-TEIU🍟さんの記事です。 （「続・ゆる言語学ラジオ非公式 Advent Calendar 2026」もあります） 8月、ゆるコンピュータ科学ラジオが炎上した。 ぼくのせいらしい。 ゆるコンピュータ科学ラジ...</summary>
-  </entry>
-  <entry>
-    <title>出版社系WebメディアのPVが5年でほぼ半減し文藝春秋PLUS編集長が危機感を吐露→AIなどの影響もあるが読者からは「凶悪な全面広告やページ分割が原因」と厳しい声が相次ぐ</title>
-    <id>https://togetter.com/li/2786760</id>
-    <link href="https://togetter.com/li/2786760" />
-    <updated>2026-12-20T21:48:41+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>村井 弦｜文藝春秋PLUS編集長 @Murai_Gen 出版社系Webメディアの「PV激減」が話題になっています。 実は、かなり前からこの傾向は明確でした。社内でも当然共有され、危機感を持つ人は少なくありませんでした。 これは個社の事案ではありません。指摘されている通り、業界の構造問題であることは間違いなさそうです。検...</summary>
   </entry>
 </feed>
