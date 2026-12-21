@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-21T09:00:26.719048+09:00</updated>
+  <updated>2026-12-21T09:30:19.925561+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>AIによる投資戦略量産から1年、次のテーマは「メタゲームを攻略せよ！！！」になる</title>
+    <id>https://zenn.dev/gamella/articles/f10ffdd5f15d70</id>
+    <link href="https://zenn.dev/gamella/articles/f10ffdd5f15d70" />
+    <updated>2026-12-20T22:58:25+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>hippoさんの記事に触発されて、エッセイ記事を書いてみようと思いました。あまり有益なことを書いてないのですが、ご笑覧くださいませ。 マケデコではAIによるトレード戦略量産の時代が来ることをずっと前から発信し続けて、いままで複数回イベントをやってきました。結構覚えている方も多いのではないかと思います。 過去の履歴を見ると、2025/7/3に第一回「投資戦略を量産せよ！！！」、2025/12/26に…</summary>
+  </entry>
+  <entry>
+    <title>AI-DLC 2.12 で複数リポジトリをチームで分担する</title>
+    <id>https://zenn.dev/aws_japan/articles/aidlc-workflows-multirepo-kiro-cli</id>
+    <link href="https://zenn.dev/aws_japan/articles/aidlc-workflows-multirepo-kiro-cli" />
+    <updated>2026-12-20T21:35:24+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>本記事は個人の見解であり、所属する組織の公式見解ではありません。 こんにちは。アマゾン ウェブ サービス ジャパン合同会社でソリューションアーキテクトをしている川路です。 aidlc-workflows(AI-DLC)の 2.12.0(2026-12-09 リリース)で、複数のリポジトリにまたがる開発を、複数の人やチームで分担できるようになりました。Kiro CLI で動かし、1人で使う場合とチー…</summary>
+  </entry>
+  <entry>
+    <title>Lindera による日本語係り受け解析と、全文検索・テキストマイニングへの応用</title>
+    <id>https://zenn.dev/mosuka/articles/4a8164d318c70c</id>
+    <link href="https://zenn.dev/mosuka/articles/4a8164d318c70c" />
+    <updated>2026-12-20T06:00:06+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>Lindera は、日本語のテキストを語に分ける、形態素解析のライブラリです。 バージョン 7.1.0 から、日本語の係り受け解析も行えるようになりました。 係り受け解析は、文の中のそれぞれの語句が、どの語句を修飾しているかを求める処理です。 係り受けを使うと、自然文のクエリ（検索の条件）から、語だけでなく、「誰が誰に何をしたか」の関係も手がかりにして文書を探せます。 GPU も埋め込みモデルも使…</summary>
+  </entry>
   <entry>
     <title>ドンキ「majica」に不正アクセス、顧客情報約75万件流出 クレカ番号547件も</title>
     <id>https://japan.cnet.com/article/35256649/</id>
@@ -226,9 +250,9 @@
     <title>Anthropic が発表した新言語 Rattle が気になったので覗いてみた</title>
     <id>https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061</id>
     <link href="https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061" />
-    <updated>2026-12-20T18:09:51+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>ミライトデザイン Advent Calendar です。 投稿日になってやっと「なに書こうかなぁ」なんて考えながらパソコン点けたら、Anthropic が新しい言語を作ったというポストがありました。 なんだかしらんがおもしろそう。 X 眺めてみたら大体こんな感じ。 Rust は死んだ！ ビルドが超速いのを目指しているらしい！ 数学的に...</summary>
+    <updated>2026-12-19T23:50:47+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>ミライトデザイン Advent Calendar です。 投稿日になってやっと「なに書こうかなぁ」なんて考えながらパソコン点けたら、Anthropic が新しい言語を作ったというポストがありました。 なんだかしらんがおもしろそう。 X 眺めてみたら大体こんな感じ。 Rust は死んだ！ ビルドが超速いのを目指しているらしい！ 数学的にバグがないことを AnTT で証明するらしい！ なるほど。なにも…</summary>
   </entry>
   <entry>
     <title>スラッシュページ作成のすすめ - ねじまき日記</title>
@@ -306,9 +330,9 @@
     <title>Authorization: Bearer を書くのをやめて、DPoPを使おう</title>
     <id>https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer</id>
     <link href="https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer" />
-    <updated>2026-12-20T20:07:53+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>※この記事は KDIX Advent Calendar 2026 20日の記事です。 こんにちは！ みなさん、ブラウザやモバイルアプリなどのパブリッククライアントでAPIを叩くときに思考停止でこう書いていませんか？ DPoPを使いましょう。 Bearerトークンはチュートリアルやドキュメント、技術記事でもよく見ますよね。ですが、Bearerトークン...</summary>
+    <updated>2026-12-20T07:00:07+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>※この記事は KDIX Advent Calendar 2026 20日の記事です。 こんにちは！ みなさん、ブラウザやモバイルアプリなどのパブリッククライアントでAPIを叩くときに思考停止でこう書いていませんか？ 脆弱だな〜！ って思いません？思いますよね！！思ってください！！！ いいですか？令和最新版の認可はこれです！ DPoPを使いましょう。 Bearerトークンはチュートリアルやドキュメン…</summary>
   </entry>
   <entry>
     <title>当社が提供する金融機関向けアプリへの不正アクセスの原因判明について（第2報）｜SBIネオバンキングシステム株式会社</title>
@@ -698,9 +722,9 @@
     <title>RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40</title>
     <id>https://zenn.dev/bpf/articles/c226ce9dea6851</id>
     <link href="https://zenn.dev/bpf/articles/c226ce9dea6851" />
-    <updated>2026-12-20T09:26:55+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>私共（BitespotFactory）は 専門知識ゼロの状態から クラウドAIとのチャットだけを頼りにローカルAI環境を構築しています. VRAM 12GB の普通の家庭用PCで, 新しいモデルを実際に試した結果をお届けします. Sync-Strata とは Sync-Strata は, 大きな MoE のモデルを家庭のPC1台で動かすための, 個人開発のアプリです（Git...</summary>
+    <updated>2026-12-19T22:37:16+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>私共（BitespotFactory）は 専門知識ゼロの状態から クラウドAIとのチャットだけを頼りにローカルAI環境を構築しています. VRAM 12GB の普通の家庭用PCで, 新しいモデルを実際に試した結果をお届けします. Sync-Strata は, 大きな MoE のモデルを家庭のPC1台で動かすための, 個人開発のアプリです（GitHub）. コードのライセンスは MIT です. エン…</summary>
   </entry>
   <entry>
     <title>Recommended WAF Rule Order - AWS Security Services Best Practices</title>
@@ -781,29 +805,5 @@
     <updated>2026-12-19T19:09:47+09:00</updated>
     <category term="はてブ IT" />
     <summary>スマートフォンとPCの間でやることリストを同期する際、外部サービスへデータを預け続ける必要があったり、通信が不安定な場所では操作が遅れたりします。そこで、iOS・AndroidアプリやWindows・macOS・Linuxのブラウザからアプリのように使えるPWAに対応しつつオフライン起動や複数ユーザーでの同期も備え、自分のサー...</summary>
-  </entry>
-  <entry>
-    <title>ノジマ、モバイル会員のメアドなど最大1848万件漏えい 社内のデータ分析用システムに不正アクセス</title>
-    <id>https://www.itmedia.co.jp/news/article/2612/19/2000004205/</id>
-    <link href="https://www.itmedia.co.jp/news/article/2612/19/2000004205/" />
-    <updated>2026-12-19T18:06:28+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>ノジマは12月18日、データ分析用社内システムの一部が不正アクセスを受け、ノジマモバイル会員のメールアドレスなど顧客情報最大約1848万件が漏えいしたと発表した。 漏えいしたのは、顧客のメールアドレス、生年月日、性別、郵便番号、町域レベルの住所、ノジマモバイル会員ポイントカード番号。 氏名や電話番号、番地...</summary>
-  </entry>
-  <entry>
-    <title>Claudeがメールから2段階認証コードを探し、承認後に入力 正式提供</title>
-    <id>https://japan.cnet.com/article/35256635/</id>
-    <link href="https://japan.cnet.com/article/35256635/" />
-    <updated>2026-12-19T11:00:59+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>米Anthropicは12月18日（現地時間）、AI「Claude」がメールなどから2段階認証コードを探し出し、利用者の承認を得てウェブサイトに入力する機能を「Team」プランで正式に提供し始めたと発表した。 Claudeがメールから見つけた認証コード。入力を任せるか、自分で入力するかを選べる（画像：Anthropic） ※クリックすると...</summary>
-  </entry>
-  <entry>
-    <title>Google DeepMindのAI安全性研究責任者が退社 「AI版チェルノブイリ」を警告、開発の減速訴え</title>
-    <id>https://www.itmedia.co.jp/news/article/2612/20/2000004210/</id>
-    <link href="https://www.itmedia.co.jp/news/article/2612/20/2000004210/" />
-    <updated>2026-12-20T08:24:54+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>米GoogleのAI部門Google DeepMindでAIモデルの内部動作を解明する研究チームを率いてきたニール・ナンダ氏は12月18日（現地時間）、Googleを退社したとXへの投稿で明らかにした。AIの高性能化に安全性研究が追い付いていないことを理由に挙げ、AI開発のペースを落とすよう訴えた。今後はAIのリスクを評価する米非営利組...</summary>
   </entry>
 </feed>
