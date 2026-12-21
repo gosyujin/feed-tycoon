@@ -2,10 +2,74 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-22T01:00:17.120069+09:00</updated>
+  <updated>2026-12-22T01:30:20.246754+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>WebブラウザでNostrのタイムラインを高速に読み込むための工夫</title>
+    <id>https://zenn.dev/lkjsxc/articles/7fe7ebbf80f2f2</id>
+    <link href="https://zenn.dev/lkjsxc/articles/7fe7ebbf80f2f2" />
+    <updated>2026-12-21T23:45:03+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>本記事は Nostr Advent Calendar 2026 の参加記事です。 Nostrで複数のリレーを購読していると、タイムラインに表示されるのは1件の投稿でも、同じイベントが短時間に何度も届くことがあります。 このとき、別のリレーから同じイベントが届くたびに、署名の検証もやり直す必要があるでしょうか。では、同じアカウントの別のイベントが届いた場合はどうでしょうか。 私（lkjsxc）は現在…</summary>
+  </entry>
+  <entry>
+    <title>Lean の vcgen で手続き的プログラムを検証する -- Boyer-Moore の多数決アルゴリズム --</title>
+    <id>https://zenn.dev/rikitoro/articles/2b9c75102b4ca9</id>
+    <link href="https://zenn.dev/rikitoro/articles/2b9c75102b4ca9" />
+    <updated>2026-12-21T22:09:44+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>こちらは、Lean 定理証明支援系言語 Advent Calendar 2026 の 21 日目の記事です。 最近の Lean 界隈(?)では、数学の証明だけでなく、プログラムの形式検証も大変バズっております。 私も一度、プログラムの正しさを証明してみたいと思っていました。 今回は for ループを含む手続き的なプログラムを Lean の vcgen タクティクで検証してみます。 今回の題材は、票…</summary>
+  </entry>
+  <entry>
+    <title>スマートフォンの不正プログラムへの感染にご注意ください | 三菱ＵＦＪ銀行</title>
+    <id>https://www.bk.mufg.jp/emeg/20_1873.html</id>
+    <link href="https://www.bk.mufg.jp/emeg/20_1873.html" />
+    <updated>2026-12-21T21:56:31+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>現在、一部のお客さまにおいて、スマートフォンが不正プログラムに感染した疑いのある事象を確認しています。不正プログラムに感染した場合、スマートフォンを第三者に遠隔操作され、お客さまの口座から不正送金されるおそれがあります。 現在確認されている手口は以下の通りです。 ■iPhoneをご利用の場合 SNSや動画サイ...</summary>
+  </entry>
+  <entry>
+    <title>Webアプリにすぐ組み込める小さな音声認識モデルを作りました！</title>
+    <id>https://nyosegawa.com/posts/chibi-asr/</id>
+    <link href="https://nyosegawa.com/posts/chibi-asr/" />
+    <updated>2026-12-21T21:13:01+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>こんにちは！株式会社Simulacraの逆瀬川ちゃん (@gyakuse) です！ この記事はSimulacraで公開していくchibiシリーズの2本目です。前回は声を出す側のchibi-ttsとchibi-yomiについて書きました。 今日は声を聞く側、Webアプリにすぐ組み込める小さな日本語の音声認識モデルchibi-asrを作ったので、使い方やしくみをまとめ...</summary>
+  </entry>
+  <entry>
+    <title>現役ゲームプログラマーが見て「おっ」となるポートフォリオ、ならないポートフォリオ</title>
+    <id>https://zenn.dev/tanukiring/articles/80e320929ca19a</id>
+    <link href="https://zenn.dev/tanukiring/articles/80e320929ca19a" />
+    <updated>2026-12-21T18:18:55+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>ゲームプログラマー志望の学生さんに向けて、ポートフォリオの作り方を現場目線でまとめます。 ゲーム業界の採用は、ここ数年かなり厳しくなっています。そのため、作品の出来と同じくらい「どう見せるか」で差がつく場面が増えています。 この記事では、現役のゲームプログラマーとして「この人と働いてみたい」と感じるポートフォリオと、「もったいない…」と感じてしまうポートフォリオの違いを具体的に紹介します。 この記…</summary>
+  </entry>
+  <entry>
+    <title>急拡大する「コメ兵」何がすごい？ 売上高は5年で4倍、他社と一線を画す“二刀流モデル“とは</title>
+    <id>https://www.itmedia.co.jp/business/articles/2612/21/news013.html</id>
+    <link href="https://www.itmedia.co.jp/business/articles/2612/21/news013.html" />
+    <updated>2026-12-21T13:30:56+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>著者プロフィール 山口伸 経済・テクノロジー・不動産分野のライター。企業分析や都市開発の記事を執筆する。取得した資格は簿記、ファイナンシャルプランナー。趣味は経済関係の本や決算書を読むこと。 X：@shin_yamaguchi_ 買い取り販売店「KOMEHYO」（以下、コメ兵）を見かける機会が増えた。近年は各地で店舗数を拡...</summary>
+  </entry>
+  <entry>
+    <title>AIが船長に？ 「釣り人の課題」が生んだシステムは「船のOS」になれるのか</title>
+    <id>https://www.itmedia.co.jp/business/articles/2612/21/news007.html</id>
+    <link href="https://www.itmedia.co.jp/business/articles/2612/21/news007.html" />
+    <updated>2026-12-21T07:50:17+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>AIが船の操縦を支援する――。自動車の自動運転技術が進化する中、海の世界でも自律航行の実用化が進んでいる。 小型船舶向けの自律航行プラットフォーム「AI CAPTAIN」（AI船長）を開発するエイトノット（大阪市）は、AIやロボティクスの技術を活用し、船舶の安全性向上や操船の負担軽減を目指す。 背景にあるのは、船員...</summary>
+  </entry>
+  <entry>
+    <title>Huaweiが5年ぶりにサブブランドを復活 新ブランド「OSTA」の第1弾は横ワイドスマホ「O1 Pro」</title>
+    <id>https://www.itmedia.co.jp/mobile/articles/2612/20/news001.html</id>
+    <link href="https://www.itmedia.co.jp/mobile/articles/2612/20/news001.html" />
+    <updated>2026-12-20T06:13:47+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Huaweiが5年ぶりにサブブランドを復活 新ブランド「OSTA」の第1弾は横ワイドスマホ「O1 Pro」：山根康宏の海外モバイル探訪記 2026年は、開くと横方向のワイドサイズになる折りたたみスマートフォンが、Huawei「Pura X Max」、Samsung「Galaxy Z Fold8」、Xiaomi「Xiaomi 18 Fold」、そしてApple「iPhone Duo」と4社か...</summary>
+  </entry>
   <entry>
     <title>2026年版 私がAIエージェントと協働しながら集中する方法 - じゃあ、おうちで学べる</title>
     <id>https://syu-m-5151.hatenablog.com/entry/2026/12/20/142543</id>
@@ -741,69 +805,5 @@
     <updated>2026-12-20T13:36:19+09:00</updated>
     <category term="はてブ IT" />
     <summary>「iPhoneにタイヤをつけたようなクルマ」と表現される米Tesla。IT・ビジネス分野のライターである山崎潤一郎が、デジタルガジェットとして、そしてときには、ファミリーカーとしての視点で、このクルマを連載形式でレポートします。 5年で約633万円、維持費は月2万5000円 本連載では、前回、前々回において、2回目、5年...</summary>
-  </entry>
-  <entry>
-    <title>継続的に改善できるメタデータ基盤とAIでの活用について — HACK The Nikkei</title>
-    <id>https://hack.nikkei.com/blog/advent20261214/</id>
-    <link href="https://hack.nikkei.com/blog/advent20261214/" />
-    <updated>2026-12-20T13:30:21+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>取り組みの全体像 「日経電子版の有料会員数の月別推移を見たい」。この一文からグラフを描くまでには、いくつか判断が必要です。電子版の有料契約を表すのはどの契約コードか。月末時点の契約状態はどのテーブルに残っているか。同じ人を二度数えないために、どの ID を使えばよいか。 指標の定義や集計に使うデータソ...</summary>
-  </entry>
-  <entry>
-    <title>日沼諭史の「AI活用入門塾」 Claudeの「探索」がWebサイトやアプリのヒントに。トークンも節約できそう</title>
-    <id>https://ai.watch.impress.co.jp/docs/serial/beginner/2164432.html</id>
-    <link href="https://ai.watch.impress.co.jp/docs/serial/beginner/2164432.html" />
-    <updated>2026-12-18T11:55:54+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>日沼諭史の「AI活用入門塾」 Claudeの「探索」がWebサイトやアプリのヒントに。トークンも節約できそう</summary>
-  </entry>
-  <entry>
-    <title>47歳にして初めて小説を書いた話</title>
-    <id>https://blog.tinect.jp/?p=91681</id>
-    <link href="https://blog.tinect.jp/?p=91681" />
-    <updated>2026-12-21T08:31:21+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>脱稿 土曜日の午後6時ごろだった。おれはひとりオフィスのiMacの前にいた。「公開する」ボタンを押した。おれは、小説を書いて、コンテストに投稿した。 満足感も、疲労感もなかった。こんなものでいいのだろうか。そんな気持ちだけが残った。 オフィスの私用である。エアコンとラジオのスイッチを切り、iMacをスリープ...</summary>
-  </entry>
-  <entry>
-    <title>【特集】 難局の折りたたみスマホ、iPhone Duo参入でも比率は3%台の予測。関心が高まらない理由</title>
-    <id>https://pc.watch.impress.co.jp/docs/topic/feature/2166348.html</id>
-    <link href="https://pc.watch.impress.co.jp/docs/topic/feature/2166348.html" />
-    <updated>2026-12-21T06:14:54+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>【特集】 難局の折りたたみスマホ、iPhone Duo参入でも比率は3%台の予測。関心が高まらない理由</summary>
-  </entry>
-  <entry>
-    <title>もう化石燃料に頼らなくてすむかも。画期的な技術が開発中 | ギズモード・ジャパン</title>
-    <id>https://www.gizmodo.jp/article/2612-artificial-quartz-solar-heat-1000-degrees/</id>
-    <link href="https://www.gizmodo.jp/article/2612-artificial-quartz-solar-heat-1000-degrees/" />
-    <updated>2026-12-21T05:14:34+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>2024年6月2日の記事を編集して再掲載しています。 スイスのチューリッヒ工科大学で画期的な技術が開発されつつあります。 科学誌『Device』に掲載された論文によれば、地球に降り注ぐ太陽エネルギー135個分（＊）を人工水晶に注ぎこんで、1000℃以上まで熱することに成功したそう。 なぜ画期的って、ガラス・鉄・セメント...</summary>
-  </entry>
-  <entry>
-    <title>iPhoneのサイドボタンからSiriを排除。ChatGPTやClaudeを即呼べる神アプリ「HeyAny」登場 - すまほん!!</title>
-    <id>https://smhn.info/202612-heyany-iphone-side-button-ai</id>
-    <link href="https://smhn.info/202612-heyany-iphone-side-button-ai" />
-    <updated>2026-12-20T23:21:37+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>札幌のアプリ開発会社ラッコの代表、若林大悟さんは12月18日、iPhoneのサイドボタンから好きなAIに話しかけられるアプリ「HeyAny」をリリースしたとXで発表しました。若林さんは「Siri以外のAIをサイドボタンから呼び出したい人はぜひ！」と投稿しています。 iPhoneのサイドボタンから、好きなAIにすぐ話しかけられるア...</summary>
-  </entry>
-  <entry>
-    <title>AIは空気が読めない？ 食事会の幹事を任せたら……元恋人もいるチャットに「今回は彼抜きで」 米社が実験</title>
-    <id>https://japan.cnet.com/article/35256673/</id>
-    <link href="https://japan.cnet.com/article/35256673/" />
-    <updated>2026-12-20T23:05:20+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>「別れてまだ気まずいので、今回は彼抜きで集まります」――食事会の準備を任されたAIが、主催者の元恋人を呼ばない理由を友人たちに明かしてしまった。返信先は、当の元恋人も参加するグループチャットだった。米Scale AIが12月17日（現地時間）に公表した模擬実験の一幕だ。</summary>
-  </entry>
-  <entry>
-    <title>染み出すのも、任せるのも課題解決の手段だった。「ビジネスサイドに染み出したプロジェクト」を振り返って - Speee DEVELOPER BLOG</title>
-    <id>https://tech.speee.jp/entry/seep-into-biz-or-delegate</id>
-    <link href="https://tech.speee.jp/entry/seep-into-biz-or-delegate" />
-    <updated>2026-12-19T12:25:11+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>※この記事は、2026 Speee Advent Calendar 19日目の記事です。 昨日の記事はこちら はじめまして。Speeeの不動産DX事業部でエンジニアをしている青柳です。 26新卒として入社し、売主様と不動産会社様をつなぐマッチングサービス「すまいステップ」の開発チームに配属されました。 入社してからの約8ヶ月間、たくさん先...</summary>
   </entry>
 </feed>
