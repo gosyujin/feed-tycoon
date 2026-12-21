@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-21T11:00:21.113353+09:00</updated>
+  <updated>2026-12-21T11:15:43.247642+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Sentry以外もあるよ！事前検出率を上げるアイデアメモ - iimon TECH BLOG</title>
+    <id>https://tech.iimon.co.jp/entry/2026/12/21</id>
+    <link href="https://tech.iimon.co.jp/entry/2026/12/21" />
+    <updated>2026-12-21T10:59:56+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Sentryの例外監視だけで検出できないものはなに？ 事前検出率アップ施策アイデア集 1. 例外以外にもSentryを仕込む 2. 外部連携先の変更通知の確認 3. 連携先から受け取ったデータの前提チェック 4. サーバログの確認 5. 操作の自動定期実行 6. ブラウザのβ版での確認 7. 社内での先行利用 8. CSやセールスから違和感を...</summary>
+  </entry>
+  <entry>
+    <title>アメリカのTP-Linkが社名を「Arqorem」に変更、中国法人との違いを明確化へ</title>
+    <id>https://gigazine.net/news/20261221-tp-link-arqorem/</id>
+    <link href="https://gigazine.net/news/20261221-tp-link-arqorem/" />
+    <updated>2026-12-21T10:39:38+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Wi-Fiルーターやスマートホーム機器を展開するTP-Link Systemsが、2026年12月18日に社名を「Arqorem」に変更したことを発表しました。既存の製品ブランド名は維持され、アメリカ国内での研究開発および製造への投資も継続する方針です。 TP-Link Systems Changes Its Name to Arqorem https://www.tp-link.com/us/p…</summary>
+  </entry>
   <entry>
     <title>朝会の議事録をAIに読ませたら、案件の8割が「実装とレビュー」だった話 - Tabelog Tech Blog</title>
     <id>https://tech-blog.tabelog.com/entry/advent-calendar-20261221</id>
@@ -789,21 +805,5 @@
     <updated>2026-12-19T18:15:41+09:00</updated>
     <category term="はてブ IT" />
     <summary>元増田を読んで、ChatGPT 6.3Astraにゲームと現象についての見解を聞いてみた。 回答がなかなか面白かったので、ついでに元増田のブコメを全部読んでもらい、はてブ民に対して何か言いたいことはないかと聞いてみた。 人間とAIが作ったゲームについて、AIが書いたと思われる文章をAIがファクトチェックし、それに対する...</summary>
-  </entry>
-  <entry>
-    <title>「1Password」の情報流出、発端は開発者が応募した偽の採用面接。AIが用いられた形跡も／不正コードは稼働開始から24分でサービスをロールバック、保管庫は無事【やじうまの杜】</title>
-    <id>https://forest.watch.impress.co.jp/docs/serial/yajiuma/2166281.html</id>
-    <link href="https://forest.watch.impress.co.jp/docs/serial/yajiuma/2166281.html" />
-    <updated>2026-12-20T08:31:45+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>「1Password」の情報流出、発端は開発者が応募した偽の採用面接。AIが用いられた形跡も／不正コードは稼働開始から24分でサービスをロールバック、保管庫は無事【やじうまの杜】</summary>
-  </entry>
-  <entry>
-    <title>ローカルLLMを学習なしで魔改造 日本の首都を大阪と答えるように</title>
-    <id>https://xtech.nikkei.com/atcl/nxt/mag/nc/18/052100112/120900153/</id>
-    <link href="https://xtech.nikkei.com/atcl/nxt/mag/nc/18/052100112/120900153/" />
-    <updated>2026-12-19T22:15:35+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>対象である大規模言語モデル（LLM）の内部挙動を別のLLMで解析し、対象LLMのパラメーター（重み）を直接変更することで、追加学習なしで挙動を変えるWeight-Space Programming（WSP）という技術が登場した。いわばAI（人工知能）によるAIの「魔改造」だ。WSPを参考にした手法を実際に試し、日本の首都を「大阪」と答える...</summary>
   </entry>
 </feed>
