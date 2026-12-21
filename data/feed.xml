@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-22T01:30:20.246754+09:00</updated>
+  <updated>2026-12-22T02:00:19.528714+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>無料でオープンソースのAIコーディングエージェント「omp」、IDE相当のコード解析・デバッグ機能を内蔵しWSL不要のWindowsネイティブで動作</title>
+    <id>https://gigazine.net/news/20261221-omp/</id>
+    <link href="https://gigazine.net/news/20261221-omp/" />
+    <updated>2026-12-21T23:01:58+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>AIコーディングエージェントをWindowsで使い始めようとすると、Linux実行環境のWSLの構築や外部コマンドの準備、統合開発環境であるIDEとの連携設定に手間取ることがあります。そこで約8万行のRust製コアに検索ツールや独自のBash 5.3エンジン、IDE相当のコード解析・デバッガー連携機能まで組み込み、WSL不要のWindows...</summary>
+  </entry>
   <entry>
     <title>WebブラウザでNostrのタイムラインを高速に読み込むための工夫</title>
     <id>https://zenn.dev/lkjsxc/articles/7fe7ebbf80f2f2</id>
@@ -797,13 +805,5 @@
     <updated>2026-12-21T08:04:53+09:00</updated>
     <category term="はてブ IT" />
     <summary>AIは与えられた問題を素早く解決する能力に優れていますが、多くの問題において最も難しいのは「何を解決すべきか」を見極めることです。AIの教育や研究に取り組むfast.aiの共同創設者であるレイチェル・トーマス氏が、50年以上にわたる問題解決の研究成果とAIの開発方針が矛盾していると指摘しています。 AI Undermines...</summary>
-  </entry>
-  <entry>
-    <title>「EVは維持費が安い」は本当か テスラ「モデル3」5年の実績とプリウスの試算で検証</title>
-    <id>https://www.itmedia.co.jp/news/article/2612/20/2000004211/</id>
-    <link href="https://www.itmedia.co.jp/news/article/2612/20/2000004211/" />
-    <updated>2026-12-20T13:36:19+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>「iPhoneにタイヤをつけたようなクルマ」と表現される米Tesla。IT・ビジネス分野のライターである山崎潤一郎が、デジタルガジェットとして、そしてときには、ファミリーカーとしての視点で、このクルマを連載形式でレポートします。 5年で約633万円、維持費は月2万5000円 本連載では、前回、前々回において、2回目、5年...</summary>
   </entry>
 </feed>
