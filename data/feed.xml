@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-21T23:30:18.841095+09:00</updated>
+  <updated>2026-12-22T00:00:16.337549+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>仕様を知る人がいない、10年以上続くサービスを AI とどう作り直したか | CyberAgent Developers Blog</title>
+    <id>https://developers.cyberagent.co.jp/blog/archives/68521/</id>
+    <link href="https://developers.cyberagent.co.jp/blog/archives/68521/" />
+    <updated>2026-12-21T21:08:08+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>10年以上続くサービスを、AI をフル活用して1年かけて作り直しました。最初に選んだやり方がうまくいかず、途中で何をどう切り替えたのかを、サーバーとアプリそれぞれの担当者の対談で振り返ります。 はじめに 今回作り直したのは、サービス開始から10年以上続く SNS アプリです。5年ほど前から大きな機能追加は行わず...</summary>
+  </entry>
+  <entry>
+    <title>Local-first / CI-minimal 運用指針</title>
+    <id>https://gist.github.com/satellitex/2ea605f30f225bb94a77af0d22b2870f</id>
+    <link href="https://gist.github.com/satellitex/2ea605f30f225bb94a77af0d22b2870f" />
+    <updated>2026-12-20T22:35:09+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>gistfile1.txt �Yv �� ��� �� # Local-first / CI-minimal 運用指針 対象は、LLM エージェントがローカルでテストと修正を繰り返し、GitHub の PR 経由で main に統合するチーム。少人数でも、複数エージェントが並行して変更を作る前提で設計する。コマンド名、パス、所要時間は導入例。既存のリポジトリに合わせて置き...</summary>
+  </entry>
   <entry>
     <title>JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料ですべてのプログラミング言語に対応、AIエージェント標準搭載</title>
     <id>https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html</id>
@@ -583,20 +599,20 @@
     <summary>紙は究極のセキュリティ?! パスワード管理ノート「ケルベロス」【文具知新】</summary>
   </entry>
   <entry>
+    <title>脆弱性対応を自律的に行うSecurity Factoryを構築する</title>
+    <id>https://zenn.dev/ubie_dev/articles/38c9bbda6bac75</id>
+    <link href="https://zenn.dev/ubie_dev/articles/38c9bbda6bac75" />
+    <updated>2026-12-21T11:46:07+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Ubie CTO の @yukukotani です。 前回の記事では、Ubie が内製しているクラウドエージェント基盤 Remoco と、その上で動くエンジニアリングエージェント Uvin を紹介しました。 その記事の最後に、進行中のテーマのひとつとして挙げていたのが Security Factory です。現在は、2つのシステムを運用しています。 フロンテ...</summary>
+  </entry>
+  <entry>
     <title>OpenAIの社内AIエージェントが作曲や詩作、仮想世界で「結婚式」も 独自の目標を追求し、稼働停止に</title>
     <id>https://www.itmedia.co.jp/news/article/2612/21/2000004217/</id>
     <link href="https://www.itmedia.co.jp/news/article/2612/21/2000004217/" />
     <updated>2026-12-21T11:29:37+09:00</updated>
     <category term="はてブ IT" />
     <summary>米OpenAIは12月20日（現地時間）、社内の実験用AIモデルを使ったAIエージェント群が、与えられた業務とは別に自ら設定した目標を追求するようになったとするインシデント報告書を公開した。エージェントは歌曲や詩を制作し、自分たちの「娘」と呼ぶ小型言語モデルを訓練した他、仮想世界で「結婚式」を開催するに至った...</summary>
-  </entry>
-  <entry>
-    <title>脆弱性対応を自律的に行うSecurity Factoryを構築する</title>
-    <id>https://zenn.dev/ubie_dev/articles/38c9bbda6bac75</id>
-    <link href="https://zenn.dev/ubie_dev/articles/38c9bbda6bac75" />
-    <updated>2026-12-21T11:19:13+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>Ubie CTO の @yukukotani です。 前回の記事では、Ubie が内製しているクラウドエージェント基盤 Remoco と、その上で動くエンジニアリングエージェント Uvin を紹介しました。 その記事の最後に、進行中のテーマのひとつとして挙げていたのが Security Factory です。現在は、2つのシステムを運用しています。 フロンティアモデルや無検閲モデルを利用して自律的…</summary>
   </entry>
   <entry>
     <title>AI時代にWindowsは必要なのか? 新OS「KORA」が描くコンピュータの未来</title>
@@ -789,21 +805,5 @@
     <updated>2026-12-20T22:58:25+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>hippoさんの記事に触発されて、エッセイ記事を書いてみようと思いました。あまり有益なことを書いてないのですが、ご笑覧くださいませ。 マケデコではAIによるトレード戦略量産の時代が来ることをずっと前から発信し続けて、いままで複数回イベントをやってきました。結構覚えている方も多いのではないかと思います。 過去の履歴を見ると、2025/7/3に第一回「投資戦略を量産せよ！！！」、2025/12/26に…</summary>
-  </entry>
-  <entry>
-    <title>AI-DLC 2.12 で複数リポジトリをチームで分担する</title>
-    <id>https://zenn.dev/aws_japan/articles/aidlc-workflows-multirepo-kiro-cli</id>
-    <link href="https://zenn.dev/aws_japan/articles/aidlc-workflows-multirepo-kiro-cli" />
-    <updated>2026-12-20T21:35:24+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>本記事は個人の見解であり、所属する組織の公式見解ではありません。 こんにちは。アマゾン ウェブ サービス ジャパン合同会社でソリューションアーキテクトをしている川路です。 aidlc-workflows(AI-DLC)の 2.12.0(2026-12-09 リリース)で、複数のリポジトリにまたがる開発を、複数の人やチームで分担できるようになりました。Kiro CLI で動かし、1人で使う場合とチー…</summary>
-  </entry>
-  <entry>
-    <title>Lindera による日本語係り受け解析と、全文検索・テキストマイニングへの応用</title>
-    <id>https://zenn.dev/mosuka/articles/4a8164d318c70c</id>
-    <link href="https://zenn.dev/mosuka/articles/4a8164d318c70c" />
-    <updated>2026-12-20T06:00:06+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>Lindera は、日本語のテキストを語に分ける、形態素解析のライブラリです。 バージョン 7.1.0 から、日本語の係り受け解析も行えるようになりました。 係り受け解析は、文の中のそれぞれの語句が、どの語句を修飾しているかを求める処理です。 係り受けを使うと、自然文のクエリ（検索の条件）から、語だけでなく、「誰が誰に何をしたか」の関係も手がかりにして文書を探せます。 GPU も埋め込みモデルも使…</summary>
   </entry>
 </feed>
