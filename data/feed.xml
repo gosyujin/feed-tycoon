@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-21T18:11:16.662364+09:00</updated>
+  <updated>2026-12-21T18:30:19.449057+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>高性能AIモデル「Muse Glimmer 1.5」が無償公開される、30Bクラスで同等規模のモデルを上回る性能</title>
+    <id>https://gigazine.net/news/20261221-meta-muse-glimmer-1-5/</id>
+    <link href="https://gigazine.net/news/20261221-meta-muse-glimmer-1-5/" />
+    <updated>2026-12-21T13:09:26+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>MetaがAIモデル「Muse Glimmer 1.5」を2026年12月18日に公開しました。同等規模のオープンウェイトモデルを上回る性能を示しています。 Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models https://research.meta.ai/blog/muse-glimmer-1-5 Today we’re…</summary>
+  </entry>
+  <entry>
+    <title>CLAUDE.md とskillの効果、定量化できていますか？ SWE-bench 形式の課題で Claude Code の設定を測る CLI「passk」を作った話 / 開発者向けブログ・イベント | GMO Developers</title>
+    <id>https://developers.gmo.jp/technology/89991/</id>
+    <link href="https://developers.gmo.jp/technology/89991/" />
+    <updated>2026-12-21T07:18:29+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>CLAUDE.md とskillの効果、定量化できていますか？ SWE-bench 形式の課題で Claude Code の設定を測る CLI「passk」を作った話 この記事は GMOインターネットグループ Advent Calendar 2026 21日目の記事です。 Claude Code の設定（モデル、CLAUDE.md、skill）の効果を定量評価する CLI「passk」を作りました…</summary>
+  </entry>
   <entry>
     <title>MicrosoftがPQC移行を「2027年末」へ再び前倒し――3月に迫るブラウザの証明書変更でユーザーと管理者がすべきこと</title>
     <id>https://www.itmedia.co.jp/pcuser/articles/2612/21/news043.html</id>
@@ -359,20 +375,20 @@
     <summary>紙は究極のセキュリティ?! パスワード管理ノート「ケルベロス」【文具知新】</summary>
   </entry>
   <entry>
+    <title>脆弱性対応を自律的に行うSecurity Factoryを構築する</title>
+    <id>https://zenn.dev/ubie_dev/articles/38c9bbda6bac75</id>
+    <link href="https://zenn.dev/ubie_dev/articles/38c9bbda6bac75" />
+    <updated>2026-12-21T11:46:07+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Ubie CTO の @yukukotani です。 前回の記事では、Ubie が内製しているクラウドエージェント基盤 Remoco と、その上で動くエンジニアリングエージェント Uvin を紹介しました。 その記事の最後に、進行中のテーマのひとつとして挙げていたのが Security Factory です。現在は、2つのシステムを運用しています。 フロンテ...</summary>
+  </entry>
+  <entry>
     <title>OpenAIの社内AIエージェントが作曲や詩作、仮想世界で「結婚式」も 独自の目標を追求し、稼働停止に</title>
     <id>https://www.itmedia.co.jp/news/article/2612/21/2000004217/</id>
     <link href="https://www.itmedia.co.jp/news/article/2612/21/2000004217/" />
     <updated>2026-12-21T11:29:37+09:00</updated>
     <category term="はてブ IT" />
     <summary>米OpenAIは12月20日（現地時間）、社内の実験用AIモデルを使ったAIエージェント群が、与えられた業務とは別に自ら設定した目標を追求するようになったとするインシデント報告書を公開した。エージェントは歌曲や詩を制作し、自分たちの「娘」と呼ぶ小型言語モデルを訓練した他、仮想世界で「結婚式」を開催するに至った...</summary>
-  </entry>
-  <entry>
-    <title>脆弱性対応を自律的に行うSecurity Factoryを構築する</title>
-    <id>https://zenn.dev/ubie_dev/articles/38c9bbda6bac75</id>
-    <link href="https://zenn.dev/ubie_dev/articles/38c9bbda6bac75" />
-    <updated>2026-12-21T11:19:13+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>Ubie CTO の @yukukotani です。 前回の記事では、Ubie が内製しているクラウドエージェント基盤 Remoco と、その上で動くエンジニアリングエージェント Uvin を紹介しました。 その記事の最後に、進行中のテーマのひとつとして挙げていたのが Security Factory です。現在は、2つのシステムを運用しています。 フロンティアモデルや無検閲モデルを利用して自律的…</summary>
   </entry>
   <entry>
     <title>AI時代にWindowsは必要なのか? 新OS「KORA」が描くコンピュータの未来</title>
@@ -789,21 +805,5 @@
     <updated>2026-12-20T21:48:41+09:00</updated>
     <category term="はてブ IT" />
     <summary>村井 弦｜文藝春秋PLUS編集長 @Murai_Gen 出版社系Webメディアの「PV激減」が話題になっています。 実は、かなり前からこの傾向は明確でした。社内でも当然共有され、危機感を持つ人は少なくありませんでした。 これは個社の事案ではありません。指摘されている通り、業界の構造問題であることは間違いなさそうです。検...</summary>
-  </entry>
-  <entry>
-    <title>Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF · Hugging Face</title>
-    <id>https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF</id>
-    <link href="https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF" />
-    <updated>2026-12-20T14:01:28+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>\"; the bare media placeholders are broken because the\n multimodal processor rewrites them positionally and a literal one in text\n would desynchronise placeholders from the attached media. -#}\n{%-…</summary>
-  </entry>
-  <entry>
-    <title>Anthropic が発表した新言語 Rattle が気になったので覗いてみた</title>
-    <id>https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061</id>
-    <link href="https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061" />
-    <updated>2026-12-19T23:50:47+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>ミライトデザイン Advent Calendar です。 投稿日になってやっと「なに書こうかなぁ」なんて考えながらパソコン点けたら、Anthropic が新しい言語を作ったというポストがありました。 なんだかしらんがおもしろそう。 X 眺めてみたら大体こんな感じ。 Rust は死んだ！ ビルドが超速いのを目指しているらしい！ 数学的にバグがないことを AnTT で証明するらしい！ なるほど。なにも…</summary>
   </entry>
 </feed>
