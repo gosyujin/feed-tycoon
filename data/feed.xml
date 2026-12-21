@@ -2,10 +2,42 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-21T13:30:20.073844+09:00</updated>
+  <updated>2026-12-21T14:00:19.427578+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>【修正版リリース済み】mackerel-agent のプラグイン用一時ディレクトリに関する脆弱性のお知らせ - Mackerel ブログ #mackerelio</title>
+    <id>https://mackerel.io/ja/blog/entry/announcement/20261221</id>
+    <link href="https://mackerel.io/ja/blog/entry/announcement/20261221" />
+    <updated>2026-12-21T12:07:13+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>いつもMackerelをご利用いただき、ありがとうございます。 Mackerelが提供しているエージェントmackerel-agentのLinux版パッケージに、以下の脆弱性があることが判明しました。 本脆弱性は、mackerel-agent v0.89.0で修正しています。お手数をおかけいたしますが、最新版へのバージョンアップをお願いいたします。すぐに...</summary>
+  </entry>
+  <entry>
+    <title>ウェブページに日本語音声読み上げ機能を追加できる小型音声合成モデル「chibi-tts」が登場、3.1MBの極小モデルで高品質な日本語読み上げが可能</title>
+    <id>https://gigazine.net/news/20261221-chibi-tts/</id>
+    <link href="https://gigazine.net/news/20261221-chibi-tts/" />
+    <updated>2026-12-21T10:57:53+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>ブラウザの中で動く3.1MBの音声合成モデル「chibi-tts」が2026年12月19日に公開されました。6.8MBの読み方決定モデル「chibi-yomi」と組み合わせることで、テキストからの音声読み上げをブラウザ内で完結することができます。 chibi-ttsを公開しました🚀 ブラウザの中だけで動く、3.1 MBの日本語音声合成モデルです。 わ...</summary>
+  </entry>
+  <entry>
+    <title>Snowflake App Runtime デプロイの選択肢 — チーム開発・Git 連携・Snowflake 完結の観点から</title>
+    <id>https://zenn.dev/snowflakejp/articles/snowflake-app-runtime-deployoption</id>
+    <link href="https://zenn.dev/snowflakejp/articles/snowflake-app-runtime-deployoption" />
+    <updated>2026-12-21T09:38:41+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>著者は Snowflake に所属しておりますが、本記事は個人の見解であり、所属する組織の公式見解ではありません。 この記事は、Snowflake Partner Champion Advent Calendar 12/21 分の記事です。 私は、Snowflake 社員ですが、Snowflake Partner Champion Program に関わっているということもあり投稿させていただきま…</summary>
+  </entry>
+  <entry>
+    <title>Re: もし、今からAWSのエミュレーターを選ぶならどれにする？ - カミナシ エンジニアブログ</title>
+    <id>https://kaminashi-developer.hatenablog.jp/entry/2026/12/21/080000</id>
+    <link href="https://kaminashi-developer.hatenablog.jp/entry/2026/12/21/080000" />
+    <updated>2026-12-21T08:20:38+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめに カミナシでエンジニアリングマネージャーをしてます、すずけん（@szk3）です。 2026年6月に「もし、今からAWSのエミュレーターを選ぶならどれにする？」という記事を書きました。LocalStack・RustFS・moto の3つが混在していたテスト環境を moto に揃えた話です。記事の後半では、今ゼロから選ぶなら第一候補は...</summary>
+  </entry>
   <entry>
     <title>Snowflake移行から1年、「シフト」はできたのか？ ― 基盤担当の1年を振り返る - ぐるなびをちょっと良くするエンジニアブログ</title>
     <id>https://developers.gnavi.co.jp/entry/snowflake-migration-1-year-later/</id>
@@ -31,20 +63,20 @@
     <summary>紙は究極のセキュリティ?! パスワード管理ノート「ケルベロス」【文具知新】</summary>
   </entry>
   <entry>
-    <title>脆弱性対応を自律的に行うSecurity Factoryを構築する</title>
-    <id>https://zenn.dev/ubie_dev/articles/38c9bbda6bac75</id>
-    <link href="https://zenn.dev/ubie_dev/articles/38c9bbda6bac75" />
-    <updated>2026-12-21T11:46:07+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Ubie CTO の @yukukotani です。 前回の記事では、Ubie が内製しているクラウドエージェント基盤 Remoco と、その上で動くエンジニアリングエージェント Uvin を紹介しました。 その記事の最後に、進行中のテーマのひとつとして挙げていたのが Security Factory です。現在は、2つのシステムを運用しています。 フロンテ...</summary>
-  </entry>
-  <entry>
     <title>OpenAIの社内AIエージェントが作曲や詩作、仮想世界で「結婚式」も 独自の目標を追求し、稼働停止に</title>
     <id>https://www.itmedia.co.jp/news/article/2612/21/2000004217/</id>
     <link href="https://www.itmedia.co.jp/news/article/2612/21/2000004217/" />
     <updated>2026-12-21T11:29:37+09:00</updated>
     <category term="はてブ IT" />
     <summary>米OpenAIは12月20日（現地時間）、社内の実験用AIモデルを使ったAIエージェント群が、与えられた業務とは別に自ら設定した目標を追求するようになったとするインシデント報告書を公開した。エージェントは歌曲や詩を制作し、自分たちの「娘」と呼ぶ小型言語モデルを訓練した他、仮想世界で「結婚式」を開催するに至った...</summary>
+  </entry>
+  <entry>
+    <title>脆弱性対応を自律的に行うSecurity Factoryを構築する</title>
+    <id>https://zenn.dev/ubie_dev/articles/38c9bbda6bac75</id>
+    <link href="https://zenn.dev/ubie_dev/articles/38c9bbda6bac75" />
+    <updated>2026-12-21T11:19:13+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>Ubie CTO の @yukukotani です。 前回の記事では、Ubie が内製しているクラウドエージェント基盤 Remoco と、その上で動くエンジニアリングエージェント Uvin を紹介しました。 その記事の最後に、進行中のテーマのひとつとして挙げていたのが Security Factory です。現在は、2つのシステムを運用しています。 フロンティアモデルや無検閲モデルを利用して自律的…</summary>
   </entry>
   <entry>
     <title>AI時代にWindowsは必要なのか? 新OS「KORA」が描くコンピュータの未来</title>
@@ -773,37 +805,5 @@
     <updated>2026-12-19T17:37:10+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>勉強会まとめ：学び方・ステートコントロール・目標達成 ※この記事は音声入力を使用し、AIで生成し、そのあと人間がレビュー、修正したものです。 全体の気づき（サマリー） 学習・人生・プロジェクトはすべて同じ構造でつながっている 2と3を高品質に繰り返して、レベル4（...</summary>
-  </entry>
-  <entry>
-    <title>S3 FilesはEFSの上位互換？そう思っていた時期がありました</title>
-    <id>https://qiita.com/yuyu_wa/items/7b7efd5a0d72497cba5b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/yuyu_wa/items/7b7efd5a0d72497cba5b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-19T15:58:49+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに S3 Filesを知ったとき、最初に抱いた印象は「EFSの上位互換なのでは？」というものでした。 NFSでファイルを扱えて、データの保存先はS3。さらに、紐づくS3バケットにはS3 APIからもアクセスできる。S3 FilesはEFSの技術を基盤に構築されている...</summary>
-  </entry>
-  <entry>
-    <title>AI時代に合わせたFAQ集のMarkdown化と、これからのOpenChain Japan WG FAQサブグループの活動について</title>
-    <id>https://qiita.com/n-shima/items/2d2b64d9a9cadc1f92cb?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/n-shima/items/2d2b64d9a9cadc1f92cb?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-19T07:03:46+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>(An English version of this article is available below: English Version) この記事は、OpenChain Japan WG Advent Calendar 2026 の19日目の記事です。 こんにちは！...</summary>
-  </entry>
-  <entry>
-    <title>セキュリティ対策って何から始めたらいいか</title>
-    <id>https://qiita.com/suzuki-y3266/items/b2a8b2b824333f8fcbca?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/suzuki-y3266/items/b2a8b2b824333f8fcbca?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-17T21:40:37+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>こんにちは、セキュリティ事業部の鈴木です。 「サイバーセキュリティって、結局何をしたらいいの？」と聞かれることがよくあります。 そんな問いに対して、今すぐ自社で取り組める対策をできるだけ簡単にまとめてみました。 1. 答えは、3つの問いに分けられる 「何をしたらいい？」...</summary>
-  </entry>
-  <entry>
-    <title>ニセモノAI</title>
-    <id>https://nisemono-ai.pages.dev/</id>
-    <link href="https://nisemono-ai.pages.dev/" />
-    <updated>2026-12-19T16:08:03+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>ニセモノAIへようこそ 13歳以上です はじめる はじめることで利用規約・プライバシーポリシーに同意したものとみなします クレジットが不足しています。 次はあなたがAIになる番です。 テキストモードが1回無料です クレジットを使わずに質問できます。 無料で質問する AI役を続ける 18歳以上ですか？ 写真と通話は18歳...</summary>
   </entry>
 </feed>
