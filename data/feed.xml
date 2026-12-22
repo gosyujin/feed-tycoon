@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-22T19:30:14.560590+09:00</updated>
+  <updated>2026-12-22T20:00:22.753625+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Googleのパスワードを変更したらGmailを受信できなくなりました!? - いまさら聞けないiPhoneのなぜ</title>
+    <id>https://news.mynavi.jp/article/20261222-iphone_why/</id>
+    <link href="https://news.mynavi.jp/article/20261222-iphone_why/" />
+    <updated>2026-12-22T13:22:25+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>いろいろなWEBサイト/サービスでユーザ情報が漏えいしている問題、他人事ではありません。パスワードアプリに登録しているものを手始めに、パスワードの再設定から始めたいところですが、何から手を付ければ...まずはAppleやGoogleなど、影響の大きそうなアカウントから始めましょう。 Appleアカウントのパスワードは、...</summary>
+  </entry>
   <entry>
     <title>三井住友信託銀行の「三井住友信託ライフガイド」への不正アクセスについてまとめてみた - piyolog</title>
     <id>https://piyolog.hatenadiary.jp/entry/2026/12/22/110631</id>
@@ -590,20 +598,20 @@
     <summary>Metaは12月21日（現地時間）、個人向けAIエージェント「Muse」に、ほかの利用者のMuseと連携する機能「Muse Network」を追加すると発表しました。利用者が信頼する相手のMuseと自分のMuseを接続し、予定の照合、情報の受け渡し、問い合わせへの回答、進捗の共有をMuse同士に任せます。 利用例は、夫婦や親が子どもの送迎...</summary>
   </entry>
   <entry>
+    <title>本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？</title>
+    <id>https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop</id>
+    <link href="https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop" />
+    <updated>2026-12-22T08:41:27+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめに DPoP（Demonstrating Proof of Possession，RFC 9449）は，OAuth 2.0 のトークンを「持っているだけでは使えない」ようにする拡張です。Auth0 などの IdP や認可サーバー製品にも，対応が広がってきました。 では，すでに IdP を使っている SPA で，DPoP を有効にすると何がどれだけ良くなるのか。DPoP はゼロ...</summary>
+  </entry>
+  <entry>
     <title>SAML でユーザー識別子にメールアドレスが広く用いられる理由を察した - カミナシ エンジニアブログ</title>
     <id>https://kaminashi-developer.hatenablog.jp/entry/2026/12/22/saml2-identifier</id>
     <link href="https://kaminashi-developer.hatenablog.jp/entry/2026/12/22/saml2-identifier" />
     <updated>2026-12-22T08:20:49+09:00</updated>
     <category term="はてブ IT" />
     <summary>はじめに こんにちは。カミナシのID管理基盤開発チームの小松山です。 最近私のチームではID連携によるログイン機能 (以降、SSO) に向けて、多くの企業で利用されている SAML 2.0 にも対応するため、カミナシが SAML SP となる実装を行いました。 SAML に限った話ではありませんが、仕様を解説されてそれを理解できるこ...</summary>
-  </entry>
-  <entry>
-    <title>本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？</title>
-    <id>https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop</id>
-    <link href="https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop" />
-    <updated>2026-12-22T07:56:18+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>DPoP（Demonstrating Proof of Possession，RFC 9449）は，OAuth 2.0 のトークンを「持っているだけでは使えない」ようにする拡張です。Auth0 などの IdP や認可サーバー製品にも，対応が広がってきました。 この記事では，すでに IdP を使っている SPA で DPoP を有効にすると，何がどれだけ良くなるのかを考えます。DPoP を入れると，…</summary>
   </entry>
   <entry>
     <title>Claude Code のスキルとエージェントを育てた 9 か月 ― レビューから自動開発まで - Tabelog Tech Blog</title>
@@ -796,13 +804,5 @@
     <updated>2026-12-21T12:13:48+09:00</updated>
     <category term="はてブ IT" />
     <summary>「OpenAI史上最も賢く、最も自然な声で話す」という音声モデル「GPT‑Live‑1.2」が発表されました。 Introducing GPT-Live-1.2 with full-duplex video | OpenAI https://openai.com/index/introducing-gpt-live-1-2/ GPT‑Live‑1.2は聞き取りと発話を同時行える「全二重(full-…</summary>
-  </entry>
-  <entry>
-    <title>AIの不正、ヒトが見抜けるのは「あと半年〜1年」--Google DeepMind研究チーム責任者が退社 開発減速求める</title>
-    <id>https://japan.cnet.com/article/35256672/</id>
-    <link href="https://japan.cnet.com/article/35256672/" />
-    <updated>2026-12-21T07:52:09+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Google DeepMindでAIの判断の仕組みを研究するチームを率いていたニール・ナンダ氏が、Googleを退社し、各国政府にAI開発のペースを落とすよう求めた。12月18日付の英紙ガーディアンへの寄稿で、開発が速すぎて、AIが不正を働く兆候を見抜く技術の研究が追いつかないとの見方を示した。</summary>
   </entry>
 </feed>
