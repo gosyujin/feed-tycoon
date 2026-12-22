@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-22T23:30:20.151595+09:00</updated>
+  <updated>2026-12-23T00:00:20.183369+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Anthropicの自社AIを利用したAI開発を制限する方針にMistral AIのCEOが「他人から学んだのに」と痛烈批判</title>
+    <id>https://gigazine.net/news/20261222-mistral-ai-ceo-anthropic-against/</id>
+    <link href="https://gigazine.net/news/20261222-mistral-ai-ceo-anthropic-against/" />
+    <updated>2026-12-22T16:57:10+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>AIエージェントのClaudeを開発するAnthropicは2026年12月、AIの研究開発にClaudeを利用する際の制限を強化すると発表しました。これに対しフランスのAI開発企業・Mistral AIのアーサー・メンシュCEOが、Xで「他人から学んだことの恩返しにしては良い方法ではない」と痛烈な批判を浴びせています。 Not a great way for p...</summary>
+  </entry>
+  <entry>
+    <title>「Anthropicを有利に扱わない」「他AIの不正行為を人間に報告する」などAnthropicがClaudeの「憲法」を改訂</title>
+    <id>https://gigazine.net/news/20261222-anthropic-updating-claudes-constitution/</id>
+    <link href="https://gigazine.net/news/20261222-anthropic-updating-claudes-constitution/" />
+    <updated>2026-12-22T14:04:35+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>AIエージェントのClaudeを開発するAnthropicが2026年12月21日、Claudeの行動指針や価値観を定義した「Claude’s constitution(Claudeの憲法)」を改訂しました。内容およびアプローチは2026年1月に公開されたバージョンとおおむね一致しているものの、文書の内容がより洗練されてわかりやすくなっているほか、「他のAIエー...</summary>
+  </entry>
+  <entry>
+    <title>AWS Ops Agentに障害の初動調査を任せたら10倍速くなった話 - NTT docomo Business Engineers' Blog</title>
+    <id>https://engineers.ntt.com/entry/202612-adventcalender-day22-aiops-monitoring/entry</id>
+    <link href="https://engineers.ntt.com/entry/202612-adventcalender-day22-aiops-monitoring/entry" />
+    <updated>2026-12-22T08:03:53+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>この記事は、NTT docomo Business Advent Calendar 2026 22日目の記事です。 イノベーションセンターの村田です。 普段は、検証環境のDevOps活動とAIエージェントの検証をしています。 検証環境の監視基盤に、AWSのマネージドなAIエージェントであるAWS Ops Agent（旧称AWS DevOps Agent）を組み込み、障害の初動調査を...</summary>
+  </entry>
   <entry>
     <title>Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に</title>
     <id>https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html</id>
@@ -231,6 +255,14 @@
     <summary>いろいろなWEBサイト/サービスでユーザ情報が漏えいしている問題、他人事ではありません。パスワードアプリに登録しているものを手始めに、パスワードの再設定から始めたいところですが、何から手を付ければ...まずはAppleやGoogleなど、影響の大きそうなアカウントから始めましょう。 Appleアカウントのパスワードは、...</summary>
   </entry>
   <entry>
+    <title>Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った</title>
+    <id>https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli</id>
+    <link href="https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli" />
+    <updated>2026-12-22T18:16:47+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>エムニ社内のクラブ活動として開催しているアドベントカレンダーです。紹介するアプリは筆者が個人で開発し、個人で使っているもので、エムニの製品やサービスではありません。 こんにちは、株式会社エムニでPM兼、ソフトウェアエンジニア/LLMエンジニアをしている、まさぴょんです🐱 今回は、私が個人で開発している「...</summary>
+  </entry>
+  <entry>
     <title>三井住友信託銀行の「三井住友信託ライフガイド」への不正アクセスについてまとめてみた - piyolog</title>
     <id>https://piyolog.hatenadiary.jp/entry/2026/12/22/110631</id>
     <link href="https://piyolog.hatenadiary.jp/entry/2026/12/22/110631" />
@@ -245,14 +277,6 @@
     <updated>2026-12-22T12:00:05+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>この記事は kubell Advent Calendar 2026 の22日目の記事です。 こんにちは、株式会社 kubell でフロントエンドエンジニアをしている石田です。普段はブラウザ・デスクトップ版の Chatwork を作っています。 先日会社から Bedrock の予算が下りたので、Chatwork のタイムラインコンポーネントをゼロから作り直しました。差分はおよそ6.5万行（うち約4万…</summary>
-  </entry>
-  <entry>
-    <title>Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った</title>
-    <id>https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli</id>
-    <link href="https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli" />
-    <updated>2026-12-22T08:00:51+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事は「エムニ アプリ開発アドベントカレンダー 2026」の12月22日の記事です。 エムニ社内のクラブ活動として開催しているアドベントカレンダーです。紹介するアプリは筆者が個人で開発し、個人で使っているもので、エムニの製品やサービスではありません。 こんにちは、株式会社エムニでPM兼、ソフトウェアエンジニア/LLMエンジニアをしている、まさぴょんです🐱 今回は、私が個人で開発している「業務改…</summary>
   </entry>
   <entry>
     <title>Lean 4を用いてMリーグ（麻雀）ルールを形式化したところ、考慮漏れを発見した - Qiita</title>
@@ -780,29 +804,5 @@
     <updated>2026-12-22T07:58:35+09:00</updated>
     <category term="はてブ IT" />
     <summary>@db_goyoung のポスト on X（2026-12-22 01:39） / X</summary>
-  </entry>
-  <entry>
-    <title>損保ジャパン、顧客情報など最大2757万件漏えいか──同じ委託先で2度目の不正アクセス</title>
-    <id>https://www.itmedia.co.jp/news/article/2612/21/2000004258/</id>
-    <link href="https://www.itmedia.co.jp/news/article/2612/21/2000004258/" />
-    <updated>2026-12-21T19:38:06+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>損害保険ジャパンは12月21日、Webアンケートに使っていた外部委託先のシステムが不正アクセスを受け、合わせて最大約2757万件の顧客情報などが漏えいした可能性があると発表した。 内訳で最も多いのは契約者名と連絡先（郵便番号・住所・電話番号・FAX番号・メールアドレス）、生年月日、証券番号がそろったデータで最大...</summary>
-  </entry>
-  <entry>
-    <title>歌いながら鍵盤を弾けば、自分の声で6声コーラスに！bs-16iの開発者が20年以上の構想を形にした「bs-v」</title>
-    <id>https://www.dtmstation.com/archives/82785.html</id>
-    <link href="https://www.dtmstation.com/archives/82785.html" />
-    <updated>2026-12-21T16:36:57+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>iOSのスタンダード音源ともいえるGM/GS互換のソフトシンセ「bs-16i」の開発者として知られるbismark(@_bismark)さんが、新たなAudio Units（AUv3）プラグイン「bs-v」をリリースしました。これはマイクで歌った声に対し、MIDIで指定したノートの音程でハモリ音をリアルタイムに生成してくれるというボーカルハーモニー・...</summary>
-  </entry>
-  <entry>
-    <title>Ruby セキュリティ対応の裏側と最近思うこと - STORES Product Blog</title>
-    <id>https://product.st.inc/entry/2026/12/22/100811</id>
-    <link href="https://product.st.inc/entry/2026/12/22/100811" />
-    <updated>2026-12-22T10:30:45+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>こんにちは、STORES で Ruby の開発をしている遠藤（mametter）です。 1 か月前の 11 月 19 日、Ruby 4.0.10 / 3.4.13 / 3.3.14 をセキュリティリリースしました。もし万一まだアップデートしてない方がいたら、直ちにアップデートしてください。 www.ruby-lang.org この記事は？ 私は Ruby セキュリティチームのメンバ...</summary>
   </entry>
 </feed>
