@@ -2,10 +2,42 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-22T10:32:47.045807+09:00</updated>
+  <updated>2026-12-22T11:00:15.820847+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Ruby セキュリティ対応の裏側と最近思うこと - STORES Product Blog</title>
+    <id>https://product.st.inc/entry/2026/12/22/100811</id>
+    <link href="https://product.st.inc/entry/2026/12/22/100811" />
+    <updated>2026-12-22T10:30:45+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>こんにちは、STORES で Ruby の開発をしている遠藤（mametter）です。 1 か月前の 11 月 19 日、Ruby 4.0.10 / 3.4.13 / 3.3.14 をセキュリティリリースしました。もし万一まだアップデートしてない方がいたら、直ちにアップデートしてください。 www.ruby-lang.org この記事は？ 私は Ruby セキュリティチームのメンバ...</summary>
+  </entry>
+  <entry>
+    <title>「Muse」同士がつながる「Muse Network」発表、家族や同僚と予定を調整 共有範囲は相手ごとに設定 | テクノエッジ TechnoEdge</title>
+    <id>https://www.techno-edge.net/article/2026/12/22/6092.html</id>
+    <link href="https://www.techno-edge.net/article/2026/12/22/6092.html" />
+    <updated>2026-12-22T10:21:25+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Metaは12月21日（現地時間）、個人向けAIエージェント「Muse」に、ほかの利用者のMuseと連携する機能「Muse Network」を追加すると発表しました。利用者が信頼する相手のMuseと自分のMuseを接続し、予定の照合、情報の受け渡し、問い合わせへの回答、進捗の共有をMuse同士に任せます。 利用例は、夫婦や親が子どもの送迎...</summary>
+  </entry>
+  <entry>
+    <title>本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？</title>
+    <id>https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop</id>
+    <link href="https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop" />
+    <updated>2026-12-22T08:41:27+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめに DPoP（Demonstrating Proof of Possession，RFC 9449）は，OAuth 2.0 のトークンを「持っているだけでは使えない」ようにする拡張です。Auth0 などの IdP や認可サーバー製品にも，対応が広がってきました。 では，すでに IdP を使っている SPA で，DPoP を有効にすると何がどれだけ良くなるのか。DPoP はゼロ...</summary>
+  </entry>
+  <entry>
+    <title>SAML でユーザー識別子にメールアドレスが広く用いられる理由を察した - カミナシ エンジニアブログ</title>
+    <id>https://kaminashi-developer.hatenablog.jp/entry/2026/12/22/saml2-identifier</id>
+    <link href="https://kaminashi-developer.hatenablog.jp/entry/2026/12/22/saml2-identifier" />
+    <updated>2026-12-22T08:20:49+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめに こんにちは。カミナシのID管理基盤開発チームの小松山です。 最近私のチームではID連携によるログイン機能 (以降、SSO) に向けて、多くの企業で利用されている SAML 2.0 にも対応するため、カミナシが SAML SP となる実装を行いました。 SAML に限った話ではありませんが、仕様を解説されてそれを理解できるこ...</summary>
+  </entry>
   <entry>
     <title>Claude Code のスキルとエージェントを育てた 9 か月 ― レビューから自動開発まで - Tabelog Tech Blog</title>
     <id>https://tech-blog.tabelog.com/entry/advent-calendar-20261222</id>
@@ -773,37 +805,5 @@
     <updated>2026-12-20T19:11:56+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>こんにちは、SODAでPdMをしているJunkiといいます。 皆さんはどんなスマートグラスを使って仕事をしていますか？ 私はEven Realitiesの「Even G2」を使っています。 スマートグラスが人類の生活に不可欠なものになることは、もはや避けられない未来だと考えています。 新しい製品が出るたびに気になってしまい、気づけば自宅にはEven G2、Rokid Glasses、Ray-Ban…</summary>
-  </entry>
-  <entry>
-    <title>AI時代のGoにおける静的解析ツールの民主化とこれから</title>
-    <id>https://zenn.dev/tenntenn/articles/govet-selfservice</id>
-    <link href="https://zenn.dev/tenntenn/articles/govet-selfservice" />
-    <updated>2026-12-20T17:35:57+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事は、JP_Google Developer Experts Advent Calendar 2026 20日目の記事です。 昨日はsoundTrickerさんのAntigravityを使って趣味で半年程度で20本ぐらいゲーム作ったので知見をだらだら書くよでした。 Google Developer Expert（Go）のtenntennです。Goで静的解析ツールを開発することが好きで、個人で…</summary>
-  </entry>
-  <entry>
-    <title>AIに方針を示すだけで、業務の合間に全文検索エンジンを自作できた話 ── カラムナーDBの「読み飛ばし」から着想したS3+Lambda向け全文検索エンジン設計</title>
-    <id>https://qiita.com/m0hashi/items/e66b8708930bd5eabbb2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/m0hashi/items/e66b8708930bd5eabbb2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-20T07:11:01+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>この記事はニッセイ情報テクノロジーPS事業推進室 アドベントカレンダー2026の20日目の記事になります。 AIに方針を示すだけで、業務の合間に全文検索エンジンを自作できた話 ── カラムナーDBの「読み飛ばし」から着想したS3+Lambda向け設計 少し前まで、「...</summary>
-  </entry>
-  <entry>
-    <title>「売り切り型」から「運用型」へ。コンシューマーQA出身者がモバイルの現場で活かせる視点</title>
-    <id>https://qiita.com/irom_qa/items/3372c3664e578a738eac?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/irom_qa/items/3372c3664e578a738eac?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-20T07:08:10+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>◆はじめに みなさんこんにちは。 記事を開いていただきありがとうございます。 私は前職でコンシューマーゲームのQAを約3年間経験した後、モバイルゲームのQAに転職しました。 ゲームを作るという目的は同じでも「売り切り型」のコンシューマーゲームと「運用型」のモバイルゲームで...</summary>
-  </entry>
-  <entry>
-    <title>AIにDBを調査させる前にやるべきログ設計</title>
-    <id>https://qiita.com/azifly/items/7f2e0187eb80a6dda076?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/azifly/items/7f2e0187eb80a6dda076?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-20T07:04:40+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>この記事はSEIYU&amp;TRIAL Advent Calendar 2026の20日目の記事です。 https://qiita.com/advent-calendar/2026/trial-seiyu 自己紹介 2025年9月入社のトライアルテクノロジー IT Infras...</summary>
   </entry>
 </feed>
