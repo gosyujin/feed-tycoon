@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-23T18:30:19.606990+09:00</updated>
+  <updated>2026-12-23T19:00:19.132141+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>グリグリ動かせる360度画像を生成できるAI「Iris-360」が登場、ローカルで実行可能なオープンウェイトモデル</title>
+    <id>https://gigazine.net/news/20261223-iris-360-image-generative-ai/</id>
+    <link href="https://gigazine.net/news/20261223-iris-360-image-generative-ai/" />
+    <updated>2026-12-23T12:58:06+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>アメリカとスペインに拠点を置くAI企業のSperidlabsが360度画像生成モデル「Iris-360」を公開しました。テキストや画像を入力して360度グリグリ動かせる画像を生成できます。 Iris-360 · Speridlabs https://speridlabs.com/research/iris-360 Iris-360を無料で実行できるウェブアプリが以下のリンク先で公開されている...</summary>
+  </entry>
+  <entry>
+    <title>「形式検証の最前線」に行ってきたメモ - ashiato45の日記</title>
+    <id>https://ashiato45.hatenablog.jp/entry/2026/12/23/022808</id>
+    <link href="https://ashiato45.hatenablog.jp/entry/2026/12/23/022808" />
+    <updated>2026-12-23T07:35:24+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>これは何？ 2026年12月19-20日に東京市ヶ谷で行われた、「形式検証の最前線」というイベントにいってきたメモです。 group-mmm.org 2026年秋～冬にLean+LLMによるリーマン予想の証明が行われたことに端を発し、プログラムの振舞の性質に数学的保証を与える「形式手法」が妙にバズり始めました。 「形式検証の最前線」の...</summary>
+  </entry>
   <entry>
     <title>急成長の「Muse」、気になるマネタイズは後回し。Metaが語った日本戦略</title>
     <id>https://pc.watch.impress.co.jp/docs/news/2167342.html</id>
@@ -199,6 +215,14 @@
     <summary>こんにちは、SESのさとこです。 ただ今育休をいただいておりまして、👶を愛でつつ子育てに奮闘しつつ、普段はなかなかできない勉強や復習を細々と頑張っています。 この記事では、AI初心者の私が Metaの個人エージェント「Muse」 を使い始めて、「AIって質問に答えてくれるだ...</summary>
   </entry>
   <entry>
+    <title>普段使っている Mac に CI 用のユーザを作り、裏で GitHub Actions の self-hosted runner を動かす</title>
+    <id>https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user</id>
+    <link href="https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user" />
+    <updated>2026-12-23T15:40:03+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>課題 GitHub Actions の macOS runner は実行単価が高く、PR ごとにビルドやテストを回すと CI の費用がかさみます。ビルドやテストの頻度を維持しながら、CI の費用を抑える方法はないでしょうか。 解決策 普段使っている Mac で GitHub Actions の self-hosted runner を動かします。ただし、普段の開発で使う認証情報...</summary>
+  </entry>
+  <entry>
     <title>AI毛澤東大跳〈INMU KING〉 遭中國全面封殺 - 國際 - 自由時報電子報</title>
     <id>https://news.ltn.com.tw/news/world/breakingnews/5680503</id>
     <link href="https://news.ltn.com.tw/news/world/breakingnews/5680503" />
@@ -213,14 +237,6 @@
     <updated>2026-12-23T14:08:17+09:00</updated>
     <category term="はてブ IT" />
     <summary>Meta味澤氏が語る「Muse」、日本上陸2か月で異例の急成長 freeeや一休.comなど7社と新規連携、最新機能と安全設計を解説</summary>
-  </entry>
-  <entry>
-    <title>普段使っている Mac に CI 用のユーザを作り、裏で GitHub Actions の self-hosted runner を動かす</title>
-    <id>https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user</id>
-    <link href="https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user" />
-    <updated>2026-12-23T07:53:52+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>GitHub Actions の macOS runner は実行単価が高く、PR ごとにビルドやテストを回すと CI の費用がかさみます。ビルドやテストの頻度を維持しながら、CI の費用を抑える方法はないでしょうか。 普段使っている Mac で GitHub Actions の self-hosted runner を動かします。ただし、普段の開発で使う認証情報や作業ファイルを CI から分ける…</summary>
   </entry>
   <entry>
     <title>AIによるブラックボックステストで品質は保てるのか？ 業務で使って見えた、人とAIの役割分担 - RAKUS Developers Blog | ラクス エンジニアブログ</title>
@@ -327,7 +343,7 @@
     <summary>国産ファイル暗号化ソフト「アタッシェケース5」が正式版に ～耐量子暗号、脱PPAPなどの新要素／「.NET 10」ベースでWindows/macOSの両方に対応</summary>
   </entry>
   <entry>
-    <title>文章の要約にAIをほとんど使わない生徒、ほぼ毎日使う生徒より読解力で平均60点高く 因果関係は不明</title>
+    <title>文章の要約にAIをほとんど使わない生徒、ほぼ毎日使う生徒より読解力で平均60点高く 因果は断定できず</title>
     <id>https://japan.cnet.com/article/35256826/</id>
     <link href="https://japan.cnet.com/article/35256826/" />
     <updated>2026-12-23T13:17:55+09:00</updated>
@@ -789,21 +805,5 @@
     <updated>2026-12-23T01:02:41+09:00</updated>
     <category term="はてブ IT" />
     <summary>Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? PySpaアドベントカレンダー2026のエントリーです。1行でまとめると、起動時間も消費メモリもストレージ消費も既存のエンジンよりも1桁小さい…</summary>
-  </entry>
-  <entry>
-    <title>怠っていたAWSのキャッチアップをre:Inventの季節に再開したら、コスト最適化につながった - カミナシ エンジニアブログ</title>
-    <id>https://kaminashi-developer.hatenablog.jp/entry/2026/12/23/s3-cloudfront-cost-optimization</id>
-    <link href="https://kaminashi-developer.hatenablog.jp/entry/2026/12/23/s3-cloudfront-cost-optimization" />
-    <updated>2026-12-23T08:41:36+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>こんにちは、カミナシ レポートの開発をしている takagi（@tkg_216）です。 はじめに S3とCloudFrontのコスト最適化をしました。それぞれの費用に対して、S3は約3割、CloudFrontは約7割の効果があります。きっかけは、途切れていたAWSのWhat's Newを読む習慣を再開したことでした。この記事では、再開した経緯、S3とClou...</summary>
-  </entry>
-  <entry>
-    <title>AIが「自ら進化」、開発で人間不要に 2027年夏にアンソロピック計画 - 日本経済新聞</title>
-    <id>https://www.nikkei.com/article/DGXZQOGN22CNC0S6A221C2000000/</id>
-    <link href="https://www.nikkei.com/article/DGXZQOGN22CNC0S6A221C2000000/" />
-    <updated>2026-12-23T07:24:42+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>【シリコンバレー=山田遼太郎】人工知能（AI）が自ら能力を高め、進化する未来が迫っている。米アンソロピックは2027年夏にも技術が実現するとの内部計画を持っていると報じられた。AIの規制や安全策が間に合わず、人間の手を離れる恐れもある。英紙フィナンシャル・タイムズ（FT）は22日、アンソロピック社内で27年夏に...</summary>
   </entry>
 </feed>
