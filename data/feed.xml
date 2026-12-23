@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-23T21:30:30.335550+09:00</updated>
+  <updated>2026-12-23T22:00:21.104686+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>SpaceX、宇宙船とブースターを初めて両方キャッチ 完全再利用へ前進</title>
+    <id>https://www.watch.impress.co.jp/docs/news/2167248.html</id>
+    <link href="https://www.watch.impress.co.jp/docs/news/2167248.html" />
+    <updated>2026-12-23T13:56:28+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>SpaceX、宇宙船とブースターを初めて両方キャッチ 完全再利用へ前進</summary>
+  </entry>
+  <entry>
+    <title>Security incident of 19–20 December 2026</title>
+    <id>https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/</id>
+    <link href="https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/" />
+    <updated>2026-12-23T02:26:48+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>On 19 and 20 December 2026, an attacker gained unauthorized access to part of W3C’s internal infrastructure. We detected the intrusion on 20 December, cut off the attacker’s access the same day, and h…</summary>
+  </entry>
   <entry>
     <title>【速報】ジャックスで免許証やマイナカード画像流出</title>
     <id>https://www.47news.jp/15423359.html</id>
@@ -343,14 +359,6 @@
     <summary>こんにちは、SESのさとこです。 ただ今育休をいただいておりまして、👶を愛でつつ子育てに奮闘しつつ、普段はなかなかできない勉強や復習を細々と頑張っています。 この記事では、AI初心者の私が Metaの個人エージェント「Muse」 を使い始めて、「AIって質問に答えてくれるだ...</summary>
   </entry>
   <entry>
-    <title>普段使っている Mac に CI 用のユーザを作り、裏で GitHub Actions の self-hosted runner を動かす</title>
-    <id>https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user</id>
-    <link href="https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user" />
-    <updated>2026-12-23T15:40:03+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>課題 GitHub Actions の macOS runner は実行単価が高く、PR ごとにビルドやテストを回すと CI の費用がかさみます。ビルドやテストの頻度を維持しながら、CI の費用を抑える方法はないでしょうか。 解決策 普段使っている Mac で GitHub Actions の self-hosted runner を動かします。ただし、普段の開発で使う認証情報...</summary>
-  </entry>
-  <entry>
     <title>AI毛澤東大跳〈INMU KING〉 遭中國全面封殺 - 國際 - 自由時報電子報</title>
     <id>https://news.ltn.com.tw/news/world/breakingnews/5680503</id>
     <link href="https://news.ltn.com.tw/news/world/breakingnews/5680503" />
@@ -365,6 +373,14 @@
     <updated>2026-12-23T14:08:17+09:00</updated>
     <category term="はてブ IT" />
     <summary>Meta味澤氏が語る「Muse」、日本上陸2か月で異例の急成長 freeeや一休.comなど7社と新規連携、最新機能と安全設計を解説</summary>
+  </entry>
+  <entry>
+    <title>普段使っている Mac に CI 用のユーザを作り、裏で GitHub Actions の self-hosted runner を動かす</title>
+    <id>https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user</id>
+    <link href="https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user" />
+    <updated>2026-12-23T07:53:52+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>GitHub Actions の macOS runner は実行単価が高く、PR ごとにビルドやテストを回すと CI の費用がかさみます。ビルドやテストの頻度を維持しながら、CI の費用を抑える方法はないでしょうか。 普段使っている Mac で GitHub Actions の self-hosted runner を動かします。ただし、普段の開発で使う認証情報や作業ファイルを CI から分ける…</summary>
   </entry>
   <entry>
     <title>AIによるブラックボックステストで品質は保てるのか？ 業務で使って見えた、人とAIの役割分担 - RAKUS Developers Blog | ラクス エンジニアブログ</title>
@@ -789,21 +805,5 @@
     <updated>2026-12-23T09:10:00+09:00</updated>
     <category term="JPCERT" />
     <summary>Hinemosに認証不備の脆弱性</summary>
-  </entry>
-  <entry>
-    <title>Weekly Report: Barracuda Email Security Gatewayに重要な機能に対する認証の欠如の脆弱性</title>
-    <id>https://www.jpcert.or.jp/wr/2026/wr261223.html#8</id>
-    <link href="https://www.jpcert.or.jp/wr/2026/wr261223.html#8" />
-    <updated>2026-12-23T09:10:00+09:00</updated>
-    <category term="JPCERT" />
-    <summary>Barracuda Email Security Gatewayに重要な機能に対する認証の欠如の脆弱性</summary>
-  </entry>
-  <entry>
-    <title>Weekly Report: Drupal coreに不適切な権限チェックの脆弱性</title>
-    <id>https://www.jpcert.or.jp/wr/2026/wr261223.html#9</id>
-    <link href="https://www.jpcert.or.jp/wr/2026/wr261223.html#9" />
-    <updated>2026-12-23T09:10:00+09:00</updated>
-    <category term="JPCERT" />
-    <summary>Drupal coreに不適切な権限チェックの脆弱性</summary>
   </entry>
 </feed>
