@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-24T00:30:22.430151+09:00</updated>
+  <updated>2026-12-24T01:00:23.243610+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>電通、社内の問い合わせ窓口をTeamsに一本化、AIエージェントが1次回答 | IT Leaders</title>
+    <id>https://it.impress.co.jp/articles/-/30158</id>
+    <link href="https://it.impress.co.jp/articles/-/30158" />
+    <updated>2026-12-23T14:06:24+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>電通（本社：東京都港区）は、IT、経理、法務、総務に分かれていた社内の問い合わせ窓口を、Microsoft Teams上に一本化した。従業員の質問にはまずAIエージェントが答え、解決しない場合は担当者に引き継ぐ。2026年10月に経理・法務・総務の窓口を稼働させ、同年11月にはグループ国内各社が使うITの窓口も移した。AIエー...</summary>
+  </entry>
   <entry>
     <title>業務委託先への不正アクセスに伴う個人情報の漏えいについて（第二報）｜ジャックス</title>
     <id>https://www.jaccs.co.jp/information/emerge/page_01242.html</id>
@@ -575,6 +583,14 @@
     <summary>こんにちは、SESのさとこです。 ただ今育休をいただいておりまして、👶を愛でつつ子育てに奮闘しつつ、普段はなかなかできない勉強や復習を細々と頑張っています。 この記事では、AI初心者の私が Metaの個人エージェント「Muse」 を使い始めて、「AIって質問に答えてくれるだ...</summary>
   </entry>
   <entry>
+    <title>普段使っている Mac に CI 用のユーザを作り、裏で GitHub Actions の self-hosted runner を動かす</title>
+    <id>https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user</id>
+    <link href="https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user" />
+    <updated>2026-12-23T15:40:03+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>課題 GitHub Actions の macOS runner は実行単価が高く、PR ごとにビルドやテストを回すと CI の費用がかさみます。ビルドやテストの頻度を維持しながら、CI の費用を抑える方法はないでしょうか。 解決策 普段使っている Mac で GitHub Actions の self-hosted runner を動かします。ただし、普段の開発で使う認証情報...</summary>
+  </entry>
+  <entry>
     <title>AI毛澤東大跳〈INMU KING〉 遭中國全面封殺 - 國際 - 自由時報電子報</title>
     <id>https://news.ltn.com.tw/news/world/breakingnews/5680503</id>
     <link href="https://news.ltn.com.tw/news/world/breakingnews/5680503" />
@@ -589,14 +605,6 @@
     <updated>2026-12-23T14:08:17+09:00</updated>
     <category term="はてブ IT" />
     <summary>Meta味澤氏が語る「Muse」、日本上陸2か月で異例の急成長 freeeや一休.comなど7社と新規連携、最新機能と安全設計を解説</summary>
-  </entry>
-  <entry>
-    <title>普段使っている Mac に CI 用のユーザを作り、裏で GitHub Actions の self-hosted runner を動かす</title>
-    <id>https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user</id>
-    <link href="https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user" />
-    <updated>2026-12-23T07:53:52+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>GitHub Actions の macOS runner は実行単価が高く、PR ごとにビルドやテストを回すと CI の費用がかさみます。ビルドやテストの頻度を維持しながら、CI の費用を抑える方法はないでしょうか。 普段使っている Mac で GitHub Actions の self-hosted runner を動かします。ただし、普段の開発で使う認証情報や作業ファイルを CI から分ける…</summary>
   </entry>
   <entry>
     <title>AIによるブラックボックステストで品質は保てるのか？ 業務で使って見えた、人とAIの役割分担 - RAKUS Developers Blog | ラクス エンジニアブログ</title>
@@ -797,13 +805,5 @@
     <updated>2026-12-23T11:01:50+09:00</updated>
     <category term="はてブ IT" />
     <summary>Googleは2026年12月21日、人間の骨格や体格、表情などを数値で調整できる3D人体モデル「GNM Body」のプレビュー版を公開しました。オープンソースで公開されており、ゲームやVR、CGアニメーションなどへの応用が期待されます。 google/GNM: An open ecosystem of parametric human models and perception stacks,…</summary>
-  </entry>
-  <entry>
-    <title>Yahoo!知恵袋、「自分で調べてください」の回答を削除 AIで検知</title>
-    <id>https://japan.cnet.com/article/35256823/</id>
-    <link href="https://japan.cnet.com/article/35256823/" />
-    <updated>2026-12-23T09:04:28+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>担当者は回答の文面だけでなく、どんな質問に対する答えかも確認する。別の例では、好きな人から返事がなくてもLINEで100回ほどメッセージを送ってしまうという人が「これってきもいですかね？」と尋ねた。これに対する「きもいというより普通に怖いですよ」という回答は、誹謗中傷に当たらないと判断した。質問者もこう...</summary>
   </entry>
 </feed>
