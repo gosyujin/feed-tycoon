@@ -2,10 +2,42 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-24T01:41:52.864514+09:00</updated>
+  <updated>2026-12-24T02:00:22.476829+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>フロントエンドテストを速くしたいならVitestの設定を見直そう</title>
+    <id>https://zenn.dev/socialplus/articles/a06277d632f76d</id>
+    <link href="https://zenn.dev/socialplus/articles/a06277d632f76d" />
+    <updated>2026-12-23T18:00:08+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>どうもこんにちは、たくびーです。 ローカルでもCIでもテストは速いほうが効率が上がりますよね？ 最近はテストの実行時間を削減することに注力しています。 今回はVitestを使ったフロントエンドのテストで大幅な時間短縮が実現したので、備忘録兼紹介として記事に残そうと思います。 テストの高速化自体は数ヶ月前に行ったものですが、現在でも通用する内容となっています。 いつも通り記事の内容はたくびー本人が書…</summary>
+  </entry>
+  <entry>
+    <title>将棋で「双方負け」になる局面があることをLean 4で証明する</title>
+    <id>https://zenn.dev/ymg_aq/articles/dd26b9afa43de4</id>
+    <link href="https://zenn.dev/ymg_aq/articles/dd26b9afa43de4" />
+    <updated>2026-12-23T18:00:07+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>将棋は、情報科学において二人零和有限確定完全情報ゲームに分類されます。2人の対局者が偶然や隠し情報のない状態で交互に手を指し、有限の手数で決着がつき、双方の得点の和は常に0になる（零和）ゲームです。 しかし、実際の将棋のルールを厳密に見ていくと、この前提が成り立たず勝敗が一意に決まらない局面、さらには「双方負け」になる局面が存在することをご存知でしょうか？ 将棋では一般に日本将棋連盟の対局規則が公…</summary>
+  </entry>
+  <entry>
+    <title>Google Search Consoleが「MCP」対応 ChatGPTやClaudeで検索流入を分析可能に</title>
+    <id>https://japan.cnet.com/article/35256859/</id>
+    <link href="https://japan.cnet.com/article/35256859/" />
+    <updated>2026-12-23T15:46:47+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>CNET Japan編集部が12月23日、グーグルのMCPサーバー（https://searchconsole.googleapis.com/mcp）に接続したところ、実際に検索データを取得できた。数値はSearch Consoleの管理画面とも一致した。 MCPに対応したことで、ChatGPTやClaudeなどのAIサービスに「先週、Google検索からの流入が最も減った記事は？」「最近...</summary>
+  </entry>
+  <entry>
+    <title>AIが攻める時代にAIで守る脆弱性対応基盤をつくる</title>
+    <id>https://speakerdeck.com/lycorptech_jp/20261217a</id>
+    <link href="https://speakerdeck.com/lycorptech_jp/20261217a" />
+    <updated>2026-12-21T21:43:48+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>2026年12月15日に開催されたAI Engineering Summit Tokyo 2026 Winterで使用した資料です。 #AIE2026_findy AIによるサイバー攻撃が加速するなか、防御側にも脆弱性対応の迅速化が求められています。本講演では、AIを活用した脆弱性対応基盤の構築…</summary>
+  </entry>
   <entry>
     <title>『マイクラ』生みの親Notch氏の無料クラフトゲーム『santasfactory』公開。「AI拒絶」から一転、“バイブコーディング”で新作を出す - AUTOMATON</title>
     <id>https://automaton-media.com/articles/newsjp/20261223-486607/</id>
@@ -773,37 +805,5 @@
     <updated>2026-12-23T09:21:34+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>この記事は DMM Data Blog Advent Calendar 2026 の23日目の記事です。 DMM.com のデータサイエンス&amp;AIグループで、レコメンドシステムの開発を担当している寺井です。 RecSys'25 で Netflix が提案していた手法を参考に、日次再学習でずれた Embedding の座標系を揃えると、Reranking モデルの精度がどう変わるのかを検証しました。…</summary>
-  </entry>
-  <entry>
-    <title>「本当にSQLが不要に」――楽天、約100のDWHをまたぐデータ活用の舞台裏 みずほは数千のAIエージェント管理へ</title>
-    <id>https://www.itmedia.co.jp/aiplus/article/2612/23/2000004311/</id>
-    <link href="https://www.itmedia.co.jp/aiplus/article/2612/23/2000004311/" />
-    <updated>2026-12-23T09:11:43+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>「本当にSQLが不要になった」――楽天グループ（以下、楽天）の大越拓氏（執行役員 AI＆Dataディビジョン AIサービス統括部 ディレクター）は米Databricksの日本法人が開催したイベントに登壇しこう述べた。 グループ内に約100あるデータウェアハウス（DWH）環境のデータを横断して使える基盤を整えた他、AIの活用で、従来...</summary>
-  </entry>
-  <entry>
-    <title>つくばチャレンジ2026活動記録 #3 ― LiDAR・IMUを用いた3次元点群地図の作成と自己位置推定 ―</title>
-    <id>https://zenn.dev/dalab/articles/710c6d302046fe</id>
-    <link href="https://zenn.dev/dalab/articles/710c6d302046fe" />
-    <updated>2026-12-23T09:02:20+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>データアナリティクスラボ株式会社 データソリューション事業部の平塚です。 私は社内のラボ1課ロボティクスチームに所属しています。今年はつくばチャレンジ2026での完走を目指し、自律走行ロボットのソフトウェア開発に取り組んできました。 オフィスでの走行テストでは、ロボットにテーブルの周りをぐるっと一周させてみました。下の映像はそのときの様子です（8倍速）。 テーブルの角を曲がると、ロボットから見た壁…</summary>
-  </entry>
-  <entry>
-    <title>Claude Opus 5.6 と Sonnet 5.6 は前のモデルから何が変わった？</title>
-    <id>https://zenn.dev/takuh/articles/afb2b6e845fd7f</id>
-    <link href="https://zenn.dev/takuh/articles/afb2b6e845fd7f" />
-    <updated>2026-12-23T00:21:15+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>2026年12月21日、Anthropic が Claude Opus 5.6 と Claude Sonnet 5.6 を同時に公開しました。前の Opus 5.5 は9月22日、Sonnet 5.5 は9月28日の公開なので、約3か月での更新です。 「数字が 0.1 増えただけなら、急いで試さなくてもよいのでは」と感じるかもしれません。ところが中身を見ると、性能はかなり伸びていて、単価は変わって…</summary>
-  </entry>
-  <entry>
-    <title>全国銀行協会、iPhoneで広告を表示しただけで不正プログラムに感染する恐れ 注意喚起</title>
-    <id>https://japan.cnet.com/article/35256797/</id>
-    <link href="https://japan.cnet.com/article/35256797/" />
-    <updated>2026-12-22T17:49:49+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>メールやSMSで偽サイトに誘導し、スマートフォンのアカウント情報や認証情報をだまし取るフィッシング詐欺も確認された。情報が漏れると、クラウドに保存したデータを見られたり、アカウントと連携するサービスやアプリを不正に使われたりする可能性がある。 不正利用が疑われる端末ではネットバンキングを使わず、銀行...</summary>
   </entry>
 </feed>
