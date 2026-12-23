@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-24T06:00:15.819966+09:00</updated>
+  <updated>2026-12-24T06:30:13.052057+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>セキュリティグループの制御をすり抜ける通信 ― DNSを介した情報漏えいリスクと対策の検証 - NTT WEST Engineers' Blog</title>
+    <id>https://engineers.ntt-west.co.jp/entry/2026/12/23/093000</id>
+    <link href="https://engineers.ntt-west.co.jp/entry/2026/12/23/093000" />
+    <updated>2026-12-23T23:14:57+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>この記事はNTTWEST Engineer's Blogアドベントカレンダー2026、23日目の記事です。 免責事項 本記事は学習目的で執筆されています。 本記事をもとに実環境へ悪用することは決して行わないでください。 また、本記事の情報は執筆時点（2026年12月）のものです。 NTT西日本 セキュリティ＆トラスト部所属の片野田です。 AW...</summary>
+  </entry>
   <entry>
     <title>PNG デコーダーを作って画像について考える</title>
     <id>https://zenn.dev/neet/articles/dcb479c6d0fd40</id>
@@ -498,9 +506,9 @@
     <title>Google Cloud の FDE について紹介</title>
     <id>https://zenn.dev/google_cloud_jp/articles/ddee2b440b5eff</id>
     <link href="https://zenn.dev/google_cloud_jp/articles/ddee2b440b5eff" />
-    <updated>2026-12-23T13:22:47+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事は Google Cloud Japan Advent Calendar 2026 の 23 日目の記事です。 Google Cloud Japan で Forward Deployed Engineer（FDE）として働いている中村一成です。 Google Cloud で FDE 組織が立ち上がってから、およそ半年が経ちました。Google Cloud Japan の FDE 組織でやっ…</summary>
+    <updated>2026-12-23T16:01:06+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめに この記事は Google Cloud Japan Advent Calendar 2026 の 23 日目の記事です。 Google Cloud Japan で Forward Deployed Engineer（FDE）として働いている中村一成です。 Google Cloud で FDE 組織が立ち上がってから、およそ半年が経ちました。Google Cloud Japan の FDE…</summary>
   </entry>
   <entry>
     <title>GMO「お名前.com」、全サーバー再開の翌日にまた不正アクセス。パスワード流出のおそれ - すまほん!!</title>
@@ -797,13 +805,5 @@
     <updated>2026-12-23T09:05:03+09:00</updated>
     <category term="はてブ IT" />
     <summary>米Anthropicは12月22日（現地時間）、AI「Claude」で自分の別のプロジェクトに質問し、作業中のチャットで回答を受け取れるようになったと発表した。個人向けの有料プラン「Pro」「Max」「Ultra」の利用者を対象に、Claudeアプリでベータ版を提供している。 同社が紹介したのは、ウェブサイトの公開準備とメールマガジン...</summary>
-  </entry>
-  <entry>
-    <title>型チェック・Lint・整形をRust製に替えたら、検査時間が6分から1分半になった話（tsrs・Oxlint・Oxfmt）</title>
-    <id>https://zenn.dev/zozotech/articles/015c191f0ae8b8</id>
-    <link href="https://zenn.dev/zozotech/articles/015c191f0ae8b8" />
-    <updated>2026-12-22T16:37:36+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>個人開発しているNext.jsのリポジトリ（TypeScriptのファイルが約8,000）で、型チェック・Lint・整形の道具をRust製に替えました。 手元の検査4つの合計が、6分11秒から1分25秒になりました 一番メモリを使う検査が、7.8GBから1.9GBになりました CIの型チェック・Lint・整形のジョブは、219秒から77秒になりました 型チェックは、TypeScript 6から7.…</summary>
   </entry>
 </feed>
