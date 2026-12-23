@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-23T10:00:20.511198+09:00</updated>
+  <updated>2026-12-23T10:30:17.686322+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>【大原雄介の半導体業界こぼれ話】 抱き付かないと傍受が難しい通信「Wi-R」が量産へ。DDR6の96bitは中途半端？</title>
+    <id>https://pc.watch.impress.co.jp/docs/column/tidbit/2166859.html</id>
+    <link href="https://pc.watch.impress.co.jp/docs/column/tidbit/2166859.html" />
+    <updated>2026-12-23T06:43:17+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>【大原雄介の半導体業界こぼれ話】 抱き付かないと傍受が難しい通信「Wi-R」が量産へ。DDR6の96bitは中途半端？</summary>
+  </entry>
+  <entry>
+    <title>NHK ONEへの不正アクセスについてまとめてみた - piyolog</title>
+    <id>https://piyolog.hatenadiary.jp/entry/2026/12/22/230245</id>
+    <link href="https://piyolog.hatenadiary.jp/entry/2026/12/22/230245" />
+    <updated>2026-12-23T02:45:13+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>2026年12月22日、NHKは配信サービス「NHK ONE」のアカウントを管理するシステムが不正アクセスを受け、個人情報が漏えいしたと公表しました。ここでは関連する情報をまとめます。 本人の操作なしでパスワード再設定 NHK ONEアカウントはサービスの利用に使うもので、世帯で1つ登録し家族で共有する(出典: 4)。不正アクセ...</summary>
+  </entry>
   <entry>
     <title>いくつからでも活躍できる！！32歳で未経験からエンジニアになった話 - iimon TECH BLOG</title>
     <id>https://tech.iimon.co.jp/entry/2026/12/23</id>
@@ -335,6 +351,14 @@
     <summary>不正アクセスによる個人情報の漏えいが相次いでいることを受けて、独立行政法人のIPA＝情報処理推進機構は、年末年始の長期休みの期間中、使用しないシステムを一時停止するなど、事前の対策を徹底するように注意…</summary>
   </entry>
   <entry>
+    <title>さようならRails</title>
+    <id>https://zenn.dev/iototaku/articles/deb065a8ddb58a</id>
+    <link href="https://zenn.dev/iototaku/articles/deb065a8ddb58a" />
+    <updated>2026-12-23T07:47:41+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>TL;DR 13年間Railsで動かしてきた落し物ドットコムを、Codexに頼んでGoに書き換えた。 全面移行を指示してから本番で動くまでに約2時間半程度しかかからず、画面デザインの軽微な不具合も翌日までに解消された。 Webもバックグラウンド処理も、Fargateの最小構成（0.25 vCPU、512 MiB）のタスク1つに収まった。CPUとメモ...</summary>
+  </entry>
+  <entry>
     <title>誰も教えてくれない論文執筆・学会発表の「暗黙知」リスト</title>
     <id>https://qiita.com/lychee1223_Lab/items/1943231ecbc4fce68268?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
     <link href="https://qiita.com/lychee1223_Lab/items/1943231ecbc4fce68268?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
@@ -349,14 +373,6 @@
     <updated>2026-12-22T19:32:05+09:00</updated>
     <category term="はてブ IT" />
     <summary>スマートバンク（東京都品川区）は12月22日、AIエージェント専用のプリペイドカード「ワンバンク AIカード」の提供開始から約2週間の利用実態を発表した。日用品や食品などの購入をAIに任せる使い方が目立つ一方、AIが決済を終えられないケースも見えてきた。</summary>
-  </entry>
-  <entry>
-    <title>さようならRails</title>
-    <id>https://zenn.dev/iototaku/articles/deb065a8ddb58a</id>
-    <link href="https://zenn.dev/iototaku/articles/deb065a8ddb58a" />
-    <updated>2026-12-22T18:10:40+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>13年間Railsで動かしてきた落し物ドットコムを、Codexに頼んでGoに書き換えた。 全面移行を指示してから本番で動くまでに約2時間半程度しかかからず、画面デザインの軽微な不具合も翌日までに解消された。 Webもバックグラウンド処理も、Fargateの最小構成（0.25 vCPU、512 MiB）のタスク1つに収まった。CPUとメモリの割り当てはともに80%減り、Savings Plansの単…</summary>
   </entry>
   <entry>
     <title>ChatGPTとAWS SAPを勉強したら、教員時代に憧れた学習環境がそこにあった</title>
@@ -751,6 +767,14 @@
     <summary>いろいろなWEBサイト/サービスでユーザ情報が漏えいしている問題、他人事ではありません。パスワードアプリに登録しているものを手始めに、パスワードの再設定から始めたいところですが、何から手を付ければ...まずはAppleやGoogleなど、影響の大きそうなアカウントから始めましょう。 Appleアカウントのパスワードは、...</summary>
   </entry>
   <entry>
+    <title>Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った</title>
+    <id>https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli</id>
+    <link href="https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli" />
+    <updated>2026-12-22T18:16:47+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>エムニ社内のクラブ活動として開催しているアドベントカレンダーです。紹介するアプリは筆者が個人で開発し、個人で使っているもので、エムニの製品やサービスではありません。 こんにちは、株式会社エムニでPM兼、ソフトウェアエンジニア/LLMエンジニアをしている、まさぴょんです🐱 今回は、私が個人で開発している「...</summary>
+  </entry>
+  <entry>
     <title>三井住友信託銀行の「三井住友信託ライフガイド」への不正アクセスについてまとめてみた - piyolog</title>
     <id>https://piyolog.hatenadiary.jp/entry/2026/12/22/110631</id>
     <link href="https://piyolog.hatenadiary.jp/entry/2026/12/22/110631" />
@@ -767,14 +791,6 @@
     <summary>この記事は kubell Advent Calendar 2026 の22日目の記事です。 こんにちは、株式会社 kubell でフロントエンドエンジニアをしている石田です。普段はブラウザ・デスクトップ版の Chatwork を作っています。 先日会社から Bedrock の予算が下りたので、Chatwork のタイムラインコンポーネントをゼロから作り直しました。差分はおよそ6.5万行（うち約4万…</summary>
   </entry>
   <entry>
-    <title>Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った</title>
-    <id>https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli</id>
-    <link href="https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli" />
-    <updated>2026-12-22T08:00:51+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事は「エムニ アプリ開発アドベントカレンダー 2026」の12月22日の記事です。 エムニ社内のクラブ活動として開催しているアドベントカレンダーです。紹介するアプリは筆者が個人で開発し、個人で使っているもので、エムニの製品やサービスではありません。 こんにちは、株式会社エムニでPM兼、ソフトウェアエンジニア/LLMエンジニアをしている、まさぴょんです🐱 今回は、私が個人で開発している「業務改…</summary>
-  </entry>
-  <entry>
     <title>Lean 4を用いてMリーグ（麻雀）ルールを形式化したところ、考慮漏れを発見した - Qiita</title>
     <id>https://qiita.com/shosy/items/dd68340ea6cc9a30afc6</id>
     <link href="https://qiita.com/shosy/items/dd68340ea6cc9a30afc6" />
@@ -789,21 +805,5 @@
     <updated>2026-12-22T14:06:19+09:00</updated>
     <category term="はてブ IT" />
     <summary>古川俊治デジタル相は22日、マイナンバーカードを使った行政手続きサイト「マイナポータル」が不正アクセスを受けて一部の機能が停止していると発表した。転入・転出の申請や公金受取口座の登録、法人設立手続きなどが利用できなくなっている。古川氏は個人情報の漏洩に関しては調査中だと説明した。「不正アクセスの原...</summary>
-  </entry>
-  <entry>
-    <title>LeaderboardCoup - Massive skills.sh campaign uses 8,000+ “top rated” malicious skills to deliver a Windows infostealer - JFrog Security Research</title>
-    <id>https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/</id>
-    <link href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/" />
-    <updated>2026-12-22T07:35:44+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>![LeaderboardCoup: malicious skills shooting up the skills.sh leaderboard](/img/RealTimePostImage/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/thumbnail.png) Skills for coding agents ar…</summary>
-  </entry>
-  <entry>
-    <title>経産省とIPA、情報処理技術者試験などの2027年度以降の新制度発表</title>
-    <id>https://internet.watch.impress.co.jp/docs/news/2166911.html</id>
-    <link href="https://internet.watch.impress.co.jp/docs/news/2166911.html" />
-    <updated>2026-12-22T14:58:03+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>経産省とIPA、情報処理技術者試験などの2027年度以降の新制度発表</summary>
   </entry>
 </feed>
