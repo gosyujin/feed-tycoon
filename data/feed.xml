@@ -2,10 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-23T22:30:20.156452+09:00</updated>
+  <updated>2026-12-23T23:00:19.966622+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所</title>
+    <id>https://www.publickey1.jp/blog/26/ai3040.html</id>
+    <link href="https://www.publickey1.jp/blog/26/ai3040.html" />
+    <updated>2026-12-24T00:37:03+09:00</updated>
+    <category term="Publickey" />
+    <summary>調査会社の矢野経済研究所は国内の生成AIおよびAIエージェントの利用実態に関する法人アンケート調査結果を発表しました。 調査結果によると、2026年における生成AIの利用状況は、全社的に利用しているとの回答が30.4％、一部の部署で活用して...</summary>
+  </entry>
+  <entry>
+    <title>マネーフォワード、ドコモSMTBネット銀行との連携を1月末まで停止 口座を削除しないよう呼びかけ</title>
+    <id>https://japan.cnet.com/article/35256882/</id>
+    <link href="https://japan.cnet.com/article/35256882/" />
+    <updated>2026-12-23T18:57:21+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>家計簿アプリ「マネーフォワード ME」で12月15日から、ドコモSMTBネット銀行の口座残高や入出金明細を更新できなくなっている。銀行側の臨時メンテナンスに伴うもので、2027年1月末まで続く見通しだ。 運営元のマネーフォワードホームは12月15日、アプリに登録済みの同行の口座を削除しないよう呼びかけた。削除すると、...</summary>
+  </entry>
+  <entry>
+    <title>メタフレームワークと Hono</title>
+    <id>https://zenn.dev/morinokami/articles/hono-as-a-building-block-for-metaframeworks</id>
+    <link href="https://zenn.dev/morinokami/articles/hono-as-a-building-block-for-metaframeworks" />
+    <updated>2026-12-23T17:54:25+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は Hono Advent Calendar 2026 の 23 日目の記事です。 この記事の読者の多くは、Hono をウェブアプリケーションを作るためのフレームワークとして認識していると思います。実際、筆者もこれまで Hono を使っていくつかのアプリケーションを作成してきました。しかし、こうした「ウェブアプリケーションフレームワークとしての Hono」という側面とは異なる、「メタフレー…</summary>
+  </entry>
+  <entry>
+    <title>当社が利用するサービスの委託先への不正アクセスによる情報漏えいの可能性について | カバー株式会社</title>
+    <id>https://cover-corp.com/news/detail/c2026122301</id>
+    <link href="https://cover-corp.com/news/detail/c2026122301" />
+    <updated>2026-12-23T17:31:11+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>このたび、当社が業務で利用しているクラウドサービス「Notion」のAI機能（以下「Notion AI」）について、その処理を担う委託先の環境が第三者による不正アクセスを受け、当社がNotion AIを利用する中で扱った情報の一部が外部に漏えいした可能性があることがわかりましたので、以下の通りお知らせいたします。 1. 経緯...</summary>
+  </entry>
+  <entry>
+    <title>Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に</title>
+    <id>https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html</id>
+    <link href="https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html" />
+    <updated>2026-12-23T00:27:01+09:00</updated>
+    <category term="Publickey" />
+    <summary>Amazon Web Services（AWS）は、事実上制限のないスケーラブルなPostgreSQL互換の大規模分散データベースをサーバレスで提供する「Amazon Aurora DSQL」の新機能として、ナノ秒単位で時刻を指定できるポイ...</summary>
+  </entry>
   <entry>
     <title>200体のAIエージェントが1億パラメータを直接「記入」して学習なしで言語モデルを構築することに成功、かかった時間はわずか73時間</title>
     <id>https://gigazine.net/news/20261223-vals-ai-loch-ericht/</id>
@@ -447,14 +487,6 @@
     <summary>こんにちは、SESのさとこです。 ただ今育休をいただいておりまして、👶を愛でつつ子育てに奮闘しつつ、普段はなかなかできない勉強や復習を細々と頑張っています。 この記事では、AI初心者の私が Metaの個人エージェント「Muse」 を使い始めて、「AIって質問に答えてくれるだ...</summary>
   </entry>
   <entry>
-    <title>普段使っている Mac に CI 用のユーザを作り、裏で GitHub Actions の self-hosted runner を動かす</title>
-    <id>https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user</id>
-    <link href="https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user" />
-    <updated>2026-12-23T15:40:03+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>課題 GitHub Actions の macOS runner は実行単価が高く、PR ごとにビルドやテストを回すと CI の費用がかさみます。ビルドやテストの頻度を維持しながら、CI の費用を抑える方法はないでしょうか。 解決策 普段使っている Mac で GitHub Actions の self-hosted runner を動かします。ただし、普段の開発で使う認証情報...</summary>
-  </entry>
-  <entry>
     <title>AI毛澤東大跳〈INMU KING〉 遭中國全面封殺 - 國際 - 自由時報電子報</title>
     <id>https://news.ltn.com.tw/news/world/breakingnews/5680503</id>
     <link href="https://news.ltn.com.tw/news/world/breakingnews/5680503" />
@@ -469,6 +501,14 @@
     <updated>2026-12-23T14:08:17+09:00</updated>
     <category term="はてブ IT" />
     <summary>Meta味澤氏が語る「Muse」、日本上陸2か月で異例の急成長 freeeや一休.comなど7社と新規連携、最新機能と安全設計を解説</summary>
+  </entry>
+  <entry>
+    <title>普段使っている Mac に CI 用のユーザを作り、裏で GitHub Actions の self-hosted runner を動かす</title>
+    <id>https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user</id>
+    <link href="https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user" />
+    <updated>2026-12-23T07:53:52+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>GitHub Actions の macOS runner は実行単価が高く、PR ごとにビルドやテストを回すと CI の費用がかさみます。ビルドやテストの頻度を維持しながら、CI の費用を抑える方法はないでしょうか。 普段使っている Mac で GitHub Actions の self-hosted runner を動かします。ただし、普段の開発で使う認証情報や作業ファイルを CI から分ける…</summary>
   </entry>
   <entry>
     <title>AIによるブラックボックステストで品質は保てるのか？ 業務で使って見えた、人とAIの役割分担 - RAKUS Developers Blog | ラクス エンジニアブログ</title>
@@ -765,45 +805,5 @@
     <updated>2026-12-22T18:01:40+09:00</updated>
     <category term="はてブ IT" />
     <summary>「Google Antigravity」にスマホアプリ登場、エージェントを指揮、開発可能／PCを閉じてもクラウドでタスクを実行、PC上のエージェントにも遠隔で指示</summary>
-  </entry>
-  <entry>
-    <title>【情報更新】パイオニア、天童事業所での生産を終了へ。カーオーディオ／ホームオーディオのスピーカー開発・製造拠点 - PHILE WEB</title>
-    <id>https://www.phileweb.com/news/audio/202612/22/28551.html</id>
-    <link href="https://www.phileweb.com/news/audio/202612/22/28551.html" />
-    <updated>2026-12-22T16:40:20+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>【情報更新】パイオニア、天童事業所での生産を終了へ。カーオーディオ／ホームオーディオのスピーカー開発・製造拠点 パイオニア（株）が、山形県天童市にある同社天童事業所での生産を終了する方針であることが明らかとなった。天童事業所では、主にパイオニアのカーオーディオ／ホームオーディオ用のスピーカーの開発...</summary>
-  </entry>
-  <entry>
-    <title>このケース、どの Lambdaを使う？ ―現地で議論したユースケースで考える使い分け― @ AWS re:Invent 2026 re:Cap with KAG</title>
-    <id>https://speakerdeck.com/itk13201/20261217-aws-reinvent-2026-recap</id>
-    <link href="https://speakerdeck.com/itk13201/20261217-aws-reinvent-2026-recap" />
-    <updated>2026-12-19T21:36:11+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>2026/12/17 AWS re:Invent 2026 re:Cap with KAG で発表した資料です。 https://kddi-agile.connpass.com/event/413318/</summary>
-  </entry>
-  <entry>
-    <title>小説家になろうのAI利用の話を見てて、なんか複雑な気持ちになった</title>
-    <id>https://anond.hatelabo.jp/20261221201602</id>
-    <link href="https://anond.hatelabo.jp/20261221201602" />
-    <updated>2026-12-21T20:22:51+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>最近の「小説家になろう」のAI利用の注意喚起がきっかけなのか、Web小説界隈がAIの話題ですこし賑わっているので眺めていたんだけど、 正直、AIに対する知識が足りてない気がして大丈夫かなと思ってしまった。 先に言っておくと、自分はほどほどの会社にいるほどほどのWebエンジニアで、 AI利用の最先端を走っているわけ...</summary>
-  </entry>
-  <entry>
-    <title>QAの判断を全案件に届けるために。依頼ベースを抜け出し、ループエンジニアリングで自動テストのループをAIに回させた半年間 - Tabelog Tech Blog</title>
-    <id>https://tech-blog.tabelog.com/entry/advent-calendar-20261223</id>
-    <link href="https://tech-blog.tabelog.com/entry/advent-calendar-20261223" />
-    <updated>2026-12-23T09:32:44+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>この記事は食べログAdventCalendar2026の23日目の記事です🎅🎄 はじめに こんにちは。食べログカンパニー 開発本部 品質管理部QAチームの中尾です。飲食店プロダクト領域で、E2Eテストの自動化とQA業務のAI化に取り組んでいます。 品質管理部のQAの目標は、食べログのビジネスへの影響が大きい本番障害を防ぎ、開発チー...</summary>
-  </entry>
-  <entry>
-    <title>誰も教えてくれない論文執筆・学会発表の「暗黙知」リスト - Qiita</title>
-    <id>https://qiita.com/lychee1223_Lab/items/1943231ecbc4fce68268</id>
-    <link href="https://qiita.com/lychee1223_Lab/items/1943231ecbc4fce68268" />
-    <updated>2026-12-23T02:25:57+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>はじめに こんにちは！法政大学大学院 彌冨研究室 M2 の川田拓朗 (@lychee1223_Lab) です. 先日, 学会の歩き方 という記事を書きました. 今回はもう少し手前にさかのぼって, 論文執筆や投稿, 学会発表にまつわる細かいお作法について書いてみます. 先生や先輩に論文の赤入れをしてもらうと, 研究内容とは別に, 英語の表...</summary>
   </entry>
 </feed>
