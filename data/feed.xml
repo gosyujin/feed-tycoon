@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-23T14:30:19.101553+09:00</updated>
+  <updated>2026-12-23T15:00:22.553249+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>形式手法を小さく始める —— 「UnitTest を増やせば堅牢になる」の次の一手 - 出前館 Tech Blog</title>
+    <id>https://techblog.demae-can.co.jp/entry/20261223/1797987600</id>
+    <link href="https://techblog.demae-can.co.jp/entry/20261223/1797987600" />
+    <updated>2026-12-23T10:06:17+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめまして。出前館でコンシューマ向けアプリ開発を担当している kuniyoshi です。 みなさん、アプリの UnitTest 書いてますか? 昔はサボっていたけど、現代は AI が書いてくれて楽チンという方も多いのではないでしょうか。 AI のお陰で UnitTest がどんどん増えてカバレッジも上がる。これでソフトウェアは堅牢にな...</summary>
+  </entry>
+  <entry>
+    <title>もはや戸籍以外全部漏れてそうなので、話題の「treg.to」で自分のXとGmailを掘ってみた</title>
+    <id>https://zenn.dev/gemcook/articles/0b31c3cfee8d0c</id>
+    <link href="https://zenn.dev/gemcook/articles/0b31c3cfee8d0c" />
+    <updated>2026-12-23T06:12:23+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>返ってきた結果を整理すると、公開情報だけでも5分ほどでXアカウントから本名・勤務先・別SNSまで一気につながりました。 Xプロフィール本体（@mei_999_） 表示名（めい / 桜草メイ @東の島）、フォロワー数・投稿数、Premium認証の有無、位置情報欄（北海道）を取得。 外部Botディレクトリ経由での名前特定 Grok Botの...</summary>
+  </entry>
+  <entry>
+    <title>なぜAnthropicはClaudeに独自の価値観を与えるのか？ - プププなテクブ</title>
+    <id>https://blog.inorinrinrin.com/entry/88e3e4cc-f337-ce43-f0ef-c8ea4b51f03f</id>
+    <link href="https://blog.inorinrinrin.com/entry/88e3e4cc-f337-ce43-f0ef-c8ea4b51f03f" />
+    <updated>2026-12-22T16:34:19+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>みなさんご存知の通り、AnthropicはClaudeに対して憲法*1を定めている。 www.anthropic.com ここでいう憲法とはもちろん文字通り国の憲法のような法律ではなく、ClaudeというAIがどのような価値観を持ち、何を大切にして、どのように振る舞うべきかを定めた基本原則である。Claudeにとっての「行動規範」や「倫理的な指...</summary>
+  </entry>
   <entry>
     <title>ロシアの間接支配とハイブリッド戦略の限界 - 今日もAIと話している</title>
     <id>https://aiokita.hatenablog.com/entry/2026/12/23/125117</id>
@@ -781,29 +805,5 @@
     <updated>2026-12-22T09:20:48+09:00</updated>
     <category term="はてブ IT" />
     <summary>【AIこんな感じで使ってます】 コードは100% AI、毎月33ドル課金、ハードは山盛りのAI生活</summary>
-  </entry>
-  <entry>
-    <title>Anthropicの自社AIを利用したAI開発を制限する方針にMistral AIのCEOが「他人から学んだのに」と痛烈批判</title>
-    <id>https://gigazine.net/news/20261222-mistral-ai-ceo-anthropic-against/</id>
-    <link href="https://gigazine.net/news/20261222-mistral-ai-ceo-anthropic-against/" />
-    <updated>2026-12-22T16:57:10+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>AIエージェントのClaudeを開発するAnthropicは2026年12月、AIの研究開発にClaudeを利用する際の制限を強化すると発表しました。これに対しフランスのAI開発企業・Mistral AIのアーサー・メンシュCEOが、Xで「他人から学んだことの恩返しにしては良い方法ではない」と痛烈な批判を浴びせています。 Not a great way for p...</summary>
-  </entry>
-  <entry>
-    <title>「Anthropicを有利に扱わない」「他AIの不正行為を人間に報告する」などAnthropicがClaudeの「憲法」を改訂</title>
-    <id>https://gigazine.net/news/20261222-anthropic-updating-claudes-constitution/</id>
-    <link href="https://gigazine.net/news/20261222-anthropic-updating-claudes-constitution/" />
-    <updated>2026-12-22T14:04:35+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>AIエージェントのClaudeを開発するAnthropicが2026年12月21日、Claudeの行動指針や価値観を定義した「Claude’s constitution(Claudeの憲法)」を改訂しました。内容およびアプローチは2026年1月に公開されたバージョンとおおむね一致しているものの、文書の内容がより洗練されてわかりやすくなっているほか、「他のAIエー...</summary>
-  </entry>
-  <entry>
-    <title>AWS Ops Agentに障害の初動調査を任せたら10倍速くなった話 - NTT docomo Business Engineers' Blog</title>
-    <id>https://engineers.ntt.com/entry/202612-adventcalender-day22-aiops-monitoring/entry</id>
-    <link href="https://engineers.ntt.com/entry/202612-adventcalender-day22-aiops-monitoring/entry" />
-    <updated>2026-12-22T08:03:53+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>この記事は、NTT docomo Business Advent Calendar 2026 22日目の記事です。 イノベーションセンターの村田です。 普段は、検証環境のDevOps活動とAIエージェントの検証をしています。 検証環境の監視基盤に、AWSのマネージドなAIエージェントであるAWS Ops Agent（旧称AWS DevOps Agent）を組み込み、障害の初動調査を...</summary>
   </entry>
 </feed>
