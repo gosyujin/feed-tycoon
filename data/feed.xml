@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-23T10:47:50.869222+09:00</updated>
+  <updated>2026-12-23T11:00:20.989205+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>小説家になろうのAI利用の話を見てて、なんか複雑な気持ちになった</title>
+    <id>https://anond.hatelabo.jp/20261221201602</id>
+    <link href="https://anond.hatelabo.jp/20261221201602" />
+    <updated>2026-12-21T20:22:51+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>最近の「小説家になろう」のAI利用の注意喚起がきっかけなのか、Web小説界隈がAIの話題ですこし賑わっているので眺めていたんだけど、 正直、AIに対する知識が足りてない気がして大丈夫かなと思ってしまった。 先に言っておくと、自分はほどほどの会社にいるほどほどのWebエンジニアで、 AI利用の最先端を走っているわけ...</summary>
+  </entry>
   <entry>
     <title>QAの判断を全案件に届けるために。依頼ベースを抜け出し、ループエンジニアリングで自動テストのループをAIに回させた半年間 - Tabelog Tech Blog</title>
     <id>https://tech-blog.tabelog.com/entry/advent-calendar-20261223</id>
@@ -375,6 +383,14 @@
     <summary>不正アクセスによる個人情報の漏えいが相次いでいることを受けて、独立行政法人のIPA＝情報処理推進機構は、年末年始の長期休みの期間中、使用しないシステムを一時停止するなど、事前の対策を徹底するように注意…</summary>
   </entry>
   <entry>
+    <title>さようならRails</title>
+    <id>https://zenn.dev/iototaku/articles/deb065a8ddb58a</id>
+    <link href="https://zenn.dev/iototaku/articles/deb065a8ddb58a" />
+    <updated>2026-12-23T07:47:41+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>TL;DR 13年間Railsで動かしてきた落し物ドットコムを、Codexに頼んでGoに書き換えた。 全面移行を指示してから本番で動くまでに約2時間半程度しかかからず、画面デザインの軽微な不具合も翌日までに解消された。 Webもバックグラウンド処理も、Fargateの最小構成（0.25 vCPU、512 MiB）のタスク1つに収まった。CPUとメモ...</summary>
+  </entry>
+  <entry>
     <title>誰も教えてくれない論文執筆・学会発表の「暗黙知」リスト</title>
     <id>https://qiita.com/lychee1223_Lab/items/1943231ecbc4fce68268?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
     <link href="https://qiita.com/lychee1223_Lab/items/1943231ecbc4fce68268?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
@@ -389,14 +405,6 @@
     <updated>2026-12-22T19:32:05+09:00</updated>
     <category term="はてブ IT" />
     <summary>スマートバンク（東京都品川区）は12月22日、AIエージェント専用のプリペイドカード「ワンバンク AIカード」の提供開始から約2週間の利用実態を発表した。日用品や食品などの購入をAIに任せる使い方が目立つ一方、AIが決済を終えられないケースも見えてきた。</summary>
-  </entry>
-  <entry>
-    <title>さようならRails</title>
-    <id>https://zenn.dev/iototaku/articles/deb065a8ddb58a</id>
-    <link href="https://zenn.dev/iototaku/articles/deb065a8ddb58a" />
-    <updated>2026-12-22T18:10:40+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>13年間Railsで動かしてきた落し物ドットコムを、Codexに頼んでGoに書き換えた。 全面移行を指示してから本番で動くまでに約2時間半程度しかかからず、画面デザインの軽微な不具合も翌日までに解消された。 Webもバックグラウンド処理も、Fargateの最小構成（0.25 vCPU、512 MiB）のタスク1つに収まった。CPUとメモリの割り当てはともに80%減り、Savings Plansの単…</summary>
   </entry>
   <entry>
     <title>ChatGPTとAWS SAPを勉強したら、教員時代に憧れた学習環境がそこにあった</title>
@@ -791,19 +799,11 @@
     <summary>いろいろなWEBサイト/サービスでユーザ情報が漏えいしている問題、他人事ではありません。パスワードアプリに登録しているものを手始めに、パスワードの再設定から始めたいところですが、何から手を付ければ...まずはAppleやGoogleなど、影響の大きそうなアカウントから始めましょう。 Appleアカウントのパスワードは、...</summary>
   </entry>
   <entry>
-    <title>三井住友信託銀行の「三井住友信託ライフガイド」への不正アクセスについてまとめてみた - piyolog</title>
-    <id>https://piyolog.hatenadiary.jp/entry/2026/12/22/110631</id>
-    <link href="https://piyolog.hatenadiary.jp/entry/2026/12/22/110631" />
-    <updated>2026-12-22T12:10:51+09:00</updated>
+    <title>Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った</title>
+    <id>https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli</id>
+    <link href="https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli" />
+    <updated>2026-12-22T18:16:47+09:00</updated>
     <category term="はてブ IT" />
-    <summary>2026年12月21日、三井住友信託銀行は確定拠出年金(DC)と積立貯蓄等の顧客向けに提供している「三井住友信託ライフガイド」が第三者による不正アクセスを受け、顧客情報の一部が外部に漏えいした可能性があると公表しました。ここでは関連する情報をまとめます。 ライフガイドへの不正アクセス 三井住友信託ライフガイド...</summary>
-  </entry>
-  <entry>
-    <title>Chatworkのタイムラインを全面刷新しました - 6.5万行をノールックマージするための仕組み</title>
-    <id>https://zenn.dev/kubell/articles/af4c83ade8dc0a</id>
-    <link href="https://zenn.dev/kubell/articles/af4c83ade8dc0a" />
-    <updated>2026-12-22T12:00:05+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事は kubell Advent Calendar 2026 の22日目の記事です。 こんにちは、株式会社 kubell でフロントエンドエンジニアをしている石田です。普段はブラウザ・デスクトップ版の Chatwork を作っています。 先日会社から Bedrock の予算が下りたので、Chatwork のタイムラインコンポーネントをゼロから作り直しました。差分はおよそ6.5万行（うち約4万…</summary>
+    <summary>エムニ社内のクラブ活動として開催しているアドベントカレンダーです。紹介するアプリは筆者が個人で開発し、個人で使っているもので、エムニの製品やサービスではありません。 こんにちは、株式会社エムニでPM兼、ソフトウェアエンジニア/LLMエンジニアをしている、まさぴょんです🐱 今回は、私が個人で開発している「...</summary>
   </entry>
 </feed>
