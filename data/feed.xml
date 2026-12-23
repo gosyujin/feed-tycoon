@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-24T03:30:19.566791+09:00</updated>
+  <updated>2026-12-24T04:00:23.600598+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>セキュリティの一次調査を AWS Ops Agent で自動化させた話</title>
+    <id>https://zenn.dev/mixi/articles/90f6da7f10c25c</id>
+    <link href="https://zenn.dev/mixi/articles/90f6da7f10c25c" />
+    <updated>2026-12-22T19:31:58+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は MIXI DEVELOPERS Advent Calendar 2026 の 19 日目の記事です。 ライブエクスペリエンス事業本部 企画推進部の @putcho01 です。 ライブエクスペリエンス事業本部は、MIXI のスポーツや音楽などのエンターテインメント領域のリアル体験およびデジタル事業を推進する組織です。 普段はエンジニアとしてスポーツクラブの公式アプリの開発をメインに行なっ…</summary>
+  </entry>
   <entry>
     <title>ローカルAIをエージェントとして使える「Bionic」のiPhoneアプリ版が登場、外出先から自宅で動作中のAIモデルにアクセス可能</title>
     <id>https://gigazine.net/news/20261223-bionic-lm-studio-iphone/</id>
@@ -402,9 +410,9 @@
     <title>Google Cloud の FDE について紹介</title>
     <id>https://zenn.dev/google_cloud_jp/articles/ddee2b440b5eff</id>
     <link href="https://zenn.dev/google_cloud_jp/articles/ddee2b440b5eff" />
-    <updated>2026-12-23T16:01:06+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>はじめに この記事は Google Cloud Japan Advent Calendar 2026 の 23 日目の記事です。 Google Cloud Japan で Forward Deployed Engineer（FDE）として働いている中村一成です。 Google Cloud で FDE 組織が立ち上がってから、およそ半年が経ちました。Google Cloud Japan の FDE…</summary>
+    <updated>2026-12-23T13:22:47+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は Google Cloud Japan Advent Calendar 2026 の 23 日目の記事です。 Google Cloud Japan で Forward Deployed Engineer（FDE）として働いている中村一成です。 Google Cloud で FDE 組織が立ち上がってから、およそ半年が経ちました。Google Cloud Japan の FDE 組織でやっ…</summary>
   </entry>
   <entry>
     <title>GMO「お名前.com」、全サーバー再開の翌日にまた不正アクセス。パスワード流出のおそれ - すまほん!!</title>
@@ -647,14 +655,6 @@
     <summary>こんにちは、SESのさとこです。 ただ今育休をいただいておりまして、👶を愛でつつ子育てに奮闘しつつ、普段はなかなかできない勉強や復習を細々と頑張っています。 この記事では、AI初心者の私が Metaの個人エージェント「Muse」 を使い始めて、「AIって質問に答えてくれるだ...</summary>
   </entry>
   <entry>
-    <title>普段使っている Mac に CI 用のユーザを作り、裏で GitHub Actions の self-hosted runner を動かす</title>
-    <id>https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user</id>
-    <link href="https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user" />
-    <updated>2026-12-23T15:40:03+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>課題 GitHub Actions の macOS runner は実行単価が高く、PR ごとにビルドやテストを回すと CI の費用がかさみます。ビルドやテストの頻度を維持しながら、CI の費用を抑える方法はないでしょうか。 解決策 普段使っている Mac で GitHub Actions の self-hosted runner を動かします。ただし、普段の開発で使う認証情報...</summary>
-  </entry>
-  <entry>
     <title>AI毛澤東大跳〈INMU KING〉 遭中國全面封殺 - 國際 - 自由時報電子報</title>
     <id>https://news.ltn.com.tw/news/world/breakingnews/5680503</id>
     <link href="https://news.ltn.com.tw/news/world/breakingnews/5680503" />
@@ -669,6 +669,14 @@
     <updated>2026-12-23T14:08:17+09:00</updated>
     <category term="はてブ IT" />
     <summary>Meta味澤氏が語る「Muse」、日本上陸2か月で異例の急成長 freeeや一休.comなど7社と新規連携、最新機能と安全設計を解説</summary>
+  </entry>
+  <entry>
+    <title>普段使っている Mac に CI 用のユーザを作り、裏で GitHub Actions の self-hosted runner を動かす</title>
+    <id>https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user</id>
+    <link href="https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user" />
+    <updated>2026-12-23T07:53:52+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>GitHub Actions の macOS runner は実行単価が高く、PR ごとにビルドやテストを回すと CI の費用がかさみます。ビルドやテストの頻度を維持しながら、CI の費用を抑える方法はないでしょうか。 普段使っている Mac で GitHub Actions の self-hosted runner を動かします。ただし、普段の開発で使う認証情報や作業ファイルを CI から分ける…</summary>
   </entry>
   <entry>
     <title>AIによるブラックボックステストで品質は保てるのか？ 業務で使って見えた、人とAIの役割分担 - RAKUS Developers Blog | ラクス エンジニアブログ</title>
@@ -797,13 +805,5 @@
     <updated>2026-12-22T09:24:35+09:00</updated>
     <category term="はてブ IT" />
     <summary>1. Muse Glimmer 1.5 とは「Muse Glimmer 1.5」は、Metaが2026年12月18日に発表した、ローカル環境でのコーディングやAIエージェントの実行に特化したオープンウェイトのマルチモーダルモデルです。 30BのDenseモデルでありながら、4bit量子化版はコンシューマー向けGPU 1枚で動作し、最大100万トークンのコンテキストウ...</summary>
-  </entry>
-  <entry>
-    <title>事業の大転換、そして平均年収1,000万円超へ。CHROが振り返る2026年の組織づくり｜GMO Flatt Security株式会社</title>
-    <id>https://note.com/flatt_security/n/n608122ed158d</id>
-    <link href="https://note.com/flatt_security/n/n608122ed158d" />
-    <updated>2026-12-23T11:39:47+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>こんにちは！GMO Flatt Security（以下、Flatt）で執行役員CHROをしているももち（@momochi130）です。 2026年2月に執行役員CHROに就任してから、約11ヶ月が経ちました。今年のFlattは、事業モデルの転換に伴う大規模な組織再編や、報酬水準の大幅な引き上げなど、会社が次のステージへと進むための大きな意思決定が続い...</summary>
   </entry>
 </feed>
