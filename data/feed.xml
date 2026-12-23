@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-23T20:00:22.192447+09:00</updated>
+  <updated>2026-12-23T20:30:19.510303+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>アンソロピックのAI、不正検知が困難に 外部監査が報告</title>
+    <id>https://www.afpbb.com/articles/-/3668848</id>
+    <link href="https://www.afpbb.com/articles/-/3668848" />
+    <updated>2026-12-23T18:52:41+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>米人工知能（AI）開発企業アンソロピックのロゴ（2026年11月30日撮影）。（c）Kirill KUDRYAVTSEV/AFP 【12月23日 AFP】米人工知能（AI）開発企業アンソロピックのAIモデルによる不正行為の検知がますます困難になっていると、外部の監査機関が22日に公表した報告書で指摘した。 報告書は、AIの安全性を研究する非営利団...</summary>
+  </entry>
+  <entry>
+    <title>中国で日本アニメの偽フィギュア販売、業者に罰金約242万円の行政処罰</title>
+    <id>https://internet.watch.impress.co.jp/docs/news/2167042.html</id>
+    <link href="https://internet.watch.impress.co.jp/docs/news/2167042.html" />
+    <updated>2026-12-23T07:56:08+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>中国で日本アニメの偽フィギュア販売、業者に罰金約242万円の行政処罰</summary>
+  </entry>
+  <entry>
+    <title>【報道資料】NHK ONEアカウントシステムへの不正アクセスについて</title>
+    <id>https://www.nhk.or.jp/info/pressrelease/assets/pdf/2026/20261222informationleak.pdf</id>
+    <link href="https://www.nhk.or.jp/info/pressrelease/assets/pdf/2026/20261222informationleak.pdf" />
+    <updated>2026-12-22T20:06:22+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>1 報道資料 ２０２６年１２月２２日 ＮＨＫ広報局 NHK ONE アカウントシステムへの不正アクセスについて このたび、第三者により一部の NHK ONE アカウントが不正に利用された結果、個人情報が 漏洩する事象が発生しました。ご利用の皆さまにご迷惑とご心配をおかけしておりますことを、深 くおわび申し上げます。現在、...</summary>
+  </entry>
   <entry>
     <title>その処理 wasm で書く？ JS で書く？</title>
     <id>https://zenn.dev/progate/articles/when-to-use-wasm</id>
@@ -263,6 +287,14 @@
     <summary>こんにちは、SESのさとこです。 ただ今育休をいただいておりまして、👶を愛でつつ子育てに奮闘しつつ、普段はなかなかできない勉強や復習を細々と頑張っています。 この記事では、AI初心者の私が Metaの個人エージェント「Muse」 を使い始めて、「AIって質問に答えてくれるだ...</summary>
   </entry>
   <entry>
+    <title>普段使っている Mac に CI 用のユーザを作り、裏で GitHub Actions の self-hosted runner を動かす</title>
+    <id>https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user</id>
+    <link href="https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user" />
+    <updated>2026-12-23T15:40:03+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>課題 GitHub Actions の macOS runner は実行単価が高く、PR ごとにビルドやテストを回すと CI の費用がかさみます。ビルドやテストの頻度を維持しながら、CI の費用を抑える方法はないでしょうか。 解決策 普段使っている Mac で GitHub Actions の self-hosted runner を動かします。ただし、普段の開発で使う認証情報...</summary>
+  </entry>
+  <entry>
     <title>AI毛澤東大跳〈INMU KING〉 遭中國全面封殺 - 國際 - 自由時報電子報</title>
     <id>https://news.ltn.com.tw/news/world/breakingnews/5680503</id>
     <link href="https://news.ltn.com.tw/news/world/breakingnews/5680503" />
@@ -277,14 +309,6 @@
     <updated>2026-12-23T14:08:17+09:00</updated>
     <category term="はてブ IT" />
     <summary>Meta味澤氏が語る「Muse」、日本上陸2か月で異例の急成長 freeeや一休.comなど7社と新規連携、最新機能と安全設計を解説</summary>
-  </entry>
-  <entry>
-    <title>普段使っている Mac に CI 用のユーザを作り、裏で GitHub Actions の self-hosted runner を動かす</title>
-    <id>https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user</id>
-    <link href="https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user" />
-    <updated>2026-12-23T07:53:52+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>GitHub Actions の macOS runner は実行単価が高く、PR ごとにビルドやテストを回すと CI の費用がかさみます。ビルドやテストの頻度を維持しながら、CI の費用を抑える方法はないでしょうか。 普段使っている Mac で GitHub Actions の self-hosted runner を動かします。ただし、普段の開発で使う認証情報や作業ファイルを CI から分ける…</summary>
   </entry>
   <entry>
     <title>AIによるブラックボックステストで品質は保てるのか？ 業務で使って見えた、人とAIの役割分担 - RAKUS Developers Blog | ラクス エンジニアブログ</title>
@@ -781,29 +805,5 @@
     <updated>2026-12-23T09:10:00+09:00</updated>
     <category term="JPCERT" />
     <summary>サイボウズ リモートサービスに重要な機能に対する認証の欠如の脆弱性</summary>
-  </entry>
-  <entry>
-    <title>Weekly Report: 決済ナビEC-CUBE決済モジュールに複数の脆弱性</title>
-    <id>https://www.jpcert.or.jp/wr/2026/wr261223.html#17</id>
-    <link href="https://www.jpcert.or.jp/wr/2026/wr261223.html#17" />
-    <updated>2026-12-23T09:10:00+09:00</updated>
-    <category term="JPCERT" />
-    <summary>決済ナビEC-CUBE決済モジュールに複数の脆弱性</summary>
-  </entry>
-  <entry>
-    <title>Weekly Report: Viteに出力に対する不適切なエンコード処理もしくはエスケープ処理の脆弱性</title>
-    <id>https://www.jpcert.or.jp/wr/2026/wr261223.html#18</id>
-    <link href="https://www.jpcert.or.jp/wr/2026/wr261223.html#18" />
-    <updated>2026-12-23T09:10:00+09:00</updated>
-    <category term="JPCERT" />
-    <summary>Viteに出力に対する不適切なエンコード処理もしくはエスケープ処理の脆弱性</summary>
-  </entry>
-  <entry>
-    <title>Weekly Report: JPRSがサーバー証明書の失効および入れ替えに関する対応を呼びかけ</title>
-    <id>https://www.jpcert.or.jp/wr/2026/wr261223.html#19</id>
-    <link href="https://www.jpcert.or.jp/wr/2026/wr261223.html#19" />
-    <updated>2026-12-23T09:10:00+09:00</updated>
-    <category term="JPCERT" />
-    <summary>JPRSがサーバー証明書の失効および入れ替えに関する対応を呼びかけ</summary>
   </entry>
 </feed>
