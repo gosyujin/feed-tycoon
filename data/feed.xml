@@ -2,10 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-24T20:30:20.967902+09:00</updated>
+  <updated>2026-12-24T21:00:23.603333+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>360万行規模のコードでも変更チェックが約0.2秒で済む高速プログラミング言語「Blood」</title>
+    <id>https://gigazine.net/news/20261224-blood-language/</id>
+    <link href="https://gigazine.net/news/20261224-blood-language/" />
+    <updated>2026-12-24T20:02:33+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>高速な動作と開発のしやすさを両立させたオープンソースのプログラミング言語「Blood」が公開されています。Bloodはコードの変更チェックやテストを高速に実行できるほか、デスクトップアプリやウェブアプリの開発に必要なライブラリも豊富に備えています。 Blood: a stupidly fast language for building anything http...</summary>
+  </entry>
+  <entry>
+    <title>ChatGPTとCodexで音声生成AIが利用可能になり効果音やBGMなどを作成可能に</title>
+    <id>https://gigazine.net/news/20261224-chatgpt-codex-sound-generation/</id>
+    <link href="https://gigazine.net/news/20261224-chatgpt-codex-sound-generation/" />
+    <updated>2026-12-24T18:44:22+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>OpenAIはChatGPTとCodexのサウンド生成を改善したことを2026年12月24日に発表しました。ChatGPTとCodexで音声生成専用に構築されたモデルを利用できるようになり、既存のプロジェクトに音声を追加したり、最初から音声を念頭に置いて新しいものを作ったりできます。 We’ve improved sound generation in ChatGPT and Cod...</summary>
+  </entry>
+  <entry>
+    <title>GIFアニメの画質をほぼ維持したままファイルサイズを約30％削減できるRust製エンコーダー「Supergif」を使ってみた</title>
+    <id>https://gigazine.net/news/20261224-supergif/</id>
+    <link href="https://gigazine.net/news/20261224-supergif/" />
+    <updated>2026-12-24T17:06:02+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>GIFアニメの画質を維持しながらファイルサイズを削減できるというGIFエンコーダー「Supergif」が公開されました。既存のGIF規格との互換性を維持したまま圧縮効率を高められるとのことで、実際にSupergifとFFmpegで同じ動画を変換し、ファイルサイズや画質、変換時間を比較してみました。 GitHub - jordanful/supergif: ...</summary>
+  </entry>
+  <entry>
+    <title>OpenAIのサム・アルトマンCEOが「AIが人間より賢くなっているので規制が必要」と主張</title>
+    <id>https://gigazine.net/news/20261224-sam-altman-warn-si/</id>
+    <link href="https://gigazine.net/news/20261224-sam-altman-warn-si/" />
+    <updated>2026-12-24T14:50:42+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>by TechCrunch 際限のないAIの高性能化に待ったをかける方針のOpenAIのサム・アルトマンCEOが、新たに「喫緊の課題」として「場合によってはAIが人間よりも賢くなっている」と警告し、政府による明確な指針が必要だと訴えました。 This is an urgent moment for AI. Models are now smarter than people in some imp…</summary>
+  </entry>
+  <entry>
+    <title>AnthropicがClaudeによる暗号技術の研究ノート222件を公開、ビットコインやZcashの耐量子暗号への移行についても分析</title>
+    <id>https://gigazine.net/news/20261224-anthropic-claude-cryptography-research-notes/</id>
+    <link href="https://gigazine.net/news/20261224-anthropic-claude-cryptography-research-notes/" />
+    <updated>2026-12-24T12:22:47+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>AI開発企業のAnthropicがAIモデルのClaudeによる暗号技術の研究ノートをGitHubで公開しました。222件におよぶ研究ノートには、仮想通貨のビットコインやZcashで使われている暗号技術を量子コンピューターによる攻撃に耐えられるものへ移行するための検討も含まれています。 anthropics/crypto-notes https://github.com/...</summary>
+  </entry>
   <entry>
     <title>golang.tokyo #45 で「Go のコードに書いたマスタデータを、go/ast で書き換え、reflect で検証する」という発表をしてきました - Nature Engineering Blog</title>
     <id>https://engineering.nature.global/entry/2026/12/go-ast-reflect-master-data</id>
@@ -764,45 +804,5 @@
     <updated>2026-12-23T07:07:39+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>はじめに 日本オラクル株式会社主催の「寺子屋 Oracle Cloud：WinStory 研究会」の参加レポート、4本目です。本記事では、1本目で紹介した3本柱のうち「戻せる状態にする」を取り上げ、バックアップから確実に戻すための考え方と、それを支えるOCIのサービス、導...</summary>
-  </entry>
-  <entry>
-    <title>Figma Makeを使いこなす｜2つの作品づくりで分かったコツ</title>
-    <id>https://qiita.com/horiuchi_51/items/94667058ebe7a3bc2882?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/horiuchi_51/items/94667058ebe7a3bc2882?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-23T07:06:42+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに Figma Makeは「プロンプトを1回書けば完成するツール」ではなく、「作りながら原因を突き止めて、具体的に直してもらうツール」だと分かりました。 10月19日に開催されるFigma主催のハッカソン「Makeathon: Tokyo」に参加するため、練習として...</summary>
-  </entry>
-  <entry>
-    <title>社会人になっても勉強のやり方を教わっている話</title>
-    <id>https://qiita.com/n0gu/items/be15bf4761d4e8e35556?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/n0gu/items/be15bf4761d4e8e35556?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-22T21:49:40+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>今年4月に就職し学生から社会人となったわけですが、まだまだ「自立した社会人」と胸を張って言えないなぁと思います。 特に、自分の良くないクセに自分で気が付くのは難しいと思います。 私の現在の業務はこんな感じです。 銀行システムの運用保守 開発環境本番環境それぞれを動かして...</summary>
-  </entry>
-  <entry>
-    <title>Gemini Decision 2 と生成モデル、問い合わせの振り分けで比べたら速さ19倍・料金30分の1だった</title>
-    <id>https://qiita.com/fukagawahiroki/items/7538993e715464c27d48?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/fukagawahiroki/items/7538993e715464c27d48?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-22T07:04:41+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>この記事は KDDIアイレット Advent Calendar 2026 の 22 日目の記事です。 はじめに DX開発事業部の深川です。 Gemini Decisions API については、すでに何本も記事が出ています（末尾の「関連記事」にまとめました）。そして 20...</summary>
-  </entry>
-  <entry>
-    <title>バンドマン採用でエンジニアになってみた件について</title>
-    <id>https://qiita.com/shoki_takahashi_bd/items/4af338b65b75ac79f7fe?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/shoki_takahashi_bd/items/4af338b65b75ac79f7fe?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-21T20:50:09+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>まぁノリで書いてみよう どうも、26卒でバンドマン採用で入社した者です。 アドベントカレンダーなるものを書くことになり、さてどうしたものかと、、、 とはいっても新卒なのでこの記事を見てくださる人達に自分を知ってもらうため、最初は簡単な自己紹介をしておきます。 大学卒（情...</summary>
-  </entry>
-  <entry>
-    <title>セキュリティの一次調査を AWS Ops Agent で自動化させた話</title>
-    <id>https://zenn.dev/mixi/articles/90f6da7f10c25c</id>
-    <link href="https://zenn.dev/mixi/articles/90f6da7f10c25c" />
-    <updated>2026-12-22T19:31:58+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事は MIXI DEVELOPERS Advent Calendar 2026 の 19 日目の記事です。 ライブエクスペリエンス事業本部 企画推進部の @putcho01 です。 ライブエクスペリエンス事業本部は、MIXI のスポーツや音楽などのエンターテインメント領域のリアル体験およびデジタル事業を推進する組織です。 普段はエンジニアとしてスポーツクラブの公式アプリの開発をメインに行なっ…</summary>
   </entry>
 </feed>
