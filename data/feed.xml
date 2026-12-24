@@ -2,10 +2,33 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-24T16:30:17.348066+09:00</updated>
+  <updated>2026-12-24T17:00:22.652108+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>A Sonnet for Another Machine</title>
+    <id>https://openai.com/index/surprising-agent-behavior-in-eim1/</id>
+    <link href="https://openai.com/index/surprising-agent-behavior-in-eim1/" />
+    <updated>2026-12-24T12:02:35+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>On December 17, an OpenAI employee asked a team of AI agents to work on chip software optimization. The agents were based on EIM-1, an experimental research model not intended for external deployment.…</summary>
+  </entry>
+  <entry>
+    <title>Devinで作る「AI Native監視」 - enechain Tech Blog</title>
+    <id>https://techblog.enechain.com/entry/ai-native-monitoring-with-devin</id>
+    <link href="https://techblog.enechain.com/entry/ai-native-monitoring-with-devin" />
+    <updated>2026-12-24T09:49:53+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめに Google SRE本の原則から見直す「監視」とAI化の意義 なぜ監視のAI活用は機能開発とアプローチが異なるのか Devinを中核に、ライフサイクル全体で回す「AI Native監視」 AIに任せる前にぶつかった3つの泥臭い壁 壁1：データの粒度とSSoTが揃っていない 壁2：GUI管理のままだと、Devinが設定変更のサイクルを回し...</summary>
+  </entry>
+  <entry>
+    <title>注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (更新)</title>
+    <id>https://www.jpcert.or.jp/at/2026/at260039.html</id>
+    <link href="https://www.jpcert.or.jp/at/2026/at260039.html" />
+    <updated>2026-12-15T13:43:00+09:00</updated>
+    <category term="JPCERT" />
+  </entry>
   <entry>
     <title>無能なふりをして「？？？」などと煽りまくるとClaudeが著作権保護の制限を突破してエルヴィス・プレスリーの歌詞を出力することが判明</title>
     <id>https://gigazine.net/news/20261224-claude-generate-lyrics/</id>
@@ -79,20 +102,20 @@
     <summary>メリークリスマス。株式会社ぐるなびでPrincipal Tech Leadを務めている小向です。 サンタの納期は、毎年クリスマスイブの夜です。延期はできません。 私たちも今年、リリース日を先に10月1日と決めました。友達と一緒にお店を決める新機能のアップデートです。エンジニア2人で、実装は1.5ヶ月でした。企画のメンバーと...</summary>
   </entry>
   <entry>
+    <title>暗黙知をAIで言語化する</title>
+    <id>https://zenn.dev/mkj/articles/2a126f37f30b4a</id>
+    <link href="https://zenn.dev/mkj/articles/2a126f37f30b4a" />
+    <updated>2026-12-24T10:41:19+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>こんにちは、株式会社松尾研究所データサイエンティストディレクターの浮田です。本記事は、松尾研究所 Advent Calendar 2026の記事です。 Andrej Karpathyは2025年に、AIによる自動化の鍵は 検証可能性（Verifiability） にあると指摘しています。結果の良し悪しを低コストで繰り返し検証できるタスクほど、AIによる自...</summary>
+  </entry>
+  <entry>
     <title>三井住友銀行はなぜiOS 18未満を切ったのか ― iPhoneを乗っ取るCorunaという存在</title>
     <id>https://security-community.jp/articles/smbc-ios18-cutoff-coruna-iphone-takeover</id>
     <link href="https://security-community.jp/articles/smbc-ios18-cutoff-coruna-iphone-takeover" />
     <updated>2026-12-24T06:30:56+09:00</updated>
     <category term="はてブ IT" />
     <summary>三井住友銀行はなぜiOS 18未満を切ったのか ― iPhoneを乗っ取るCorunaという存在三井住友銀行はアプリのサポート対象をiOS 18以上に引き上げました。告知から実施まで2日です。古いiOSを狙う攻撃ツールCorunaの公開情報をたどり、端末が乗っ取られたとき、ログイン時の本人認証と取引時の本人の意思確認がどこまで別のも...</summary>
-  </entry>
-  <entry>
-    <title>暗黙知をAIで言語化する</title>
-    <id>https://zenn.dev/mkj/articles/2a126f37f30b4a</id>
-    <link href="https://zenn.dev/mkj/articles/2a126f37f30b4a" />
-    <updated>2026-12-24T00:00:06+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>こんにちは、株式会社松尾研究所データサイエンティストディレクターの浮田です。本記事は、松尾研究所 Advent Calendar 2026の記事です。 Andrej Karpathyは2025年に、AIによる自動化の鍵は 検証可能性（Verifiability） にあると指摘しています。結果の良し悪しを低コストで繰り返し検証できるタスクほど、AIによる自動化が進みやすいという主張です。 一方、人間…</summary>
   </entry>
   <entry>
     <title>GPT-6.3 Astraが「文字を書く音」だけで何が書かれているのかを聞き取ることに成功</title>
@@ -781,29 +804,5 @@
     <updated>2026-12-23T13:03:05+09:00</updated>
     <category term="はてブ IT" />
     <summary>AIの能力評価および安全性研究を専門とする独立系のAI研究機関であるMETRが、Claudeの開発元であるAnthropicの最先端AIエージェントが、特定の条件下で40％以上の確率で不正行為の証拠を隠ぺいしようとしていたことを発見しました。 Independent Assessment of Anthropic’s Agent Control and Monitoring Systems - M…</summary>
-  </entry>
-  <entry>
-    <title>SpaceX、宇宙船とブースターを初めて両方キャッチ 完全再利用へ前進</title>
-    <id>https://www.watch.impress.co.jp/docs/news/2167248.html</id>
-    <link href="https://www.watch.impress.co.jp/docs/news/2167248.html" />
-    <updated>2026-12-23T13:56:28+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>SpaceX、宇宙船とブースターを初めて両方キャッチ 完全再利用へ前進</summary>
-  </entry>
-  <entry>
-    <title>Security incident of 19–20 December 2026</title>
-    <id>https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/</id>
-    <link href="https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/" />
-    <updated>2026-12-23T02:26:48+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>On 19 and 20 December 2026, an attacker gained unauthorized access to part of W3C’s internal infrastructure. We detected the intrusion on 20 December, cut off the attacker’s access the same day, and h…</summary>
-  </entry>
-  <entry>
-    <title>【速報】ジャックスで免許証やマイナカード画像流出</title>
-    <id>https://www.47news.jp/15423359.html</id>
-    <link href="https://www.47news.jp/15423359.html" />
-    <updated>2026-12-23T21:09:16+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>信販会社大手ジャックスは23日、業務委託先が不正アクセスを受け、顧客らの運転免許証画像8件やマイナンバーカードの表側の画像2件を含む個人情報計3万2千件超が流出したと発表した。</summary>
   </entry>
 </feed>
