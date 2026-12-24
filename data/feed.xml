@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-24T13:00:18.864260+09:00</updated>
+  <updated>2026-12-24T13:30:17.906931+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>サンタは納期をずらせない 企画から実装まで一気通貫でつなぐAIワークフロー - ぐるなびをちょっと良くするエンジニアブログ</title>
+    <id>https://developers.gnavi.co.jp/entry/ai-workflow-planning-to-implementation/</id>
+    <link href="https://developers.gnavi.co.jp/entry/ai-workflow-planning-to-implementation/" />
+    <updated>2026-12-24T13:04:02+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>メリークリスマス。株式会社ぐるなびでPrincipal Tech Leadを務めている小向です。 サンタの納期は、毎年クリスマスイブの夜です。延期はできません。 私たちも今年、リリース日を先に10月1日と決めました。友達と一緒にお店を決める新機能のアップデートです。エンジニア2人で、実装は1.5ヶ月でした。企画のメンバーと...</summary>
+  </entry>
+  <entry>
+    <title>三井住友銀行はなぜiOS 18未満を切ったのか ― iPhoneを乗っ取るCorunaという存在</title>
+    <id>https://security-community.jp/articles/smbc-ios18-cutoff-coruna-iphone-takeover</id>
+    <link href="https://security-community.jp/articles/smbc-ios18-cutoff-coruna-iphone-takeover" />
+    <updated>2026-12-24T06:30:56+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>三井住友銀行はなぜiOS 18未満を切ったのか ― iPhoneを乗っ取るCorunaという存在三井住友銀行はアプリのサポート対象をiOS 18以上に引き上げました。告知から実施まで2日です。古いiOSを狙う攻撃ツールCorunaの公開情報をたどり、端末が乗っ取られたとき、ログイン時の本人認証と取引時の本人の意思確認がどこまで別のも...</summary>
+  </entry>
+  <entry>
+    <title>暗黙知をAIで言語化する</title>
+    <id>https://zenn.dev/mkj/articles/2a126f37f30b4a</id>
+    <link href="https://zenn.dev/mkj/articles/2a126f37f30b4a" />
+    <updated>2026-12-24T00:00:06+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>こんにちは、株式会社松尾研究所データサイエンティストディレクターの浮田です。本記事は、松尾研究所 Advent Calendar 2026の記事です。 Andrej Karpathyは2025年に、AIによる自動化の鍵は 検証可能性（Verifiability） にあると指摘しています。結果の良し悪しを低コストで繰り返し検証できるタスクほど、AIによる自動化が進みやすいという主張です。 一方、人間…</summary>
+  </entry>
   <entry>
     <title>GPT-6.3 Astraが「文字を書く音」だけで何が書かれているのかを聞き取ることに成功</title>
     <id>https://gigazine.net/news/20261224-ai-decodes-handwriting-from-sound/</id>
@@ -127,7 +151,7 @@
     <summary>こんにちは！iimonでエンジニアをしているmarumaruoです。 本記事は iimon Advent Calendar 2026 の24日目の記事となります🎄✨ はじめに AIはソフトウェア開発の「銀の弾丸」なのか？ ソフトウェア開発とは、知識を獲得する活動である AI時代に改めて問われる「意図と実装のギャップ」 明日から実践できる、AIと一緒に...</summary>
   </entry>
   <entry>
-    <title>「アプリもOS機能も自分でバイブコーディング」する99ドルのスマホViolet Phoneが米国で発売 | テクノエッジ TechnoEdge</title>
+    <title>「アプリもOS機能も自分でバイブコーディング」できる99ドルのスマホViolet Phoneが米国で発売 | テクノエッジ TechnoEdge</title>
     <id>https://www.techno-edge.net/article/2026/12/24/6128.html</id>
     <link href="https://www.techno-edge.net/article/2026/12/24/6128.html" />
     <updated>2026-12-24T07:33:04+09:00</updated>
@@ -781,29 +805,5 @@
     <updated>2026-12-23T07:56:08+09:00</updated>
     <category term="はてブ IT" />
     <summary>中国で日本アニメの偽フィギュア販売、業者に罰金約242万円の行政処罰</summary>
-  </entry>
-  <entry>
-    <title>【報道資料】NHK ONEアカウントシステムへの不正アクセスについて</title>
-    <id>https://www.nhk.or.jp/info/pressrelease/assets/pdf/2026/20261222informationleak.pdf</id>
-    <link href="https://www.nhk.or.jp/info/pressrelease/assets/pdf/2026/20261222informationleak.pdf" />
-    <updated>2026-12-22T20:06:22+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>1 報道資料 ２０２６年１２月２２日 ＮＨＫ広報局 NHK ONE アカウントシステムへの不正アクセスについて このたび、第三者により一部の NHK ONE アカウントが不正に利用された結果、個人情報が 漏洩する事象が発生しました。ご利用の皆さまにご迷惑とご心配をおかけしておりますことを、深 くおわび申し上げます。現在、...</summary>
-  </entry>
-  <entry>
-    <title>その処理 wasm で書く？ JS で書く？</title>
-    <id>https://zenn.dev/progate/articles/when-to-use-wasm</id>
-    <link href="https://zenn.dev/progate/articles/when-to-use-wasm" />
-    <updated>2026-12-23T16:14:35+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>ブラウザーで動くものを作っていると、ある処理を wasm で書くか JS で書くか、判断に迷う場面があります。 Progate では演習環境をブラウザーの中だけで動かしていて、git や Node.js もブラウザーの上で動かしています。 そのため wasm を使う場面が多く、何かを足すたびにこの選択をしてきました。wasm を動かすのが前提の環境なので、つい全部 wasm にしたくなるんですよね…</summary>
-  </entry>
-  <entry>
-    <title>Google Cloud の FDE について紹介</title>
-    <id>https://zenn.dev/google_cloud_jp/articles/ddee2b440b5eff</id>
-    <link href="https://zenn.dev/google_cloud_jp/articles/ddee2b440b5eff" />
-    <updated>2026-12-23T13:22:47+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事は Google Cloud Japan Advent Calendar 2026 の 23 日目の記事です。 Google Cloud Japan で Forward Deployed Engineer（FDE）として働いている中村一成です。 Google Cloud で FDE 組織が立ち上がってから、およそ半年が経ちました。Google Cloud Japan の FDE 組織でやっ…</summary>
   </entry>
 </feed>
