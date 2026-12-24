@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-24T19:30:18.240458+09:00</updated>
+  <updated>2026-12-24T20:00:21.684196+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>ペネトレーションテストを本番環境へ</title>
+    <id>https://zenn.dev/cscloud_blog/articles/43f40b58b96245</id>
+    <link href="https://zenn.dev/cscloud_blog/articles/43f40b58b96245" />
+    <updated>2026-12-24T08:30:05+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は、「CSCアドベントカレンダー2026」の24日目の記事です。 どうもセキュリティエンジニアの西川です。クリスマスイブですね。 私は普段 WAF ログ分析やインシデントレスポンスを主務としておりまして、その過程で AI の攻撃の進化を見てきました。 本記事では、その経験から「ペネトレーションテストを本番環境でも実施すべきではないか」という提言をします。 今まで脆弱性診断やペネトレーション…</summary>
+  </entry>
   <entry>
     <title>iPhone「古いiOSでは広告表示だけで感染する」恐れあり、その手法を整理する</title>
     <id>https://k-tai.watch.impress.co.jp/docs/news/2167704.html</id>
@@ -796,13 +804,5 @@
     <updated>2026-12-23T18:00:08+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>どうもこんにちは、たくびーです。 ローカルでもCIでもテストは速いほうが効率が上がりますよね？ 最近はテストの実行時間を削減することに注力しています。 今回はVitestを使ったフロントエンドのテストで大幅な時間短縮が実現したので、備忘録兼紹介として記事に残そうと思います。 テストの高速化自体は数ヶ月前に行ったものですが、現在でも通用する内容となっています。 いつも通り記事の内容はたくびー本人が書…</summary>
-  </entry>
-  <entry>
-    <title>将棋で「双方負け」になる局面があることをLean 4で証明する</title>
-    <id>https://zenn.dev/ymg_aq/articles/dd26b9afa43de4</id>
-    <link href="https://zenn.dev/ymg_aq/articles/dd26b9afa43de4" />
-    <updated>2026-12-23T18:00:07+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>将棋は、情報科学において二人零和有限確定完全情報ゲームに分類されます。2人の対局者が偶然や隠し情報のない状態で交互に手を指し、有限の手数で決着がつき、双方の得点の和は常に0になる（零和）ゲームです。 しかし、実際の将棋のルールを厳密に見ていくと、この前提が成り立たず勝敗が一意に決まらない局面、さらには「双方負け」になる局面が存在することをご存知でしょうか？ 将棋では一般に日本将棋連盟の対局規則が公…</summary>
   </entry>
 </feed>
