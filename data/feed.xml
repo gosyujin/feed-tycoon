@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-24T09:00:20.785237+09:00</updated>
+  <updated>2026-12-24T09:30:12.877422+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>A Language Model Built by Hand | Vals AI</title>
+    <id>https://www.vals.ai/research/hand-built-language-model</id>
+    <link href="https://www.vals.ai/research/hand-built-language-model" />
+    <updated>2026-12-22T16:46:33+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>We asked 200 agents to build a 100-million-parameter transformer by hand, with no training. In 73 hours they built a model that scored 1.54 bits per byte on the last 5 MB of enwik8, added numbers up t…</summary>
+  </entry>
   <entry>
     <title>「ミリシタ」開発環境に不正アクセス、最大約50万アカウントの情報漏えい 課金履歴など</title>
     <id>https://www.itmedia.co.jp/news/article/2612/24/2000004359/</id>
@@ -90,9 +98,9 @@
     <title>git worktree friendly なローカル開発環境を構築した話</title>
     <id>https://zenn.dev/knowledgework/articles/0cca970794f91c</id>
     <link href="https://zenn.dev/knowledgework/articles/0cca970794f91c" />
-    <updated>2026-12-23T16:11:28+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>この記事は KNOWLEDGE WORK Advent Calendar 2026の17日目の記事です。 ナレッジワークでは、複数のプロダクトを 1 つのモノレポで開発しています。プロダクトは多数のマイクロサービスで構成されていて、1 つの機能を確かめるにも複数のサービスを起動する必要があります。これまではローカルだけで開発を完結させにく...</summary>
+    <updated>2026-12-23T13:00:18+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は KNOWLEDGE WORK Advent Calendar 2026の17日目の記事です。 ナレッジワークでは、複数のプロダクトを 1 つのモノレポで開発しています。プロダクトは多数のマイクロサービスで構成されていて、1 つの機能を確かめるにも複数のサービスを起動する必要があります。これまではローカルだけで開発を完結させにくく、動作確認の多くを、クラウド上にある共有の開発環境で行って…</summary>
   </entry>
   <entry>
     <title>「MapFan」の地図サイト30周年の節目を控え、新たな事業展開。新サイト「Commu-city」オープン まずは“探してます”的な新サービスなどを提供</title>
@@ -391,12 +399,12 @@
     <summary>中東地域にあるアメリカ軍施設の攻撃に用いられたイラン製ドローンの残骸を調査したところ、NVIDIA製AIチップファミリーの「Jetson Orin」や「Jetson Thor」が搭載されていたことがわかりました。 U.S. Chips Powered Iranian Drones That Attacked American Forces - The New York Times https://…</summary>
   </entry>
   <entry>
-    <title>「Excel」で業務フロー図を作成できる無償ツール「ADDT」がv7.0に ～BPMN版を追加／フロー図の自動生成を強化、「Office 2024」「Microsoft 365」アプリに対応</title>
+    <title>https://forest.watch.impress.co.jp/docs/news/2166753.html</title>
     <id>https://forest.watch.impress.co.jp/docs/news/2166753.html</id>
     <link href="https://forest.watch.impress.co.jp/docs/news/2166753.html" />
     <updated>2026-12-23T17:46:50+09:00</updated>
     <category term="はてブ IT" />
-    <summary>「Excel」で業務フロー図を作成できる無償ツール「ADDT」がv7.0に ～BPMN版を追加／フロー図の自動生成を強化、「Office 2024」「Microsoft 365」アプリに対応</summary>
+    <summary>https://forest.watch.impress.co.jp/docs/news/2166753.html</summary>
   </entry>
   <entry>
     <title>「PowerToys 0.103」が公開 ～起動などの処理を軽量化、多くの新機能も／「.NET 11」への移行、「WinUI 3」への置き換えも進む</title>
@@ -554,17 +562,17 @@
     <title>その処理 wasm で書く？ JS で書く？</title>
     <id>https://zenn.dev/progate/articles/when-to-use-wasm</id>
     <link href="https://zenn.dev/progate/articles/when-to-use-wasm" />
-    <updated>2026-12-23T16:46:29+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>はじめに ブラウザーで動くものを作っていると、ある処理を wasm で書くか JS で書くか、判断に迷う場面があります。 Progate では演習環境をブラウザーの中だけで動かしていて、git や Node.js もブラウザーの上で動かしています。 そのため wasm を使う場面が多く、何かを足すたびにこの選択をしてきました。wasm を動...</summary>
+    <updated>2026-12-23T16:14:35+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>ブラウザーで動くものを作っていると、ある処理を wasm で書くか JS で書くか、判断に迷う場面があります。 Progate では演習環境をブラウザーの中だけで動かしていて、git や Node.js もブラウザーの上で動かしています。 そのため wasm を使う場面が多く、何かを足すたびにこの選択をしてきました。wasm を動かすのが前提の環境なので、つい全部 wasm にしたくなるんですよね…</summary>
   </entry>
   <entry>
     <title>Google Cloud の FDE について紹介</title>
     <id>https://zenn.dev/google_cloud_jp/articles/ddee2b440b5eff</id>
     <link href="https://zenn.dev/google_cloud_jp/articles/ddee2b440b5eff" />
-    <updated>2026-12-23T16:01:06+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>はじめに この記事は Google Cloud Japan Advent Calendar 2026 の 23 日目の記事です。 Google Cloud Japan で Forward Deployed Engineer（FDE）として働いている中村一成です。 Google Cloud で FDE 組織が立ち上がってから、およそ半年が経ちました。Google Cloud Japan の FDE…</summary>
+    <updated>2026-12-23T13:22:47+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は Google Cloud Japan Advent Calendar 2026 の 23 日目の記事です。 Google Cloud Japan で Forward Deployed Engineer（FDE）として働いている中村一成です。 Google Cloud で FDE 組織が立ち上がってから、およそ半年が経ちました。Google Cloud Japan の FDE 組織でやっ…</summary>
   </entry>
   <entry>
     <title>GMO「お名前.com」、全サーバー再開の翌日にまた不正アクセス。パスワード流出のおそれ - すまほん!!</title>
@@ -797,13 +805,5 @@
     <updated>2026-12-22T07:07:27+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>GitHub Copilotのエージェント・スキルを作って分かった、大切な5つのこと 自己紹介 SES5年目のJavaエンジニアです。 はじめに VSCodeでJava開発をしている中で、GitHub Copilotに作業を依頼するための 「エージェント」と「スキル」...</summary>
-  </entry>
-  <entry>
-    <title>AIに疎い私が『Muse』を始めてみたらどハマリした話🎄</title>
-    <id>https://qiita.com/satoko28/items/f18107f63bd8b4b27e7e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/satoko28/items/f18107f63bd8b4b27e7e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-21T22:55:49+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>こんにちは、SESのさとこです。 ただ今育休をいただいておりまして、👶を愛でつつ子育てに奮闘しつつ、普段はなかなかできない勉強や復習を細々と頑張っています。 この記事では、AI初心者の私が Metaの個人エージェント「Muse」 を使い始めて、「AIって質問に答えてくれるだ...</summary>
   </entry>
 </feed>
