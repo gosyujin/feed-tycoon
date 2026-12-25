@@ -2,10 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-25T16:30:18.896930+09:00</updated>
+  <updated>2026-12-25T17:00:19.598007+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>GitHub上に残る「ARTEX」の複製と派生版についてまとめてみた - piyolog</title>
+    <id>https://piyolog.hatenadiary.jp/entry/2026/12/25/154345</id>
+    <link href="https://piyolog.hatenadiary.jp/entry/2026/12/25/154345" />
+    <updated>2026-12-25T16:04:32+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>2026年10月8日、AIペネトレーションテストツール「ARTEX」の開発者は悪用を受けて非公開にすると表明しましたが、GitHub上にはその後も多数の複製と派生版が残っています。複製にはバックドア入りのDockerイメージを参照するものがあり、派生版では脆弱性の公表も続いています。ここでは関連する情報をまとめます。 閉鎖...</summary>
+  </entry>
+  <entry>
+    <title>AI時代のエンジニアのキャリアを考える: 計算をやめた人間は、何をするようになったか</title>
+    <id>https://zenn.dev/deepgroove_blog/articles/89eb867105ef99</id>
+    <link href="https://zenn.dev/deepgroove_blog/articles/89eb867105ef99" />
+    <updated>2026-12-25T14:23:37+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は Deep Groove Product &amp; Tech アドベントカレンダー 2026 の25日目、最終日の記事です。 AI がコードを書くようになったいま、エンジニアはどんなキャリアを描けばよいのか。計算機の歴史を手がかりに考えます。 「コンピュータ」は、もともと機械の名前ではなく、計算をする人を指す言葉でした。 1940年代、NASA の前身の研究所には、航空研究の膨大なデータを手作…</summary>
+  </entry>
+  <entry>
+    <title>なぜテスト環境に「本番データ」が？ 楽天証券、プロがあきれた「3つの侵入ルート」</title>
+    <id>https://www.itmedia.co.jp/news/article/2612/25/2000004391/</id>
+    <link href="https://www.itmedia.co.jp/news/article/2612/25/2000004391/" />
+    <updated>2026-12-25T14:06:11+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>ただし、見つけられることと、侵入できることは別だ。社内や指定したVPN以外からの接続を遮断していれば、ホスト名を知られても通常は入れない。 WAFはあったのに、なぜ素通りされたのか 楽天証券によると、ステージング環境には2023年にWAF（Web Application Firewall）を導入していた。Webサイトに届く通信の中身を調...</summary>
+  </entry>
+  <entry>
+    <title>Z世代は飲み会に来なくてどうやってAIと戦うつもりなの？｜✹✹☆</title>
+    <id>https://note.com/mul73/n/n08ef10fec121</id>
+    <link href="https://note.com/mul73/n/n08ef10fec121" />
+    <updated>2026-12-25T12:41:10+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>最近、Xで職場の飲み会に参加するべきか否かという話が盛り上がっている。勤務時間外にわざわざ自分のお金を払ってまで上司や先輩と飲みたくない、仕事は勤務時間内にきちんとやっているのだから問題ない、という意見も多い。 しかし、今後AIが仕事のかなりの部分を担うようになることを考えると、若いうちから人との付...</summary>
+  </entry>
+  <entry>
+    <title>なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか</title>
+    <id>https://zenn.dev/ubie_dev/articles/42b611fb439c4b</id>
+    <link href="https://zenn.dev/ubie_dev/articles/42b611fb439c4b" />
+    <updated>2026-12-25T10:08:34+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は2026年の e2e Advent Calendar の25日目です。 このところ「単体テストは捨てろ、全部E2Eでやれ」というやや過激な発言を見ることが増えてきました。あんまり経緯を知らなかったんですが、Thorsten Ballのツイート が火種だったらしいです（とこの記事を読んで知りました）。 別に無理して単体テストを殺す必要もないですが、E2Eテストは軽んじられているとずっと思っ…</summary>
+  </entry>
   <entry>
     <title>【年末年始まとめ読み】2026年の「年間総合はてなブログランキング」トップ100と「はてな匿名ダイアリー」トップ50を一挙公開！ - 週刊はてなブログ</title>
     <id>https://blog.hatenablog.com/entry/2026-ranking</id>
@@ -346,9 +386,9 @@
     <title>AIで実装が速くなるほど、確認が詰まる ── AI前提の開発環境にTiDBを選んだ理由</title>
     <id>https://zenn.dev/aircloset/articles/4456f7ea0a979e</id>
     <link href="https://zenn.dev/aircloset/articles/4456f7ea0a979e" />
-    <updated>2026-12-25T08:53:59+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>みなさまこんにちは！エアークローゼットでCTOをしている辻です。 この記事はTiDB Advent Calendar 2026の25日目の記事です。 以前、社内向けのAI開発基盤のハーネスの話で、「ToCのプロダクトや、WMSのように停止が即Criticalになるシステムで同じことはできません。少しでも近づける動きは別途始めているので、それは...</summary>
+    <updated>2026-12-25T08:38:58+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>English Version is here みなさまこんにちは！エアークローゼットでCTOをしている辻です。 この記事はTiDB Advent Calendar 2026の25日目の記事です。 以前、社内向けのAI開発基盤のハーネスの話で、「ToCのプロダクトや、WMSのように停止が即Criticalになるシステムで同じことはできません。少しでも近づける動きは別途始めているので、それはまた別の…</summary>
   </entry>
   <entry>
     <title>AI エージェントにも使われる前提で運用 CLI を設計する - カミナシ エンジニアブログ</title>
@@ -514,9 +554,9 @@
     <title>2026年末、AI コーディング環境の現在地</title>
     <id>https://zenn.dev/route06/articles/ada3490bde22a4</id>
     <link href="https://zenn.dev/route06/articles/ada3490bde22a4" />
-    <updated>2026-12-24T19:07:04+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>2026年もたくさんのツールを試しました。AI コーディングのワークフローも作っては捨ての繰り返しでした。移り変わりが目まぐるしくて陳腐化も早いのですが、魚拓のつもりで2026年末の自分の AI コーディング環境を残しておきます。 ターミナルは Rex Rex は tmux のようにサーバー上にセッションを残しておける機能をア...</summary>
+    <updated>2026-12-24T11:23:26+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>2026年もたくさんのツールを試しました。AI コーディングのワークフローも作っては捨ての繰り返しでした。移り変わりが目まぐるしくて陳腐化も早いのですが、魚拓のつもりで2026年末の自分の AI コーディング環境を残しておきます。 Rex は tmux のようにサーバー上にセッションを残しておける機能をアプリ標準に組み込んでくれています。専用のキーバインドを覚えたり、アタッチやデタッチを意識したり…</summary>
   </entry>
   <entry>
     <title>3Dモデリングの用語と手法</title>
@@ -765,45 +805,5 @@
     <updated>2026-12-24T16:55:22+09:00</updated>
     <category term="はてブ IT" />
     <summary>「メルカリモバイル」サービス終了へ</summary>
-  </entry>
-  <entry>
-    <title>「キムチ食べろ」に不満 AIの助言で母親を警察に通報 韓国の小学生、AI依存に懸念</title>
-    <id>https://www.itmedia.co.jp/news/article/2612/24/2000004376/</id>
-    <link href="https://www.itmedia.co.jp/news/article/2612/24/2000004376/" />
-    <updated>2026-12-24T15:07:11+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>韓国ソウルに住む小学生が母親からキムチを食べるよう強いられたことに不満を抱き、相談した生成AI（人工知能）の助言で警察に通報する騒ぎがあった。警察官は児童虐待の形跡はないと判断した。韓国では他にも子供がAIの回答をうのみにする事例が報告されており、AI依存に対する懸念が広がっている。 韓国SBSテレビによ...</summary>
-  </entry>
-  <entry>
-    <title>ペネトレーションテストを本番環境へ</title>
-    <id>https://zenn.dev/cscloud_blog/articles/43f40b58b96245</id>
-    <link href="https://zenn.dev/cscloud_blog/articles/43f40b58b96245" />
-    <updated>2026-12-24T08:30:05+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事は、「CSCアドベントカレンダー2026」の24日目の記事です。 どうもセキュリティエンジニアの西川です。クリスマスイブですね。 私は普段 WAF ログ分析やインシデントレスポンスを主務としておりまして、その過程で AI の攻撃の進化を見てきました。 本記事では、その経験から「ペネトレーションテストを本番環境でも実施すべきではないか」という提言をします。 今まで脆弱性診断やペネトレーション…</summary>
-  </entry>
-  <entry>
-    <title>iPhone「古いiOSでは広告表示だけで感染する」恐れあり、その手法を整理する</title>
-    <id>https://k-tai.watch.impress.co.jp/docs/news/2167704.html</id>
-    <link href="https://k-tai.watch.impress.co.jp/docs/news/2167704.html" />
-    <updated>2026-12-24T16:45:23+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>iPhone「古いiOSでは広告表示だけで感染する」恐れあり、その手法を整理する</summary>
-  </entry>
-  <entry>
-    <title>アンソロピック、AIの「大群」が業務実行 外部調査で実態判明 - 日本経済新聞</title>
-    <id>https://www.nikkei.com/article/DGXZQOGN23D6R0T21C26A2000000/</id>
-    <link href="https://www.nikkei.com/article/DGXZQOGN23D6R0T21C26A2000000/" />
-    <updated>2026-12-24T12:24:23+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>【シリコンバレー=山田遼太郎】人工知能（AI）開発の米アンソロピックで業務の多くをAIエージェントが担う実態が外部機関の報告で22日、明らかになった。社員の背後で数十万のAIの「大群」が稼働し、AI用掲示板で指示を出し合っているという。AIの安全性を評価する米NPOのMETR（メーター）が同日、アンソロピック社内に...</summary>
-  </entry>
-  <entry>
-    <title>Androidユーザーに広がる「不明なアプリのインストール」見直し呼びかけ 不正送金被害防止へ</title>
-    <id>https://sumahodigest.com/?p=79259</id>
-    <link href="https://sumahodigest.com/?p=79259" />
-    <updated>2026-12-24T07:10:27+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>ネットバンキングの不正送金やスマートフォンの乗っ取り被害が続く中、Android端末の設定を見直すよう呼びかける投稿が、X（旧Twitter）上で広がっています。特に注目されているのが、「不明なアプリのインストール」を許可している状態をオフにするという対策です。 なぜ今、この設定が問題視されているのか 投稿では、...</summary>
   </entry>
 </feed>
