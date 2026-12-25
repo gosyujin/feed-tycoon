@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-26T06:00:29.889418+09:00</updated>
+  <updated>2026-12-26T06:30:18.156849+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>俺の飯のタネだったマルウェア解析の仕事はもうAIに奪われた気がする - 切られたしっぽ</title>
+    <id>https://migawari-iv.hatenablog.com/entry/2026/12/25/213021</id>
+    <link href="https://migawari-iv.hatenablog.com/entry/2026/12/25/213021" />
+    <updated>2026-12-26T00:08:20+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>TL;DR マルウェアアナリストの仕事はフォレンジックをすることではなくAIが安心してフォレンジックできるような環境を作ることになった ハーネスとか頑張って組み立てなくてもお金積んでモデルの力で殴るだけでリバースエンジニアリングは十分できるし、サービス契約することや人件費考えると全然安い TL;DR はじめに Fl...</summary>
+  </entry>
   <entry>
     <title>「OpenCode」の開発元が新たなプログラミング言語「Blood」を公開。ガベージコレクションを使わず、Rustと同じ「所有権」でメモリを管理｜ゲームメーカーズ</title>
     <id>https://gamemakers.jp/article/2026_12_25_155332/</id>
@@ -599,20 +607,20 @@
     <summary>ただし、見つけられることと、侵入できることは別だ。社内や指定したVPN以外からの接続を遮断していれば、ホスト名を知られても通常は入れない。 WAFはあったのに、なぜ素通りされたのか 楽天証券によると、ステージング環境には2023年にWAF（Web Application Firewall）を導入していた。Webサイトに届く通信の中身を調...</summary>
   </entry>
   <entry>
+    <title>なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか</title>
+    <id>https://zenn.dev/ubie_dev/articles/42b611fb439c4b</id>
+    <link href="https://zenn.dev/ubie_dev/articles/42b611fb439c4b" />
+    <updated>2026-12-25T12:53:08+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>この記事は2026年の e2e Advent Calendar の25日目です。 このところ「単体テストは捨てろ、全部E2Eでやれ」というやや過激な発言を見ることが増えてきました。あんまり経緯を知らなかったんですが、Thorsten Ballのツイート が火種だったらしいです（とこの記事を読んで知りました）。 別に無理して単体テストを殺す必...</summary>
+  </entry>
+  <entry>
     <title>Z世代は飲み会に来なくてどうやってAIと戦うつもりなの？｜✹✹☆</title>
     <id>https://note.com/mul73/n/n08ef10fec121</id>
     <link href="https://note.com/mul73/n/n08ef10fec121" />
     <updated>2026-12-25T12:41:10+09:00</updated>
     <category term="はてブ IT" />
     <summary>最近、Xで職場の飲み会に参加するべきか否かという話が盛り上がっている。勤務時間外にわざわざ自分のお金を払ってまで上司や先輩と飲みたくない、仕事は勤務時間内にきちんとやっているのだから問題ない、という意見も多い。 しかし、今後AIが仕事のかなりの部分を担うようになることを考えると、若いうちから人との付...</summary>
-  </entry>
-  <entry>
-    <title>なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか</title>
-    <id>https://zenn.dev/ubie_dev/articles/42b611fb439c4b</id>
-    <link href="https://zenn.dev/ubie_dev/articles/42b611fb439c4b" />
-    <updated>2026-12-25T10:08:34+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事は2026年の e2e Advent Calendar の25日目です。 このところ「単体テストは捨てろ、全部E2Eでやれ」というやや過激な発言を見ることが増えてきました。あんまり経緯を知らなかったんですが、Thorsten Ballのツイート が火種だったらしいです（とこの記事を読んで知りました）。 別に無理して単体テストを殺す必要もないですが、E2Eテストは軽んじられているとずっと思っ…</summary>
   </entry>
   <entry>
     <title>【年末年始まとめ読み】2026年の「年間総合はてなブログランキング」トップ100と「はてな匿名ダイアリー」トップ50を一挙公開！ - 週刊はてなブログ</title>
@@ -722,9 +730,9 @@
     <title>Go 1.28 で答えが変わる、小さな変更の詰め合わせ</title>
     <id>https://zenn.dev/mattn/articles/162d0bfd272384</id>
     <link href="https://zenn.dev/mattn/articles/162d0bfd272384" />
-    <updated>2026-12-25T00:00:06+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事は Go Advent Calendar 2026 の 25 日目の記事です。 Go 1.28 のリリースノートの下書きに、こんな 1 行がありました。 When Unquote is applied to a string containing a single-quoted rune literal, it now correctly returns the rune's UTF-8…</summary>
+    <updated>2026-12-25T00:47:01+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめに この記事は Go Advent Calendar 2026 の 25 日目の記事です。 Go 1.28 のリリースノートの下書きに、こんな 1 行がありました。 When Unquote is applied to a string containing a single-quoted rune literal, it now correctly returns the rune's U…</summary>
   </entry>
   <entry>
     <title>業務が固まる前から、エージェントを育てる - Nealle Developer's Blog</title>
@@ -797,13 +805,5 @@
     <updated>2026-12-25T11:36:17+09:00</updated>
     <category term="はてブ IT" />
     <summary>カシオのグラフ関数電卓上で動作する超小型AIチャットボット「USTM-1(Ultra Small Tsundere Model v1)」が公開されました。USTM-1はわずか15万5472個のパラメーターで英語の会話が可能なAIモデルで、ツンデレな性格を持つように学習されています。 Mingaycat/USTM-1 https://github.com/Mingaycat/USTM-1 Tiny…</summary>
-  </entry>
-  <entry>
-    <title>アンソロピック 社内のAIチームが数十万稼働 人間の監視困難に | NHKニュース</title>
-    <id>https://news.web.nhk/newsweb/na/nd-20261225de97284</id>
-    <link href="https://news.web.nhk/newsweb/na/nd-20261225de97284" />
-    <updated>2026-12-25T11:16:55+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>アメリカのAI開発企業アンソロピックでは、社内のAIどうしが人間を介さずに連携して作業を進めるチームが多いときで数十万にのぼり、人間の監視が難しい状況になっていることがわかりました。 アンソロピッ…</summary>
   </entry>
 </feed>
