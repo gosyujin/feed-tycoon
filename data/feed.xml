@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-25T21:00:20.581600+09:00</updated>
+  <updated>2026-12-25T21:30:19.036215+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>AGENTS.md 肥大化を防ぐ: Google Antigravity × Google Cloud で組むチーム向け自己改善設計</title>
+    <id>https://zenn.dev/google_cloud_jp/articles/antigravity-rsi-3tier-memory-gc</id>
+    <link href="https://zenn.dev/google_cloud_jp/articles/antigravity-rsi-3tier-memory-gc" />
+    <updated>2026-12-25T16:14:12+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>この記事は Google Cloud Japan Advent Calendar 2026 の 24 日目の記事です。昨日は Issei Nakamura さんの「Google Cloud の FDE について紹介」でした。 こんにちは、Google Cloud で Forward Deployed AI Engineer をしている Faisal Hadiputra です。 ※ 本記事の内容は個…</summary>
+  </entry>
+  <entry>
+    <title>仕事のないソフトウェアエンジニアの一年｜ayakix</title>
+    <id>https://note.com/ayakix/n/n2343f3fd7959</id>
+    <link href="https://note.com/ayakix/n/n2343f3fd7959" />
+    <updated>2026-12-25T15:22:27+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>この記事は「エンジニアと人生 Advent Calendar 2026」の7日目の記事です。 この一年、AIの台頭により、「我々は近いうちに仕事がなくなるのではないか？」という話をソフトウェアエンジニア同士でしたことがある方も多いのではないでしょうか？ 先んじて、という表現が正しいのか分かりませんが、2026年2月をもって勤め...</summary>
+  </entry>
   <entry>
     <title>最近流行ってるランダムチャットって電気通信事業の届出は必要なの？総務省に聞いてみた</title>
     <id>https://zenn.dev/segfault/articles/1b2a7b938b59f1</id>
@@ -23,7 +39,7 @@
     <summary>マイナポータルへの不正アクセスで、約30万人の個人情報が漏えいの可能性</summary>
   </entry>
   <entry>
-    <title>ChatGPTなどに医療の相談、反論を続けると83％で危険な判断に同調 ハーバード大など研究</title>
+    <title>ChatGPTなどに医療の相談、反論を続けると83％で危険な回答に</title>
     <id>https://japan.cnet.com/article/35257016/</id>
     <link href="https://japan.cnet.com/article/35257016/" />
     <updated>2026-12-25T16:02:05+09:00</updated>
@@ -303,20 +319,20 @@
     <summary>ただし、見つけられることと、侵入できることは別だ。社内や指定したVPN以外からの接続を遮断していれば、ホスト名を知られても通常は入れない。 WAFはあったのに、なぜ素通りされたのか 楽天証券によると、ステージング環境には2023年にWAF（Web Application Firewall）を導入していた。Webサイトに届く通信の中身を調...</summary>
   </entry>
   <entry>
+    <title>なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか</title>
+    <id>https://zenn.dev/ubie_dev/articles/42b611fb439c4b</id>
+    <link href="https://zenn.dev/ubie_dev/articles/42b611fb439c4b" />
+    <updated>2026-12-25T12:53:08+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>この記事は2026年の e2e Advent Calendar の25日目です。 このところ「単体テストは捨てろ、全部E2Eでやれ」というやや過激な発言を見ることが増えてきました。あんまり経緯を知らなかったんですが、Thorsten Ballのツイート が火種だったらしいです（とこの記事を読んで知りました）。 別に無理して単体テストを殺す必...</summary>
+  </entry>
+  <entry>
     <title>Z世代は飲み会に来なくてどうやってAIと戦うつもりなの？｜✹✹☆</title>
     <id>https://note.com/mul73/n/n08ef10fec121</id>
     <link href="https://note.com/mul73/n/n08ef10fec121" />
     <updated>2026-12-25T12:41:10+09:00</updated>
     <category term="はてブ IT" />
     <summary>最近、Xで職場の飲み会に参加するべきか否かという話が盛り上がっている。勤務時間外にわざわざ自分のお金を払ってまで上司や先輩と飲みたくない、仕事は勤務時間内にきちんとやっているのだから問題ない、という意見も多い。 しかし、今後AIが仕事のかなりの部分を担うようになることを考えると、若いうちから人との付...</summary>
-  </entry>
-  <entry>
-    <title>なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか</title>
-    <id>https://zenn.dev/ubie_dev/articles/42b611fb439c4b</id>
-    <link href="https://zenn.dev/ubie_dev/articles/42b611fb439c4b" />
-    <updated>2026-12-25T10:08:34+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事は2026年の e2e Advent Calendar の25日目です。 このところ「単体テストは捨てろ、全部E2Eでやれ」というやや過激な発言を見ることが増えてきました。あんまり経緯を知らなかったんですが、Thorsten Ballのツイート が火種だったらしいです（とこの記事を読んで知りました）。 別に無理して単体テストを殺す必要もないですが、E2Eテストは軽んじられているとずっと思っ…</summary>
   </entry>
   <entry>
     <title>【年末年始まとめ読み】2026年の「年間総合はてなブログランキング」トップ100と「はてな匿名ダイアリー」トップ50を一挙公開！ - 週刊はてなブログ</title>
@@ -356,7 +372,7 @@
     <link href="https://www.nikkei.com/article/DGXZQOUA253Z60V21C26A2000000/" />
     <updated>2026-12-25T13:53:00+09:00</updated>
     <category term="はてブ IT" />
-    <summary>古川俊治デジタル相は25日、政府の行政手続きサイト「マイナポータル」のシステムへの不正アクセスに伴い、個人情報が漏洩した可能性があると発表した。9000人ほどのマイナンバーを含む約30万人分の情報が漏洩したおそれがある。古川氏が閣議後の記者会見で説明した。「国民に多大なご迷惑とご心配をおかけすることを深...</summary>
+    <summary>古川俊治デジタル相は25日、政府の行政手続きサイト「マイナポータル」のシステムへの不正アクセスに伴い、個人情報が漏洩した可能性があると発表した。9000人ほどのマイナンバーを含む約30万人分の情報が漏洩したおそれがある。閣議後の記者会見で説明した。デジタル庁は19日に不正アクセスを検知して同日中に通信を遮...</summary>
   </entry>
   <entry>
     <title>マイナポータル 不正アクセス 約30万人分の個人情報漏えいか | NHKニュース</title>
@@ -658,9 +674,9 @@
     <title>AIで実装が速くなるほど、確認が詰まる ── AI前提の開発環境にTiDBを選んだ理由</title>
     <id>https://zenn.dev/aircloset/articles/4456f7ea0a979e</id>
     <link href="https://zenn.dev/aircloset/articles/4456f7ea0a979e" />
-    <updated>2026-12-25T08:38:58+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>English Version is here みなさまこんにちは！エアークローゼットでCTOをしている辻です。 この記事はTiDB Advent Calendar 2026の25日目の記事です。 以前、社内向けのAI開発基盤のハーネスの話で、「ToCのプロダクトや、WMSのように停止が即Criticalになるシステムで同じことはできません。少しでも近づける動きは別途始めているので、それはまた別の…</summary>
+    <updated>2026-12-25T08:53:59+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>みなさまこんにちは！エアークローゼットでCTOをしている辻です。 この記事はTiDB Advent Calendar 2026の25日目の記事です。 以前、社内向けのAI開発基盤のハーネスの話で、「ToCのプロダクトや、WMSのように停止が即Criticalになるシステムで同じことはできません。少しでも近づける動きは別途始めているので、それは...</summary>
   </entry>
   <entry>
     <title>AI エージェントにも使われる前提で運用 CLI を設計する - カミナシ エンジニアブログ</title>
@@ -789,21 +805,5 @@
     <updated>2026-12-24T07:23:37+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>はじめに こんにちは！ AI エージェントを作ろうと思って調べると、フレームワークがたくさん出てきます。 正直どれを使えばいいのか分からないので、主な11種を並べて比べてみました。 使われ方やクラウドとの相性のほかに、放っておくとどこまで動き続けるのかも試しています。 ...</summary>
-  </entry>
-  <entry>
-    <title>異なるマルチキャストIPなのにMACアドレスが同じ？ CMLでスイッチの転送を確認してみた</title>
-    <id>https://qiita.com/dahina_cisco/items/33518d951c828d2eb011?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/dahina_cisco/items/33518d951c828d2eb011?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-24T07:07:47+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>免責事項 本サイトおよび対応するコメントにおいて表明される意見は、投稿者本人の個人的意見であり、シスコの意見ではありません。本サイトの内容は、情報の提供のみを目的として掲載されており、シスコや他の関係者による推奨や表明を目的としたものではありません。各利用者は、本Webサ...</summary>
-  </entry>
-  <entry>
-    <title>IXIAとCalnex Paragon-Xは何を測っている？Ciscoルーターと学ぶネットワーク測定器入門</title>
-    <id>https://qiita.com/yumin4141/items/8195e42d9a526d2656c4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/yumin4141/items/8195e42d9a526d2656c4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-23T11:54:29+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに ※この記事はシスコの有志による Cisco Systems Japan Advent Calendar 2026 の 23 日目 (シリーズ 2) として投稿しています。 社内ラボでCisco 8000シリーズを使ってSR-MPLSやPTPの検証環境を作っている...</summary>
   </entry>
 </feed>
