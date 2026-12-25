@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-26T01:30:28.323150+09:00</updated>
+  <updated>2026-12-26T01:39:01.897520+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>CI/CD をコツコツ改善したら、半分の時間になった</title>
+    <id>https://zenn.dev/my_vision/articles/2026-ci-improvement</id>
+    <link href="https://zenn.dev/my_vision/articles/2026-ci-improvement" />
+    <updated>2026-12-25T16:41:16+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>MyVision で EM をしている@_necocoaです。日々ゴリゴリ開発しています。 今月のテーマはサブプロジェクトをいかに片手間に AI でやらせておくかでした。 ちょうど CI/CD のフラストレーションがたまってきたので、それらを改善した成果発表です！ システム構成の全体像はこちら。 最近は Claude Code の Projects を使い、いったん動くものまで PR ベースで作ら…</summary>
+  </entry>
   <entry>
     <title>6年かけて学んだ「コンテンツづくりの常識」がまったく通用しなくなった話｜とよふく／編集者</title>
     <id>https://note.com/min10green/n/nb10d9584369b</id>
@@ -487,20 +495,20 @@
     <summary>ただし、見つけられることと、侵入できることは別だ。社内や指定したVPN以外からの接続を遮断していれば、ホスト名を知られても通常は入れない。 WAFはあったのに、なぜ素通りされたのか 楽天証券によると、ステージング環境には2023年にWAF（Web Application Firewall）を導入していた。Webサイトに届く通信の中身を調...</summary>
   </entry>
   <entry>
-    <title>なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか</title>
-    <id>https://zenn.dev/ubie_dev/articles/42b611fb439c4b</id>
-    <link href="https://zenn.dev/ubie_dev/articles/42b611fb439c4b" />
-    <updated>2026-12-25T12:53:08+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>この記事は2026年の e2e Advent Calendar の25日目です。 このところ「単体テストは捨てろ、全部E2Eでやれ」というやや過激な発言を見ることが増えてきました。あんまり経緯を知らなかったんですが、Thorsten Ballのツイート が火種だったらしいです（とこの記事を読んで知りました）。 別に無理して単体テストを殺す必...</summary>
-  </entry>
-  <entry>
     <title>Z世代は飲み会に来なくてどうやってAIと戦うつもりなの？｜✹✹☆</title>
     <id>https://note.com/mul73/n/n08ef10fec121</id>
     <link href="https://note.com/mul73/n/n08ef10fec121" />
     <updated>2026-12-25T12:41:10+09:00</updated>
     <category term="はてブ IT" />
     <summary>最近、Xで職場の飲み会に参加するべきか否かという話が盛り上がっている。勤務時間外にわざわざ自分のお金を払ってまで上司や先輩と飲みたくない、仕事は勤務時間内にきちんとやっているのだから問題ない、という意見も多い。 しかし、今後AIが仕事のかなりの部分を担うようになることを考えると、若いうちから人との付...</summary>
+  </entry>
+  <entry>
+    <title>なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか</title>
+    <id>https://zenn.dev/ubie_dev/articles/42b611fb439c4b</id>
+    <link href="https://zenn.dev/ubie_dev/articles/42b611fb439c4b" />
+    <updated>2026-12-25T10:08:34+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は2026年の e2e Advent Calendar の25日目です。 このところ「単体テストは捨てろ、全部E2Eでやれ」というやや過激な発言を見ることが増えてきました。あんまり経緯を知らなかったんですが、Thorsten Ballのツイート が火種だったらしいです（とこの記事を読んで知りました）。 別に無理して単体テストを殺す必要もないですが、E2Eテストは軽んじられているとずっと思っ…</summary>
   </entry>
   <entry>
     <title>【年末年始まとめ読み】2026年の「年間総合はてなブログランキング」トップ100と「はてな匿名ダイアリー」トップ50を一挙公開！ - 週刊はてなブログ</title>
@@ -610,9 +618,9 @@
     <title>Go 1.28 で答えが変わる、小さな変更の詰め合わせ</title>
     <id>https://zenn.dev/mattn/articles/162d0bfd272384</id>
     <link href="https://zenn.dev/mattn/articles/162d0bfd272384" />
-    <updated>2026-12-25T00:47:01+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>はじめに この記事は Go Advent Calendar 2026 の 25 日目の記事です。 Go 1.28 のリリースノートの下書きに、こんな 1 行がありました。 When Unquote is applied to a string containing a single-quoted rune literal, it now correctly returns the rune's U…</summary>
+    <updated>2026-12-25T00:00:06+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は Go Advent Calendar 2026 の 25 日目の記事です。 Go 1.28 のリリースノートの下書きに、こんな 1 行がありました。 When Unquote is applied to a string containing a single-quoted rune literal, it now correctly returns the rune's UTF-8…</summary>
   </entry>
   <entry>
     <title>業務が固まる前から、エージェントを育てる - Nealle Developer's Blog</title>
@@ -797,13 +805,5 @@
     <updated>2026-12-25T08:21:47+09:00</updated>
     <category term="はてブ IT" />
     <summary>メリークリスマス、エムスリー 業務執行役員 VPoEの河合(@vaaaaanquish)です。 最近、Amazonプライムビデオで配信されている『5 -嵐という時間-』というドキュメンタリーが印象的でした。 27年間苦楽を共にしながらトップを走り、周囲を巻き込みながら創り上げてきた、そういったタレントの重みのある言葉に様々な想いを...</summary>
-  </entry>
-  <entry>
-    <title>「日本は死につつある」イーロン・マスク氏、出生数の減少に再び警鐘--「他の多くの国も同じ」とも</title>
-    <id>https://japan.cnet.com/article/35256972/</id>
-    <link href="https://japan.cnet.com/article/35256972/" />
-    <updated>2026-12-25T07:53:07+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>米テスラのイーロン・マスク最高経営責任者（CEO）は12月25日（日本時間）、日本の人口減少について「日本は死につつある。他の多くの国も同じだ」とXに投稿した。「日本では毎年、亡くなる人の数が生まれる人の2倍に上る」と指摘した。</summary>
   </entry>
 </feed>
