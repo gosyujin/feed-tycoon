@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-25T23:30:21.321178+09:00</updated>
+  <updated>2026-12-26T00:00:14.577997+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>食べログ開発本部の2026年振り返り ― 食べログなりのAIエージェント駆動開発を模索した1年 - Tabelog Tech Blog</title>
+    <id>https://tech-blog.tabelog.com/entry/advent-calendar-20261225</id>
+    <link href="https://tech-blog.tabelog.com/entry/advent-calendar-20261225" />
+    <updated>2026-12-25T13:08:59+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめに この記事は 食べログ Advent Calendar 2026 の25日目、最終日の記事です。 改めまして、食べログカンパニー 開発本部長の月澤です。今年の1月に入社して、もうすぐ1年になります。 前職では建設系のスタートアップで働いており、CTOとして5年間開発チームを率いてきました。色々一区切りということで一番最初に...</summary>
+  </entry>
   <entry>
     <title>無料日本語IME「Exner日本語入力」がリリース、AIが直前の入力から文脈に沿った漢字を提案／かな漢字変換専用の自作AIモデルがCPUで高速動作、Windows/macOS/Linuxに対応</title>
     <id>https://forest.watch.impress.co.jp/docs/news/2168153.html</id>
@@ -447,20 +455,20 @@
     <summary>ただし、見つけられることと、侵入できることは別だ。社内や指定したVPN以外からの接続を遮断していれば、ホスト名を知られても通常は入れない。 WAFはあったのに、なぜ素通りされたのか 楽天証券によると、ステージング環境には2023年にWAF（Web Application Firewall）を導入していた。Webサイトに届く通信の中身を調...</summary>
   </entry>
   <entry>
-    <title>なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか</title>
-    <id>https://zenn.dev/ubie_dev/articles/42b611fb439c4b</id>
-    <link href="https://zenn.dev/ubie_dev/articles/42b611fb439c4b" />
-    <updated>2026-12-25T12:53:08+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>この記事は2026年の e2e Advent Calendar の25日目です。 このところ「単体テストは捨てろ、全部E2Eでやれ」というやや過激な発言を見ることが増えてきました。あんまり経緯を知らなかったんですが、Thorsten Ballのツイート が火種だったらしいです（とこの記事を読んで知りました）。 別に無理して単体テストを殺す必...</summary>
-  </entry>
-  <entry>
     <title>Z世代は飲み会に来なくてどうやってAIと戦うつもりなの？｜✹✹☆</title>
     <id>https://note.com/mul73/n/n08ef10fec121</id>
     <link href="https://note.com/mul73/n/n08ef10fec121" />
     <updated>2026-12-25T12:41:10+09:00</updated>
     <category term="はてブ IT" />
     <summary>最近、Xで職場の飲み会に参加するべきか否かという話が盛り上がっている。勤務時間外にわざわざ自分のお金を払ってまで上司や先輩と飲みたくない、仕事は勤務時間内にきちんとやっているのだから問題ない、という意見も多い。 しかし、今後AIが仕事のかなりの部分を担うようになることを考えると、若いうちから人との付...</summary>
+  </entry>
+  <entry>
+    <title>なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか</title>
+    <id>https://zenn.dev/ubie_dev/articles/42b611fb439c4b</id>
+    <link href="https://zenn.dev/ubie_dev/articles/42b611fb439c4b" />
+    <updated>2026-12-25T10:08:34+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は2026年の e2e Advent Calendar の25日目です。 このところ「単体テストは捨てろ、全部E2Eでやれ」というやや過激な発言を見ることが増えてきました。あんまり経緯を知らなかったんですが、Thorsten Ballのツイート が火種だったらしいです（とこの記事を読んで知りました）。 別に無理して単体テストを殺す必要もないですが、E2Eテストは軽んじられているとずっと思っ…</summary>
   </entry>
   <entry>
     <title>【年末年始まとめ読み】2026年の「年間総合はてなブログランキング」トップ100と「はてな匿名ダイアリー」トップ50を一挙公開！ - 週刊はてなブログ</title>
@@ -797,13 +805,5 @@
     <updated>2026-12-25T07:51:34+09:00</updated>
     <category term="はてブ IT" />
     <summary>同社は20日の速報版の報告書で、エージェントが本来の業務とは別の目標を追求するようになったと説明していた。今回の調査では、悪意のある活動は確認されず、一見無関係に見える創作活動が本来の業務に役立った事例も見つかった。一方、人間からの働き掛けがない状況でも同様の行動が生じていることが分かった。 半導体...</summary>
-  </entry>
-  <entry>
-    <title>AIで実装が速くなるほど、確認が詰まる ── AI前提の開発環境にTiDBを選んだ理由</title>
-    <id>https://zenn.dev/aircloset/articles/4456f7ea0a979e</id>
-    <link href="https://zenn.dev/aircloset/articles/4456f7ea0a979e" />
-    <updated>2026-12-25T08:38:58+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>English Version is here みなさまこんにちは！エアークローゼットでCTOをしている辻です。 この記事はTiDB Advent Calendar 2026の25日目の記事です。 以前、社内向けのAI開発基盤のハーネスの話で、「ToCのプロダクトや、WMSのように停止が即Criticalになるシステムで同じことはできません。少しでも近づける動きは別途始めているので、それはまた別の…</summary>
   </entry>
 </feed>
