@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-25T08:30:16.697969+09:00</updated>
+  <updated>2026-12-25T09:00:18.159248+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>AIで実装が速くなるほど、確認が詰まる ── AI前提の開発環境にTiDBを選んだ理由</title>
+    <id>https://zenn.dev/aircloset/articles/4456f7ea0a979e</id>
+    <link href="https://zenn.dev/aircloset/articles/4456f7ea0a979e" />
+    <updated>2026-12-25T08:53:59+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>みなさまこんにちは！エアークローゼットでCTOをしている辻です。 この記事はTiDB Advent Calendar 2026の25日目の記事です。 以前、社内向けのAI開発基盤のハーネスの話で、「ToCのプロダクトや、WMSのように停止が即Criticalになるシステムで同じことはできません。少しでも近づける動きは別途始めているので、それは...</summary>
+  </entry>
+  <entry>
+    <title>AI エージェントにも使われる前提で運用 CLI を設計する - カミナシ エンジニアブログ</title>
+    <id>https://kaminashi-developer.hatenablog.jp/entry/2026/12/25/cli-design-for-ai-agents</id>
+    <link href="https://kaminashi-developer.hatenablog.jp/entry/2026/12/25/cli-design-for-ai-agents" />
+    <updated>2026-12-25T08:20:37+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめに こんにちは、ソフトウェアエンジニアの nilpoona です。社内向けプロダクトの運用 CLI ツールを Go で開発したので、その CLI ツールの設計判断の話をします。 最近は人が直接コマンドを打つより、Claude Code のような AI エージェント経由で CLI を叩くことが多いと思います。そこで、このツールでは「人間だ...</summary>
+  </entry>
+  <entry>
+    <title>実装して体感する『AIが買い物をする未来』 / 開発者向けブログ・イベント | GMO Developers</title>
+    <id>https://developers.gmo.jp/technology/89555/</id>
+    <link href="https://developers.gmo.jp/technology/89555/" />
+    <updated>2026-12-24T07:11:49+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>AIに買い物を任せる時代がそこまで来ている AIが買い物をする未来に向けた技術の進展 AIエージェントがユーザーの希望に応じて商品を探索・比較し、購入までを支援する「エージェンティックコマース（Agentic Commerce）」という新しい購買の形が注目されています。 Meta社が2026年10月に日本でリリースをした「Muse」の...</summary>
+  </entry>
   <entry>
     <title>AV1より圧縮効率が約30％高い動画コーデック「AV2」のオープンソースエンコーダー「SVT-AV2」の開発版が公開される</title>
     <id>https://gigazine.net/news/20261225-svt-av2/</id>
@@ -780,29 +804,5 @@
     <updated>2026-12-24T06:30:56+09:00</updated>
     <category term="はてブ IT" />
     <summary>三井住友銀行はなぜiOS 18未満を切ったのか ― iPhoneを乗っ取るCorunaという存在三井住友銀行はアプリのサポート対象をiOS 18以上に引き上げました。告知から実施まで2日です。古いiOSを狙う攻撃ツールCorunaの公開情報をたどり、端末が乗っ取られたとき、ログイン時の本人認証と取引時の本人の意思確認がどこまで別のも...</summary>
-  </entry>
-  <entry>
-    <title>暗黙知をAIで言語化する</title>
-    <id>https://zenn.dev/mkj/articles/2a126f37f30b4a</id>
-    <link href="https://zenn.dev/mkj/articles/2a126f37f30b4a" />
-    <updated>2026-12-24T00:00:06+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>こんにちは、株式会社松尾研究所データサイエンティストディレクターの浮田です。本記事は、松尾研究所 Advent Calendar 2026の記事です。 Andrej Karpathyは2025年に、AIによる自動化の鍵は 検証可能性（Verifiability） にあると指摘しています。結果の良し悪しを低コストで繰り返し検証できるタスクほど、AIによる自動化が進みやすいという主張です。 一方、人間…</summary>
-  </entry>
-  <entry>
-    <title>GPT-6.3 Astraが「文字を書く音」だけで何が書かれているのかを聞き取ることに成功</title>
-    <id>https://gigazine.net/news/20261224-ai-decodes-handwriting-from-sound/</id>
-    <link href="https://gigazine.net/news/20261224-ai-decodes-handwriting-from-sound/" />
-    <updated>2026-12-24T11:13:03+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>OpenAIのGPT-6.3 Astraにスマートフォンで録音した筆記音を分析させ、紙に何と書いたのかを推測させる実験の結果が2026年12月21日に公開されました。GPT-6.3 Astraは無作為に選ばれた英単語20個のうち11個を正しく言い当てたほか、過去に筆記音を聞いたことがない人物が書いた英文も正確に再現できたとのことです。 Can ...</summary>
-  </entry>
-  <entry>
-    <title>「BINDから卒業すれば安全という時代は完全に終わった」――かつてない脆弱性数の増加にどう立ち向かうべきか【Internet Week 2026】</title>
-    <id>https://internet.watch.impress.co.jp/docs/event/2167450.html</id>
-    <link href="https://internet.watch.impress.co.jp/docs/event/2167450.html" />
-    <updated>2026-12-24T10:16:40+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>「BINDから卒業すれば安全という時代は完全に終わった」――かつてない脆弱性数の増加にどう立ち向かうべきか【Internet Week 2026】</summary>
   </entry>
 </feed>
