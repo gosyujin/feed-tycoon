@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-26T06:39:11.346160+09:00</updated>
+  <updated>2026-12-26T07:00:32.244892+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>プロと読み解くRuby 4.1 NEWS - STORES Product Blog</title>
+    <id>https://product.st.inc/entry/2026/12/25/232243</id>
+    <link href="https://product.st.inc/entry/2026/12/25/232243" />
+    <updated>2026-12-26T00:53:52+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>テクノロジー部門技術推進本部 Ruby デベロップメントチームの笹田（ko1）と遠藤（mame）です。Ruby (MRI: Matz Ruby Implementation、いわゆる ruby コマンド) の開発をしています。お金をもらって Ruby を開発しているのでプロの Ruby コミッタです。 本日 12/25 に、恒例のクリスマスリリースとして、Ruby 4.1.0 がリ...</summary>
+  </entry>
   <entry>
     <title>俺の飯のタネだったマルウェア解析の仕事はもうAIに奪われた気がする - 切られたしっぽ</title>
     <id>https://migawari-iv.hatenablog.com/entry/2026/12/25/213021</id>
@@ -231,20 +239,20 @@
     <summary>その意味で、今出ている主張の強すぎる邦訳は避けておきたい（いわゆるサイバーパンク文体を創作した功績はありつつ）。でも一方で、Neuromancerは原文も非常に面倒なもので、英語で読み通すのも苦労がいる。そんな感じで積ん読（電書だけど）を長年やっていたわけです。 でも、もう来年1月22日にはApple TVで実写ドラマ...</summary>
   </entry>
   <entry>
+    <title>モンスト DB の Aurora 移行奮闘記</title>
+    <id>https://zenn.dev/mixi/articles/3f3206091ff47f</id>
+    <link href="https://zenn.dev/mixi/articles/3f3206091ff47f" />
+    <updated>2026-12-25T23:00:44+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>2. 移行方法の検討 2.1. Aurora 移行の制約 Aurora 移行をするにあたり、気をつけるべきポイントは大きく分けて4つあります。 データの一致を保証できるか 当然ですが、Aurora 移行の際にデータが欠損したり、誤って伝播したりすることは避けなくてはなりません。統制のためにも、オンプレ DB サーバーと移行後の Aurora...</summary>
+  </entry>
+  <entry>
     <title>Metaの詐欺広告をめぐる裁判でMetaの責任を問うには何が必要なのか</title>
     <id>https://gigazine.net/news/20261225-meta-lawsuit-problem/</id>
     <link href="https://gigazine.net/news/20261225-meta-lawsuit-problem/" />
     <updated>2026-12-25T21:05:31+09:00</updated>
     <category term="はてブ IT" />
     <summary>FacebookやInstagramには詐欺の広告が見られ、中には著名人になりすました悪質なものも流通しています。ただ、実業家の前澤友作氏などが訴訟を起こしているものの、「詐欺広告の流通を許した」という点でMetaが法律に違反したと認められた例はほとんどありません。詐欺広告訴訟でMetaに勝てる見込みはあるのか、訴訟が棄...</summary>
-  </entry>
-  <entry>
-    <title>モンスト DB の Aurora 移行奮闘記</title>
-    <id>https://zenn.dev/mixi/articles/3f3206091ff47f</id>
-    <link href="https://zenn.dev/mixi/articles/3f3206091ff47f" />
-    <updated>2026-12-25T16:01:38+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>オンプレミスで運用されていたモンストの MariaDB サーバーを、4回に分けて Aurora に移行しました データの移行及び検証には AWS DMS（FullLoad + CDC + Validation）を使い、問題があった場合の切り戻しも AWS DMS を使って準備をしました DMS に問題が発生した場合に備え、代替のデータ修正・検証方法として percona toolkit を採用し、…</summary>
   </entry>
   <entry>
     <title>OpenAIのサム・アルトマンCEOを描く映画『Artificial』の配給からAmazonはなぜ手を引いたのか？</title>
@@ -797,13 +805,5 @@
     <updated>2026-12-24T16:29:53+09:00</updated>
     <category term="はてブ IT" />
     <summary>エレコム、タフなアウトドア向け大容量モバイルバッテリー</summary>
-  </entry>
-  <entry>
-    <title>カシオの関数電卓上で動作する超小型ツンデレAI「USTM-1」が登場、計算問題には「なんで私に聞くの？」と塩対応</title>
-    <id>https://gigazine.net/news/20261225-ustm-1-casio-calculator-tsundere-ai/</id>
-    <link href="https://gigazine.net/news/20261225-ustm-1-casio-calculator-tsundere-ai/" />
-    <updated>2026-12-25T11:36:17+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>カシオのグラフ関数電卓上で動作する超小型AIチャットボット「USTM-1(Ultra Small Tsundere Model v1)」が公開されました。USTM-1はわずか15万5472個のパラメーターで英語の会話が可能なAIモデルで、ツンデレな性格を持つように学習されています。 Mingaycat/USTM-1 https://github.com/Mingaycat/USTM-1 Tiny…</summary>
   </entry>
 </feed>
