@@ -2,10 +2,42 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-25T22:00:25.538367+09:00</updated>
+  <updated>2026-12-25T22:30:18.962172+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Metaの詐欺広告をめぐる裁判でMetaの責任を問うには何が必要なのか</title>
+    <id>https://gigazine.net/news/20261225-meta-lawsuit-problem/</id>
+    <link href="https://gigazine.net/news/20261225-meta-lawsuit-problem/" />
+    <updated>2026-12-25T21:05:31+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>FacebookやInstagramには詐欺の広告が見られ、中には著名人になりすました悪質なものも流通しています。ただ、実業家の前澤友作氏などが訴訟を起こしているものの、「詐欺広告の流通を許した」という点でMetaが法律に違反したと認められた例はほとんどありません。詐欺広告訴訟でMetaに勝てる見込みはあるのか、訴訟が棄...</summary>
+  </entry>
+  <entry>
+    <title>モンスト DB の Aurora 移行奮闘記</title>
+    <id>https://zenn.dev/mixi/articles/3f3206091ff47f</id>
+    <link href="https://zenn.dev/mixi/articles/3f3206091ff47f" />
+    <updated>2026-12-25T16:01:38+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>オンプレミスで運用されていたモンストの MariaDB サーバーを、4回に分けて Aurora に移行しました データの移行及び検証には AWS DMS（FullLoad + CDC + Validation）を使い、問題があった場合の切り戻しも AWS DMS を使って準備をしました DMS に問題が発生した場合に備え、代替のデータ修正・検証方法として percona toolkit を採用し、…</summary>
+  </entry>
+  <entry>
+    <title>OpenAIのサム・アルトマンCEOを描く映画『Artificial』の配給からAmazonはなぜ手を引いたのか？</title>
+    <id>https://gigazine.net/news/20261225-artificial-movie-amazon-studio/</id>
+    <link href="https://gigazine.net/news/20261225-artificial-movie-amazon-studio/" />
+    <updated>2026-12-25T15:30:30+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>OpenAIの創業者でCEOのサム・アルトマン氏を描く映画『Artificial』が、2026年12月25日からニューヨークやロサンゼルスで限定公開され、2027年1月8日から一般公開されます。配給はAmazonの映画制作・配給部門であるAmazon MGMスタジオが行う予定でしたが撤退しNeonが担当しています。なぜAmazon MGMスタジオが本作から手...</summary>
+  </entry>
+  <entry>
+    <title>デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった</title>
+    <id>https://zenn.dev/gixo/articles/ai-digital-design-system</id>
+    <link href="https://zenn.dev/gixo/articles/ai-digital-design-system" />
+    <updated>2026-12-25T10:06:59+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>デジタル庁デザインシステムは、2026年12月4日時点のサイト（v2.18.3）で確認しています。β版のため、内容は随時更新されます。 色はとても曖昧なもので、RGB の微妙な違いは見た目でなかなか気づけず、感覚的なところがあります。そのため、頼む側の指示は「もう少し濃く」「もう少し淡く」と抽象的になりがちで、それが続くと最後には「センスに任せます」となることもあります。 作る側なりに色を検討して…</summary>
+  </entry>
   <entry>
     <title>オープンソースAIを議会に認めさせ勢力を拡大しようと支持者らが集結中</title>
     <id>https://gigazine.net/news/20261225-open-source-ai-organizing/</id>
@@ -351,20 +383,20 @@
     <summary>ただし、見つけられることと、侵入できることは別だ。社内や指定したVPN以外からの接続を遮断していれば、ホスト名を知られても通常は入れない。 WAFはあったのに、なぜ素通りされたのか 楽天証券によると、ステージング環境には2023年にWAF（Web Application Firewall）を導入していた。Webサイトに届く通信の中身を調...</summary>
   </entry>
   <entry>
-    <title>なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか</title>
-    <id>https://zenn.dev/ubie_dev/articles/42b611fb439c4b</id>
-    <link href="https://zenn.dev/ubie_dev/articles/42b611fb439c4b" />
-    <updated>2026-12-25T12:53:08+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>この記事は2026年の e2e Advent Calendar の25日目です。 このところ「単体テストは捨てろ、全部E2Eでやれ」というやや過激な発言を見ることが増えてきました。あんまり経緯を知らなかったんですが、Thorsten Ballのツイート が火種だったらしいです（とこの記事を読んで知りました）。 別に無理して単体テストを殺す必...</summary>
-  </entry>
-  <entry>
     <title>Z世代は飲み会に来なくてどうやってAIと戦うつもりなの？｜✹✹☆</title>
     <id>https://note.com/mul73/n/n08ef10fec121</id>
     <link href="https://note.com/mul73/n/n08ef10fec121" />
     <updated>2026-12-25T12:41:10+09:00</updated>
     <category term="はてブ IT" />
     <summary>最近、Xで職場の飲み会に参加するべきか否かという話が盛り上がっている。勤務時間外にわざわざ自分のお金を払ってまで上司や先輩と飲みたくない、仕事は勤務時間内にきちんとやっているのだから問題ない、という意見も多い。 しかし、今後AIが仕事のかなりの部分を担うようになることを考えると、若いうちから人との付...</summary>
+  </entry>
+  <entry>
+    <title>なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか</title>
+    <id>https://zenn.dev/ubie_dev/articles/42b611fb439c4b</id>
+    <link href="https://zenn.dev/ubie_dev/articles/42b611fb439c4b" />
+    <updated>2026-12-25T10:08:34+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は2026年の e2e Advent Calendar の25日目です。 このところ「単体テストは捨てろ、全部E2Eでやれ」というやや過激な発言を見ることが増えてきました。あんまり経緯を知らなかったんですが、Thorsten Ballのツイート が火種だったらしいです（とこの記事を読んで知りました）。 別に無理して単体テストを殺す必要もないですが、E2Eテストは軽んじられているとずっと思っ…</summary>
   </entry>
   <entry>
     <title>【年末年始まとめ読み】2026年の「年間総合はてなブログランキング」トップ100と「はてな匿名ダイアリー」トップ50を一挙公開！ - 週刊はてなブログ</title>
@@ -706,9 +738,9 @@
     <title>AIで実装が速くなるほど、確認が詰まる ── AI前提の開発環境にTiDBを選んだ理由</title>
     <id>https://zenn.dev/aircloset/articles/4456f7ea0a979e</id>
     <link href="https://zenn.dev/aircloset/articles/4456f7ea0a979e" />
-    <updated>2026-12-25T08:53:59+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>みなさまこんにちは！エアークローゼットでCTOをしている辻です。 この記事はTiDB Advent Calendar 2026の25日目の記事です。 以前、社内向けのAI開発基盤のハーネスの話で、「ToCのプロダクトや、WMSのように停止が即Criticalになるシステムで同じことはできません。少しでも近づける動きは別途始めているので、それは...</summary>
+    <updated>2026-12-25T08:38:58+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>English Version is here みなさまこんにちは！エアークローゼットでCTOをしている辻です。 この記事はTiDB Advent Calendar 2026の25日目の記事です。 以前、社内向けのAI開発基盤のハーネスの話で、「ToCのプロダクトや、WMSのように停止が即Criticalになるシステムで同じことはできません。少しでも近づける動きは別途始めているので、それはまた別の…</summary>
   </entry>
   <entry>
     <title>AI エージェントにも使われる前提で運用 CLI を設計する - カミナシ エンジニアブログ</title>
@@ -773,37 +805,5 @@
     <updated>2026-12-25T01:32:08+09:00</updated>
     <category term="はてブ IT" />
     <summary>こんにちは！ホワイトヘルスケアの石田です。 2026年12月24日、Claude Code を作った Boris Cherny さんが、今の自分の使い方を X に投稿して大バズりしていました。その 1 つ目が、これです。 I do 95% of my work in Projects 作業の 95% は Projects、と。最初に思ったのは「ですよね」でした。 というのも、X で価値...</summary>
-  </entry>
-  <entry>
-    <title>まずどこを見ればいい？ はじめての人に向けた「はてなパークス」楽しみ方ガイド - はてなパークス開発ブログ</title>
-    <id>https://hatenaparks.hatenastaff.com/entry/2026/12/24/150000</id>
-    <link href="https://hatenaparks.hatenastaff.com/entry/2026/12/24/150000" />
-    <updated>2026-12-24T15:19:32+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>こんにちは、はてなパークス開発チームです。 「はじめてアクセスしてみたけど、どこから見ればいいかわからない」「スレッドをひとつ読んでみたけれど、ほかに何があるの？」という人に向けて、はてなパークスの楽しみ方をまとめました。 はてなパークスは、読むだけでも楽しめますが、書き込むことで自分の好きなもの...</summary>
-  </entry>
-  <entry>
-    <title>ノートPCサイズのオープンモデルは11カ月遅れで最先端AIに追いつく、2027年半ばには「Claude Fable 5」レベルのAIをノートPCで実行可能か</title>
-    <id>https://gigazine.net/news/20261224-frontier-ai-laptop-open-models/</id>
-    <link href="https://gigazine.net/news/20261224-frontier-ai-laptop-open-models/" />
-    <updated>2026-12-24T19:19:53+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>AIの進歩やインフラについて調査する非営利研究機関Epoch AIの研究者であるエイブリー・ヤン氏が、「ノートPCで動作する小型で高性能なオープンウェイトモデルは、約11カ月遅れで最先端AIモデルに追いつく」との調査結果を報告しました。 Laptop-sized open models match frontier 11 months later | Epoch AI https://e...</summary>
-  </entry>
-  <entry>
-    <title>老舗・無償の定番PDF加工ソフト「pdf_as」がメジャー更新、Rust/Tauri 2で全面刷新／OCR、MCPサーバー機能も拡充、デザインもモダンに</title>
-    <id>https://forest.watch.impress.co.jp/docs/news/2167512.html</id>
-    <link href="https://forest.watch.impress.co.jp/docs/news/2167512.html" />
-    <updated>2026-12-24T11:32:44+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>老舗・無償の定番PDF加工ソフト「pdf_as」がメジャー更新、Rust/Tauri 2で全面刷新／OCR、MCPサーバー機能も拡充、デザインもモダンに</summary>
-  </entry>
-  <entry>
-    <title>GitHub Copilot Evals 入門：自作の Agent Skills を VS Code でテストする</title>
-    <id>https://qiita.com/shahin0809/items/662f4ddafac261257a78?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/shahin0809/items/662f4ddafac261257a78?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-24T22:51:01+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに こんにちは！一人アドカレ24日目のロホマン シャヒンです！ この記事は、次の Advent Calendar 2026 の 24 日目です。 VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 ...</summary>
   </entry>
 </feed>
