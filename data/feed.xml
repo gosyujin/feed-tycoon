@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-26T10:00:20.103837+09:00</updated>
+  <updated>2026-12-26T10:30:16.737823+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>神はChatGPT Plusユーザーだった</title>
+    <id>https://anond.hatelabo.jp/20261225184750</id>
+    <link href="https://anond.hatelabo.jp/20261225184750" />
+    <updated>2026-12-25T19:04:40+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>最新の研究では神が天地創造に6日間を要したのはプランがChatGPT Plusであり頻繁に5時間上限に引っかかっていたからで、7日目には週の上限に達しており作業が出来なかっただけであるとする説が最も有力です。 この説に従えば、創世記の記述にある数々の謎が合理的に説明できる。 第一日「光あれ」：まず動作確認を兼ねて...</summary>
+  </entry>
+  <entry>
+    <title>Exner 日本語入力</title>
+    <id>https://exner.jp/</id>
+    <link href="https://exner.jp/" />
+    <updated>2026-12-25T11:43:37+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Windows 10 / 11、macOS 13 以降（Apple Silicon）、Linux（Ubuntu / Debian 等） AI変換で、スムーズな日本語入力体験 たとえば「あう」。人と会う約束なのか、服の相性なのか—— その前に書いた言葉を手がかりに、何度も選び直す手間なく自然な変換を一番上に表示します。</summary>
+  </entry>
   <entry>
     <title>「Windows Server」で元日0時ちょうどのタスクが実行されないかも、マイクロソフトが注意喚起／回避策は“1分ずらし”</title>
     <id>https://forest.watch.impress.co.jp/docs/news/2167905.html</id>
@@ -271,20 +287,20 @@
     <summary>その意味で、今出ている主張の強すぎる邦訳は避けておきたい（いわゆるサイバーパンク文体を創作した功績はありつつ）。でも一方で、Neuromancerは原文も非常に面倒なもので、英語で読み通すのも苦労がいる。そんな感じで積ん読（電書だけど）を長年やっていたわけです。 でも、もう来年1月22日にはApple TVで実写ドラマ...</summary>
   </entry>
   <entry>
-    <title>モンスト DB の Aurora 移行奮闘記</title>
-    <id>https://zenn.dev/mixi/articles/3f3206091ff47f</id>
-    <link href="https://zenn.dev/mixi/articles/3f3206091ff47f" />
-    <updated>2026-12-25T23:00:44+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>2. 移行方法の検討 2.1. Aurora 移行の制約 Aurora 移行をするにあたり、気をつけるべきポイントは大きく分けて4つあります。 データの一致を保証できるか 当然ですが、Aurora 移行の際にデータが欠損したり、誤って伝播したりすることは避けなくてはなりません。統制のためにも、オンプレ DB サーバーと移行後の Aurora...</summary>
-  </entry>
-  <entry>
     <title>Metaの詐欺広告をめぐる裁判でMetaの責任を問うには何が必要なのか</title>
     <id>https://gigazine.net/news/20261225-meta-lawsuit-problem/</id>
     <link href="https://gigazine.net/news/20261225-meta-lawsuit-problem/" />
     <updated>2026-12-25T21:05:31+09:00</updated>
     <category term="はてブ IT" />
     <summary>FacebookやInstagramには詐欺の広告が見られ、中には著名人になりすました悪質なものも流通しています。ただ、実業家の前澤友作氏などが訴訟を起こしているものの、「詐欺広告の流通を許した」という点でMetaが法律に違反したと認められた例はほとんどありません。詐欺広告訴訟でMetaに勝てる見込みはあるのか、訴訟が棄...</summary>
+  </entry>
+  <entry>
+    <title>モンスト DB の Aurora 移行奮闘記</title>
+    <id>https://zenn.dev/mixi/articles/3f3206091ff47f</id>
+    <link href="https://zenn.dev/mixi/articles/3f3206091ff47f" />
+    <updated>2026-12-25T16:01:38+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>オンプレミスで運用されていたモンストの MariaDB サーバーを、4回に分けて Aurora に移行しました データの移行及び検証には AWS DMS（FullLoad + CDC + Validation）を使い、問題があった場合の切り戻しも AWS DMS を使って準備をしました DMS に問題が発生した場合に備え、代替のデータ修正・検証方法として percona toolkit を採用し、…</summary>
   </entry>
   <entry>
     <title>OpenAIのサム・アルトマンCEOを描く映画『Artificial』の配給からAmazonはなぜ手を引いたのか？</title>
@@ -647,20 +663,20 @@
     <summary>ただし、見つけられることと、侵入できることは別だ。社内や指定したVPN以外からの接続を遮断していれば、ホスト名を知られても通常は入れない。 WAFはあったのに、なぜ素通りされたのか 楽天証券によると、ステージング環境には2023年にWAF（Web Application Firewall）を導入していた。Webサイトに届く通信の中身を調...</summary>
   </entry>
   <entry>
-    <title>なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか</title>
-    <id>https://zenn.dev/ubie_dev/articles/42b611fb439c4b</id>
-    <link href="https://zenn.dev/ubie_dev/articles/42b611fb439c4b" />
-    <updated>2026-12-25T12:53:08+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>この記事は2026年の e2e Advent Calendar の25日目です。 このところ「単体テストは捨てろ、全部E2Eでやれ」というやや過激な発言を見ることが増えてきました。あんまり経緯を知らなかったんですが、Thorsten Ballのツイート が火種だったらしいです（とこの記事を読んで知りました）。 別に無理して単体テストを殺す必...</summary>
-  </entry>
-  <entry>
     <title>Z世代は飲み会に来なくてどうやってAIと戦うつもりなの？｜✹✹☆</title>
     <id>https://note.com/mul73/n/n08ef10fec121</id>
     <link href="https://note.com/mul73/n/n08ef10fec121" />
     <updated>2026-12-25T12:41:10+09:00</updated>
     <category term="はてブ IT" />
     <summary>最近、Xで職場の飲み会に参加するべきか否かという話が盛り上がっている。勤務時間外にわざわざ自分のお金を払ってまで上司や先輩と飲みたくない、仕事は勤務時間内にきちんとやっているのだから問題ない、という意見も多い。 しかし、今後AIが仕事のかなりの部分を担うようになることを考えると、若いうちから人との付...</summary>
+  </entry>
+  <entry>
+    <title>なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか</title>
+    <id>https://zenn.dev/ubie_dev/articles/42b611fb439c4b</id>
+    <link href="https://zenn.dev/ubie_dev/articles/42b611fb439c4b" />
+    <updated>2026-12-25T10:08:34+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は2026年の e2e Advent Calendar の25日目です。 このところ「単体テストは捨てろ、全部E2Eでやれ」というやや過激な発言を見ることが増えてきました。あんまり経緯を知らなかったんですが、Thorsten Ballのツイート が火種だったらしいです（とこの記事を読んで知りました）。 別に無理して単体テストを殺す必要もないですが、E2Eテストは軽んじられているとずっと思っ…</summary>
   </entry>
   <entry>
     <title>【年末年始まとめ読み】2026年の「年間総合はてなブログランキング」トップ100と「はてな匿名ダイアリー」トップ50を一挙公開！ - 週刊はてなブログ</title>
@@ -770,9 +786,9 @@
     <title>Go 1.28 で答えが変わる、小さな変更の詰め合わせ</title>
     <id>https://zenn.dev/mattn/articles/162d0bfd272384</id>
     <link href="https://zenn.dev/mattn/articles/162d0bfd272384" />
-    <updated>2026-12-25T00:47:01+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>はじめに この記事は Go Advent Calendar 2026 の 25 日目の記事です。 Go 1.28 のリリースノートの下書きに、こんな 1 行がありました。 When Unquote is applied to a string containing a single-quoted rune literal, it now correctly returns the rune's U…</summary>
+    <updated>2026-12-25T00:00:06+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は Go Advent Calendar 2026 の 25 日目の記事です。 Go 1.28 のリリースノートの下書きに、こんな 1 行がありました。 When Unquote is applied to a string containing a single-quoted rune literal, it now correctly returns the rune's UTF-8…</summary>
   </entry>
   <entry>
     <title>業務が固まる前から、エージェントを育てる - Nealle Developer's Blog</title>
@@ -789,21 +805,5 @@
     <updated>2026-12-25T12:06:19+09:00</updated>
     <category term="はてブ IT" />
     <summary>iOS 26未満、iOS 18未満ではさらに制限が加わるため、アップデートを呼び掛けている。 全iOSで停止している銀行出金機能は、本人確認が必要な「楽天キャッシュ【プレミアム型】」で利用できるサービス。残高の請求機能は、QRコードやリンクなどを使い、友人などに請求できる機能。 iOS 26未満では、銀行口座や楽天カード...</summary>
-  </entry>
-  <entry>
-    <title>NVIDIAがループ型言語モデル「Dory2.0 4B」を公開、推論のループ回数を増やすと性能がどんどん向上して大きなモデルに勝てる</title>
-    <id>https://gigazine.net/news/20261225-nvidia-dory2-looped-language-model/</id>
-    <link href="https://gigazine.net/news/20261225-nvidia-dory2-looped-language-model/" />
-    <updated>2026-12-25T12:00:29+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>NVIDIAがAIモデル「Dory2.0 4B」をオープンウェイトモデルとして無償公開しました。 Dory2.0 4B: A Looped Language Model That Teaches Itself - NVIDIA Nemotron https://research.nvidia.com/labs/nemotron/dory2.0/ We're releasing NVIDIA-Nem…</summary>
-  </entry>
-  <entry>
-    <title>老舗ISP「ベッコアメ」終了へ 32年の歴史に幕 「設備老朽化」で GMOインターネットが発表</title>
-    <id>https://www.itmedia.co.jp/news/article/2612/25/2000004401/</id>
-    <link href="https://www.itmedia.co.jp/news/article/2612/25/2000004401/" />
-    <updated>2026-12-25T11:01:40+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>GMOインターネットは12月23日、個人向けISPの草分けとして1994年にスタートした「BEKKOAME/INTERNET」を、2027年3月31日に終了すると発表した。インターネット接続やメールなど、すべての関連サービスを終了する。 「設備が老朽化し、今後も安定的にサービスを提供し続けることが困難なため」終了するという。 BEKKOAME/...</summary>
   </entry>
 </feed>
