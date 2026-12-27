@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-28T06:30:17.139651+09:00</updated>
+  <updated>2026-12-28T07:00:33.624866+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>約8年ぶりの新作「INFOBAR ZERO」開封レポート 「使い道は後から考えればいい」と割り切って衝動買い</title>
+    <id>https://www.itmedia.co.jp/mobile/articles/2612/27/news013.html</id>
+    <link href="https://www.itmedia.co.jp/mobile/articles/2612/27/news013.html" />
+    <updated>2026-12-27T19:02:57+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>購入を迷っていたら「発売日以降」のお届けに しかし予想外の展開に？ 11月に発表されてから、この機種を購入しようかどうか筆者は迷っていた。メモリ価格の高騰によってハイエンド機種は20万円や30万円を超えるのが当たり前の中、デザインケータイが3万円台前半で手に入るというのは安くも思える。発表会では「3台買っ...</summary>
+  </entry>
   <entry>
     <title>ベネッセの会員サイトへの不正アクセスについてまとめてみた - piyolog</title>
     <id>https://piyolog.hatenadiary.jp/entry/2026/12/27/011149</id>
@@ -298,9 +306,9 @@
     <title>ping はもう setuid されていないし、raw socket も使ってない</title>
     <id>https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264</id>
     <link href="https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264" />
-    <updated>2026-12-27T16:43:48+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>ping と言えば setuid されたプログラムの代表格である。ICMP を送るには raw socket が必要で、raw socket を使うには特権が必要で、だから ping には setuid が付いている。そう思っていた。 いや、さすがに今は setuid じゃなくて Capability の CAP_NET_RAW を付けてるんだよね？ぐらいまでは知識をアップデートできていたのだが、…</summary>
+    <updated>2026-12-27T18:26:20+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめに ping と言えば setuid されたプログラムの代表格である。ICMP を送るには raw socket が必要で、raw socket を使うには特権が必要で、だから ping には setuid が付いている。そう思っていた。 いや、さすがに今は setuid じゃなくて Capability[1] の CAP_NET_RAW を付けてるんだよね？ぐらいまでは知識をアッ...</summary>
   </entry>
   <entry>
     <title>「みんなMuseやってる…ジェミニとかチャッピーとなんか違うの？」に対して他のAIと使い比べたヒトから使用感がいろいろ集まる…「とにかく可愛い」の声も</title>
@@ -797,13 +805,5 @@
     <updated>2026-12-26T02:45:05+09:00</updated>
     <category term="はてブ IT" />
     <summary>令和X年度、ひとりの理論派が教科書を置いた。その男が率いる調査隊の目的はただ一つ。既存の仕様書では説明できない未知のシステム、現行システムの全容を解明することである。調査隊の帰任は、現在まで確認されていない。引き継ぎ資料も、見つかっていない。本映像は、庁舎の共有フォルダの奥深く、「最終版_修正_v3」...</summary>
-  </entry>
-  <entry>
-    <title>Meta Muse Gadgets｜ESP32やRaspberry PiでAIエージェント用デバイスを自作できるオープンソースSDK - TALPKEYBOARD BLOG</title>
-    <id>https://www.talpkeyboard.com/entry/meta-muse-gadgets-open-source-esp32-raspberry-pi-ai</id>
-    <link href="https://www.talpkeyboard.com/entry/meta-muse-gadgets-open-source-esp32-raspberry-pi-ai" />
-    <updated>2026-12-26T12:39:32+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>https://gadgets.muse.ai/ Metaが、パーソナルAIエージェント「Muse」と連携するデバイスを自作するためのプロジェクト「Muse Gadgets」を公開しています。 ESP32搭載ボードやRaspberry Piなどの既存ハードウェアを利用し、Museと接続できるAIデバイスを製作するためのSDKとファームウェアが提供されています。 ディスプ...</summary>
   </entry>
 </feed>
