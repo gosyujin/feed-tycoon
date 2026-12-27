@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-28T01:30:19.745019+09:00</updated>
+  <updated>2026-12-28T01:40:03.999478+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
@@ -114,9 +114,9 @@
     <title>ping はもう setuid されていないし、raw socket も使ってない</title>
     <id>https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264</id>
     <link href="https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264" />
-    <updated>2026-12-27T18:26:20+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>はじめに ping と言えば setuid されたプログラムの代表格である。ICMP を送るには raw socket が必要で、raw socket を使うには特権が必要で、だから ping には setuid が付いている。そう思っていた。 いや、さすがに今は setuid じゃなくて Capability[1] の CAP_NET_RAW を付けてるんだよね？ぐらいまでは知識をアッ...</summary>
+    <updated>2026-12-27T16:43:48+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>ping と言えば setuid されたプログラムの代表格である。ICMP を送るには raw socket が必要で、raw socket を使うには特権が必要で、だから ping には setuid が付いている。そう思っていた。 いや、さすがに今は setuid じゃなくて Capability の CAP_NET_RAW を付けてるんだよね？ぐらいまでは知識をアップデートできていたのだが、…</summary>
   </entry>
   <entry>
     <title>「みんなMuseやってる…ジェミニとかチャッピーとなんか違うの？」に対して他のAIと使い比べたヒトから使用感がいろいろ集まる…「とにかく可愛い」の声も</title>
@@ -522,9 +522,9 @@
     <title>さよならローカルCLI、Claude Projectsへようこそ</title>
     <id>https://zenn.dev/karamage/articles/0ef44d8437e7b7</id>
     <link href="https://zenn.dev/karamage/articles/0ef44d8437e7b7" />
-    <updated>2026-12-26T19:29:39+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Boris氏の現在の開発スタイルが話題 ターミナルでCLIでClaude Codeに指示出すのやめたよ 普段ターミナルでclaudeをCLIで叩いている人ほど「んっ！？」となる 1/ 自分の仕事の95%はProjectsで完結していて、残りの5%はSlackでのメンションにあたるTagだ。 ローカルCLIで複数タブを開く運用も、複数worktreeを並べるやり方...</summary>
+    <updated>2026-12-26T17:42:17+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>Boris氏の現在の開発スタイルが話題 ターミナルでCLIでClaude Codeに指示出すのやめたよ 普段ターミナルでclaudeをCLIで叩いている人ほど「んっ！？」となる 1/ 自分の仕事の95%はProjectsで完結していて、残りの5%はSlackでのメンションにあたるTagだ。 ローカルCLIで複数タブを開く運用も、複数worktreeを並べるやり方もやめたらしい。 起きているのは「単…</summary>
   </entry>
   <entry>
     <title>大半の現役世代は社会に支えられていない｜八月革命</title>
