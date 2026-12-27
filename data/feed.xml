@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-27T21:30:16.993178+09:00</updated>
+  <updated>2026-12-27T22:00:21.215364+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>AIツールをSQLに繋ぐとき「Read-Only権限のDBユーザー」だけでは不十分な4つの理由と5つの防御策</title>
+    <id>https://zenn.dev/datahashi/articles/1bbe3af5961383</id>
+    <link href="https://zenn.dev/datahashi/articles/1bbe3af5961383" />
+    <updated>2026-12-27T17:58:02+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>AIアシスタントやノートブック、社内分析ツールを PostgreSQL・Snowflake・BigQuery に接続するとき、ほとんどのチームが最初に取るセキュリティ対策は同じです。 「Read-Only のDBユーザーを渡しておけば安心。SELECT しかできないから本番を壊すことはない。」 確かに Read-Only 権限は必須であり、DROP TABLE、DELETE...</summary>
+  </entry>
+  <entry>
+    <title>AIエージェント向けにヘッドレスBlenderを代替可能な「Sculta」、ネイティブ版で約1.7MB・WASM版で約0.8MBのRust製ヘッドレス3D多面体モデリングエンジン</title>
+    <id>https://gigazine.net/news/20261227-sculta/</id>
+    <link href="https://gigazine.net/news/20261227-sculta/" />
+    <updated>2026-12-27T15:16:22+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>「Sculta」はAIエージェント向けに設計された軽量かつ高機能な純粋Rust製3D多面体モデリングエンジンです。ネイティブ版で約1.7MB、WASM版なら約0.8MBというコンパクトなサイズながら、ヘッドレスBlenderの代替として3Dメッシュモデリング・ブーリアン演算・スタジオプレビューワークフローを、宣言型のパイプ言語・セマ...</summary>
+  </entry>
   <entry>
     <title>立民・辻元清美氏「半分ぐらい泣いてます」小泉氏追及などで批判浴び…年末にAI断ち誓う</title>
     <id>https://www.sankei.com/article/20261227-OBVN7EHZKREXLF7OSOFYEFSW2Y/?outputType=asynd</id>
@@ -42,9 +58,9 @@
     <title>ping はもう setuid されていないし、raw socket も使ってない</title>
     <id>https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264</id>
     <link href="https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264" />
-    <updated>2026-12-27T16:43:48+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>ping と言えば setuid されたプログラムの代表格である。ICMP を送るには raw socket が必要で、raw socket を使うには特権が必要で、だから ping には setuid が付いている。そう思っていた。 いや、さすがに今は setuid じゃなくて Capability の CAP_NET_RAW を付けてるんだよね？ぐらいまでは知識をアップデートできていたのだが、…</summary>
+    <updated>2026-12-27T18:26:20+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめに ping と言えば setuid されたプログラムの代表格である。ICMP を送るには raw socket が必要で、raw socket を使うには特権が必要で、だから ping には setuid が付いている。そう思っていた。 いや、さすがに今は setuid じゃなくて Capability[1] の CAP_NET_RAW を付けてるんだよね？ぐらいまでは知識をアッ...</summary>
   </entry>
   <entry>
     <title>「みんなMuseやってる…ジェミニとかチャッピーとなんか違うの？」に対して他のAIと使い比べたヒトから使用感がいろいろ集まる…「とにかく可愛い」の声も</title>
@@ -450,9 +466,9 @@
     <title>さよならローカルCLI、Claude Projectsへようこそ</title>
     <id>https://zenn.dev/karamage/articles/0ef44d8437e7b7</id>
     <link href="https://zenn.dev/karamage/articles/0ef44d8437e7b7" />
-    <updated>2026-12-26T17:42:17+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>Boris氏の現在の開発スタイルが話題 ターミナルでCLIでClaude Codeに指示出すのやめたよ 普段ターミナルでclaudeをCLIで叩いている人ほど「んっ！？」となる 1/ 自分の仕事の95%はProjectsで完結していて、残りの5%はSlackでのメンションにあたるTagだ。 ローカルCLIで複数タブを開く運用も、複数worktreeを並べるやり方もやめたらしい。 起きているのは「単…</summary>
+    <updated>2026-12-26T19:29:39+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Boris氏の現在の開発スタイルが話題 ターミナルでCLIでClaude Codeに指示出すのやめたよ 普段ターミナルでclaudeをCLIで叩いている人ほど「んっ！？」となる 1/ 自分の仕事の95%はProjectsで完結していて、残りの5%はSlackでのメンションにあたるTagだ。 ローカルCLIで複数タブを開く運用も、複数worktreeを並べるやり方...</summary>
   </entry>
   <entry>
     <title>大半の現役世代は社会に支えられていない｜八月革命</title>
@@ -789,21 +805,5 @@
     <updated>2026-12-24T07:05:20+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>はじめに 今回は、私が基本設計書などのドキュメントを作成する際に、上長との認識違いによって発生した手戻りや、その経験から普段意識していることについてまとめます。 プロジェクトに参画した当初は、指示の受け取り方や設計書の作成方法について認識が合わず、レビューで多くの指摘をい...</summary>
-  </entry>
-  <entry>
-    <title>デザイナーとエンジニアは筋トレをしなさい</title>
-    <id>https://zenn.dev/appleworld/articles/53a1b755ef810c</id>
-    <link href="https://zenn.dev/appleworld/articles/53a1b755ef810c" />
-    <updated>2026-12-25T20:32:04+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>デザイナーとエンジニアは、筋トレをしてください。 「健康にいいから」だけではありません。座りっぱなしで、首と肩を酷使し、頭を使い続ける。この仕事の弱点を補ってくれるのが、筋トレだと思っているからです。 とはいえ僕も、最初は仕事のために始めたわけではありません。それでも4年続けた今、同じ仕事をしている人にこそすすめたいと思っています。 この記事では、次の5つを紹介します。 なぜデザイナーとエンジニア…</summary>
-  </entry>
-  <entry>
-    <title>日本で無許可で天気予報を配信していたAppleおよびMicrosoftが気象庁の指摘を受け予報業務許可を取得</title>
-    <id>https://gigazine.net/news/20261225-apple-microsoft-weather-forecasts-japan-license/</id>
-    <link href="https://gigazine.net/news/20261225-apple-microsoft-weather-forecasts-japan-license/" />
-    <updated>2026-12-25T11:16:09+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>2026年12月24日、MicrosoftおよびAppleの日本法人であるiTunesが、日本の気象庁から予報業務許可を取得したことが明らかになりました。外国法人の許可取得は1952年の制度創設以来初です。 マイクロソフトなどに業務許可＝スマホアプリで天気予報可能に―気象庁 | 時事通信ニュース https://sp.m.jiji.com/article/show/39...</summary>
   </entry>
 </feed>
