@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-27T22:00:21.215364+09:00</updated>
+  <updated>2026-12-27T22:30:34.975592+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>AIエージェント向けに秘密のAPIを見つけ出す「CLI Printing Press」</title>
+    <id>https://gigazine.net/news/20261227-cli-printing-press/</id>
+    <link href="https://gigazine.net/news/20261227-cli-printing-press/" />
+    <updated>2026-12-27T18:01:09+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>AIエージェントに外部のウェブサービスを操作させようとすると、ブラウザ画面の読み取りやドキュメント調査に時間がかかり、処理量に応じたトークン消費も膨らみやすいのが課題です。そこでサービス名・URL・API仕様書をもとに裏側の非公開APIも含めて解析し、コマンドで高速かつ低コストに扱える専用CLIや、AIと外部ツ...</summary>
+  </entry>
+  <entry>
+    <title>新しい Claude Projects を触って、Slack と Notion の役割が変わりそうだなと思った話｜Tatsuya Nakano / howdy39</title>
+    <id>https://note.com/howdy39/n/n993b2da71f36</id>
+    <link href="https://note.com/howdy39/n/n993b2da71f36" />
+    <updated>2026-12-26T22:57:38+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Anthropic の Boris Cherny 氏が「仕事の95%を Projects でやっている」と投稿していたのを見て、私も過去のやり取りを引っ越しつつ新しい Claude Projects を数日触ってみました。 1/ I do 95% of my work in Projects, and 5% in Tag In the past, I used a bunch of termina…</summary>
+  </entry>
+  <entry>
+    <title>ズルトラより巨大な7.5インチ！電話もできるタブレット「HONOR Pad X10 Note」発表 - すまほん!!</title>
+    <id>https://smhn.info/202612-honor-pad-x10-note-7-5-inch-tablet-announced</id>
+    <link href="https://smhn.info/202612-honor-pad-x10-note-7-5-inch-tablet-announced" />
+    <updated>2026-12-26T17:04:26+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>HONORは12月25日、中国で7.5インチの小型タブレット「HONOR Pad X10 Note」を発表しました。今月上旬にWeiboで実機の写真が出回った際のうわさどおり、16:9の画面と通話機能を備えた異色の端末です。 タブレットを名乗りつつ、電話ができるのが最大の特徴。SIMカードを挿せば5G通信が可能。2枚のSIMで待ち受けられるほか...</summary>
+  </entry>
   <entry>
     <title>AIツールをSQLに繋ぐとき「Read-Only権限のDBユーザー」だけでは不十分な4つの理由と5つの防御策</title>
     <id>https://zenn.dev/datahashi/articles/1bbe3af5961383</id>
@@ -781,29 +805,5 @@
     <updated>2026-12-24T07:07:05+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>はじめに こんにちは。@kmrzkです。 私は約1年前、QAエンジニアとして株式会社LITALICOに転職しました。実は、その転職活動は、決して順風満帆なものではありませんでした。一方で、その転職活動を通じて、私は非常に重要な気付きを得ました。転職から1年経った今、改めて...</summary>
-  </entry>
-  <entry>
-    <title>SVNについて学んだこと</title>
-    <id>https://qiita.com/kkksuda/items/887ca098391fabfdc211?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/kkksuda/items/887ca098391fabfdc211?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-24T07:06:35+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに 新卒研修ではGitを学習しましたが、現場ではSVNを使用していて何を覚えればとりあえず大丈夫かわかるようにまとめました。 知識０からでもなんとかなった基本は３つです。 基本操作 操作 内容 Checkout 初回取得 Update 最...</summary>
-  </entry>
-  <entry>
-    <title>AIに「可」の成績をつけられた自社HPを「優」にした話</title>
-    <id>https://qiita.com/yume0112/items/1e7d5f04ae5a13228a71?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/yume0112/items/1e7d5f04ae5a13228a71?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-24T07:05:25+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに 突然ですが、自社のホームページをリニューアルしました。 きっかけは部長がAIにサイトを診断させたところ「2026年の今となってはデザインが古い」と言われたことでした。 採点してもらう 私も気になってリニューアル前のHPをAIに採点してもらったら結果は68点、大...</summary>
-  </entry>
-  <entry>
-    <title>基本設計書の作成で手戻りを減らすために意識している3つのこと</title>
-    <id>https://qiita.com/klock/items/481438fdcad77c506976?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/klock/items/481438fdcad77c506976?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-24T07:05:20+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに 今回は、私が基本設計書などのドキュメントを作成する際に、上長との認識違いによって発生した手戻りや、その経験から普段意識していることについてまとめます。 プロジェクトに参画した当初は、指示の受け取り方や設計書の作成方法について認識が合わず、レビューで多くの指摘をい...</summary>
   </entry>
 </feed>
