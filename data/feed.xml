@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-28T03:30:18.288968+09:00</updated>
+  <updated>2026-12-28T04:00:20.020713+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>分散DBの選定に向けた負荷試験を、新卒で任された4ヶ月 | CyberAgent Developers Blog | サイバーエージェント デベロッパーズブログ</title>
+    <id>https://developers.cyberagent.co.jp/blog/archives/67628/</id>
+    <link href="https://developers.cyberagent.co.jp/blog/archives/67628/" />
+    <updated>2026-12-28T00:58:36+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめに この記事は、CyberAgent 26th Fresh Engineer’s Advent Calendar 2026 25日目の記事です。 こんにちは。株式会社アプリボットでバックエンドエンジニアをしている kenty です。 新卒で入社してすぐ、DB選定のための負荷試験を任されました。書き込みの多いゲームサーバーでどのDBを選ぶべきかを考えるために、...</summary>
+  </entry>
+  <entry>
+    <title>パスキーだから安全だとは思うなよ</title>
+    <id>https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf</id>
+    <link href="https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf" />
+    <updated>2026-12-27T18:00:08+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>この記事は、2026/12/27時点で調査した情報に基づき作成しています。実は半年ほど前にも一度調べたのですが、その時と状況が変わっている部分もありました。 この記事を読むのが数カ月後、数年後であれば、内容を鵜呑みにせずに自分で調べることをお勧めします。 パスキーだから安全と言える世界線になっているかもしれません。頼むからなっていてくれ。 パスキーもだいぶ浸透してきたので、パスキーでの認証を経験し…</summary>
+  </entry>
   <entry>
     <title>2026年末のマシン・開発環境まとめ | ik-fib's page</title>
     <id>https://ik-fib.com/posts/dev-env-2026/</id>
@@ -154,9 +170,9 @@
     <title>ping はもう setuid されていないし、raw socket も使ってない</title>
     <id>https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264</id>
     <link href="https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264" />
-    <updated>2026-12-27T18:26:20+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>はじめに ping と言えば setuid されたプログラムの代表格である。ICMP を送るには raw socket が必要で、raw socket を使うには特権が必要で、だから ping には setuid が付いている。そう思っていた。 いや、さすがに今は setuid じゃなくて Capability[1] の CAP_NET_RAW を付けてるんだよね？ぐらいまでは知識をアッ...</summary>
+    <updated>2026-12-27T16:43:48+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>ping と言えば setuid されたプログラムの代表格である。ICMP を送るには raw socket が必要で、raw socket を使うには特権が必要で、だから ping には setuid が付いている。そう思っていた。 いや、さすがに今は setuid じゃなくて Capability の CAP_NET_RAW を付けてるんだよね？ぐらいまでは知識をアップデートできていたのだが、…</summary>
   </entry>
   <entry>
     <title>「みんなMuseやってる…ジェミニとかチャッピーとなんか違うの？」に対して他のAIと使い比べたヒトから使用感がいろいろ集まる…「とにかく可愛い」の声も</title>
@@ -789,21 +805,5 @@
     <updated>2026-12-25T22:58:34+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>いえらぶ開発部にサンタがやってきた ホッホッホ、メリークリスマス！今日はミニチェック1問に合格すると、ごほうびが180分になるぞい。12:00からは先着1名に好きな書籍1冊が当たるおまけ問題もあるぞい。 12月24日と25日、いえらぶGROUPの新人Claude C...</summary>
-  </entry>
-  <entry>
-    <title>CA Tech Loungeを作って3年半経ちました</title>
-    <id>https://qiita.com/takarada/items/b9b6a2b7c0c612eb60cc?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/takarada/items/b9b6a2b7c0c612eb60cc?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-25T19:19:51+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>この記事は、CA Tech Lounge Advent Calendar 2026 最終日、25日目の記事です。 こんにちは。サイバーエージェントで技術人事を担当している、CA Tech Lounge 室長の宝田です。 CA Tech Lounge（以下、Lounge）を作...</summary>
-  </entry>
-  <entry>
-    <title>Google Workspace と Google Cloud で、雑務を年452時間減らせた！25日間のまとめ【Google Cloud で業務効率化】</title>
-    <id>https://qiita.com/harunatotsuka/items/4c0d83679de91a0114dc?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/harunatotsuka/items/4c0d83679de91a0114dc?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-25T19:04:39+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに この記事は、KDDIアイレット株式会社 Advent Calendar 2026 の25日目、最終日の記事です🎄 このシリーズでは、12月1日から毎日1つずつ、自分の雑務を Google Workspace と Google Cloud で減らしてきました。 毎...</summary>
   </entry>
 </feed>
