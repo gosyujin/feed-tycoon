@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-27T19:30:30.790973+09:00</updated>
+  <updated>2026-12-27T20:00:19.789198+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>ping はもう setuid されていないし、raw socket も使ってない</title>
+    <id>https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264</id>
+    <link href="https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264" />
+    <updated>2026-12-27T16:43:48+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>ping と言えば setuid されたプログラムの代表格である。ICMP を送るには raw socket が必要で、raw socket を使うには特権が必要で、だから ping には setuid が付いている。そう思っていた。 いや、さすがに今は setuid じゃなくて Capability の CAP_NET_RAW を付けてるんだよね？ぐらいまでは知識をアップデートできていたのだが、…</summary>
+  </entry>
   <entry>
     <title>「みんなMuseやってる…ジェミニとかチャッピーとなんか違うの？」に対して他のAIと使い比べたヒトから使用感がいろいろ集まる…「とにかく可愛い」の声も</title>
     <id>https://togetter.com/li/2790548</id>
@@ -410,9 +418,9 @@
     <title>さよならローカルCLI、Claude Projectsへようこそ</title>
     <id>https://zenn.dev/karamage/articles/0ef44d8437e7b7</id>
     <link href="https://zenn.dev/karamage/articles/0ef44d8437e7b7" />
-    <updated>2026-12-26T19:29:39+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Boris氏の現在の開発スタイルが話題 ターミナルでCLIでClaude Codeに指示出すのやめたよ 普段ターミナルでclaudeをCLIで叩いている人ほど「んっ！？」となる 1/ 自分の仕事の95%はProjectsで完結していて、残りの5%はSlackでのメンションにあたるTagだ。 ローカルCLIで複数タブを開く運用も、複数worktreeを並べるやり方...</summary>
+    <updated>2026-12-26T17:42:17+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>Boris氏の現在の開発スタイルが話題 ターミナルでCLIでClaude Codeに指示出すのやめたよ 普段ターミナルでclaudeをCLIで叩いている人ほど「んっ！？」となる 1/ 自分の仕事の95%はProjectsで完結していて、残りの5%はSlackでのメンションにあたるTagだ。 ローカルCLIで複数タブを開く運用も、複数worktreeを並べるやり方もやめたらしい。 起きているのは「単…</summary>
   </entry>
   <entry>
     <title>大半の現役世代は社会に支えられていない｜八月革命</title>
@@ -754,9 +762,9 @@
     <title>デザイナーとエンジニアは筋トレをしなさい</title>
     <id>https://zenn.dev/appleworld/articles/53a1b755ef810c</id>
     <link href="https://zenn.dev/appleworld/articles/53a1b755ef810c" />
-    <updated>2026-12-26T20:30:48+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>はじめに デザイナーとエンジニアは、筋トレをしてください。 「健康にいいから」だけではありません。座りっぱなしで、首と肩を酷使し、頭を使い続ける。この仕事の弱点を補ってくれるのが、筋トレだと思っているからです。 とはいえ僕も、最初は仕事のために始めたわけではありません。それでも4年続けた今、同じ仕事...</summary>
+    <updated>2026-12-25T20:32:04+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>デザイナーとエンジニアは、筋トレをしてください。 「健康にいいから」だけではありません。座りっぱなしで、首と肩を酷使し、頭を使い続ける。この仕事の弱点を補ってくれるのが、筋トレだと思っているからです。 とはいえ僕も、最初は仕事のために始めたわけではありません。それでも4年続けた今、同じ仕事をしている人にこそすすめたいと思っています。 この記事では、次の5つを紹介します。 なぜデザイナーとエンジニア…</summary>
   </entry>
   <entry>
     <title>日本で無許可で天気予報を配信していたAppleおよびMicrosoftが気象庁の指摘を受け予報業務許可を取得</title>
@@ -797,13 +805,5 @@
     <updated>2026-12-26T09:38:37+09:00</updated>
     <category term="はてブ IT" />
     <summary>ローマ（CNN） ローマ教皇レオ14世は25日、クリスマスのメッセージで、テクノロジーの進歩や国際法の軽視に対して世界が「目を覚ます」必要があると訴え、人工知能（AI）のリスクや権力の乱用に警鐘を鳴らした。 レオ14世はサンピエトロ大聖堂のバルコニーから読み上げたクリスマス恒例のメッセージ「ウルビ・エト・オル...</summary>
-  </entry>
-  <entry>
-    <title>ダークファクトリーを作るためのメンタルモデルと実装例</title>
-    <id>https://zenn.dev/ito/articles/a1631a5b666a67</id>
-    <link href="https://zenn.dev/ito/articles/a1631a5b666a67" />
-    <updated>2026-12-26T01:10:17+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>今年の後半戦はソフトウェアファクトリーという概念が流行りました。 何をやっているのか詳しくは知らないが、イケてる企業はこぞって自社の独自ファクトリーを作っている、DevinのようなSaaSではダメらしい。 Lauren Tan（通称 poteto）氏が言う事には、導入したら全自動でいい感じのプロダクトが完成する銀の弾丸があるわけじゃない、ソフトウェアエンジニアリングから逃げるな、AIがゴミを吐き出…</summary>
   </entry>
 </feed>
