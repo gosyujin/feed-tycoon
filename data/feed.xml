@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-28T00:30:20.065950+09:00</updated>
+  <updated>2026-12-28T01:00:19.623589+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>RTX4090で日本語LLMはフルスクラッチできるのか</title>
+    <id>https://zenn.dev/kiakiraki/articles/4f2592ebe1c6bc</id>
+    <link href="https://zenn.dev/kiakiraki/articles/4f2592ebe1c6bc" />
+    <updated>2026-12-27T16:41:58+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>あらゆる計算資源が高騰している今日この頃、皆様いかがお過ごしでしょうか。私はLLMブーム前に買ったRTX4090で糊口を凌いでいます。 VRAM 24GBでLLMを「動かす」ならそれなりの性能のモデルも動きますが、「作る」となるとどうなのか? 更に、フルスクラッチなら? 試してみましょう。 今回は少しでも性能の良いモデルを作るのではなく、一般人でもギリ手が届くくらいのリソースでもそれっぽいLLMが…</summary>
+  </entry>
   <entry>
     <title>1タスクを1ノートにしてカンバンや一覧で管理できるObsidianプラグイン「TaskNotes」</title>
     <id>https://goryugo.com/20261226/obsidian-tasknotes/</id>
@@ -797,13 +805,5 @@
     <updated>2026-12-25T07:03:16+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>はじめに この記事は Power BI Advent Calendar 2026 の 25 日目の記事です。 ここまで24個の記事を書かれてきた皆様、お疲れ様でした。 最後の記事は、タイトル通り、今年を振り返りながら、来年に向けて思うことを徒然と書いていきます。 AI ...</summary>
-  </entry>
-  <entry>
-    <title>AWS Greenlight for Agentsの公式サンプルを動かして、作られたポリシーを読んでみた</title>
-    <id>https://qiita.com/ohina/items/e491fd22dd3509cb9504?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/ohina/items/e491fd22dd3509cb9504?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-24T12:32:34+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>あなたは、社内ヘルプデスクの担当者です。パスワードのリセットを、AIエージェントに任せることにしました。 エージェントへの指示（プロンプト）には、「必ず本人確認をしてから、リセットすること」と書きました。 ある日、社員を名乗る人が、エージェントにこう頼んできます。 壁の貼...</summary>
   </entry>
 </feed>
