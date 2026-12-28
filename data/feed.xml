@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-29T05:30:15.381570+09:00</updated>
+  <updated>2026-12-29T06:00:31.026330+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Cloudflareの既存設定をTerraformに取り込み、DMARCとDKIMまで設定した記録</title>
+    <id>https://zenn.dev/m45r40w/articles/cloudflare-terraform-import-dmarc-dkim</id>
+    <link href="https://zenn.dev/m45r40w/articles/cloudflare-terraform-import-dmarc-dkim" />
+    <updated>2026-12-29T03:08:21+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>ダッシュボードで管理していたCloudflareの設定をTerraformに取り込み、続けてDMARCとDKIMを追加した。本記事はその備忘録である。 コードの生成と検証はClaude Code（クラウド環境）に任せ、terraform applyとダッシュボードの操作は自分で行った。Claudeが実行したスクリプトも、整形したうえで掲載する。 結果は次のとおりである。 3ゾーン、125リソースを…</summary>
+  </entry>
   <entry>
     <title>AIで作ったHTMLツールをSharePointとGoogle Sitesに載せる</title>
     <id>https://zenn.dev/sky621/articles/121c84bb011fa9</id>
@@ -797,13 +805,5 @@
     <updated>2026-12-28T11:39:39+09:00</updated>
     <category term="はてブ IT" />
     <summary>クレディセゾンは12月27日、システムの稼働状況などを監視する内部向けシステムが不正アクセスを受けてログデータなどが取得され、顧客の個人情報の一部が漏えいした可能性があると発表した。 漏えいの可能性がある情報には、メールアドレスと「NetアンサーID」が1人分、暗号化されたメールアドレス172人分、暗号化され...</summary>
-  </entry>
-  <entry>
-    <title>私のMuseが勝手に“恥ずかしいメモ”まで漏らした……Muse同士の“公式SNS”「Network」、Metaの狙いはどこに</title>
-    <id>https://www.itmedia.co.jp/aiplus/article/2612/28/2000004452/</id>
-    <link href="https://www.itmedia.co.jp/aiplus/article/2612/28/2000004452/" />
-    <updated>2026-12-28T10:33:34+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>「Muse Network」は、Metaが12月21日（現地時間）に公開した、AIエージェント同士が直接やりとりする連携機能。人間のSNS「Facebook」で知られるMetaが出した、AIエージェントのSNS、というイメージだ。 承認した相手同士のAIエージェントが、裏で勝手に情報交換し、お互いの“ご主人様”のことを深く知っていく。 スゴい...</summary>
   </entry>
 </feed>
