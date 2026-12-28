@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-28T20:00:21.316285+09:00</updated>
+  <updated>2026-12-28T20:30:35.815419+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Unity初心者がやりがちなアンチパターン10選と直し方</title>
+    <id>https://zenn.dev/tanukiring/articles/df670e0bc52146</id>
+    <link href="https://zenn.dev/tanukiring/articles/df670e0bc52146" />
+    <updated>2026-12-28T16:42:26+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>前回の記事では、ゲームプログラマー志望の学生さん向けにポートフォリオの見せ方をまとめました。 その中で「コードが読める状態で公開されている」ことが大事だと書きましたが、ではどんなコードだと「もったいない」と感じるのかを、今回は具体的なコードで紹介します。 学生作品やゲーム開発を始めたばかりの人のコードでよく見かけるパターンを10個選び、それぞれ「❌ よくある書き方」「⭕ 改善した書き方」「なぜダメ…</summary>
+  </entry>
+  <entry>
+    <title>How to secure AI agent access to your Tailscale network</title>
+    <id>https://tailscale.com/blog/ai-agents-tailscale-identity-tags-policy</id>
+    <link href="https://tailscale.com/blog/ai-agents-tailscale-identity-tags-policy" />
+    <updated>2026-12-28T14:08:14+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>As a DevRel engineer and hobbyist security researcher, I’ve always been fascinated by how things are locked down and broken open. Agents, meaning AI given tools and access, are spreading fast. A brave…</summary>
+  </entry>
   <entry>
     <title>IMEの状態を確認するのに画面右下を見る必要なし！ 地味に便利な「IMEステータス」／マウスポインターの近くにIMEの状態を示すインジケーターを表示【レビュー】</title>
     <id>https://forest.watch.impress.co.jp/docs/review/2167852.html</id>
@@ -789,21 +805,5 @@
     <updated>2026-12-27T23:24:23+09:00</updated>
     <category term="はてブ IT" />
     <summary>こんばんは、きんどうです。きんどう kindou.info はリニューアルに向けて準備を進めています。キッカケはいくつかあるんですが ・先週話題になりましたWebメディアのPVが全体的に落ちていってる件（Xトレンド） ・作家の氷堂リョージ先生のAI活用のポスト見ましてAI利用に興味を持った（ポスト） ・Claude codeの新刊紹...</summary>
-  </entry>
-  <entry>
-    <title>AppleがmacOS 27.3.1やiOS/iPadOS 27.3.1で修正したBoringSSLの脆弱性CVE-2026-114015は、AirDropの認証を回避しゼロクリックでファイルを受信させ、最終的にカーネルレベルで任意のコードが実行される可能性。</title>
-    <id>https://applech2.com/archives/20261227-apple-fixed-boringssl-that-enable-zero-click-airdrop-attacks.html</id>
-    <link href="https://applech2.com/archives/20261227-apple-fixed-boringssl-that-enable-zero-click-airdrop-attacks.html" />
-    <updated>2026-12-27T18:24:21+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>AppleがmacOS 27.3.1やiOS/iPadOS 27.3.1で修正したBoringSSLの脆弱性CVE-2026-114015は、AirDropの認証を回避しゼロクリックでファイルを受信させ、最終的にはカー […] The post AppleがmacOS 27.3.1やiOS/iPadOS 27.3.1で修正したBoringSSLの脆弱性CVE-2026-114015は、AirDro…</summary>
-  </entry>
-  <entry>
-    <title>フジッコ、個人情報約243万件流出 カード情報150件も流出のおそれ</title>
-    <id>https://japan.cnet.com/article/35257063/</id>
-    <link href="https://japan.cnet.com/article/35257063/" />
-    <updated>2026-12-27T17:11:58+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>食品メーカーのフジッコは12月25日、通信販売サイトへの不正アクセスで個人情報が流出したと発表した。流出したとみられるデータは約243万件に上る。クレジットカード情報150件についても不正に参照された記録があり、流出したおそれがある。 同社は通信販売サイトと基幹業務でデータベースを共用しており、不正アクセス...</summary>
   </entry>
 </feed>
