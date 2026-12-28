@@ -2,10 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-29T07:30:16.628840+09:00</updated>
+  <updated>2026-12-29T08:00:20.252618+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>DAGで省いた矢印は強い仮定になる。調整集合が依存する仮定をJavaScript約70行で列挙する</title>
+    <id>https://zenn.dev/nobby_chemist/articles/1f31d4e8654f8b</id>
+    <link href="https://zenn.dev/nobby_chemist/articles/1f31d4e8654f8b" />
+    <updated>2026-12-29T05:27:35+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>観察研究で薬の効果を推定するとき、DAG（有向非巡回グラフ。原因から結果へ矢印を引いた図）を描き、どの変数で調整するかを決めることがあります。 図を描くと、引いた矢印に目が向きます。しかし、DAGで強い仮定にあたるのは、引かなかった矢印の方です。矢印を引けば「直接の影響があるかもしれない」、省けば「直接の影響はまったくない」と主張したことになるためです。 この記事では、次の3つを計算する約70行の…</summary>
+  </entry>
+  <entry>
+    <title>Cloudflare WorkersのOGP画像生成をSSRからSSGへ</title>
+    <id>https://zenn.dev/yabu_p/articles/3b33172a8992e9</id>
+    <link href="https://zenn.dev/yabu_p/articles/3b33172a8992e9" />
+    <updated>2026-12-29T04:40:07+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>自作アプリの、共有カードの仕組みを改善した話です。 「cool」という、音楽の切り抜きをフィードで見れるアプリを作っています。 切り抜きのリンクをLINEやXに送ると、こういうカードが出るようにしています。リンクを送ったときに出る画像なので、OGP画像と呼ばれるものです。 カードには曲名や切り抜いた時間が入るので、切り抜きごとに違う画像がいります。coolでは、これをCloudflare Work…</summary>
+  </entry>
+  <entry>
+    <title>RTX 3060 12GB の Muse Glimmer 1.5 30B：公式GGUFで約21分半の返事が, 2bit＋下書き役で約79秒に</title>
+    <id>https://zenn.dev/bpf/articles/85034f5e11c30e</id>
+    <link href="https://zenn.dev/bpf/articles/85034f5e11c30e" />
+    <updated>2026-12-29T04:34:40+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>私共（BitespotFactory）は 専門知識ゼロの状態から クラウドAIとのチャットだけを頼りにローカルAI環境を構築しています. VRAM 12GB の普通の家庭用PCで, 新しいモデルを実際に試した結果をお届けします. Muse Glimmer 1.5 30B は, Meta が重みを公開した約30B のモデルです（Apache 2.0）. 一部だけを使って計算を減らす MoE ではなく…</summary>
+  </entry>
+  <entry>
+    <title>重い腰を上げてAIを勉強する - LocalLLMを立ち上げてSKILL.mdを作らせる</title>
+    <id>https://zenn.dev/fujishu/articles/331aae2596d568</id>
+    <link href="https://zenn.dev/fujishu/articles/331aae2596d568" />
+    <updated>2026-12-28T20:45:19+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>AIと言っても普通のチャット以外してきませんでした。 学習やタスク消化のほとんどを自分の手でやりくりしていたので、どうにもAIをうまく使える気がしませんでした。 さすがにチャットしかできないレベルでは今後の成長が危ういと思い、重い腰を上げてAIを勉強したいと思い始めました。 今まで食わず嫌いしていたので、とりあえずやってみます。 SKILLを作ってみて使えるようになるのを第1ゴールとしました。 学…</summary>
+  </entry>
+  <entry>
+    <title>gemini-4-live-translate で、Mac の画面にリアルタイム翻訳字幕を重ねるツールを作った</title>
+    <id>https://zenn.dev/minedia/articles/96ee435cb648e9</id>
+    <link href="https://zenn.dev/minedia/articles/96ee435cb648e9" />
+    <updated>2026-12-28T18:00:06+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>gemini-4-live-translate を使って、Mac で再生中の英語の音声をリアルタイムに日本語字幕にし、画面の最前面に重ねるツールを Python で作りました。 音は Core Audio の「プロセスタップ」でアプリ単位に取り込みます。BlackHole のような仮想オーディオデバイスは要りません。 字幕ウィンドウは、Tk 9 では背景を透明にできず、全画面の動画の上にも出せませ…</summary>
+  </entry>
   <entry>
     <title>Cloudflareの既存設定をTerraformに取り込み、DMARCとDKIMまで設定した記録</title>
     <id>https://zenn.dev/m45r40w/articles/cloudflare-terraform-import-dmarc-dkim</id>
@@ -765,45 +805,5 @@
     <updated>2026-12-28T14:07:08+09:00</updated>
     <category term="はてブ IT" />
     <summary>Googleのセキュリティ研究チームが、Linuxで定期的なタスクの実行に用いられるツール「Anacron」に約1年前からバックドアが仕込まれていたことを明らかにしました。バックドアはバグ修正を装って追加されたもので、DebianやUbuntu、Kali Linuxの一部のバージョンに影響が及んでいます。 oss-security - backdoor in upst...</summary>
-  </entry>
-  <entry>
-    <title>「ギュられる」にマジで怯える大人たち…AIネイティブ世代は根本から考え方が違うワケ（ビジネス＋IT） - Yahoo!ニュース</title>
-    <id>https://news.yahoo.co.jp/articles/1cff7fe8e32a2703375aa20bddb5a3f103a7f976</id>
-    <link href="https://news.yahoo.co.jp/articles/1cff7fe8e32a2703375aa20bddb5a3f103a7f976" />
-    <updated>2026-12-28T08:27:05+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>AIに仕事を奪われる「ギュられる」時代…大人が知らないAIネイティブ世代の新常識（ビジネス+IT） 三省堂の「今年の新語2026」で、AIに仕事や役割を奪われることを指す「ギュられる」が大賞に選ばれた。AIの進化に不安を抱き、人間にしかできないことを探し続ける大人たち。では、AIが身近にある環境で育つ「AIネイティ...</summary>
-  </entry>
-  <entry>
-    <title>浜学園の会員サイトに不正アクセス、最大約27万人分の電話番号と続柄が漏えい 一部は成績や支払い履歴も、マイページは停止中 | テクノエッジ TechnoEdge</title>
-    <id>https://www.techno-edge.net/article/2026/12/28/6179.html</id>
-    <link href="https://www.techno-edge.net/article/2026/12/28/6179.html" />
-    <updated>2026-12-28T10:45:47+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>中学受験塾を運営する浜学園は12月27日、会員サイト「マイページ」が外部から不正アクセスを受け、最大で約27万人分の電話番号と続柄の情報が漏えいしたと公表しました。このうち約6万6千人分は、氏名とマイページのログインIDを含みます。 対象は浜学園に個人情報を提供した人で、現在は在籍していない人や、マイページ...</summary>
-  </entry>
-  <entry>
-    <title>イラストそっくりの3DキャラがAIで作れる驚き 2027年は3Dアニメ制作が大きく変わりそうだ (1/5)</title>
-    <id>https://ascii.jp/elem/000/004/464/4464708/</id>
-    <link href="https://ascii.jp/elem/000/004/464/4464708/" />
-    <updated>2026-12-28T10:43:15+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>12月21日、Anthropic「Claude Opus 5.6」が登場し、3D制作の性能がさらに跳ね上がりました。特に注目したいのが、2Dイラストから3Dアバターを作る能力です。元の2Dイラストと並べても遜色ないと感じるほどの3Dモデルが作れます。それらは、VRMフォーマットなどに書き出せるため、VRChatなどのアバターとして変換すれば、...</summary>
-  </entry>
-  <entry>
-    <title>macOS 27がAppleシリコン無しで動いた。128コアArm機、1.6TFLOPSでM3 Ultra超え</title>
-    <id>https://gori.me/mac/mac-news/174231</id>
-    <link href="https://gori.me/mac/mac-news/174231" />
-    <updated>2026-12-26T22:17:21+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>この記事で話していること 先に目を通しておくと、本文が読みやすくなるらしいです💡 Jeff Geerling氏が、Appleシリコンを積まないArm機「Thelio Astra」とRaspberry Pi 5でmacOS 27を仮想化なしに起動カーネルの64コア上限を外して126コアを使い、HPLは1.6TFLOPSでM3 Ultraの1.3TFLOPSを上回る。AMDのGPUもMetalで動くS…</summary>
-  </entry>
-  <entry>
-    <title>クレディセゾン、不正アクセスで顧客情報が一部漏えいか 「組み込みIDの無効化が完全ではなかった」</title>
-    <id>https://www.itmedia.co.jp/news/article/2612/28/2000004453/</id>
-    <link href="https://www.itmedia.co.jp/news/article/2612/28/2000004453/" />
-    <updated>2026-12-28T11:39:39+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>クレディセゾンは12月27日、システムの稼働状況などを監視する内部向けシステムが不正アクセスを受けてログデータなどが取得され、顧客の個人情報の一部が漏えいした可能性があると発表した。 漏えいの可能性がある情報には、メールアドレスと「NetアンサーID」が1人分、暗号化されたメールアドレス172人分、暗号化され...</summary>
   </entry>
 </feed>
