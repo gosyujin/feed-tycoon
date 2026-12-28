@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-28T09:00:20.103661+09:00</updated>
+  <updated>2026-12-28T09:30:18.402645+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>GitHub - anomalyco/blood: A stupidly fast language for building anything.</title>
+    <id>https://github.com/anomalyco/blood</id>
+    <link href="https://github.com/anomalyco/blood" />
+    <updated>2026-12-23T06:26:39+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reloa…</summary>
+  </entry>
   <entry>
     <title>DeepSeekなどの格安オープンモデルに脅かされるAnthropicがロビー活動によるAI規制で競争を封じようとしているとの指摘</title>
     <id>https://gigazine.net/news/20261228-deepseek-is-crushing-anthropic/</id>
@@ -322,9 +330,9 @@
     <title>ping はもう setuid されていないし、raw socket も使ってない</title>
     <id>https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264</id>
     <link href="https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264" />
-    <updated>2026-12-27T16:43:48+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>ping と言えば setuid されたプログラムの代表格である。ICMP を送るには raw socket が必要で、raw socket を使うには特権が必要で、だから ping には setuid が付いている。そう思っていた。 いや、さすがに今は setuid じゃなくて Capability の CAP_NET_RAW を付けてるんだよね？ぐらいまでは知識をアップデートできていたのだが、…</summary>
+    <updated>2026-12-27T18:26:20+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>はじめに ping と言えば setuid されたプログラムの代表格である。ICMP を送るには raw socket が必要で、raw socket を使うには特権が必要で、だから ping には setuid が付いている。そう思っていた。 いや、さすがに今は setuid じゃなくて Capability[1] の CAP_NET_RAW を付けてるんだよね？ぐらいまでは知識をアッ...</summary>
   </entry>
   <entry>
     <title>「みんなMuseやってる…ジェミニとかチャッピーとなんか違うの？」に対して他のAIと使い比べたヒトから使用感がいろいろ集まる…「とにかく可愛い」の声も</title>
@@ -797,13 +805,5 @@
     <updated>2026-12-25T18:26:38+09:00</updated>
     <category term="Zenn トレンド" />
     <summary>みなさん、こんにちは！Google Cloud の高田です。 この記事は Google Cloud Japan Advent Calendar 2026 の 25 日目（最終日）の記事です。メリークリスマス！ということで、24 日の夜に、いそいそとブログを書いております。 ※この記事の内容は筆者個人の見解であり、所属組織の公式見解を代表するものではありません。 今年のアドベントカレンダーは、1 日…</summary>
-  </entry>
-  <entry>
-    <title>GitHub - openai/openai-live-esp32: Experimental Live API SDK for ESP32-S3 with a Waveshare voice app. Not officially supported by OpenAI.</title>
-    <id>https://github.com/openai/openai-live-esp32</id>
-    <link href="https://github.com/openai/openai-live-esp32" />
-    <updated>2026-12-26T07:42:52+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Experimental project. Not officially supported by OpenAI. This is a proof of concept, with no stability guarantees or support commitment. Build a voice assistant with the OpenAI Live API on supported…</summary>
   </entry>
 </feed>
