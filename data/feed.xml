@@ -2,10 +2,42 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-28T12:00:19.278681+09:00</updated>
+  <updated>2026-12-28T12:30:17.622280+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>レビューがボトルネックならマージ後に修復すればいいじゃない：自動バグ修正のPRを月2000本作らせてみた</title>
+    <id>https://blog.starley.co.jp/repair-after-merge</id>
+    <link href="https://blog.starley.co.jp/repair-after-merge" />
+    <updated>2026-12-28T11:01:46+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>StarleyでVPoTをしている藤吾郎（gfx）です。 2026年12月、私のエージェントが作り、マージされたPRは4,000本を超えました。2025年12月は約200本だったので、20倍程度の増加です。直近30日では、エージェントが自分でマージしたバグ修正のPRだけで2,000本を超えています。 スタートアップでは、ブレーキを踏まずにアクセ...</summary>
+  </entry>
+  <entry>
+    <title>AIで曲を作れる時代に、フリーBGMサイト「OpenTracks」が伸び続けるワケ “人が作ったBGM”にこだわる理由を聞いた</title>
+    <id>https://www.itmedia.co.jp/news/article/2612/28/2000004374/</id>
+    <link href="https://www.itmedia.co.jp/news/article/2612/28/2000004374/" />
+    <updated>2026-12-28T08:06:46+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>画像も音楽も、素材サイトで探さなくてもAIに頼めば作れる時代になった。だが、フリーBGMサイト「OpenTracks」（旧DOVA-SYNDROME）が配布する音源は、動画での利用が今年も伸び続けている。その音源を使ったYouTubeとTikTokの動画を合わせると、視聴回数は月間約100億回に上るという。AI生成曲を扱うサイトも出てきてい...</summary>
+  </entry>
+  <entry>
+    <title>Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策</title>
+    <id>https://www.itmedia.co.jp/news/article/2612/28/2000004449/</id>
+    <link href="https://www.itmedia.co.jp/news/article/2612/28/2000004449/" />
+    <updated>2026-12-28T08:00:56+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>米GoogleのAI研究部門Google DeepMindは12月27日（現地時間）、広く使われている暗号技術の安全性を低下させる目的でのAIモデルの利用禁止を、生成AIの利用ポリシーでより明確にする方針を発表した。AIによる暗号解析能力の急速な向上を受けた措置で、「Gemini」の最新モデル「Carbon」と「Neon」には既に専用の安全対策...</summary>
+  </entry>
+  <entry>
+    <title>しつこく営業→AI顧客「警察呼びますよ」 609人の銀行員が挑んだロープレ大会の結果は 裏側を聞いた</title>
+    <id>https://www.itmedia.co.jp/news/article/2612/28/2000004412/</id>
+    <link href="https://www.itmedia.co.jp/news/article/2612/28/2000004412/" />
+    <updated>2026-12-28T07:45:25+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>生成AIが演じる顧客を相手に、全国の銀行員が営業力を競い合う「AI営業ロールプレイング大会」が、11月4～24日に開催された。主催したのは、全国の第二地方銀行34行が加盟する業界団体、第二地方銀行協会だ。うち24行から609人の行員がエントリーし、期間中の延べ挑戦回数は約4100回に上った。 大会では、個人顧客向けの...</summary>
+  </entry>
   <entry>
     <title>【Hothotレビュー】 バイオUと同じサイズ感で最新3Dゲームがゴリゴリ動く「GPD WIN Mini Ultra」</title>
     <id>https://pc.watch.impress.co.jp/docs/column/hothot/2167884.html</id>
@@ -773,37 +805,5 @@
     <updated>2026-12-26T19:11:30+09:00</updated>
     <category term="はてブ IT" />
     <summary>ガジェット全般、サイエンス、宇宙、音楽、モータースポーツetc... 電気・ネットワーク技術者。実績媒体Engadget日本版, Autoblog日本版, Forbes JAPAN他 元『Overwatch』のプロeSports選手で、動画配信サービスKickのストリーマー「xQc」ことフェリックス・レンジェル氏が、Steamで2027年第2四半期に発売が予定されるゲ...</summary>
-  </entry>
-  <entry>
-    <title>300億ベクトルを4つのAI機能に活かす ― FilevineのリーガルAI検索基盤とZilliz Cloud</title>
-    <id>https://qiita.com/sphereSky/items/69bc328a7cc32fcedce2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/sphereSky/items/69bc328a7cc32fcedce2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-27T00:51:00+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>生成AIを使って契約書の内容を要約したり、文書に対する質問に回答したりする仕組みは、今では比較的容易に作れるようになりました。しかし、数億件の文書を対象に、機密性を維持しながら、必要な情報を素早く取り出すとなると、話は変わります。 今回は、米国のリーガルテック企業 File...</summary>
-  </entry>
-  <entry>
-    <title>AIエージェントの検索は1回では終わらない ― Context EngineeringとMilvusによる検索基盤設計</title>
-    <id>https://qiita.com/sphereSky/items/f98311394320b06f8d59?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/sphereSky/items/f98311394320b06f8d59?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-26T19:25:39+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>最初はうまく動いていたAIエージェントが、ツールや会話履歴が増えるにつれて、期待どおりに動かなくなる。そんな経験はないでしょうか。 例えば、社内システムの障害調査をAIエージェントに任せます。 決済システムでエラーコード PAY-1042 が出ています。原因を調べてくださ...</summary>
-  </entry>
-  <entry>
-    <title>Copilotクレジットの消費をPower Automateで毎日記録してPower BIで見える化する</title>
-    <id>https://qiita.com/DaddyDaddy/items/427812264b8d718a9c93?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/DaddyDaddy/items/427812264b8d718a9c93?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-26T13:12:01+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに 前回の記事で、Work IQ APIを使ってCopilotクレジットを実際に消費できるところまで確認しました。 消費したのは8クレジット、コストは $0.08 でした。管理センターの「Copilot → コスト管理」画面でも確認できます。 ただ、管理画面で...</summary>
-  </entry>
-  <entry>
-    <title>【書評】『読んでつなげる GitHub Copilot』は GH-300 対策にも組織導入にもおすすめの一冊</title>
-    <id>https://qiita.com/Takashi_Masumori/items/cb3ec6577b4b533857c5?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/Takashi_Masumori/items/cb3ec6577b4b533857c5?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-26T08:47:19+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに 『読んでつなげる GitHub Copilot GH-300 GitHub Copilot 対応』を著者の一人であるやまぱんさんご献本いただきました。 まず、ご献本いただき本当にありがとうございました。 読ませていただいた感想を、書評としてまとめたいと思います。...</summary>
   </entry>
 </feed>
