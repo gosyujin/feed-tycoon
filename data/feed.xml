@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-28T16:00:21.990435+09:00</updated>
+  <updated>2026-12-28T16:30:19.267726+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>長期アクセスキーからaws ssoへ。設定ファイルの書き方と守り方 - プログラマでありたい</title>
+    <id>https://blog.takuros.net/entry/2026/12/28/101151</id>
+    <link href="https://blog.takuros.net/entry/2026/12/28/101151" />
+    <updated>2026-12-28T14:38:53+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>これまで、AWS CLIの入門記事の多くは、アクセスキーを発行し、aws configureで貼り付ける手順から始まっていました。今は、長期アクセスキーの代わりに、サインインして期限つきの一時クレデンシャルを受け取る形が推奨されています。組織でIAM Identity Centerを使っているなら、aws sso loginです。この記事では、~/....</summary>
+  </entry>
+  <entry>
+    <title>Fujitsu Kozuchi PHOTONの真価と拡張性: Coding性能と既存VLMのPHOTON化 - fltech - 富士通研究所の技術ブログ</title>
+    <id>https://blog.fltech.dev/entry//2026/12/28/fujitsu-kozuchi-photon-coding-vlm-photonization-ja</id>
+    <link href="https://blog.fltech.dev/entry//2026/12/28/fujitsu-kozuchi-photon-coding-vlm-photonization-ja" />
+    <updated>2026-12-28T13:35:44+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>こんにちは。富士通で生成AIモデルの開発・圧縮の研究を行っているResearch Directorの市川佑馬です。 今回は、私たちのチームが進めてきた基盤モデルの開発とPHOTONによる視覚情報理解への技術展開について、最新の研究成果と開発の舞台裏を紹介していきます。 限られた計算資源で、AIの能力をどこまで引き出せるのか。...</summary>
+  </entry>
+  <entry>
+    <title>受託開発がここ3年でどんどん減り、ゼロになった。経営者から見えている景色｜UZUMAKI</title>
+    <id>https://note.com/uzumaki_inc/n/n1b9123a55fad</id>
+    <link href="https://note.com/uzumaki_inc/n/n1b9123a55fad" />
+    <updated>2026-12-28T09:19:34+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>こんにちは、株式会社UZUMAKI代表の工藤です。 受託開発の会社を経営して、今年で9期目になりました。来年4月には10期目に入ります。 年末になったので、これまでの振り返りをしたいなと思い記事にまとめてみました。ここ３年AIの浸透で、仕事の形が大きく変わったなと感じることを、経営者視点でつぶやいてます。 経営...</summary>
+  </entry>
   <entry>
     <title>検索レコメンドの事業貢献をどうやって実感してもらうか</title>
     <id>https://zenn.dev/dmmdata/articles/854ae68ba526d9</id>
@@ -781,29 +805,5 @@
     <updated>2026-12-26T17:30:36+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>はじめに Cookieを使っているときに、Max-ageとExpiresという属性があることを知りました。 どちらもCookieの有効期限を決めるためのものらしいですが、「どっちかでいいじゃん！」と思い、違いを調べてみることにしました。 Max-ageとExpiresの...</summary>
-  </entry>
-  <entry>
-    <title>AIで作業量の差がつかなくなった今、エンジニアに何を期待するか - 開発部のグレード定義を作り直した話 -</title>
-    <id>https://zenn.dev/hacobell_dev/articles/3f6717aeae29e3</id>
-    <link href="https://zenn.dev/hacobell_dev/articles/3f6717aeae29e3" />
-    <updated>2026-12-26T15:45:56+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>はじめに ハコベルでシステム開発部長/VPoEを務めている丸山です。 今年のカレンダーには、AIで仕事のやり方が変わった話が並びました。通して読むと、共通する流れが見えます。AIが書く量と速さは大きく伸びた一方で、人が読んで判断し、決めるところが新しいボトルネックになり、各チームはそこを作り直しています。 ...</summary>
-  </entry>
-  <entry>
-    <title>マイナポータルで約30万人の個人情報が漏えいした件についてデジタル庁が釈明</title>
-    <id>https://news.mynavi.jp/article/20261226-5605184/</id>
-    <link href="https://news.mynavi.jp/article/20261226-5605184/" />
-    <updated>2026-12-26T13:06:18+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>デジタル庁は25日、マイナポータルと連携する電子申請システム（ぴったりサービス）と法人設立等ワンストップサービスに不正アクセスがあり、利用者の個人情報約30万人分が漏えいした可能性があると発表した。氏名や住所といった基本4情報に加えて、約9,000人分のマイナンバーや1.1万人分の口座番号も漏えいした可能性が...</summary>
-  </entry>
-  <entry>
-    <title>mspdebug直ってた</title>
-    <id>https://qiita.com/yamori813/items/1828bd95a60b565e1169?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/yamori813/items/1828bd95a60b565e1169?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-26T11:19:35+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>FreeBSDでビルドしたバイナリでprogでエラーが出ていたので、issueを上げておいたのがクローズされていたので、githubのコードを拾って確認してみたところちゃんと直っていました。make WITHOUT_READLINE=yesでビルドできます。BSD make...</summary>
   </entry>
 </feed>
