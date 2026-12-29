@@ -2,10 +2,106 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-29T08:30:32.020173+09:00</updated>
+  <updated>2026-12-29T11:36:59.613297+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>妻のアイスを勝手に食べてしまう問題を、CとRustのメモリ管理で説明する</title>
+    <id>https://zenn.dev/kndtolilly/articles/mtwtom-ice-ownership-c-rust</id>
+    <link href="https://zenn.dev/kndtolilly/articles/mtwtom-ice-ownership-c-rust" />
+    <updated>2026-12-29T08:00:05+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>私は約10年間、主にC言語で開発をしてきた。現在は、Rustを勉強している。 Rustを学ぶうちに、身近な問題を思い出した。私が妻のアイスを勝手に食べてしまう問題である。 本記事では、この出来事にある2つの問題をたどりながら、CとRustのメモリ管理とエラー報告の違いを説明する。 本記事のソースコードは、単体でコンパイルして動作を確認できるように、一部を簡略化している。実際の開発で使うコードとは異…</summary>
+  </entry>
+  <entry>
+    <title>守りは基本動作から：IPAのAIセキュリティ短信が紹介する3つの対策で、自チームのアプリを見直した</title>
+    <id>https://zenn.dev/tikedash/articles/3b46fbb542f949</id>
+    <link href="https://zenn.dev/tikedash/articles/3b46fbb542f949" />
+    <updated>2026-12-29T08:00:05+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>IPAのAIセキュリティ短信2026年12月号によると、AIツールを使った攻撃で悪用されているのは、以前からある弱点です。対策として挙がっているのも、外部露出の削減や認証情報の保護といった基本の徹底です。 この記事では、短信にある3つの対策をもとに、自チームのアプリの構成を見直しました。すると、すでにできていることと、次に手を入れるところがはっきりしました。見えてきたのは、複数のアプリで共用してい…</summary>
+  </entry>
+  <entry>
+    <title>WebView アプリの音楽が、画面を消すと 2 曲目から止まる。Android と iOS で原因は別だった</title>
+    <id>https://zenn.dev/herosoundiy/articles/96fcd2c266f74b</id>
+    <link href="https://zenn.dev/herosoundiy/articles/96fcd2c266f74b" />
+    <updated>2026-12-29T07:09:52+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>画面とロジックを HTML/CSS/JS で 1 回だけ書いて、Android は Kotlin の WebView、iOS は Swift の WKWebView で包む。そういう構成で、音楽が流れるアプリを作っています。 このアプリに「画面を消しても音楽が続く」を入れようとしたら、同じ のコードが、Android と iOS でまったく違う理由で止まりました。 Android：1 曲目の終わり…</summary>
+  </entry>
+  <entry>
+    <title>デジタル庁、個人情報約6.1万件が漏えいか マイナポータルとは別件</title>
+    <id>https://japan.cnet.com/article/35257116/</id>
+    <link href="https://japan.cnet.com/article/35257116/" />
+    <updated>2026-12-29T07:01:58+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>デジタル庁は12月28日、政府機関向けのファイル共有サービスから、職員や業務に関わった事業者らの個人情報約6万1000件が漏えいした可能性があると発表した。11月に公表していたファイル漏えいの可能性に関する続報で、同庁が12月25日に公表したマイナポータルの電子申請システムなどへの不正アクセスとは別件だ。</summary>
+  </entry>
+  <entry>
+    <title>プロの味！簡単にして激ウマな豚汁の秘密 by こじまぽん助【分子調理学研究家】</title>
+    <id>https://cookpad.com/jp/recipes/19944624?ref=cookpad_news&amp;utm_campaign=cookpad_news_63091&amp;utm_medium=article&amp;utm_source=cookpad_news</id>
+    <link href="https://cookpad.com/jp/recipes/19944624?ref=cookpad_news&amp;utm_campaign=cookpad_news_63091&amp;utm_medium=article&amp;utm_source=cookpad_news" />
+    <updated>2026-12-29T00:25:57+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>食材 豚バラ肉 300g ごぼう 1本 にんにく 1片 生姜 1かけ 玉ねぎ 1個 にんじん 1本 大根 1/3本 こんにゃく 1枚 調味料 サラダ油 大さじ2 和風だし 小さじ2 料理酒 150ml みりん 大さじ2 水 ひたひた(500mlを目安に) みそ 大さじ2程度</summary>
+  </entry>
+  <entry>
+    <title>LINE MUSICに不正アクセス “使っていない人”も被害</title>
+    <id>https://www.watch.impress.co.jp/docs/news/2168675.html</id>
+    <link href="https://www.watch.impress.co.jp/docs/news/2168675.html" />
+    <updated>2026-12-28T23:57:20+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>LINE MUSICに不正アクセス “使っていない人”も被害</summary>
+  </entry>
+  <entry>
+    <title>脆弱性診断AIエージェント「aka」を内製して分かったこと - STORES Product Blog</title>
+    <id>https://product.st.inc/entry/aka-vulnerability-ai-agent</id>
+    <link href="https://product.st.inc/entry/aka-vulnerability-ai-agent" />
+    <updated>2026-12-28T19:29:56+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>こんにちは。技術推進本部のsohです。 昨今では、AIにソースコードを読ませて脆弱性を探す取り組みを行っている人が多いかと思います。候補を挙げさせるだけなら難しくありませんが、その候補が本当に攻撃できるものかを確認するには、手間がかかります。 そこでSTORESでは、この確認までを自動で行う脆弱性診断AIエージ...</summary>
+  </entry>
+  <entry>
+    <title>個人が電子部品216種の3Dデータを無料公開、秋月電子通商の取扱品が中心 - FabScene（ファブシーン）</title>
+    <id>https://fabscene.com/new/make/electronic-parts-216-3d-models-akizuki-step-stl-free/</id>
+    <link href="https://fabscene.com/new/make/electronic-parts-216-3d-models-akizuki-step-stl-free/" />
+    <updated>2026-12-28T18:10:43+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>電子部品216種の3Dデータが2026年12月27日、GitHubで無料公開された。対象の中心は秋月電子通商の取扱品だ。作者のsin1n24氏は個人工房「sin1’s studio」を運営している。 データの形式はSTEPとSTLの2種類だ。STEPはCADでの設計向け、STLは3Dプリントと画面表示向けとなる。sin1n24氏は公開済みのデータシートやカタログ...</summary>
+  </entry>
+  <entry>
+    <title>2026年の情報漏えい約8.7億件で前年約18倍、パスワード等流出は約3.7億件で人口超――ＭＭ総研</title>
+    <id>https://k-tai.watch.impress.co.jp/docs/news/2168556.html</id>
+    <link href="https://k-tai.watch.impress.co.jp/docs/news/2168556.html" />
+    <updated>2026-12-28T16:11:21+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>2026年の情報漏えい約8.7億件で前年約18倍、パスワード等流出は約3.7億件で人口超――ＭＭ総研</summary>
+  </entry>
+  <entry>
+    <title>中学校の教員が授業用3D CAD「JKCAD」を公開、HTMLファイルで動作 - FabScene（ファブシーン）</title>
+    <id>https://fabscene.com/new/make/jkcad-junior-high-3d-cad-single-html/</id>
+    <link href="https://fabscene.com/new/make/jkcad-junior-high-3d-cad-single-html/" />
+    <updated>2026-12-28T14:58:10+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>中学校の授業向けの3D CAD「JKCAD」を、ブラウザで無料で使える。作者は茨城県の公立中学校の技術科の教員、川俣純氏だ。川俣氏は2026年12月20日に、GitHubでJKCADを公開した。 JKCADの本体はHTMLファイル1つだ。インストールとログインは必要ない。端末への保存後は、オフラインでも作図と保存ができる。 立体の作図で...</summary>
+  </entry>
+  <entry>
+    <title>なぜ「Linux」は世界を変えられたのか？ 誕生から35年、その進化と未来</title>
+    <id>https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news028.html</id>
+    <link href="https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news028.html" />
+    <updated>2026-12-28T09:06:47+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>なぜ「Linux」は世界を変えられたのか？ 誕生から35年、その進化と未来：ITのいまを支えるOSの現在地（1/3 ページ） 一人の大学生の趣味のプロジェクトとして始まった「Linux」は、今やクラウドやスーパーコンピュータ、スマートフォン、社会インフラを支える存在となった。誕生から35年を迎えたLinuxは、どのような進...</summary>
+  </entry>
+  <entry>
+    <title>AI駆動開発を行うためのタスク管理方針</title>
+    <id>https://zenn.dev/matsunaopen/articles/ai-agent-task-management</id>
+    <link href="https://zenn.dev/matsunaopen/articles/ai-agent-task-management" />
+    <updated>2026-12-28T00:00:00+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>AIコーディングエージェントのセッションを複数立ち上げれば、別々のタスクを並行して進められます。個人で進めている3Dモデルの開発でも、Claude Codeのセッションを複数開き、あるいは別のAIエージェントを立ち上げて、次の作業を同時に任せています。 モデルの制作 モデルをカメラの映像として投影する仕組みの追加 モデルのプレビュー機能の実装 ところがセッションが増えると、どのタスクが今動いていて…</summary>
+  </entry>
   <entry>
     <title>DAGで省いた矢印は強い仮定になる。調整集合が依存する仮定をJavaScript約70行で列挙する</title>
     <id>https://zenn.dev/nobby_chemist/articles/1f31d4e8654f8b</id>
@@ -709,101 +805,5 @@
     <updated>2026-12-25T18:55:16+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>はじめに Obsidian で書いたメモや議事録を、共同編集したいなと思ったことはありませんか？ 私は開発のメモや、気になる技術系のURLを Obsidian の Markdown で書いています。 自分用に書いたつもりでも、「あの会議の議事録を見せて」「この手順、ここが...</summary>
-  </entry>
-  <entry>
-    <title>ElixirChipの鼓動⑥ 「実は何にも進んでいませんでした」 ～君は高速分散データ処理とエッジコンピューティングの未来を見る</title>
-    <id>https://qiita.com/piacerex/items/15551567085d64de44dc?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/piacerex/items/15551567085d64de44dc?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-25T18:23:45+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>この記事は、Elixir Advent Calendar 2026 その1 の24日目です 昨日は @t-yamanashi さんで 「XRift x AtomVM x Elixirで作るVRラジコン」 でした Merry Xmas！ piacere です、ご覧いただいて...</summary>
-  </entry>
-  <entry>
-    <title>「これAI？」疑うことから始まる動画体験。生成AIが変えたコンテンツUX</title>
-    <id>https://qiita.com/Ami-Endo/items/a4907f1909a0b091fe61?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/Ami-Endo/items/a4907f1909a0b091fe61?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-25T17:13:19+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>今回のテーマ 生成AIの進化によって、映像を見る私たちの体験はどう変わったのだろうか。日常のちょっとした違和感から、コンテンツUXについて考えてみた。 2026年10月からBIPROGYのUX推進室に入社した遠藤です。 私は約20年選手のデザイナーです。主にUI/...</summary>
-  </entry>
-  <entry>
-    <title>イオンネットスーパー 不正アクセスで注文できず 復旧めど立たず（テレビ朝日系（ANN）） - Yahoo!ニュース</title>
-    <id>https://news.yahoo.co.jp/articles/967b4436b27b4529818b2753fdc30bd5c5878b3f</id>
-    <link href="https://news.yahoo.co.jp/articles/967b4436b27b4529818b2753fdc30bd5c5878b3f" />
-    <updated>2026-12-28T16:27:21+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>"イオンネットスーパー 不正アクセスで注文できず 復旧めど立たず"（All Nippon NewsNetwork(ANN)）小売り大手「イオン」のネットスーパーへの不正アクセスによって注文などができなくなっています。 【関連】“サイバー攻撃”めぐる情報まとめ イオンリテールによりますと、不正アクセスがあったのは、自宅近くの店舗か...</summary>
-  </entry>
-  <entry>
-    <title>長期アクセスキーからaws ssoへ。設定ファイルの書き方と守り方 - プログラマでありたい</title>
-    <id>https://blog.takuros.net/entry/2026/12/28/101151</id>
-    <link href="https://blog.takuros.net/entry/2026/12/28/101151" />
-    <updated>2026-12-28T14:38:53+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>これまで、AWS CLIの入門記事の多くは、アクセスキーを発行し、aws configureで貼り付ける手順から始まっていました。今は、長期アクセスキーの代わりに、サインインして期限つきの一時クレデンシャルを受け取る形が推奨されています。組織でIAM Identity Centerを使っているなら、aws sso loginです。この記事では、~/....</summary>
-  </entry>
-  <entry>
-    <title>Fujitsu Kozuchi PHOTONの真価と拡張性: Coding性能と既存VLMのPHOTON化 - fltech - 富士通研究所の技術ブログ</title>
-    <id>https://blog.fltech.dev/entry//2026/12/28/fujitsu-kozuchi-photon-coding-vlm-photonization-ja</id>
-    <link href="https://blog.fltech.dev/entry//2026/12/28/fujitsu-kozuchi-photon-coding-vlm-photonization-ja" />
-    <updated>2026-12-28T13:35:44+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>こんにちは。富士通で生成AIモデルの開発・圧縮の研究を行っているResearch Directorの市川佑馬です。 今回は、私たちのチームが進めてきた基盤モデルの開発とPHOTONによる視覚情報理解への技術展開について、最新の研究成果と開発の舞台裏を紹介していきます。 限られた計算資源で、AIの能力をどこまで引き出せるのか。...</summary>
-  </entry>
-  <entry>
-    <title>受託開発がここ3年でどんどん減り、ゼロになった。経営者から見えている景色｜UZUMAKI</title>
-    <id>https://note.com/uzumaki_inc/n/n1b9123a55fad</id>
-    <link href="https://note.com/uzumaki_inc/n/n1b9123a55fad" />
-    <updated>2026-12-28T09:19:34+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>こんにちは、株式会社UZUMAKI代表の工藤です。 受託開発の会社を経営して、今年で9期目になりました。来年4月には10期目に入ります。 年末になったので、これまでの振り返りをしたいなと思い記事にまとめてみました。ここ３年AIの浸透で、仕事の形が大きく変わったなと感じることを、経営者視点でつぶやいてます。 経営...</summary>
-  </entry>
-  <entry>
-    <title>検索レコメンドの事業貢献をどうやって実感してもらうか</title>
-    <id>https://zenn.dev/dmmdata/articles/854ae68ba526d9</id>
-    <link href="https://zenn.dev/dmmdata/articles/854ae68ba526d9" />
-    <updated>2026-12-28T09:00:06+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>この記事は DMM Data Blog Advent Calendar 2026 の25日目の記事です。 DMM で検索レコメンドチームの EM をしている西潟です。 コンテンツ配信サービスを成功に導く検索レコメンドの作り方 導入編 で，検索レコメンドのチューニングから，その成果を社内で主張するためのスキームに至るまで課題が山積みだという話をしました。今回はこのうち，社内でどうやって成果を主張して…</summary>
-  </entry>
-  <entry>
-    <title>わずか4.1MBのPNG画像の拡張子を「.html」に変更するとLinuxが起動してDOOMまで遊べる「Dope OS」</title>
-    <id>https://gigazine.net/news/20261228-dope-os-linux-doom-png/</id>
-    <link href="https://gigazine.net/news/20261228-dope-os-linux-doom-png/" />
-    <updated>2026-12-28T12:21:10+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>ファイルサイズがわずか4.1MBのPNG画像にLinuxの実行環境を丸ごと収めた「Dope OS」が公開されました。画像の拡張子を「.html」に変更してブラウザで開くとLinuxが起動し、FPSの「DOOM」をプレイすることもできます。 Dope OS https://os.allar.lol/ Developer packs entire bootable Linux and Doom int…</summary>
-  </entry>
-  <entry>
-    <title>20年かけて培った経験が、AIによって参入障壁ではなくなる―『Elin』開発者が「かなり打撃を受けました」と吐露、変わりゆくゲーム開発への葛藤 | Game*Spark - 国内・海外ゲーム情報サイト</title>
-    <id>https://www.gamespark.jp/article/2026/12/28/176592.html</id>
-    <link href="https://www.gamespark.jp/article/2026/12/28/176592.html" />
-    <updated>2026-12-28T11:30:50+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>20年かけて培った経験が、AIによって参入障壁ではなくなる―『Elin』開発者が「かなり打撃を受けました」と吐露、変わりゆくゲーム開発への葛藤 | Game*Spark - 国内・海外ゲーム情報サイト</summary>
-  </entry>
-  <entry>
-    <title>AI主要3社が2026年に発表したモデルを振り返る 「Mythos発表」「Fable提供停止」「Gemini巻き返し」など話題の尽きない1年</title>
-    <id>https://www.itmedia.co.jp/aiplus/article/2612/28/2000004429/</id>
-    <link href="https://www.itmedia.co.jp/aiplus/article/2612/28/2000004429/" />
-    <updated>2026-12-28T07:11:25+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>米OpenAI、米Anthropic、米Googleの3社は2026年、主要なAIモデルを計40回発表した。およそ9日に1回のペースだ。 米政府の指令による最新モデルの提供停止、AI企業のトップが開発の減速を訴えた騒動、出遅れていたGoogleの巻き返し――。話題の尽きなかった1年を、各社の発表とAIモデルの性能の推移から振り返り、2027年を...</summary>
-  </entry>
-  <entry>
-    <title>Tell HN: Everyone is building something and no one is using anything | Hacker News</title>
-    <id>https://news.ycombinator.com/item?id=51061881</id>
-    <link href="https://news.ycombinator.com/item?id=51061881" />
-    <updated>2026-12-27T01:46:31+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>We have a serious supply and demand problem in software right now. There are thousands of amazing non "fire and forget slop" projects being released every single day but no one is actually installing…</summary>
-  </entry>
-  <entry>
-    <title>Linuxの「Anacron」に1年前から仕込まれていたバックドアをGoogleが発見、Debian・Ubuntu・Kali Linuxに影響</title>
-    <id>https://gigazine.net/news/20261228-year-old-backdoor-anacron/</id>
-    <link href="https://gigazine.net/news/20261228-year-old-backdoor-anacron/" />
-    <updated>2026-12-28T14:07:08+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Googleのセキュリティ研究チームが、Linuxで定期的なタスクの実行に用いられるツール「Anacron」に約1年前からバックドアが仕込まれていたことを明らかにしました。バックドアはバグ修正を装って追加されたもので、DebianやUbuntu、Kali Linuxの一部のバージョンに影響が及んでいます。 oss-security - backdoor in upst...</summary>
   </entry>
 </feed>
