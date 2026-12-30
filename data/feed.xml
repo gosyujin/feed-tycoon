@@ -2,10 +2,114 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-30T20:57:19.217443+09:00</updated>
+  <updated>2026-12-31T04:39:56.075311+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Ubuntu 26.04 の Pod で nslookup が落ちる: AppArmor の仕組みと stack による拒否</title>
+    <id>https://zenn.dev/yuta7/articles/ubuntu2604-apparmor-stack-signal</id>
+    <link href="https://zenn.dev/yuta7/articles/ubuntu2604-apparmor-stack-signal" />
+    <updated>2026-12-31T01:36:20+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>Ubuntu 26.04 のノードで Kubernetes の Conformance テストを流したところ、DNS テストで Pod 内の nslookup / dig が rc 139 で落ちました。原因は、Pod 内のプロセスのラベルが AppArmor の stack になり、nslookup が自分に送るシグナルが拒否されたことでした。 この記事では、そこに至るまでの AppArmor…</summary>
+  </entry>
+  <entry>
+    <title>メタのAI責任者が謝罪、人間とAIの比較で侮蔑的表現用いる（CNN.co.jp） - Yahoo!ニュース</title>
+    <id>https://news.yahoo.co.jp/articles/1ecf1eab4e21802a8b6b4025bb15b0c3d8630f7e</id>
+    <link href="https://news.yahoo.co.jp/articles/1ecf1eab4e21802a8b6b4025bb15b0c3d8630f7e" />
+    <updated>2026-12-30T23:08:28+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>9月23日、米加州メンローパークで開催されたメタのカンファレンスで登壇する同社最高AI責任者（CAO）のアレクサンドル・ワン氏（Jeff Chiu/AP）（CNN） 米メタの人工知能（AI）部門トップが29日、非公開のイベントで行った発言について謝罪した。報道によると、同トップは発言の中で、AIと比較して人間の知性を貶めるた...</summary>
+  </entry>
+  <entry>
+    <title>AIにE2Eを任せると不具合を見逃すのか？ 20体分の依頼でPlaywrightとe2eを比べた</title>
+    <id>https://zenn.dev/egu777/articles/e2e-analyzer-ai-replay</id>
+    <link href="https://zenn.dev/egu777/articles/e2e-analyzer-ai-replay" />
+    <updated>2026-12-30T21:35:21+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>AIは不具合を見逃したのか 今回の実験で、バグを仕込んだテストが誤って成功したケースはゼロだった。ただ、AIに何を任せるかで、テストが止まる理由は変わった。 AIに合否判定を任せた追加実験では、バグあり6件と正常6件をすべて正しく判定した。何を確認するかと、その期待値はAIに明示した。 記録した操作を再生する...</summary>
+  </entry>
+  <entry>
+    <title>Solanaのトランザクション、何に署名しているのか？ 175バイトを1バイトだけ変える</title>
+    <id>https://zenn.dev/acntechjp/articles/0442ace51e45c3</id>
+    <link href="https://zenn.dev/acntechjp/articles/0442ace51e45c3" />
+    <updated>2026-12-30T21:20:03+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>免責事項（NFA / Not Financial Advice） 本記事は、2026年12月30日時点の情報をもとに、私が個人で行った技術検証の結果をまとめたものです。投資を勧めるものではありません。 私は、サービスの利用を除き、Marinade Finance、Solana Foundationのいずれとも一切の関係がありません。 前回、Marinade Nativeに再度ステーキングした1.1…</summary>
+  </entry>
+  <entry>
+    <title>2026 年の Web を振り返る | blog.jxck.io</title>
+    <id>https://blog.jxck.io/entries/2026-12-30/yearly-2026-summary.html</id>
+    <link href="https://blog.jxck.io/entries/2026-12-30/yearly-2026-summary.html" />
+    <updated>2026-12-30T19:40:03+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Intro mozaic.fm という Podcast では毎月、Platform と Ecosystem という 2 つのくくりで、一ヶ月の振り返りを収録している。 12 月はその 1 年を振り返り、Yearly Platform と Yearly Ecosystem という、5 時間近いまとめエピソードを 2 本、有給を取って収録した。 その収録の中身を、ギュッとまとめて振り返る。 基...</summary>
+  </entry>
+  <entry>
+    <title>「AIでできる」は「やっていい」「面白い」とは限らない。『Inverted Angel』開発者が研究者として、生成AIで動くゲームの倫理的・法的・社会的課題を整理した調査報告書を公開 - AUTOMATON</title>
+    <id>https://automaton-media.com/articles/newsjp/20261230-487841/</id>
+    <link href="https://automaton-media.com/articles/newsjp/20261230-487841/" />
+    <updated>2026-12-30T16:48:07+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>「AIでできる」は「やっていい」「面白い」とは限らない。『Inverted Angel』開発者が研究者として、生成AIで動くゲームの倫理的・法的・社会的課題を整理した調査報告書を公開 『Inverted Angel』の開発者であり大阪大学の特任研究員である若林魁人氏が、生成AIで動くゲームの倫理的・法的・社会的課題を整理した調査報...</summary>
+  </entry>
+  <entry>
+    <title>LaTeX 論文のたった数文字の改行 (Runt Line) を許さない</title>
+    <id>https://zenn.dev/shunk031/articles/latex-runt-line</id>
+    <link href="https://zenn.dev/shunk031/articles/latex-runt-line" />
+    <updated>2026-12-30T16:33:42+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>こんにちは @shunk031 です。LaTeX で論文を書いていると、段落の最終行に 2〜3 文字だけ残ってしまうことがあります。ページ数に制限のある論文だと、たった数文字のために 1 行分の紙面を使ってしまうのはもったいないですよね。 組版では、短い単語やその一部だけが段落の最終行に残った行を runt (runt line) と呼びます。行のはみ出しを知らせる Overfull \hbox…</summary>
+  </entry>
+  <entry>
+    <title>グーグル、不正アクセスでGeminiのコードが流出 「Gemini 4 Carbon」など</title>
+    <id>https://www.watch.impress.co.jp/docs/news/2168741.html</id>
+    <link href="https://www.watch.impress.co.jp/docs/news/2168741.html" />
+    <updated>2026-12-30T15:09:35+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>グーグル、不正アクセスでGeminiのコードが流出 「Gemini 4 Carbon」など</summary>
+  </entry>
+  <entry>
+    <title>2026年末のご挨拶とCrawlHack(SEOゲーム)公開／辻正浩 - Web &gt; SEO</title>
+    <id>https://webweb.hatenablog.com/blog/other/2026-end</id>
+    <link href="https://webweb.hatenablog.com/blog/other/2026-end" />
+    <updated>2026-12-30T14:49:10+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>2026年末のご挨拶です。 今年も色々な形で関わってくださった皆さまのおかげで、充実した一年を過ごすことができました。 お仕事を任せてくださっているお客さまやご一緒した方々、また勉強会やソーシャルメディアなどで交流してくださった皆さま、本当にありがとうございました。 会社は12月26日から1月5日まで休業です...</summary>
+  </entry>
+  <entry>
+    <title>CYCOMPE 2026 で優勝した話</title>
+    <id>https://zenn.dev/risu729/articles/92737987abb92c</id>
+    <link href="https://zenn.dev/risu729/articles/92737987abb92c" />
+    <updated>2026-12-30T14:45:50+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>優勝！66人中1位、600,800点でした！ありがとうございます！賞品楽しみに待ってます！！！ 賞品はM5 StackChanみたいなのがもらえるらしいです、家を転々としているのであんまり使い道思いついてませんが届いたら使ってみます。museに渡すのがいいんだろうけど、なんかいい使い道知ってる人いたら教えてください！ あと投稿が遅くなってすいません。久しぶりに書いたら思ったより難しかったです、Ge…</summary>
+  </entry>
+  <entry>
+    <title>GitHub - Cloto-dev/CPersona: CPersona — local memory for AI agents over MCP. It never calls a generative model to store or recall, and reconstruct quotes the stored records behind each answer. One SQLite file you own. MIT licensed.</title>
+    <id>https://github.com/Cloto-dev/CPersona</id>
+    <link href="https://github.com/Cloto-dev/CPersona" />
+    <updated>2026-12-30T12:31:48+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Long-term memory for AI agents, in one SQLite file you own. CPersona is an MCP server that lets Claude Code, Codex, Claude Desktop, Cursor, VS Code or any other MCP client remember what you decided, w…</summary>
+  </entry>
+  <entry>
+    <title>Inside the Mind of a DeepSeek Engineer</title>
+    <id>https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</id>
+    <link href="https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer" />
+    <updated>2026-12-30T12:27:29+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>Today, I came across a year-end reflection by Liu Shengyu (刘胜与), a researcher at DeepSeek specializing in kernel development and optimization. I thought it would be worth sharing with readers as a win…</summary>
+  </entry>
+  <entry>
+    <title>[AI] インムザウルス発掘作戦 ～人類史上最大の掘り出し物～</title>
+    <id>https://www.nicovideo.jp/watch/sm47232010</id>
+    <link href="https://www.nicovideo.jp/watch/sm47232010" />
+    <updated>2026-12-29T22:52:09+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>初オリジナル曲です。SUNO:https://suno.com/s/cWzJCn1jyRmwlqWPつべ→https://youtu.be/pdBYDyh6i44</summary>
+  </entry>
   <entry>
     <title>古本買取のVALUE BOOKS</title>
     <id>https://www.valuebooks.jp/notice/20261230</id>
@@ -701,109 +805,5 @@
     <updated>2026-12-29T09:03:27+09:00</updated>
     <category term="はてブ IT" />
     <summary>2026年12月に見つけた 1821 本の「買ってよかったもの」記事を読んで、2人以上が挙げた品を、挙げた人の数で並べました。品を押すと、挙げた人の記事が並びます。 1Nintendo Switch 2桐、橋田至a.k.a スパゲティコーダー、ちっち ほか23人26 人2Apple AirPods Pro 3みつ、七海 むぎ、mashio ほか20人23 人2ヒツジのいら...</summary>
-  </entry>
-  <entry>
-    <title>FFT のアルゴリズムを数学的に改善した話</title>
-    <id>https://zenn.dev/genf740/articles/ef51af57052140</id>
-    <link href="https://zenn.dev/genf740/articles/ef51af57052140" />
-    <updated>2026-12-29T01:48:04+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>以下の記事はアイデアの中核の部分しか説明できていないので深く理解したい人は、 こちらを参照ください。まだ急拵えで論理や書き方に飛躍はあるかもしれませんがご了承ください。 Lean の形式化 も行なっています FFTW のパッチはこちらです。 fftw のコードレットに組み込んでいる最中なので、この記事書かれている計測値とは若干異なりますが、GCP で回したベンチマークでは高速化されていました。 随…</summary>
-  </entry>
-  <entry>
-    <title>「形式手法を知らない」エンジニアでもAI生成コードに数学的証明――証明駆動開発ツールキット「PDD Kit」公開</title>
-    <id>https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news033.html</id>
-    <link href="https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news033.html" />
-    <updated>2026-12-28T10:06:30+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>「形式手法を知らない」エンジニアでもAI生成コードに数学的証明――証明駆動開発ツールキット「PDD Kit」公開：Rustだけでなく、TypeScript、C#、Go、C、Leanにも対応（1/2 ページ） Microsoft Researchは公式ブログで、「Proof-Driven Development」（PDD：証明駆動開発）を実践するためのツールキット「PDD Kit」の特徴...</summary>
-  </entry>
-  <entry>
-    <title>pstackを導入するとClaude Codeのワークフローはどう変わるのか</title>
-    <id>https://blog.lai.so/pstack/</id>
-    <link href="https://blog.lai.so/pstack/" />
-    <updated>2026-12-26T21:09:25+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>最近、筆者の周りでpstack（Poteto Mode）を使う人が増えてきました。これはMatt Pocockのスキル集やSuperpowers のような、開発タスクをこなすためのプロンプト集のスキルです。今回はこのスキルの中で実際に何が起きているのかを調べてみました。 まず、プロンプトとプログラムの内訳を知るために、先の3つのスキル集...</summary>
-  </entry>
-  <entry>
-    <title>「マイナポータル」不正アクセス、死角はどこにあったのか</title>
-    <id>https://www.itmedia.co.jp/news/article/2612/29/2000004470/</id>
-    <link href="https://www.itmedia.co.jp/news/article/2612/29/2000004470/" />
-    <updated>2026-12-29T16:30:29+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>デジタル庁は2026年12月25日、「マイナポータル」への不正アクセスが発生して最大で約30万人分の個人情報が漏えいした可能性について発表したが、どこに死角があったのだろうか。まず前提として触れておくと、今回の事案は「“マイナポータル”への一般利用者からのアクセス窓口」が攻撃を受けたものであり、「マイナンバ...</summary>
-  </entry>
-  <entry>
-    <title>「えっ？正規表現でメール検証...CPU暴走するかも...」脆弱性を攻撃してみよう！ - ReDoS攻撃編</title>
-    <id>https://qiita.com/tamura__246/items/f0e37b10af792e152b13?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/tamura__246/items/f0e37b10af792e152b13?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-29T15:58:52+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>これから「脆弱性を攻撃してみよう！ - ○○編」という記事を連載する予定です。12/3に発売した書籍「脆弱性を攻撃してみよう！」で掲載しなかった脆弱性について解説します。興味のある方は記事のストックとフォローをお願いします。 「メールアドレスの形式チェック」、どう...</summary>
-  </entry>
-  <entry>
-    <title>自分専用 IME は良いぞという話 - NyaRuRuが地球にいたころ</title>
-    <id>https://nyaruru.hatenablog.com/entry/2026/12/28/181923</id>
-    <link href="https://nyaruru.hatenablog.com/entry/2026/12/28/181923" />
-    <updated>2026-12-29T15:40:17+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>自分専用なので mozc を参考にオレオレの IME を LLM で作らせたら、なんかこれでいいかも ... という気持ちのができてしまった。— V (@voluntas) December 27, 2026 ATOK から mozc ベースのオレオレに切り替えてみた。mozc のできが良すぎる。— V (@voluntas) December 27, 2026 うーん、自分にとっては入力が AT…</summary>
-  </entry>
-  <entry>
-    <title>「20万円以下でゲーミングPC」は過去の話――価格に翻弄された自作PC市場の1年</title>
-    <id>https://www.itmedia.co.jp/pcuser/articles/2612/29/news027.html</id>
-    <link href="https://www.itmedia.co.jp/pcuser/articles/2612/29/news027.html" />
-    <updated>2026-12-29T15:17:23+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>「20万円以下でゲーミングPC」は過去の話――価格に翻弄された自作PC市場の1年：2026年のアキバ（前編）（1/4 ページ） 1年を通して最も値上がりが激しかったのは、間違いなくグラフィックスカードだ。年明けからしばらくは60万円以下のモデルも見られたGeForce RTX 5090カードは、年の瀬には最安クラスが120万円切りで、...</summary>
-  </entry>
-  <entry>
-    <title>mise がすごい進化していた</title>
-    <id>https://tellme.tokyo/post/2026/12/28/mise-evolution/</id>
-    <link href="https://tellme.tokyo/post/2026/12/28/mise-evolution/" />
-    <updated>2026-12-29T14:27:10+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>top 5 software releases this year: 1. mise bootstrap (replace ansible, homebrew, setup scripts) 2. mise dot (replace chezmoi/stow) 3. mise x --flake (replace nix) 4. mise deps upgrade (replace renovat…</summary>
-  </entry>
-  <entry>
-    <title>プロが選ぶ「2026年を代表するスマホ」は？ ハイエンド／コスパ部門で厳選した5機種を語り尽くす</title>
-    <id>https://www.itmedia.co.jp/mobile/articles/2612/29/news028.html</id>
-    <link href="https://www.itmedia.co.jp/mobile/articles/2612/29/news028.html" />
-    <updated>2026-12-29T14:01:47+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>山根氏：Leitz Phone powered by Xiaomiは「最高のカメラフォン」と評価 ・推薦機種（ハイエンド）……Galaxy Z Fold8、Leitz Phone powered by Xiaomi、OPPO Find X9 Ultra ・推薦機種（コスパ）……Nothing Phone (4a) Pro、MIVEケースマ 「Galaxy Z Fold8」は、これまで横折りの先進モ…</summary>
-  </entry>
-  <entry>
-    <title>Claude、利用者のPC情報をひそかに収集 発覚後に機能を削除</title>
-    <id>https://japan.cnet.com/article/35257123/</id>
-    <link href="https://japan.cnet.com/article/35257123/" />
-    <updated>2026-12-29T13:24:10+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Claudeのデスクトップアプリ向けに非公式の拡張機能を開発する「LiteLoaderCC」が、GitHubで解析結果を公開した。アプリには「Umber Finch」と呼ばれる暗号化されたプログラムが含まれており、Anthropicのサーバーから鍵を受け取ると復号して実行する仕組みだった。 開発者らがWindows版のプログラムをオフラインで実行...</summary>
-  </entry>
-  <entry>
-    <title>転職をしました｜chihiroxx</title>
-    <id>https://sizu.me/chihiroxx/posts/798dnhadk4fb</id>
-    <link href="https://sizu.me/chihiroxx/posts/798dnhadk4fb" />
-    <updated>2026-12-29T13:19:00+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>無事に1月からの仕事が決まったので、転職活動を振り返ります。 転職活動はひと言で言えば「惨敗」で、世の中の厳しさを改めて痛感しました。 一方で、リファラルで声をかけてくださった方やエージェントさんのサポートなど、人の温かさを感じたところもありました。お気遣いをしていただいたみなさん、本当にありがとう...</summary>
-  </entry>
-  <entry>
-    <title>「時間がない」69歳の孫正義氏、AIに人生かけたが株価は半分（中央日報日本語版） - Yahoo!ニュース</title>
-    <id>https://news.yahoo.co.jp/articles/fe321403ac5733924e8e0cd1900f387a824dbdf2</id>
-    <link href="https://news.yahoo.co.jp/articles/fe321403ac5733924e8e0cd1900f387a824dbdf2" />
-    <updated>2026-12-29T12:34:12+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>ソフトバンクグループの孫正義会長が昨年7月16日に東京で開かれた「ソフトバンクワールド2025」で演説している。［写真 EPA＝聯合ニュース］（中央日報日本語版）「もっと生きたい、時間がない」。 先月18日に東京で開かれた日本経済新聞創刊150周年記念行事。ソフトバンクグループの孫正義会長は年を取ることがなにより...</summary>
-  </entry>
-  <entry>
-    <title>92万円超で「Mac Studio」を2台購入、8カ月後に1台を売却 それでもローカルLLM用に“残してよかった”理由</title>
-    <id>https://www.itmedia.co.jp/pcuser/articles/2612/29/news018.html</id>
-    <link href="https://www.itmedia.co.jp/pcuser/articles/2612/29/news018.html" />
-    <updated>2026-12-29T12:17:16+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>計92万7600円で「Mac Studio」を2台購入し、8カ月後に1台を売却した筆者。それでも残る1台はローカルLLM用に24時間稼働中だ。画面なしの運用を支えるIP KVM「JetKVM」と併せ、買ってよかった理由を語る。</summary>
   </entry>
 </feed>

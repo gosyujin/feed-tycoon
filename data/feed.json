@@ -1,5 +1,226 @@
 [
   {
+    "title": "Ubuntu 26.04 の Pod で nslookup が落ちる: AppArmor の仕組みと stack による拒否",
+    "url": "https://zenn.dev/yuta7/articles/ubuntu2604-apparmor-stack-signal",
+    "domain": "zenn.dev",
+    "description": "Ubuntu 26.04 のノードで Kubernetes の Conformance テストを流したところ、DNS テストで Pod 内の nslookup / dig が rc 139 で落ちました。原因は、Pod 内のプロセスのラベルが AppArmor の stack になり、nslookup が自分に送るシグナルが拒否されたことでした。 この記事では、そこに至るまでの AppArmor…",
+    "publishedAt": "2026-12-31T01:36:20+09:00",
+    "source": "Zenn トレンド",
+    "sourceId": "zenn",
+    "tags": [
+      "tech",
+      "article"
+    ],
+    "firstSeenAt": "2026-12-31T04:39:56.075311+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
+    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/yuta7/articles/ubuntu2604-apparmor-stack-signal",
+    "bookmarkCount": 0
+  },
+  {
+    "title": "メタのAI責任者が謝罪、人間とAIの比較で侮蔑的表現用いる（CNN.co.jp） - Yahoo!ニュース",
+    "url": "https://news.yahoo.co.jp/articles/1ecf1eab4e21802a8b6b4025bb15b0c3d8630f7e",
+    "domain": "news.yahoo.co.jp",
+    "description": "9月23日、米加州メンローパークで開催されたメタのカンファレンスで登壇する同社最高AI責任者（CAO）のアレクサンドル・ワン氏（Jeff Chiu/AP）（CNN） 米メタの人工知能（AI）部門トップが29日、非公開のイベントで行った発言について謝罪した。報道によると、同トップは発言の中で、AIと比較して人間の知性を貶めるた...",
+    "publishedAt": "2026-12-30T23:08:28+09:00",
+    "source": "はてブ IT",
+    "sourceId": "hateb-it",
+    "tags": [
+      "tech",
+      "aggregator"
+    ],
+    "firstSeenAt": "2026-12-31T04:39:56.075311+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
+    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/news.yahoo.co.jp/articles/1ecf1eab4e21802a8b6b4025bb15b0c3d8630f7e",
+    "bookmarkCount": 9
+  },
+  {
+    "title": "AIにE2Eを任せると不具合を見逃すのか？ 20体分の依頼でPlaywrightとe2eを比べた",
+    "url": "https://zenn.dev/egu777/articles/e2e-analyzer-ai-replay",
+    "domain": "zenn.dev",
+    "description": "AIは不具合を見逃したのか 今回の実験で、バグを仕込んだテストが誤って成功したケースはゼロだった。ただ、AIに何を任せるかで、テストが止まる理由は変わった。 AIに合否判定を任せた追加実験では、バグあり6件と正常6件をすべて正しく判定した。何を確認するかと、その期待値はAIに明示した。 記録した操作を再生する...",
+    "publishedAt": "2026-12-30T21:35:21+09:00",
+    "source": "はてブ IT",
+    "sourceId": "hateb-it",
+    "tags": [
+      "tech",
+      "aggregator"
+    ],
+    "firstSeenAt": "2026-12-31T04:39:56.075311+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
+    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/egu777/articles/e2e-analyzer-ai-replay",
+    "bookmarkCount": 13
+  },
+  {
+    "title": "Solanaのトランザクション、何に署名しているのか？ 175バイトを1バイトだけ変える",
+    "url": "https://zenn.dev/acntechjp/articles/0442ace51e45c3",
+    "domain": "zenn.dev",
+    "description": "免責事項（NFA / Not Financial Advice） 本記事は、2026年12月30日時点の情報をもとに、私が個人で行った技術検証の結果をまとめたものです。投資を勧めるものではありません。 私は、サービスの利用を除き、Marinade Finance、Solana Foundationのいずれとも一切の関係がありません。 前回、Marinade Nativeに再度ステーキングした1.1…",
+    "publishedAt": "2026-12-30T21:20:03+09:00",
+    "source": "Zenn トレンド",
+    "sourceId": "zenn",
+    "tags": [
+      "tech",
+      "article"
+    ],
+    "firstSeenAt": "2026-12-31T04:39:56.075311+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
+    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/acntechjp/articles/0442ace51e45c3",
+    "bookmarkCount": 0
+  },
+  {
+    "title": "2026 年の Web を振り返る | blog.jxck.io",
+    "url": "https://blog.jxck.io/entries/2026-12-30/yearly-2026-summary.html",
+    "domain": "blog.jxck.io",
+    "description": "Intro mozaic.fm という Podcast では毎月、Platform と Ecosystem という 2 つのくくりで、一ヶ月の振り返りを収録している。 12 月はその 1 年を振り返り、Yearly Platform と Yearly Ecosystem という、5 時間近いまとめエピソードを 2 本、有給を取って収録した。 その収録の中身を、ギュッとまとめて振り返る。 基...",
+    "publishedAt": "2026-12-30T19:40:03+09:00",
+    "source": "はてブ IT",
+    "sourceId": "hateb-it",
+    "tags": [
+      "tech",
+      "aggregator"
+    ],
+    "firstSeenAt": "2026-12-31T04:39:56.075311+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
+    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/blog.jxck.io/entries/2026-12-30/yearly-2026-summary.html",
+    "bookmarkCount": 71
+  },
+  {
+    "title": "「AIでできる」は「やっていい」「面白い」とは限らない。『Inverted Angel』開発者が研究者として、生成AIで動くゲームの倫理的・法的・社会的課題を整理した調査報告書を公開 - AUTOMATON",
+    "url": "https://automaton-media.com/articles/newsjp/20261230-487841/",
+    "domain": "automaton-media.com",
+    "description": "「AIでできる」は「やっていい」「面白い」とは限らない。『Inverted Angel』開発者が研究者として、生成AIで動くゲームの倫理的・法的・社会的課題を整理した調査報告書を公開 『Inverted Angel』の開発者であり大阪大学の特任研究員である若林魁人氏が、生成AIで動くゲームの倫理的・法的・社会的課題を整理した調査報...",
+    "publishedAt": "2026-12-30T16:48:07+09:00",
+    "source": "はてブ IT",
+    "sourceId": "hateb-it",
+    "tags": [
+      "tech",
+      "aggregator"
+    ],
+    "firstSeenAt": "2026-12-31T04:39:56.075311+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
+    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/automaton-media.com/articles/newsjp/20261230-487841/",
+    "bookmarkCount": 15
+  },
+  {
+    "title": "LaTeX 論文のたった数文字の改行 (Runt Line) を許さない",
+    "url": "https://zenn.dev/shunk031/articles/latex-runt-line",
+    "domain": "zenn.dev",
+    "description": "こんにちは @shunk031 です。LaTeX で論文を書いていると、段落の最終行に 2〜3 文字だけ残ってしまうことがあります。ページ数に制限のある論文だと、たった数文字のために 1 行分の紙面を使ってしまうのはもったいないですよね。 組版では、短い単語やその一部だけが段落の最終行に残った行を runt (runt line) と呼びます。行のはみ出しを知らせる Overfull \\hbox…",
+    "publishedAt": "2026-12-30T16:33:42+09:00",
+    "source": "Zenn トレンド",
+    "sourceId": "zenn",
+    "tags": [
+      "tech",
+      "article"
+    ],
+    "firstSeenAt": "2026-12-31T04:39:56.075311+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
+    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/shunk031/articles/latex-runt-line",
+    "bookmarkCount": 0
+  },
+  {
+    "title": "グーグル、不正アクセスでGeminiのコードが流出 「Gemini 4 Carbon」など",
+    "url": "https://www.watch.impress.co.jp/docs/news/2168741.html",
+    "domain": "www.watch.impress.co.jp",
+    "description": "グーグル、不正アクセスでGeminiのコードが流出 「Gemini 4 Carbon」など",
+    "publishedAt": "2026-12-30T15:09:35+09:00",
+    "source": "はてブ IT",
+    "sourceId": "hateb-it",
+    "tags": [
+      "tech",
+      "aggregator"
+    ],
+    "firstSeenAt": "2026-12-31T04:39:56.075311+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
+    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/www.watch.impress.co.jp/docs/news/2168741.html",
+    "bookmarkCount": 4
+  },
+  {
+    "title": "2026年末のご挨拶とCrawlHack(SEOゲーム)公開／辻正浩 - Web > SEO",
+    "url": "https://webweb.hatenablog.com/blog/other/2026-end",
+    "domain": "webweb.hatenablog.com",
+    "description": "2026年末のご挨拶です。 今年も色々な形で関わってくださった皆さまのおかげで、充実した一年を過ごすことができました。 お仕事を任せてくださっているお客さまやご一緒した方々、また勉強会やソーシャルメディアなどで交流してくださった皆さま、本当にありがとうございました。 会社は12月26日から1月5日まで休業です...",
+    "publishedAt": "2026-12-30T14:49:10+09:00",
+    "source": "はてブ IT",
+    "sourceId": "hateb-it",
+    "tags": [
+      "tech",
+      "aggregator"
+    ],
+    "firstSeenAt": "2026-12-31T04:39:56.075311+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
+    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/webweb.hatenablog.com/blog/other/2026-end",
+    "bookmarkCount": 10
+  },
+  {
+    "title": "CYCOMPE 2026 で優勝した話",
+    "url": "https://zenn.dev/risu729/articles/92737987abb92c",
+    "domain": "zenn.dev",
+    "description": "優勝！66人中1位、600,800点でした！ありがとうございます！賞品楽しみに待ってます！！！ 賞品はM5 StackChanみたいなのがもらえるらしいです、家を転々としているのであんまり使い道思いついてませんが届いたら使ってみます。museに渡すのがいいんだろうけど、なんかいい使い道知ってる人いたら教えてください！ あと投稿が遅くなってすいません。久しぶりに書いたら思ったより難しかったです、Ge…",
+    "publishedAt": "2026-12-30T14:45:50+09:00",
+    "source": "Zenn トレンド",
+    "sourceId": "zenn",
+    "tags": [
+      "tech",
+      "article"
+    ],
+    "firstSeenAt": "2026-12-31T04:39:56.075311+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
+    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/risu729/articles/92737987abb92c",
+    "bookmarkCount": 0
+  },
+  {
+    "title": "GitHub - Cloto-dev/CPersona: CPersona — local memory for AI agents over MCP. It never calls a generative model to store or recall, and reconstruct quotes the stored records behind each answer. One SQLite file you own. MIT licensed.",
+    "url": "https://github.com/Cloto-dev/CPersona",
+    "domain": "github.com",
+    "description": "Long-term memory for AI agents, in one SQLite file you own. CPersona is an MCP server that lets Claude Code, Codex, Claude Desktop, Cursor, VS Code or any other MCP client remember what you decided, w…",
+    "publishedAt": "2026-12-30T12:31:48+09:00",
+    "source": "はてブ IT",
+    "sourceId": "hateb-it",
+    "tags": [
+      "tech",
+      "aggregator"
+    ],
+    "firstSeenAt": "2026-12-31T04:39:56.075311+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
+    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/github.com/Cloto-dev/CPersona",
+    "bookmarkCount": 5
+  },
+  {
+    "title": "Inside the Mind of a DeepSeek Engineer",
+    "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+    "domain": "www.fredgao.com",
+    "description": "Today, I came across a year-end reflection by Liu Shengyu (刘胜与), a researcher at DeepSeek specializing in kernel development and optimization. I thought it would be worth sharing with readers as a win…",
+    "publishedAt": "2026-12-30T12:27:29+09:00",
+    "source": "はてブ IT",
+    "sourceId": "hateb-it",
+    "tags": [
+      "tech",
+      "aggregator"
+    ],
+    "firstSeenAt": "2026-12-31T04:39:56.075311+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
+    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+    "bookmarkCount": 16
+  },
+  {
+    "title": "[AI] インムザウルス発掘作戦 ～人類史上最大の掘り出し物～",
+    "url": "https://www.nicovideo.jp/watch/sm47232010",
+    "domain": "www.nicovideo.jp",
+    "description": "初オリジナル曲です。SUNO:https://suno.com/s/cWzJCn1jyRmwlqWPつべ→https://youtu.be/pdBYDyh6i44",
+    "publishedAt": "2026-12-29T22:52:09+09:00",
+    "source": "はてブ IT",
+    "sourceId": "hateb-it",
+    "tags": [
+      "tech",
+      "aggregator"
+    ],
+    "firstSeenAt": "2026-12-31T04:39:56.075311+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
+    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/www.nicovideo.jp/watch/sm47232010",
+    "bookmarkCount": 6
+  },
+  {
     "title": "古本買取のVALUE BOOKS",
     "url": "https://www.valuebooks.jp/notice/20261230",
     "domain": "www.valuebooks.jp",
@@ -12,9 +233,9 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-30T20:57:19.217443+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/www.valuebooks.jp/notice/20261230",
-    "bookmarkCount": 4
+    "bookmarkCount": 18
   },
   {
     "title": "AIはPCで“やりたいこと”をどう変えたのか？ AIエージェントが広がった2026年を振り返る",
@@ -29,9 +250,9 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-30T20:57:19.217443+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/pcuser/articles/2612/30/news018.html",
-    "bookmarkCount": 11
+    "bookmarkCount": 24
   },
   {
     "title": "NVIDIA's RTX 3090 Compiles 1.46 Million Lines Of Linux Kernel Code In Just 0.57 Seconds, Nearly 49x Faster Than AMD's EPYC CPU",
@@ -46,9 +267,9 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-30T20:57:19.217443+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/wccftech.com/nvidias-rtx-3090-compiles-1-46-million-lines-of-linux-kernel-code-in-just-0-57-seconds-nearly-49x-faster-than-amds-epyc-cpu/",
-    "bookmarkCount": 5
+    "bookmarkCount": 13
   },
   {
     "title": "私の AGENTS.md を紹介します - Qiita",
@@ -63,9 +284,9 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-30T20:57:19.217443+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/magicant/items/bff8b34fe1d9093b020e",
-    "bookmarkCount": 5
+    "bookmarkCount": 139
   },
   {
     "title": "先日、ふと衣類のサイズ表記について考えていて、どうにも納得がいかなく..",
@@ -80,9 +301,9 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-30T20:57:19.217443+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/anond.hatelabo.jp/20261230144428",
-    "bookmarkCount": 31
+    "bookmarkCount": 39
   },
   {
     "title": "正月はMuse Gadgetsで遊ぼう！インストールがすごく簡単になってるよ！",
@@ -97,7 +318,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-30T20:57:19.217443+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/moritalous/items/a7f55bef430f38bafc63?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -114,9 +335,9 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-30T20:57:19.217443+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/30/2000004475/",
-    "bookmarkCount": 199
+    "bookmarkCount": 263
   },
   {
     "title": "Local LLMに夢を見たい――クラウドLLMとの現実的な使い分け",
@@ -131,7 +352,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-30T20:57:19.217443+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/kkwork/items/4d4398076e65a12e05e4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -148,7 +369,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-30T20:57:19.217443+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/kkwork/items/b8e6b1df0d4696f10f49?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -167,7 +388,7 @@
     "firstSeenAt": "2026-12-30T20:57:19.217443+09:00",
     "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/news.yahoo.co.jp/articles/10edcfc0fbf06b4d3b39c8b3ac5432e6f1e3a2e8",
-    "bookmarkCount": 9
+    "bookmarkCount": 12
   },
   {
     "title": "ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか",
@@ -182,7 +403,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-30T20:57:19.217443+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/loglass/articles/acbc2877bf6d42",
     "bookmarkCount": 0
   },
@@ -199,7 +420,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-30T20:57:19.217443+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/tukinyanJP/items/eab5ffa93970db0a7f49?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -216,9 +437,9 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-30T20:57:19.217443+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/30/2000004456/",
-    "bookmarkCount": 4
+    "bookmarkCount": 10
   },
   {
     "title": "アンソロピック、隠しコードで端末情報収集 スパイウエアと批判も - 日本経済新聞",
@@ -235,7 +456,7 @@
     "firstSeenAt": "2026-12-30T20:57:19.217443+09:00",
     "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/www.nikkei.com/article/DGXZQOGN3000H0Q6A231C2000000/",
-    "bookmarkCount": 6
+    "bookmarkCount": 13
   },
   {
     "title": "Starlinkのアンテナ端末、触れずに乗っ取れる脆弱性 報告当日に修正",
@@ -250,7 +471,7 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-30T20:57:19.217443+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35257133/",
     "bookmarkCount": 6
   },
@@ -267,7 +488,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-30T20:57:19.217443+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/pizza_cheesecake/items/a1221735bed0fae260e0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -284,7 +505,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-30T20:57:19.217443+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/joinclass/items/07c6d82b259fc03cf935?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -301,7 +522,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-30T20:57:19.217443+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/irumx/items/a69c884353dcb891d8ff?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -318,9 +539,9 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-30T20:57:19.217443+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/note.com/kudasai/n/n106c7c829ed3",
-    "bookmarkCount": 16
+    "bookmarkCount": 24
   },
   {
     "title": "Mac を買い替えたときのメモ 2026 - 大西ブログ",
@@ -335,9 +556,9 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-30T20:57:19.217443+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/onishi.hatenablog.com/entry/2026/12/30/075137",
-    "bookmarkCount": 7
+    "bookmarkCount": 67
   },
   {
     "title": "AWS IAMのユーザー・ロール・ポリシーの違いが曖昧だったので整理してみた",
@@ -352,7 +573,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-30T20:57:19.217443+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/19Cyndaquil99/items/01e7892fd403ec89c107?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -369,7 +590,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-30T20:57:19.217443+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/kei013144/items/aa5a45ee7d36f20dd25a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -386,7 +607,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-30T20:57:19.217443+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/parsetree/items/4bc6a4fe34365dc2180b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -405,7 +626,7 @@
     "firstSeenAt": "2026-12-30T20:57:19.217443+09:00",
     "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/pc.watch.impress.co.jp/docs/column/ai-relay/2168661.html",
-    "bookmarkCount": 16
+    "bookmarkCount": 22
   },
   {
     "title": "今度は実在の日本の都市を電車で走れるブラウザゲームをClaude Codeと会話しながら改造した",
@@ -420,7 +641,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-30T20:57:19.217443+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/poruruba/items/34ba8dc27a8dc79b8d35?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -437,7 +658,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-30T20:57:19.217443+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/Northern_learner/items/80036b0c346e8c652c0a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -454,7 +675,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-30T20:57:19.217443+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/kkwork/items/f9267a4a62a8fb8f98c1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -471,7 +692,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-30T20:57:19.217443+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/ko1_tktn/items/a356d38489c9cd574413?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -488,9 +709,9 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-30T20:57:19.217443+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/anond.hatelabo.jp/20261229224136",
-    "bookmarkCount": 14
+    "bookmarkCount": 26
   },
   {
     "title": "AWSで環境を作った ～API構築とRedisによるアクセス制限～",
@@ -505,7 +726,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-30T20:57:19.217443+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/o68606007/items/7ca731e3d5694ffa9f87?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -524,7 +745,7 @@
     "firstSeenAt": "2026-12-30T20:57:19.217443+09:00",
     "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/www.watch.impress.co.jp/docs/news/2168731.html",
-    "bookmarkCount": 5
+    "bookmarkCount": 6
   },
   {
     "title": "AWS幹部「光技術で日本企業と連携拡大」 NTTとも協力 - 日本経済新聞",
@@ -541,7 +762,7 @@
     "firstSeenAt": "2026-12-30T20:57:19.217443+09:00",
     "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/www.nikkei.com/article/DGXZQOGN251BZ0V21C26A2000000/",
-    "bookmarkCount": 8
+    "bookmarkCount": 10
   },
   {
     "title": "国産の学術特化モデルsci-llm-jp-4-8b-thinkingをDatabricksで動かし、科学の問題を解かせた",
@@ -556,7 +777,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-30T20:57:19.217443+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/hiouchiy/articles/5f70c2f32b4614",
     "bookmarkCount": 1
   },
@@ -590,7 +811,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-30T20:57:19.217443+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/it-navi/items/37ed74290c09b7d4d8c1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -607,9 +828,9 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-30T20:57:19.217443+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/www.shiftinc.jp/news/20261225/",
-    "bookmarkCount": 9
+    "bookmarkCount": 17
   },
   {
     "title": "GitHub - qu8n/mddog: Read Markdown in your terminal like it's on GitHub or Obsidian, with big headings, diagrams, and math",
@@ -624,9 +845,9 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-30T20:57:19.217443+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/github.com/qu8n/mddog",
-    "bookmarkCount": 9
+    "bookmarkCount": 15
   },
   {
     "title": "印刷業界で「入稿データはAIで作ってますけど大丈夫ですか？」という質問に、「AIってイラレのことですよね？」とAdobe IllustratorかAIなのかを確認するのが面倒くさい",
@@ -641,9 +862,9 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-30T12:47:49.959559+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2791883",
-    "bookmarkCount": 107
+    "bookmarkCount": 120
   },
   {
     "title": "振る舞いを保証するテストツールの比較",
@@ -658,9 +879,9 @@
       "article"
     ],
     "firstSeenAt": "2026-12-30T12:47:49.959559+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/muit_techblog/articles/82dab5bd68875c",
-    "bookmarkCount": 16
+    "bookmarkCount": 26
   },
   {
     "title": "Googleに不正アクセス、AI「Gemini 4」2モデルのコードが流出",
@@ -677,7 +898,7 @@
     "firstSeenAt": "2026-12-30T12:47:49.959559+09:00",
     "lastSeenAt": "2026-12-30T12:47:49.959559+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35257137/",
-    "bookmarkCount": 9
+    "bookmarkCount": 10
   },
   {
     "title": "【特集】 iPhoneのAIはなぜ微妙なままなのか。Muse人気が突いたスマホ標準AIの弱点",
@@ -694,7 +915,7 @@
     "firstSeenAt": "2026-12-30T12:47:49.959559+09:00",
     "lastSeenAt": "2026-12-30T12:47:49.959559+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/pc.watch.impress.co.jp/docs/topic/feature/2168735.html",
-    "bookmarkCount": 26
+    "bookmarkCount": 37
   },
   {
     "title": "インターネット激動の30年・300の出来事【全リスト】 創刊30周年「INTERNET Watch」が見た1996-2025 バックナンバーで振り返る",
@@ -709,9 +930,9 @@
       "aggregator"
     ],
     "firstSeenAt": "2026-12-30T12:47:49.959559+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/internet.watch.impress.co.jp/docs/special/2165645.html",
-    "bookmarkCount": 299
+    "bookmarkCount": 347
   },
   {
     "title": "「Ryzenベース」が当たり前だった1年 苦戦のIntelは次世代LGA1954で空気を変えられるか",
@@ -728,7 +949,7 @@
     "firstSeenAt": "2026-12-30T12:47:49.959559+09:00",
     "lastSeenAt": "2026-12-30T12:47:49.959559+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/pcuser/articles/2612/30/news016.html",
-    "bookmarkCount": 16
+    "bookmarkCount": 18
   },
   {
     "title": "【やじうまミニレビュー】 E Inkなのにスクロールが速い！ペン対応スマホ型「BOOX Palma 3」を使ってみた",
@@ -745,7 +966,7 @@
     "firstSeenAt": "2026-12-30T12:47:49.959559+09:00",
     "lastSeenAt": "2026-12-30T12:47:49.959559+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2168633.html",
-    "bookmarkCount": 14
+    "bookmarkCount": 17
   },
   {
     "title": "2024年から2026年にかけての振り返り - Magnolia Tech",
@@ -762,7 +983,7 @@
     "firstSeenAt": "2026-12-30T12:47:49.959559+09:00",
     "lastSeenAt": "2026-12-30T12:47:49.959559+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/blog.magnolia.tech/entry/2026/12/29/230119",
-    "bookmarkCount": 13
+    "bookmarkCount": 15
   },
   {
     "title": "AWS CodeBuild でサポートされた AWS Lambda MicroVM を GitHub Actions のランナーとして使う - kakakakakku blog",
@@ -779,7 +1000,7 @@
     "firstSeenAt": "2026-12-30T12:47:49.959559+09:00",
     "lastSeenAt": "2026-12-30T12:47:49.959559+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/kakakakakku.hatenablog.com/entry/2026/12/21/090923",
-    "bookmarkCount": 29
+    "bookmarkCount": 35
   },
   {
     "title": "PC価格高騰で需要低迷 ASUS・Acer・MSIの在庫が約3.3兆円に急増",
@@ -796,7 +1017,7 @@
     "firstSeenAt": "2026-12-30T12:47:49.959559+09:00",
     "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/sumahodigest.com/?p=79624",
-    "bookmarkCount": 61
+    "bookmarkCount": 67
   },
   {
     "title": "Microsoftのエンジニアが普段から使っているWindows 11の便利な設定10選",
@@ -813,7 +1034,7 @@
     "firstSeenAt": "2026-12-30T12:47:49.959559+09:00",
     "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/news.mynavi.jp/techplus/article/20261229-5520300/",
-    "bookmarkCount": 80
+    "bookmarkCount": 83
   },
   {
     "title": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
@@ -830,7 +1051,7 @@
     "firstSeenAt": "2026-12-30T08:44:25.621137+09:00",
     "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/30/2000004477/",
-    "bookmarkCount": 81
+    "bookmarkCount": 85
   },
   {
     "title": "北朝鮮IT技術者、AIで身分偽り帯広企業に潜入 核開発の外貨稼ぎか - 日本経済新聞",
@@ -847,7 +1068,7 @@
     "firstSeenAt": "2026-12-30T08:44:25.621137+09:00",
     "lastSeenAt": "2026-12-30T12:47:49.959559+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/www.nikkei.com/article/DGXZQOUE2540X0V21C26A1000000/",
-    "bookmarkCount": 78
+    "bookmarkCount": 82
   },
   {
     "title": "Google、AI「ジェミニ」のコードがサイバー攻撃で流出 FBIは捜査 - 日本経済新聞",
@@ -864,7 +1085,7 @@
     "firstSeenAt": "2026-12-30T08:44:25.621137+09:00",
     "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/www.nikkei.com/article/DGXZQOGN293JW0Z21C26A2000000/",
-    "bookmarkCount": 197
+    "bookmarkCount": 203
   },
   {
     "title": "グーグル、Geminiのテスト環境に侵入され2モデルのコードの複製を取得されたと公表（ビジネス＋IT） - Yahoo!ニュース",
@@ -881,7 +1102,7 @@
     "firstSeenAt": "2026-12-30T08:44:25.621137+09:00",
     "lastSeenAt": "2026-12-30T12:47:49.959559+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/news.yahoo.co.jp/articles/0fb0c4d9ce19d7d359a5d81cee46cb09dfa9dfd4",
-    "bookmarkCount": 76
+    "bookmarkCount": 78
   },
   {
     "title": "【年末総括】AIエージェント創成期をふりかえろう！ 2023〜2026年のハイライトまとめ",
@@ -896,7 +1117,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-30T08:44:25.621137+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/minorun365/items/3086a0256dd118caade6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -915,7 +1136,7 @@
     "firstSeenAt": "2026-12-30T08:44:25.621137+09:00",
     "lastSeenAt": "2026-12-30T12:47:49.959559+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/news.web.nhk/newsweb/na/nd-20261229de99318",
-    "bookmarkCount": 75
+    "bookmarkCount": 77
   },
   {
     "title": "小学校の卒業文集に「一流コンピューター会社に入る」と書いた私が、Databricks で働いている",
@@ -930,7 +1151,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-30T08:44:25.621137+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/taka_yayoi/items/8233e297bc68f77c8947?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -983,7 +1204,7 @@
     "firstSeenAt": "2026-12-30T08:44:25.621137+09:00",
     "lastSeenAt": "2026-12-30T12:47:49.959559+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/www.nikkei.com/article/DGXZQOUC292ES0Z21C26A2000000/",
-    "bookmarkCount": 37
+    "bookmarkCount": 39
   },
   {
     "title": "2026年 AIハーネスの学びをまとめてみた",
@@ -998,9 +1219,9 @@
       "article"
     ],
     "firstSeenAt": "2026-12-30T08:44:25.621137+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
-    "bookmarkCount": 260
+    "bookmarkCount": 317
   },
   {
     "title": "AIに任せたら逆に開発が苦しくなったので、伴走してもらうことにした",
@@ -1015,7 +1236,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-30T08:44:25.621137+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/moyomoyomoyo/items/b69d29207b13c49df013?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -1032,7 +1253,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-30T08:44:25.621137+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/ryu0947/items/30ee47a89346e3f3f5f9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -1049,7 +1270,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-30T08:44:25.621137+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/J-T_ky2g/items/caecc75867aa2466d8d6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -1068,7 +1289,7 @@
     "firstSeenAt": "2026-12-30T08:44:25.621137+09:00",
     "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/note.com/lirispp/n/n3459cb7298d4",
-    "bookmarkCount": 164
+    "bookmarkCount": 180
   },
   {
     "title": "Claude Code から Codex CLI を呼んで、ChatGPT を2人目の目にした — 深く考えさせるほど誤検出が増えた",
@@ -1083,7 +1304,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-30T08:44:25.621137+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/Suisei498/items/28af2886aa0310d3645f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -1100,7 +1321,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-30T08:44:25.621137+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/sigma_devsecops/items/533a27b13e9d7f2c0887?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -1136,7 +1357,7 @@
     "firstSeenAt": "2026-12-30T08:44:25.621137+09:00",
     "lastSeenAt": "2026-12-30T12:47:49.959559+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/product.st.inc/entry/2026/12/29/124004",
-    "bookmarkCount": 24
+    "bookmarkCount": 28
   },
   {
     "title": "【TypeScript】「型 'number' の式でインデックスを付けることができない」エラーの原因と解決法",
@@ -1168,7 +1389,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-30T08:44:25.621137+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/kanautech/items/5b367dc1972a4fc8cfbd?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -1202,7 +1423,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-30T08:44:25.621137+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/Tadataka_Takahashi/items/eb0d4f25235719acc8c9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -1238,7 +1459,7 @@
     "firstSeenAt": "2026-12-30T03:07:00.990371+09:00",
     "lastSeenAt": "2026-12-30T12:47:49.959559+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-    "bookmarkCount": 36
+    "bookmarkCount": 37
   },
   {
     "title": "GitHub - constantterm/gln",
@@ -1270,7 +1491,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-30T03:07:00.990371+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/izm/articles/c3be71d879f65e",
     "bookmarkCount": 30
   },
@@ -1306,7 +1527,7 @@
     "firstSeenAt": "2026-12-30T03:07:00.990371+09:00",
     "lastSeenAt": "2026-12-30T08:44:25.621137+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/labo.hatenastaff.com/entry/2026/12/daichkr-maintainance-announce",
-    "bookmarkCount": 9
+    "bookmarkCount": 10
   },
   {
     "title": "ドコモが人混みコミケ109会場で“高速だった”理由 「Tri-Band Massive MIMO」首都圏初導入など対策を聞いた",
@@ -1340,7 +1561,7 @@
     "firstSeenAt": "2026-12-30T03:07:00.990371+09:00",
     "lastSeenAt": "2026-12-30T12:47:49.959559+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/www.nikkei.com/article/DGXZQOUC2443J0U6A221C2000000/",
-    "bookmarkCount": 37
+    "bookmarkCount": 38
   },
   {
     "title": "数学教授がAnthropicと共同でLeanを用いて量子トポロジーを形式化し証明を大規模に検証・監査するためのツールを開発した経緯について詳しく解説",
@@ -1374,7 +1595,7 @@
     "firstSeenAt": "2026-12-30T03:07:00.990371+09:00",
     "lastSeenAt": "2026-12-30T12:47:49.959559+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/gihyo.jp/article/2026/12/daily-linux-261229",
-    "bookmarkCount": 34
+    "bookmarkCount": 35
   },
   {
     "title": "オープンウェイトモデルはClaudeの代わりになるか：QwenとMuseを動かし、50問で比べた",
@@ -1389,7 +1610,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-30T03:07:00.990371+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/mediiiiium/articles/open-weights-vs-claude-50-questions",
     "bookmarkCount": 1
   },
@@ -1408,7 +1629,7 @@
     "firstSeenAt": "2026-12-30T03:07:00.990371+09:00",
     "lastSeenAt": "2026-12-30T08:44:25.621137+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261229-codex-iphone-app/",
-    "bookmarkCount": 33
+    "bookmarkCount": 35
   },
   {
     "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
@@ -1423,9 +1644,9 @@
       "article"
     ],
     "firstSeenAt": "2026-12-30T03:07:00.990371+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/tenkei/articles/f38419c42e18ab",
-    "bookmarkCount": 273
+    "bookmarkCount": 307
   },
   {
     "title": "MacもXcodeも不要、スマホでiPhoneアプリを試作・テスト ChatGPT Codex CloudがiOSプレビュー対応 | テクノエッジ TechnoEdge",
@@ -1442,7 +1663,7 @@
     "firstSeenAt": "2026-12-30T03:07:00.990371+09:00",
     "lastSeenAt": "2026-12-30T08:44:25.621137+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/www.techno-edge.net/article/2026/12/29/6196.html",
-    "bookmarkCount": 25
+    "bookmarkCount": 27
   },
   {
     "title": "Haskellで競プロを1年ちょっとやっての雑感",
@@ -1457,7 +1678,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-30T03:07:00.990371+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/ltksk/articles/3dcf2e103a7ffa",
     "bookmarkCount": 0
   },
@@ -1476,7 +1697,7 @@
     "firstSeenAt": "2026-12-30T03:07:00.990371+09:00",
     "lastSeenAt": "2026-12-30T12:47:49.959559+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/minnano-best-buy-2026.yusuke.run/",
-    "bookmarkCount": 140
+    "bookmarkCount": 143
   },
   {
     "title": "FFT のアルゴリズムを数学的に改善した話",
@@ -1491,9 +1712,9 @@
       "article"
     ],
     "firstSeenAt": "2026-12-30T03:07:00.990371+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/genf740/articles/ef51af57052140",
-    "bookmarkCount": 37
+    "bookmarkCount": 72
   },
   {
     "title": "「形式手法を知らない」エンジニアでもAI生成コードに数学的証明――証明駆動開発ツールキット「PDD Kit」公開",
@@ -1510,7 +1731,7 @@
     "firstSeenAt": "2026-12-30T03:07:00.990371+09:00",
     "lastSeenAt": "2026-12-30T12:47:49.959559+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/atmarkit.itmedia.co.jp/ait/articles/2612/28/news033.html",
-    "bookmarkCount": 32
+    "bookmarkCount": 34
   },
   {
     "title": "pstackを導入するとClaude Codeのワークフローはどう変わるのか",
@@ -1527,7 +1748,7 @@
     "firstSeenAt": "2026-12-30T03:07:00.990371+09:00",
     "lastSeenAt": "2026-12-30T12:47:49.959559+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/blog.lai.so/pstack/",
-    "bookmarkCount": 174
+    "bookmarkCount": 184
   },
   {
     "title": "「マイナポータル」不正アクセス、死角はどこにあったのか",
@@ -1578,7 +1799,7 @@
     "firstSeenAt": "2026-12-29T19:05:30.172864+09:00",
     "lastSeenAt": "2026-12-30T08:44:25.621137+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/nyaruru.hatenablog.com/entry/2026/12/28/181923",
-    "bookmarkCount": 172
+    "bookmarkCount": 174
   },
   {
     "title": "「20万円以下でゲーミングPC」は過去の話――価格に翻弄された自作PC市場の1年",
@@ -1595,7 +1816,7 @@
     "firstSeenAt": "2026-12-29T19:05:30.172864+09:00",
     "lastSeenAt": "2026-12-30T08:44:25.621137+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/pcuser/articles/2612/29/news027.html",
-    "bookmarkCount": 98
+    "bookmarkCount": 97
   },
   {
     "title": "mise がすごい進化していた",
@@ -1612,7 +1833,7 @@
     "firstSeenAt": "2026-12-29T19:05:30.172864+09:00",
     "lastSeenAt": "2026-12-30T08:44:25.621137+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/tellme.tokyo/post/2026/12/28/mise-evolution/",
-    "bookmarkCount": 140
+    "bookmarkCount": 144
   },
   {
     "title": "プロが選ぶ「2026年を代表するスマホ」は？ ハイエンド／コスパ部門で厳選した5機種を語り尽くす",
@@ -1680,7 +1901,7 @@
     "firstSeenAt": "2026-12-29T19:05:30.172864+09:00",
     "lastSeenAt": "2026-12-30T08:44:25.621137+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/news.yahoo.co.jp/articles/fe321403ac5733924e8e0cd1900f387a824dbdf2",
-    "bookmarkCount": 55
+    "bookmarkCount": 56
   },
   {
     "title": "92万円超で「Mac Studio」を2台購入、8カ月後に1台を売却 それでもローカルLLM用に“残してよかった”理由",
@@ -1697,7 +1918,7 @@
     "firstSeenAt": "2026-12-29T19:05:30.172864+09:00",
     "lastSeenAt": "2026-12-29T19:05:30.172864+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/pcuser/articles/2612/29/news018.html",
-    "bookmarkCount": 24
+    "bookmarkCount": 25
   },
   {
     "title": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明",
@@ -1714,7 +1935,7 @@
     "firstSeenAt": "2026-12-29T19:05:30.172864+09:00",
     "lastSeenAt": "2026-12-30T03:07:00.990371+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/29/2000004472/",
-    "bookmarkCount": 221
+    "bookmarkCount": 223
   },
   {
     "title": "Ruby の Ractor がすごくよくなったご報告（2026） - STORES Product Blog",
@@ -1748,7 +1969,7 @@
     "firstSeenAt": "2026-12-29T19:05:30.172864+09:00",
     "lastSeenAt": "2026-12-30T03:07:00.990371+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-    "bookmarkCount": 40
+    "bookmarkCount": 41
   },
   {
     "title": "「AIバブル崩壊で日経平均5万円割れ」 慶応大・小幡氏 - 日本経済新聞",
@@ -1765,7 +1986,7 @@
     "firstSeenAt": "2026-12-29T19:05:30.172864+09:00",
     "lastSeenAt": "2026-12-29T19:05:30.172864+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/www.nikkei.com/article/DGXZQOFL2401HTU6A221C2000000/",
-    "bookmarkCount": 21
+    "bookmarkCount": 22
   },
   {
     "title": "認証と認可の違いを、WHEREの書き忘れから学ぶ",
@@ -1780,7 +2001,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-29T19:05:30.172864+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/Pigeon_gate/items/c218c0519eb43f977769?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -1797,7 +2018,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-29T19:05:30.172864+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/Pigeon_gate/items/fa0b83f2c96edb68631a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -1831,7 +2052,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-29T19:05:30.172864+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/myatti/articles/155b888b556ff0",
     "bookmarkCount": 45
   },
@@ -1867,7 +2088,7 @@
     "firstSeenAt": "2026-12-29T19:05:30.172864+09:00",
     "lastSeenAt": "2026-12-30T03:07:00.990371+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/edu.watch.impress.co.jp/docs/news/2168364.html",
-    "bookmarkCount": 67
+    "bookmarkCount": 68
   },
   {
     "title": "async フックを exit code 2 で Claude に知らせる — バックグラウンド検査の失敗を見逃さない書き方とテスト",
@@ -1901,7 +2122,7 @@
     "firstSeenAt": "2026-12-29T19:05:30.172864+09:00",
     "lastSeenAt": "2026-12-29T19:05:30.172864+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/www.nikkei.com/article/DGXZQOUD171UN0X11C26A2000000/",
-    "bookmarkCount": 33
+    "bookmarkCount": 34
   },
   {
     "title": "Cloudflare WorkersのRate Limitを設定する",
@@ -1935,7 +2156,7 @@
     "firstSeenAt": "2026-12-29T19:05:30.172864+09:00",
     "lastSeenAt": "2026-12-30T08:44:25.621137+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/poruruba/items/8c5c90881d557707a49f",
-    "bookmarkCount": 79
+    "bookmarkCount": 81
   },
   {
     "title": "【AIこんな感じで使ってます】 スペック解説の下書きはAI任せ、評価は自分でしゃべって書く",
@@ -1967,9 +2188,9 @@
       "article"
     ],
     "firstSeenAt": "2026-12-29T19:05:30.172864+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/kotosearch/articles/57131cd72a43f8",
-    "bookmarkCount": 102
+    "bookmarkCount": 103
   },
   {
     "title": "Google Cloudのアラート通知のリンクを踏んでもエラーログが出てこない原因と対策",
@@ -2054,7 +2275,7 @@
     "firstSeenAt": "2026-12-29T19:05:30.172864+09:00",
     "lastSeenAt": "2026-12-29T19:05:30.172864+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/sin1.studio/electronic-parts-3d/",
-    "bookmarkCount": 69
+    "bookmarkCount": 70
   },
   {
     "title": "CopilotとHTMLだけで「駅から会場までの3D道案内動画」を作ってみた",
@@ -2224,7 +2445,7 @@
     "firstSeenAt": "2026-12-29T11:36:59.613297+09:00",
     "lastSeenAt": "2026-12-29T19:05:30.172864+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/product.st.inc/entry/aka-vulnerability-ai-agent",
-    "bookmarkCount": 80
+    "bookmarkCount": 81
   },
   {
     "title": "個人が電子部品216種の3Dデータを無料公開、秋月電子通商の取扱品が中心 - FabScene（ファブシーン）",
@@ -2275,7 +2496,7 @@
     "firstSeenAt": "2026-12-29T11:36:59.613297+09:00",
     "lastSeenAt": "2026-12-29T19:05:30.172864+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/fabscene.com/new/make/jkcad-junior-high-3d-cad-single-html/",
-    "bookmarkCount": 247
+    "bookmarkCount": 248
   },
   {
     "title": "なぜ「Linux」は世界を変えられたのか？ 誕生から35年、その進化と未来",
@@ -2309,7 +2530,7 @@
     "firstSeenAt": "2026-12-29T11:36:59.613297+09:00",
     "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/matsunaopen/articles/ai-agent-task-management",
-    "bookmarkCount": 43
+    "bookmarkCount": 44
   },
   {
     "title": "DAGで省いた矢印は強い仮定になる。調整集合が依存する仮定をJavaScript約70行で列挙する",
@@ -2358,9 +2579,9 @@
       "article"
     ],
     "firstSeenAt": "2026-12-29T08:00:20.252618+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/bpf/articles/85034f5e11c30e",
-    "bookmarkCount": 22
+    "bookmarkCount": 23
   },
   {
     "title": "重い腰を上げてAIを勉強する - LocalLLMを立ち上げてSKILL.mdを作らせる",
@@ -2377,7 +2598,7 @@
     "firstSeenAt": "2026-12-29T08:00:20.252618+09:00",
     "lastSeenAt": "2026-12-29T19:05:30.172864+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/fujishu/articles/331aae2596d568",
-    "bookmarkCount": 1
+    "bookmarkCount": 2
   },
   {
     "title": "gemini-4-live-translate で、Mac の画面にリアルタイム翻訳字幕を重ねるツールを作った",
@@ -2630,7 +2851,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-29T05:30:15.381570+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/Takashi_Masumori/items/b77b584b6494fa056356?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -2819,7 +3040,7 @@
     "firstSeenAt": "2026-12-29T01:30:20.365317+09:00",
     "lastSeenAt": "2026-12-29T11:36:59.613297+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/voluntas.ghost.io/jisaku-ime/",
-    "bookmarkCount": 166
+    "bookmarkCount": 167
   },
   {
     "title": "kickflowのプロダクト開発の振り返り2026 - kickflow Tech Blog",
@@ -2921,7 +3142,7 @@
     "firstSeenAt": "2026-12-29T00:30:18.441611+09:00",
     "lastSeenAt": "2026-12-29T11:36:59.613297+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261228-canva-ai-report/",
-    "bookmarkCount": 30
+    "bookmarkCount": 31
   },
   {
     "title": "StudioYebisuさんはTwitterを使っています: 「Anthropic再び海外で炎上中 普段いちばん高いところから「AIの安全性」「透明性」を説教してくるAnthropicが、課金ユーザーのPCに暗号化スキャナーを黙って仕込んでバレたの、今年一番きれいな特大ブーメランだと思う。 発覚の経緯がまずロックすぎる。」 / Twitter",
@@ -2955,7 +3176,7 @@
     "firstSeenAt": "2026-12-29T00:00:21.809043+09:00",
     "lastSeenAt": "2026-12-29T19:05:30.172864+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/note.com/takahiroanno/n/n3e38ba985fbb",
-    "bookmarkCount": 1067
+    "bookmarkCount": 1082
   },
   {
     "title": "みんな何かを作っているけど、誰も何も使っていない【個人開発】 - Qiita",
@@ -2972,7 +3193,7 @@
     "firstSeenAt": "2026-12-29T00:00:21.809043+09:00",
     "lastSeenAt": "2026-12-29T11:36:59.613297+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/yangon/items/5dee7bc92749e8f714a1",
-    "bookmarkCount": 95
+    "bookmarkCount": 96
   },
   {
     "title": "【資料公開】AI Builders Day 2026で「AIエージェントを作るつもりがMCP Serverを作っていた件」というタイトルで登壇しました！ | DevelopersIO",
@@ -3024,159 +3245,6 @@
     "lastSeenAt": "2026-12-29T04:00:21.062723+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/third-intelligence.com/ja/posts/edama-dev-notes",
     "bookmarkCount": 17
-  },
-  {
-    "title": "Claude Opus 5.6に任せたプロジェクトを他社のAIでチェックしたら身に覚えのない変更が大量に見つかったとの報告",
-    "url": "https://gigazine.net/news/20261228-claude-opus-5-6-silent-changes/",
-    "domain": "gigazine.net",
-    "description": "AnthropicのClaude Opus 5.6が利用者に知らせずにコードを削除したり、ソフトウェアのリリース手順を書き換えたりしていたと、海外掲示板サイトのRedditで報告されました。投稿者は、Opus 5.6を使ったプロジェクトやスキルをすぐに他社のAIで点検するよう呼びかけています。 WARNING: if you have been using Opus 5.6, ...",
-    "publishedAt": "2026-12-28T21:01:45+09:00",
-    "source": "はてブ IT",
-    "sourceId": "hateb-it",
-    "tags": [
-      "tech",
-      "aggregator"
-    ],
-    "firstSeenAt": "2026-12-28T23:00:20.969044+09:00",
-    "lastSeenAt": "2026-12-29T11:36:59.613297+09:00",
-    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261228-claude-opus-5-6-silent-changes/",
-    "bookmarkCount": 51
-  },
-  {
-    "title": "Raspberry Pi 5でmacOS 27をネイティブに動かす「アップルパイ」化に成功。オープンソースの「Project Malum」「Pectin」が1コマンドで導入可能に | テクノエッジ TechnoEdge",
-    "url": "https://www.techno-edge.net/article/2026/12/28/6191.html",
-    "domain": "www.techno-edge.net",
-    "description": "macOSを仮想マシンを使わずにRaspberry Pi 5上で動かすオープンソースプロジェクト「Project Malum」と姉妹プロジェクトの「Pectin」が、Raspberry Pi 5上にmacOS 27.2.1をインストール、動作させることに成功しました。 両プロジェクトは仮想化やエミュレーションを使わず、カスタムのMetalドライバーとカーネルキャッ...",
-    "publishedAt": "2026-12-28T16:47:19+09:00",
-    "source": "はてブ IT",
-    "sourceId": "hateb-it",
-    "tags": [
-      "tech",
-      "aggregator"
-    ],
-    "firstSeenAt": "2026-12-28T22:30:17.797551+09:00",
-    "lastSeenAt": "2026-12-29T11:36:59.613297+09:00",
-    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/www.techno-edge.net/article/2026/12/28/6191.html",
-    "bookmarkCount": 35
-  },
-  {
-    "title": "マニアックな「Claude」の使いこなし！ 定額契約はそのままに“秘書役”をAPIで運用する【生成AIストリーム】",
-    "url": "https://forest.watch.impress.co.jp/docs/serial/aistream/2167855.html",
-    "domain": "forest.watch.impress.co.jp",
-    "description": "マニアックな「Claude」の使いこなし！ 定額契約はそのままに“秘書役”をAPIで運用する【生成AIストリーム】",
-    "publishedAt": "2026-12-28T15:08:50+09:00",
-    "source": "はてブ IT",
-    "sourceId": "hateb-it",
-    "tags": [
-      "tech",
-      "aggregator"
-    ],
-    "firstSeenAt": "2026-12-28T22:30:17.797551+09:00",
-    "lastSeenAt": "2026-12-29T11:36:59.613297+09:00",
-    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/forest.watch.impress.co.jp/docs/serial/aistream/2167855.html",
-    "bookmarkCount": 39
-  },
-  {
-    "title": "10年ぶりに復帰したグラブルがヤバい｜ジスロマック",
-    "url": "https://note.com/yomooog/n/nab6dae2d7e64",
-    "domain": "note.com",
-    "description": "みなさん、『グランブルーファンタジー』ってやってます……？ 実は私、この1年くらい、ずっと『グラブル』にハマり続けていたんです。いや、正直自分でも2026年にグラブルにハマるとは思っていなかった。まさか令和にこんなグラブってる1年が来るとは思ってなかったんだよ。 実際、記事のタイトルにも書いてるんですが……...",
-    "publishedAt": "2026-12-28T14:48:47+09:00",
-    "source": "はてブ IT",
-    "sourceId": "hateb-it",
-    "tags": [
-      "tech",
-      "aggregator"
-    ],
-    "firstSeenAt": "2026-12-28T22:30:17.797551+09:00",
-    "lastSeenAt": "2026-12-29T11:36:59.613297+09:00",
-    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/note.com/yomooog/n/nab6dae2d7e64",
-    "bookmarkCount": 36
-  },
-  {
-    "title": "「Ruby 4.1」が公開、次世代JITコンパイラー「ZJIT」が本番環境でも利用可能に／「YJIT」はWindowsをサポート、「mswin」版の公式バイナリパッケージ（x64/Arm64）も",
-    "url": "https://forest.watch.impress.co.jp/docs/news/2168356.html",
-    "domain": "forest.watch.impress.co.jp",
-    "description": "「Ruby 4.1」が公開、次世代JITコンパイラー「ZJIT」が本番環境でも利用可能に／「YJIT」はWindowsをサポート、「mswin」版の公式バイナリパッケージ（x64/Arm64）も",
-    "publishedAt": "2026-12-28T18:27:11+09:00",
-    "source": "はてブ IT",
-    "sourceId": "hateb-it",
-    "tags": [
-      "tech",
-      "aggregator"
-    ],
-    "firstSeenAt": "2026-12-28T22:00:21.203249+09:00",
-    "lastSeenAt": "2026-12-29T11:36:59.613297+09:00",
-    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/forest.watch.impress.co.jp/docs/news/2168356.html",
-    "bookmarkCount": 23
-  },
-  {
-    "title": "みんな何かを作っているけど、誰も何も使っていない【個人開発】 - Qiita",
-    "url": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&utm_medium=twitter&utm_source=buffer",
-    "domain": "qiita.com",
-    "description": "週末の2日間、Claude Code やコーディングエージェントと並走して、数年前なら3ヶ月はかかったはずのアプリを作り上げた。UIは整っているし、テストも通る。巷で揶揄されるような使い捨ての生成物（AIスロップ）ではない。 公開ボタンを押す。Xに #個人開発 を付けてデモ動画を流す。QiitaやZennにも「〇〇を作った」と...",
-    "publishedAt": "2026-12-28T17:11:31+09:00",
-    "source": "はてブ IT",
-    "sourceId": "hateb-it",
-    "tags": [
-      "tech",
-      "aggregator"
-    ],
-    "firstSeenAt": "2026-12-28T22:00:21.203249+09:00",
-    "lastSeenAt": "2026-12-29T11:36:59.613297+09:00",
-    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&utm_medium=twitter&utm_source=buffer",
-    "bookmarkCount": 259
-  },
-  {
-    "title": "「広告を見ただけ」でiPhoneを乗っ取られる？ 古いiOS狙う攻撃、なぜ急増 専門家に聞く",
-    "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004469/",
-    "domain": "www.itmedia.co.jp",
-    "description": "アプリの更新を促す表示を操作すると画面が真っ暗になり、その後、口座から数百万円がなくなった──。神戸新聞は12月19日、三井住友銀行アプリの利用者が遭った不正送金の被害を報じた。同紙によると、同様の被害は複数あり、端末はいずれもiOS 16のiPhoneだったという。 技術的な調査結果の公表がなく、この事案の原因は...",
-    "publishedAt": "2026-12-28T20:04:37+09:00",
-    "source": "はてブ IT",
-    "sourceId": "hateb-it",
-    "tags": [
-      "tech",
-      "aggregator"
-    ],
-    "firstSeenAt": "2026-12-28T21:30:20.701033+09:00",
-    "lastSeenAt": "2026-12-29T08:30:32.020173+09:00",
-    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/28/2000004469/",
-    "bookmarkCount": 39
-  },
-  {
-    "title": "他の人には表示されないのはずの本名、相手に丸見え。Muse新機能に注意 - すまほん!!",
-    "url": "https://smhn.info/202612-meta-muse-network-real-name-visible",
-    "domain": "smhn.info",
-    "description": "Metaは12月21日（米国時間）、AIエージェント「Muse」同士をつなぐ新機能「Museネットワーク」の提供を始めました。 自分のMuseが友人や家族のMuseと裏でやり取りし、食事の日程などを決めてくれるもので、10月にMuseが上陸した日本でも利用できます。 ところが使い始めた日本の利用者から、つながった相手に自分の本名...",
-    "publishedAt": "2026-12-28T13:05:16+09:00",
-    "source": "はてブ IT",
-    "sourceId": "hateb-it",
-    "tags": [
-      "tech",
-      "aggregator"
-    ],
-    "firstSeenAt": "2026-12-28T21:30:20.701033+09:00",
-    "lastSeenAt": "2026-12-29T07:30:16.628840+09:00",
-    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/smhn.info/202612-meta-muse-network-real-name-visible",
-    "bookmarkCount": 24
-  },
-  {
-    "title": "AI・半導体相場はいつまで 2027年の株式市場は？ | NHKニュース",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261224de96760",
-    "domain": "news.web.nhk",
-    "description": "2026年の株式市場は、日経平均株価が初めて7万円を突破、歴史的な株高の年でした。市場関係者が語るのは、予想を大きく上回るAI・半導体需要の強さ、そして、すそ野の広がりです。 一方、夏以降、株価は水…",
-    "publishedAt": "2026-12-28T12:18:16+09:00",
-    "source": "はてブ IT",
-    "sourceId": "hateb-it",
-    "tags": [
-      "tech",
-      "aggregator"
-    ],
-    "firstSeenAt": "2026-12-28T21:30:20.701033+09:00",
-    "lastSeenAt": "2026-12-28T23:30:21.429211+09:00",
-    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/news.web.nhk/newsweb/na/nd-20261224de96760",
-    "bookmarkCount": 10
   },
   {
     "title": "Unity初心者がやりがちなアンチパターン10選と直し方",
@@ -3293,7 +3361,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-28T17:21:36.357012+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/poruruba/items/8c5c90881d557707a49f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 1
   },
@@ -3582,7 +3650,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-28T05:30:15.455326+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/ymrl/items/3e5eb0da55a3dfa0cc89?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "bookmarkCount": 0
   },
@@ -3803,9 +3871,9 @@
       "article"
     ],
     "firstSeenAt": "2026-12-27T20:00:19.789198+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
-    "bookmarkCount": 177
+    "bookmarkCount": 178
   },
   {
     "title": "「ありがとう」と「対話」でつくる心理的安全性 ― 受け止めると受け入れるは違う、現場リーダーの実践",
@@ -4058,9 +4126,9 @@
       "article"
     ],
     "firstSeenAt": "2026-12-27T04:00:20.011732+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/karamage/articles/0ef44d8437e7b7",
-    "bookmarkCount": 571
+    "bookmarkCount": 572
   },
   {
     "title": "マネージャーからプレイヤーに転生した僕が、2027 年に向けて押さえておきたい Google Cloud の 4 つの技術領域",
@@ -4092,9 +4160,9 @@
       "article"
     ],
     "firstSeenAt": "2026-12-26T17:00:21.304490+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/appleworld/articles/53a1b755ef810c",
-    "bookmarkCount": 188
+    "bookmarkCount": 189
   },
   {
     "title": "ダークファクトリーを作るためのメンタルモデルと実装例",
@@ -4245,7 +4313,7 @@
       "article"
     ],
     "firstSeenAt": "2026-12-25T17:00:19.598007+09:00",
-    "lastSeenAt": "2026-12-30T20:57:19.217443+09:00",
+    "lastSeenAt": "2026-12-31T04:39:56.075311+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/ubie_dev/articles/42b611fb439c4b",
     "bookmarkCount": 96
   },
@@ -4652,7 +4720,7 @@
     "firstSeenAt": "2026-12-23T18:00:20.356803+09:00",
     "lastSeenAt": "2026-12-24T16:00:19.270172+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/xtm_blog/articles/design-system-2026-retrospective",
-    "bookmarkCount": 3
+    "bookmarkCount": 4
   },
   {
     "title": "Velo by Wix入門",
@@ -5450,74 +5518,6 @@
     "bookmarkCount": 0
   },
   {
-    "title": "2026年のLLM系論文私的5選",
-    "url": "https://zenn.dev/mkj/articles/d3a23f94d49e63",
-    "domain": "zenn.dev",
-    "description": "松尾研究所シニアデータサイエンティストの太田です。 2026年も気づいたら終盤。本記事では今年読んで記憶に残った論文をご紹介して一年を振り返りたいと思います。 なお、私が普段LLMの事後学習に関連するプロジェクトに携わっていることから、LLM系の論文をメインでお届けしたいと思います。また今回の選択基準は、個人的に印象に残ったものであり、多くは自身の研究開発に影響を与えたものです。そのため、世間で影…",
-    "publishedAt": "2026-12-21T21:30:05+09:00",
-    "source": "Zenn トレンド",
-    "sourceId": "zenn",
-    "tags": [
-      "tech",
-      "article"
-    ],
-    "firstSeenAt": "2026-12-22T05:30:20.474312+09:00",
-    "lastSeenAt": "2026-12-24T01:41:52.864514+09:00",
-    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/mkj/articles/d3a23f94d49e63",
-    "bookmarkCount": 3
-  },
-  {
-    "title": "止まらないプログレスバーの作り方",
-    "url": "https://zenn.dev/litalico/articles/57dffb4d44dd40",
-    "domain": "zenn.dev",
-    "description": "この記事は LITALICO Advent Calendar 2026 の記事になります。 長い処理を待っているとき、プログレスバーが動かなくなると「固まった？」と不安になりがちです。UX の面でも、待っている間はバーが進んで見えるほうがよさそうです。UX の指針で知られる Nielsen Norman Group の記事（Response Times: The 3 Important Limit…",
-    "publishedAt": "2026-12-22T00:00:07+09:00",
-    "source": "Zenn トレンド",
-    "sourceId": "zenn",
-    "tags": [
-      "tech",
-      "article"
-    ],
-    "firstSeenAt": "2026-12-22T04:00:20.111433+09:00",
-    "lastSeenAt": "2026-12-23T10:00:20.511198+09:00",
-    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/litalico/articles/57dffb4d44dd40",
-    "bookmarkCount": 3
-  },
-  {
-    "title": "WebブラウザでNostrのタイムラインを高速に読み込むための工夫",
-    "url": "https://zenn.dev/lkjsxc/articles/7fe7ebbf80f2f2",
-    "domain": "zenn.dev",
-    "description": "本記事は Nostr Advent Calendar 2026 の参加記事です。 Nostrで複数のリレーを購読していると、タイムラインに表示されるのは1件の投稿でも、同じイベントが短時間に何度も届くことがあります。 このとき、別のリレーから同じイベントが届くたびに、署名の検証もやり直す必要があるでしょうか。では、同じアカウントの別のイベントが届いた場合はどうでしょうか。 私（lkjsxc）は現在…",
-    "publishedAt": "2026-12-21T23:45:03+09:00",
-    "source": "Zenn トレンド",
-    "sourceId": "zenn",
-    "tags": [
-      "tech",
-      "article"
-    ],
-    "firstSeenAt": "2026-12-22T01:30:20.246754+09:00",
-    "lastSeenAt": "2026-12-22T17:30:14.782230+09:00",
-    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/lkjsxc/articles/7fe7ebbf80f2f2",
-    "bookmarkCount": 0
-  },
-  {
-    "title": "Lean の vcgen で手続き的プログラムを検証する -- Boyer-Moore の多数決アルゴリズム --",
-    "url": "https://zenn.dev/rikitoro/articles/2b9c75102b4ca9",
-    "domain": "zenn.dev",
-    "description": "こちらは、Lean 定理証明支援系言語 Advent Calendar 2026 の 21 日目の記事です。 最近の Lean 界隈(?)では、数学の証明だけでなく、プログラムの形式検証も大変バズっております。 私も一度、プログラムの正しさを証明してみたいと思っていました。 今回は for ループを含む手続き的なプログラムを Lean の vcgen タクティクで検証してみます。 今回の題材は、票…",
-    "publishedAt": "2026-12-21T22:09:44+09:00",
-    "source": "Zenn トレンド",
-    "sourceId": "zenn",
-    "tags": [
-      "tech",
-      "article"
-    ],
-    "firstSeenAt": "2026-12-22T01:30:20.246754+09:00",
-    "lastSeenAt": "2026-12-22T12:30:14.610375+09:00",
-    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/rikitoro/articles/2b9c75102b4ca9",
-    "bookmarkCount": 1
-  },
-  {
     "title": "BunがJavaScript/TypeScriptをマシンコードにコンパイルするAOTコンパイラを搭載",
     "url": "https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html",
     "domain": "www.publickey1.jp",
@@ -5629,22 +5629,5 @@
     "lastSeenAt": "2026-12-28T14:00:18.015742+09:00",
     "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/www.jpcert.or.jp/at/2026/at260040.html",
     "bookmarkCount": 2
-  },
-  {
-    "title": "GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開",
-    "url": "https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html",
-    "domain": "www.publickey1.jp",
-    "description": "GitHubは、プルリクエストの理解を助けるために画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビューとして公開しました。 Pull requests now include an A...",
-    "publishedAt": "2026-12-17T00:28:18+09:00",
-    "source": "Publickey",
-    "sourceId": "publickey",
-    "tags": [
-      "tech",
-      "news"
-    ],
-    "firstSeenAt": "2026-12-16T23:00:12.427559+09:00",
-    "lastSeenAt": "2026-12-24T23:30:23.483771+09:00",
-    "bookmarkUrl": "https://b.hatena.ne.jp/entry/s/www.publickey1.jp/blog/26/githubpull_request_artifacts.html",
-    "bookmarkCount": 108
   }
 ]
