@@ -2,10 +2,178 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>feed-tycoon</title>
   <id>urn:feed-tycoon</id>
-  <updated>2026-12-31T04:39:56.075311+09:00</updated>
+  <updated>2026-12-31T09:40:59.884482+09:00</updated>
   <author>
     <name>feed-tycoon</name>
   </author>
+  <entry>
+    <title>Macが使い続けるほど重くなる不具合、外観モード「自動」が原因の1つ 見えないウィンドウが20日で4104個</title>
+    <id>https://joho-todai.com/mac-slows-down-appearance-auto-mode-hidden-windows-4104/</id>
+    <link href="https://joho-todai.com/mac-slows-down-appearance-auto-mode-hidden-windows-4104/" />
+    <updated>2026-12-31T08:50:31+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>システムの音声を取り込む別のデスクトップアプリも、12月下旬に同じ対策を入れた。このアプリでの計測はなく、macrdpなどの数字を根拠にしている。画面共有や画面収録のように全ウィンドウの一覧を求めるアプリでは、同じ遅れが出る可能性がある。 ただし、このMac Studioで外観が「自動」になっていたかは確認されてい...</summary>
+  </entry>
+  <entry>
+    <title>26年の成果ご報告 今年累計340万冊以上 きんどうは成長メディアでした</title>
+    <id>https://kindou.info/28030.html</id>
+    <link href="https://kindou.info/28030.html" />
+    <updated>2026-12-31T04:59:39+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>こんばんは、きんどうです。 先日、出版社WebメディアのPVが自社サイトでも配信先でも減っている、という分析を読みました。2021年度と比べて中央値で61%*まで落ちているようですね。検索で答えが完結する「ゼロクリック化」や、AIによる要約の影響が話題になっております。 それを受けて、じゃあきんどうはAI時代に対応...</summary>
+  </entry>
+  <entry>
+    <title>コスト削減のために Terraform destroy で検証環境を削除する：AI と組むときの落とし穴と分担</title>
+    <id>https://zenn.dev/harieshokunin/articles/terraform-destroy-staging-teardown</id>
+    <link href="https://zenn.dev/harieshokunin/articles/terraform-destroy-staging-teardown" />
+    <updated>2026-12-31T03:14:03+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>使われなくなった stg 環境（ECS / Aurora / CloudFront / Lambda@Edge / Auth0 / S3 など）を terraform destroy で削除しました。コマンドを打つのは人、Claude はコマンドを出して出力を読む役、と分けて進めました -refresh=false の plan では削除対象が 94 件と出ましたが、出力の途中にリージョン未設定の…</summary>
+  </entry>
+  <entry>
+    <title>本選考に落ち、アプリすら作れなかった大学生が、Qiitaを100本書いて初めての業務委託に挑戦した1年</title>
+    <id>https://qiita.com/keikeigo/items/2388f0c169ff16cb84da?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
+    <link href="https://qiita.com/keikeigo/items/2388f0c169ff16cb84da?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
+    <updated>2026-12-31T00:45:40+09:00</updated>
+    <category term="Qiita トレンド" />
+    <summary>はじめに この記事は、Qiitaの年末年始キャンペーン「2026→2027振り返りと初アウトプット」の参加記事です。 2026年は、悔しさからスタートして、「自信がない状態でも、とりあえず飛び込んでみる」 を繰り返した1年でした。 終わってみれば Qiita記事を100本...</summary>
+  </entry>
+  <entry>
+    <title>「Qiitaに100本記事を書いたら人生変わる」と言われたので、実際に100本書いてみた</title>
+    <id>https://qiita.com/keikeigo/items/44b0b6df66ac2529dc01?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
+    <link href="https://qiita.com/keikeigo/items/44b0b6df66ac2529dc01?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
+    <updated>2026-12-31T00:25:28+09:00</updated>
+    <category term="Qiita トレンド" />
+    <summary>はじめに 2月から12月までの 11ヶ月間で、Qiitaに記事を 100本 書きました。 この記事では、なぜ100本書こうと思ったのか、どうやって書き続けたのか、そして書き続けて実際に何が変わったのかを振り返ります。 これから技術記事を書き始めたい方や、アウトプットの継続...</summary>
+  </entry>
+  <entry>
+    <title>無料でGemini NotebookLM風のノート環境を好きなAIモデルでローカルに構築できるオープンソースツール「Open Notebook」</title>
+    <id>https://gigazine.net/news/20261230-open-notebook/</id>
+    <link href="https://gigazine.net/news/20261230-open-notebook/" />
+    <updated>2026-12-30T23:08:33+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>2026年7月に「Gemini Notebook」に改名されたGoogleの「NotebookLM」は資料の要約やポッドキャスト生成に便利ですが、クラウド上でのみ動作するためローカル環境で好きなAIモデルと組み合わせて使えません。そこで自前のPCやサーバー上で動かせるセルフホスト型で、手元の端末で大規模言語モデルを実行できるOllamaなど2...</summary>
+  </entry>
+  <entry>
+    <title>メタのAI責任者が謝罪、人間とAIの比較で侮蔑的表現用いる</title>
+    <id>https://www.cnn.co.jp/business/35257154.html</id>
+    <link href="https://www.cnn.co.jp/business/35257154.html" />
+    <updated>2026-12-30T18:00:34+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>9月23日、米加州メンローパークで開催されたメタのカンファレンスで登壇する同社最高AI責任者（CAO）のアレクサンドル・ワン氏/Jeff Chiu/AP （CNN） 米メタの人工知能（AI）部門トップが29日、非公開のイベントで行った発言について謝罪した。報道によると、同トップは発言の中で、AIと比較して人間の知性を貶めるため...</summary>
+  </entry>
+  <entry>
+    <title>AWS Cloud Map の使い道を知識ゼロから確認していく</title>
+    <id>https://qiita.com/masno_soy/items/53f102121f415be5c83a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
+    <link href="https://qiita.com/masno_soy/items/53f102121f415be5c83a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
+    <updated>2026-12-30T17:49:23+09:00</updated>
+    <category term="Qiita トレンド" />
+    <summary>個人開発で初めてバイブコーディングを行った際に、今まで使ったことがないサービスが使われていたことに、あとから構成図を見て気付きました。今回は、そのサービス「AWS Cloud Map」について書いていきたいと思います。 普段あまりECSを利用する機会が無く、AWS Clou...</summary>
+  </entry>
+  <entry>
+    <title>とあるプロジェクトのバックエンド開発振り返り①DB編（PostgreSQL）</title>
+    <id>https://zenn.dev/ncdc/articles/6906bb70e7e41e</id>
+    <link href="https://zenn.dev/ncdc/articles/6906bb70e7e41e" />
+    <updated>2026-12-30T17:27:30+09:00</updated>
+    <category term="Zenn トレンド" />
+    <summary>これは数ヶ月、数年先に自分で見返すための備忘録だ。 2026年に経験したとある開発プロジェクトを技術的な観点で振り返ってみる。 よくあるバックエンドのAPIの開発だ。 今回はDB周りに焦点を当てて、振り返りや気づき、学びを書き溜めておくことにする。 PJ固有すぎる内容は書けないので、そこはご了承ください。 チームで開発するにあたって、設計や実装の基準を揃えるために、各種ガイドラインを作ることとなっ…</summary>
+  </entry>
+  <entry>
+    <title>学習済み XGBoost の決定木構造を直接編集：Spaceship Titanic での実験 - u++の備忘録</title>
+    <id>https://upura.hatenablog.com/entry/2026/12/30/114242</id>
+    <link href="https://upura.hatenablog.com/entry/2026/12/30/114242" />
+    <updated>2026-12-30T16:45:45+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>2026 年 11 月、MIT CSAIL の研究チームが公開した記事「LLMs can natively read &amp; write neural network weights」が話題になりました。 勾配降下法による追加学習ではなく、LLM が別のニューラルネットワークの重みパラメータをプログラムのように直接読み解いて修正するという取り組みで、著者らはこれを Weight-Spac...</summary>
+  </entry>
+  <entry>
+    <title>C言語のフォーマット指定子なるものを学んでみる</title>
+    <id>https://qiita.com/har1101/items/d6de21b9cf9497f835cc?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
+    <link href="https://qiita.com/har1101/items/d6de21b9cf9497f835cc?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
+    <updated>2026-12-30T16:27:45+09:00</updated>
+    <category term="Qiita トレンド" />
+    <summary>こんにちは、ふくちです。 C言語の基礎を今学んでいるんですが、そこで下記みたいなコードがサンプルでありました。 main.c #include int main() { // %dでなんか数字を埋め込めるらしい printf("%d\...</summary>
+  </entry>
+  <entry>
+    <title>私の AGENTS.md を紹介します</title>
+    <id>https://qiita.com/magicant/items/bff8b34fe1d9093b020e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
+    <link href="https://qiita.com/magicant/items/bff8b34fe1d9093b020e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
+    <updated>2026-12-30T16:04:37+09:00</updated>
+    <category term="Qiita トレンド" />
+    <summary>レポジトリ内に製品ごとの AGENTS.md があれば個人ごとの AGENTS.md はなくてもやってゆけると私も思ってたのですが、私の好みにあった働きをしてくれた方が仕事が捗るので、結局作ることにしました。この記事では、そんな私の個人用 AGENTS.md の中身を紹介し...</summary>
+  </entry>
+  <entry>
+    <title>【個人開発】JISOU課題4_ReactとSupabaseでデジタル名刺アプリを作って学んだこと</title>
+    <id>https://qiita.com/suneo46/items/037fe691dd522d54c14a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
+    <link href="https://qiita.com/suneo46/items/037fe691dd522d54c14a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
+    <updated>2026-12-30T12:32:26+09:00</updated>
+    <category term="Qiita トレンド" />
+    <summary>はじめに 課題4では、ReactとTypeScriptを使ったデジタル名刺アプリを作りました。 プロフィールを登録すると、IDを含むURLで名刺を表示できます。 この記事では、動的ルーティング、中間テーブル、ページごとのテスト、GitHub Actionsでの自動デプロイ...</summary>
+  </entry>
+  <entry>
+    <title>「AIくささ」の指摘まとめ 2026年版</title>
+    <id>https://qiita.com/piijey/items/5e60a15028b305d2f285?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
+    <link href="https://qiita.com/piijey/items/5e60a15028b305d2f285?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
+    <updated>2026-12-30T12:26:12+09:00</updated>
+    <category term="Qiita トレンド" />
+    <summary>「slop」がMerriam-Websterの今年の単語1に選ばれてから、1年が経った。 ブログやSNS、仕事の文書を読んでいると、どことなくAIくさいと感じることがある。内容は面白くても、文章の端々に違和感があったり、途中からだんだん意味が分からなくなってきたり、謎に押し...</summary>
+  </entry>
+  <entry>
+    <title>同じPromiseが返るのに処理は100回走る？ Map.getOrInsertと非同期キャッシュの落とし穴</title>
+    <id>https://qiita.com/yu9228/items/39ac998964eafd48fdce?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
+    <link href="https://qiita.com/yu9228/items/39ac998964eafd48fdce?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
+    <updated>2026-12-30T09:38:45+09:00</updated>
+    <category term="Qiita トレンド" />
+    <summary>同じ商品を表示するカードが100枚ある。商品IDでまとめて、価格APIを呼ぶのは1回にしたい。次のコードをレビューするとき、どこをテストしますか。 const prices = new Map(); const read = id =&gt; prices.getOrInsert...</summary>
+  </entry>
+  <entry>
+    <title>2026年の振り返り。AIへの指示3,344件の4件に1件は、何度も出てくる型だった</title>
+    <id>https://qiita.com/kai_kou/items/d419df026c4136c330a6?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
+    <link href="https://qiita.com/kai_kou/items/d419df026c4136c330a6?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
+    <updated>2026-12-30T09:09:15+09:00</updated>
+    <category term="Qiita トレンド" />
+    <summary>サイト「3,344の光」の画面です。1 粒が指示 1 件で、何度も出てくる型に当たった 870 件が「26%」の形に集まります。青緑が Claude Code、琥珀色が ChatGPT・Codex です。 はじめに 2026 年を振り返るとき、AI に何を作ってもらった...</summary>
+  </entry>
+  <entry>
+    <title>Claudeデスクトップアプリ、同意を得ずにシステム情報収集 批判受け削除（Impress Watch） - Yahoo!ニュース</title>
+    <id>https://news.yahoo.co.jp/articles/383157042efe8ac8ee72865af8ff8644144e6bfa</id>
+    <link href="https://news.yahoo.co.jp/articles/383157042efe8ac8ee72865af8ff8644144e6bfa" />
+    <updated>2026-12-30T06:51:33+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>写真：Impress Watch（株式会社インプレス）Anthropicは28日(米国時間)、「Claude Desktop」アプリにおいて、不正利用対策のためにユーザーに事前説明無くテストを行なっていたことについて経緯を説明した。テストを終了し、収集したデータは削除するとしている。 【この記事に関する別の画像を見る】 この問題は、Claud...</summary>
+  </entry>
+  <entry>
+    <title>2026年のセキュリティを振り返り、2027年に先に決める4つの作業</title>
+    <id>https://qiita.com/mhamadajp/items/35109acec424af448317?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
+    <link href="https://qiita.com/mhamadajp/items/35109acec424af448317?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
+    <updated>2026-12-30T06:08:35+09:00</updated>
+    <category term="Qiita トレンド" />
+    <summary>年末の会議で、脅威の順位表を開くことがあります。1位がまたランサム攻撃だと分かると、来年も同じ対策でよい、という話になりやすいです。順位は、前年に社会への影響が大きかった事象の並びです。自社が2027年に先に手を付ける作業は、その並びだけでは決まりません。 2026年に公開...</summary>
+  </entry>
+  <entry>
+    <title>AWS Ops Agentで本番インシデントの自律調査をやってみた - サーバーワークスエンジニアブログ</title>
+    <id>https://blog.serverworks.co.jp/ops-agent-insident-investigation</id>
+    <link href="https://blog.serverworks.co.jp/ops-agent-insident-investigation" />
+    <updated>2026-12-29T21:47:47+09:00</updated>
+    <category term="はてブ IT" />
+    <summary>注記(2026年12月追記): 本記事で検証した「AWS DevOps Agent」は、2026年12月2日に「AWS Ops Agent」へ名称変更されました。API・AWS CLIコマンド・IAMアクション・機能自体に変更はなく、名称のみの変更です。本記事では現行名称である「AWS Ops Agent」に統一して表記しています。 こんにちは、サーバーワークスの遠藤...</summary>
+  </entry>
+  <entry>
+    <title>FXを何も知らなかった会社員が、1年でボットを作ってプロップに挑むまで</title>
+    <id>https://qiita.com/nanafree96/items/8cabdc25abf2f795d045?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
+    <link href="https://qiita.com/nanafree96/items/8cabdc25abf2f795d045?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
+    <updated>2026-12-29T20:49:41+09:00</updated>
+    <category term="Qiita トレンド" />
+    <summary>この記事は botter／AI投資 Advent Calendar 2026 の記事です。空いてた日に、遅れて参加しました。 FXのことを何も知らなかった会社員が、2026年にやったことを全部書く。 仮想通貨のボットを作って、FXのボットを作って、プロップファームっていう仕...</summary>
+  </entry>
+  <entry>
+    <title>既存システムに仕様駆動開発を適用するなら、Markdown化から始めるな――LLMに渡すべきは文書ではなく影響関係</title>
+    <id>https://qiita.com/kkwork/items/4a8f26c3de2f4a93eff4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
+    <link href="https://qiita.com/kkwork/items/4a8f26c3de2f4a93eff4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
+    <updated>2026-12-29T16:28:43+09:00</updated>
+    <category term="Qiita トレンド" />
+    <summary>既存システムに仕様駆動開発を適用するなら、Markdown化から始めるな――LLMに渡すべきは文書ではなく影響関係 はじめに：仕様駆動開発に反対したいわけではない 仕様駆動開発（Specification-Driven Development、以下 SDD）の考え方は妥...</summary>
+  </entry>
   <entry>
     <title>Ubuntu 26.04 の Pod で nslookup が落ちる: AppArmor の仕組みと stack による拒否</title>
     <id>https://zenn.dev/yuta7/articles/ubuntu2604-apparmor-stack-signal</id>
@@ -637,173 +805,5 @@
     <updated>2026-12-29T14:39:18+09:00</updated>
     <category term="Qiita トレンド" />
     <summary>TL;DR 記事に書く事実を表（事実台帳）に登録し、本文の段落に の形で台帳のIDを残しています。このひも付けが壊れていないかを検査するPythonを書きました。標準ライブラリだけ、175行です 本物の台帳59行と原稿5本に当てると、誤りは...</summary>
-  </entry>
-  <entry>
-    <title>AI Coding agent は Ruby 処理系を作れるのか？（2026） - STORES Product Blog</title>
-    <id>https://product.st.inc/entry/2026/12/29/124004</id>
-    <link href="https://product.st.inc/entry/2026/12/29/124004" />
-    <updated>2026-12-29T13:46:12+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>テクノロジー部門技術推進本部 Ruby デベロップメントチームの笹田です。Ruby インタプリタの開発をしています。 今年は研究（と趣味）目的でいろいろな Ruby を作ってみたので、それをちょっとまとめておこうと思います。 具体的には: ASTro project (6個) naruby abruby baruby baruby_precise koruby cokoruby saruby...</summary>
-  </entry>
-  <entry>
-    <title>【TypeScript】「型 'number' の式でインデックスを付けることができない」エラーの原因と解決法</title>
-    <id>https://qiita.com/nagi-0106/items/fb3e0b1a00cdf2e976e2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/nagi-0106/items/fb3e0b1a00cdf2e976e2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-29T12:40:22+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに TypeScriptのコードの記載時に初見の型エラーが出て対処に手間取ったため、備忘として記事に残します。 ※今回の対象であるlength以外の型定義、その他の変数定義は省略しています。 エラーが発生したコード RadioToggles.tsx interf...</summary>
-  </entry>
-  <entry>
-    <title>Claude Codeのhookでデプロイを「許可・確認・停止」に分ける。hookが無いと素通りする失敗も試した</title>
-    <id>https://qiita.com/kanautech/items/5b367dc1972a4fc8cfbd?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/kanautech/items/5b367dc1972a4fc8cfbd?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-29T12:16:30+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>この記事で作るもの Claude Codeが ./deploy.sh を実行しようとしたとき、環境ごとに扱いを変えるhookを作ります。 環境 扱い dev 許可する staging 人に確認する production 止めて、依頼の方法を伝える ...</summary>
-  </entry>
-  <entry>
-    <title>【C言語】なぜ君は初期化していないのに動くのか 〜自作strdupをgdbで追う〜</title>
-    <id>https://qiita.com/kihaya-tech/items/f4914b14ffe77c65fce4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/kihaya-tech/items/f4914b14ffe77c65fce4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-29T07:57:06+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに まずは、このコードを見てください。42の課題で strdup を自作したときのものです。 strdup.c #include #include #include char *ft_strdup(...</summary>
-  </entry>
-  <entry>
-    <title>【ざっくり理解】Antigravityの/swarmは何がうれしいのか ― サブエージェントとの違いから読み解く</title>
-    <id>https://qiita.com/Tadataka_Takahashi/items/eb0d4f25235719acc8c9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/Tadataka_Takahashi/items/eb0d4f25235719acc8c9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-28T23:40:39+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>はじめに Google Antigravityに、/swarm というスラッシュコマンドがプレビューとして追加されています。Appではv2.31.0（2026年11月9日）、CLIではv1.5.5（同11月10日）からです。 説明によると、複数のエージェントが作業を分担し...</summary>
-  </entry>
-  <entry>
-    <title>なぜ有機合成の現場は分子以外もグラフで考えるべきか：6領域のグラフ型定義と階層接続</title>
-    <id>https://qiita.com/turkey_jp/items/714881d63158e043a9df?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</id>
-    <link href="https://qiita.com/turkey_jp/items/714881d63158e043a9df?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" />
-    <updated>2026-12-28T22:10:19+09:00</updated>
-    <category term="Qiita トレンド" />
-    <summary>1. 厳然たる事実 有機合成化学の実務を構成する主要要素（分子構造、反応式、多段階合成ルート、工程使用原料、ワークアップとプロセス廃棄物、NMR等のスペクトル解析）は、すべて「要素（ノード）」と「関係性（エッジ）」の集合としてグラフ構造で記述できる。 現行の有機合成実務...</summary>
-  </entry>
-  <entry>
-    <title>Unauthorized exfiltration from a testing environment</title>
-    <id>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</id>
-    <link href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" />
-    <updated>2026-12-29T23:54:12+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>Back Innovation &amp; AI See all in Innovation &amp; AI Models &amp; Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Developer tools Gemini app Gemini Noteboo…</summary>
-  </entry>
-  <entry>
-    <title>GitHub - constantterm/gln</title>
-    <id>https://github.com/constantterm/gln</id>
-    <link href="https://github.com/constantterm/gln" />
-    <updated>2026-12-29T22:40:46+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reloa…</summary>
-  </entry>
-  <entry>
-    <title>生成AIが発展した現在に5年前の自分がタイムスリップしたときに教えたいこと</title>
-    <id>https://zenn.dev/izm/articles/c3be71d879f65e</id>
-    <link href="https://zenn.dev/izm/articles/c3be71d879f65e" />
-    <updated>2026-12-29T21:06:37+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>やあやあ、まさか5年もタイムスリップしちゃうとは驚きますね。 でもまあ、人生何が起きるかわからないので、このメモを見ながらキャッチアップしておくといいです。 これは長くなるので詳細を省くと、自分の代わりに指示を出せばコードを書いてくれる部下が3人ついた感じが今の世の中ってことです。いや、別に僕が出世して部下が増えたわけじゃないんだけどね… それは今のPMやリードエンジニアと何が違うのかっていうと大…</summary>
-  </entry>
-  <entry>
-    <title>Datadog の Rust 向け SDK は OpenTelemetry をどう使っているのか、実装を追ってみた</title>
-    <id>https://zenn.dev/kentishi/articles/66c22357266144</id>
-    <link href="https://zenn.dev/kentishi/articles/66c22357266144" />
-    <updated>2026-12-29T20:16:02+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>こんにちは、いしけんです。 この記事の内容は個人の見解であり、現在および過去の所属企業の見解を代表するものではありません。 以前、Rust で Web API を開発していたときのことです。監視ツールは後から選びたかったので、各サービスを OpenTelemetry（以下、OTel）で計装し、送信先を OTel Collector で切り替えていました。 当時、Datadog も候補に入っていたの…</summary>
-  </entry>
-  <entry>
-    <title>大チェッカーのサービス停止の報告と閲覧専用でのサービス再開のおしらせ - はてラボ 開発者ブログ</title>
-    <id>https://labo.hatenastaff.com/entry/2026/12/daichkr-maintainance-announce</id>
-    <link href="https://labo.hatenastaff.com/entry/2026/12/daichkr-maintainance-announce" />
-    <updated>2026-12-29T19:26:44+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>ラボサービス「大チェッカー」について、サービストップでお知らせしていたとおり、12/10よりシステムメンテナンスのためにサービスを停止しておりました。また、12/8の日中にも同様のシステムメンテナンスのために停止していました。 これらのメンテナンスは大チェッカーを安全に提供するための予防的な処置であり、大...</summary>
-  </entry>
-  <entry>
-    <title>ドコモが人混みコミケ109会場で“高速だった”理由 「Tri-Band Massive MIMO」首都圏初導入など対策を聞いた</title>
-    <id>https://www.itmedia.co.jp/mobile/articles/2612/29/news029.html</id>
-    <link href="https://www.itmedia.co.jp/mobile/articles/2612/29/news029.html" />
-    <updated>2026-12-29T18:31:36+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>このTri-Band Massive MIMOは、ドコモとして全国で初めて関西の音楽イベント「サマーソニック」で運用された実績を持ち、今回のコミケ109では同じ構成の装置を使用しているという。サマーソニックでの運用時は、装置を導入する前には数Mbpsにとどまっていた場所でも、多くの来場者が集まる中でギガクラスのスループット...</summary>
-  </entry>
-  <entry>
-    <title>主要企業3割がAIで｢社員減らす」、経営改革へ活用広がる 日経調査 - 日本経済新聞</title>
-    <id>https://www.nikkei.com/article/DGXZQOUC2443J0U6A221C2000000/</id>
-    <link href="https://www.nikkei.com/article/DGXZQOUC2443J0U6A221C2000000/" />
-    <updated>2026-12-29T18:20:39+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>日本の主要企業の3割が人工知能（AI）の活用で社員を減らす方向であることが、日本経済新聞社の「社長100人アンケート」でわかった。AIで収益に貢献した社員を評価し、賃金に還元する企業が多い。AIで会社を変える動きが日本で広がり始める。アンケートは国内主要企業の社長（会長などを含む）を対象に12月3〜23日に実施...</summary>
-  </entry>
-  <entry>
-    <title>数学教授がAnthropicと共同でLeanを用いて量子トポロジーを形式化し証明を大規模に検証・監査するためのツールを開発した経緯について詳しく解説</title>
-    <id>https://gigazine.net/news/20261229-tools-for-a-golden-library/</id>
-    <link href="https://gigazine.net/news/20261229-tools-for-a-golden-library/" />
-    <updated>2026-12-29T18:18:36+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>自分の専門分野の数学をプログラミング言語のLeanを用いて形式化するプロジェクトに関する解説を、数学教授・量子トポロジストのデビッド・ジョーダン氏がAnthropicのサイトに投稿しました。Anthropicのエンジニアと協力して高品質な形式化数学を大規模に構築・テスト・監査するためのツールキット「ゴールデンライブラ...</summary>
-  </entry>
-  <entry>
-    <title>2026年のLinuxを振り返る | gihyo.jp</title>
-    <id>https://gihyo.jp/article/2026/12/daily-linux-261229</id>
-    <link href="https://gihyo.jp/article/2026/12/daily-linux-261229" />
-    <updated>2026-12-29T16:36:18+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>「個人的に注目しているのが、Linux/オープンソース開発におけるAIの統合だ。先日、Firefoxの新CEOがFirefoxへのAI機能実装を宣言したところ、少なくない数のユーザから強い批判を受けたことは記憶に新しいが、おそらくLinuxカーネルやディストリビューションにおいても今後、同様のトピックが議論される機会が増えるこ...</summary>
-  </entry>
-  <entry>
-    <title>オープンウェイトモデルはClaudeの代わりになるか：QwenとMuseを動かし、50問で比べた</title>
-    <id>https://zenn.dev/mediiiiium/articles/open-weights-vs-claude-50-questions</id>
-    <link href="https://zenn.dev/mediiiiium/articles/open-weights-vs-claude-50-questions" />
-    <updated>2026-12-29T16:03:41+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>オープンウェイトモデルを気軽に手元で試してみて、ふだん使っている米国のフロンティアモデルなみに使えるのかを確かめました。 ベンチマークテストはいろいろありますが、スコアだけでなく実感を持ちたかったので、自分でも小さくテストしてみました。 1枚か2枚のGPUで動く大きさのモデルをいくつか動かし、Claude Opus 5.6と同じ50問を解かせて比べました。主に試したのは、2026年12月に出たAl…</summary>
-  </entry>
-  <entry>
-    <title>CodexでiPhoneアプリを作成可能に、自分でMacを用意せずiPhoneアプリを作成できる</title>
-    <id>https://gigazine.net/news/20261229-codex-iphone-app/</id>
-    <link href="https://gigazine.net/news/20261229-codex-iphone-app/" />
-    <updated>2026-12-29T15:13:42+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>AIエージェントのCodexを使ってiPhoneやiPadのアプリを開発できるようになったことが日本時間の2026年12月29日に発表されました。 You can now build and preview iPhone apps from your iPhone 📱 On desktop or mobile, describe the iOS app you want to build in C…</summary>
-  </entry>
-  <entry>
-    <title>AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年</title>
-    <id>https://zenn.dev/tenkei/articles/f38419c42e18ab</id>
-    <link href="https://zenn.dev/tenkei/articles/f38419c42e18ab" />
-    <updated>2026-12-29T14:06:29+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>2026年は本当にAIの進化がすごかった。 正直、すごく疲れた。AI前提の開発はしんどい。 AIの大量のアウトプットを捌かないといけない。AI前提の短い納期を守らないといけない。 このままでは生き残っていけない…！と思ったので、色々と工夫してみた。その結果、だいぶ楽になったので、一通り紹介してみる。 いきなり身も蓋もない話なんだけど、ClaudeのMaxプランに加入した。要は、課金額を増やした。月…</summary>
-  </entry>
-  <entry>
-    <title>MacもXcodeも不要、スマホでiPhoneアプリを試作・テスト ChatGPT Codex CloudがiOSプレビュー対応 | テクノエッジ TechnoEdge</title>
-    <id>https://www.techno-edge.net/article/2026/12/29/6196.html</id>
-    <link href="https://www.techno-edge.net/article/2026/12/29/6196.html" />
-    <updated>2026-12-29T12:04:51+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>OpenAIが、クラウドAI支援開発環境「Codex Cloud」に、iPhone・iPadアプリをその場で操作して試せるライブプレビューを追加しました。 作りたいアプリを言葉で説明すると、チャットの横に動くプレビューが現れ、触って確かめながら修正を指示できます。 Xcodeのセットアップは不要。iPhoneだけでもiPhoneアプリを試作し...</summary>
-  </entry>
-  <entry>
-    <title>Haskellで競プロを1年ちょっとやっての雑感</title>
-    <id>https://zenn.dev/ltksk/articles/3dcf2e103a7ffa</id>
-    <link href="https://zenn.dev/ltksk/articles/3dcf2e103a7ffa" />
-    <updated>2026-12-29T09:20:14+09:00</updated>
-    <category term="Zenn トレンド" />
-    <summary>Haskellで競プロに取り組んで1年ちょい、緑色になるまでやったので雑感をまとめておこうと思う。書いておかないと忘れてしまうので。 これやって緑になりました！という話ではなくHaskell実際どう？という話を書きたいと思う。 精進のログは以下。 自分はWebアプリ開発が主な仕事で、普段はTypeScriptを使っている。 型システムについて勉強していると関数型言語ではより高度な型が使えて云々とい…</summary>
-  </entry>
-  <entry>
-    <title>みんなの買ってよかったもの 2026</title>
-    <id>https://minnano-best-buy-2026.yusuke.run/</id>
-    <link href="https://minnano-best-buy-2026.yusuke.run/" />
-    <updated>2026-12-29T09:03:27+09:00</updated>
-    <category term="はてブ IT" />
-    <summary>2026年12月に見つけた 1821 本の「買ってよかったもの」記事を読んで、2人以上が挙げた品を、挙げた人の数で並べました。品を押すと、挙げた人の記事が並びます。 1Nintendo Switch 2桐、橋田至a.k.a スパゲティコーダー、ちっち ほか23人26 人2Apple AirPods Pro 3みつ、七海 むぎ、mashio ほか20人23 人2ヒツジのいら...</summary>
   </entry>
 </feed>
